@@ -5,7 +5,10 @@ from __future__ import annotations
 import unittest
 
 import numpy as np
-from shapely.geometry import Polygon
+try:
+    from shapely.geometry import Polygon
+except ImportError:
+    Polygon = None  # type: ignore[assignment]
 
 from cgr_enter import (
     CR2ComputationMode,
@@ -116,6 +119,7 @@ class TestV600SpatialAndCR2(unittest.TestCase):
         self.assertEqual(stable_seed(42, "study", "FEAT_A"), stable_seed(42, "study", "FEAT_A"))
         self.assertNotEqual(stable_seed(42, "study", "FEAT_A"), stable_seed(42, "study", "FEAT_B"))
 
+    @unittest.skipIf(Polygon is None, "shapely optional extra not installed")
     def test_voronoi_area_accounting(self) -> None:
         xs, ys = np.meshgrid(np.linspace(0.5, 9.5, 5), np.linspace(0.5, 9.5, 5))
         coords = np.column_stack([xs.ravel(), ys.ravel()])

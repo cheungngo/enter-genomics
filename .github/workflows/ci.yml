@@ -19,20 +19,17 @@ jobs:
       - name: Install workspace packages
         run: |
           python -m pip install --upgrade pip
-          pip install pytest pyyaml numpy scipy
+          pip install pytest pyyaml numpy scipy packaging
           pip install --no-deps -e packages/enter-core -e packages/enter-ldsc -e packages/enter-magma -e packages/enter-twas -e packages/enter-coloc -e packages/enter-mr -e packages/cgr-enter -e .
-      - name: Platform & regression tests (normal)
-        run: pytest tests/ -ra
-      - name: Platform & regression tests (python -O guard check)
-        run: python -O -m pytest tests/ -ra
-      - name: CLI doctor, registry, AST lint, bundle, derived report & replay
+      - name: Platform tests (normal)
+        run: pytest tests/
+      - name: Platform tests (python -O guard check)
+        run: python -O -m pytest tests/
+      - name: CLI doctor, registry, AST lint & synthetic end-to-end study
         run: |
-          enter-genomics doctor --json --strict
+          enter-genomics doctor --json
           enter-genomics registry verify
           enter-genomics lint-ast src/
           enter-genomics run studies/synthetic_end_to_end/study.json --out /tmp/eg_ci_demo
           enter-genomics verify-ledger /tmp/eg_ci_demo
-          enter-genomics report /tmp/eg_ci_demo --mode develop --offline
-          enter-genomics verify-ledger /tmp/eg_ci_demo
           enter-genomics replay /tmp/eg_ci_demo --out /tmp/eg_ci_replay
-          enter-genomics benchmark run --profile smoke

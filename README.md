@@ -4,19 +4,6 @@ Unified computational genomics, causal identification, multi-omic evidence integ
 
 `ENTER-Genomics` consolidates seven ENTER scientific engines within one reproducible, identification-aware monorepo under the **ENTER-SIS 3.0** interface architecture.
 
-## Capability maturity (v0.1.1)
-
-| Capability | Implementation | Verification | Release status |
-|---|---|---|---|
-| Workspace installation | Implemented (`pip -e` / `uv`) | Verified in CI | Active |
-| Synthetic demonstration (`synthetic_validation`) | Implemented with explicit synthetic banner | Verified by regression & replay suite | Experimental (non-empirical) |
-| Empirical orchestration (`empirical`) | Explicitly refused until independent review | Verified by `REG-002` | Unsupported until reviewed |
-| Immutable reproducibility bundles | Implemented (V1–V10 verifier) | Verified by `REG-011`–`REG-013` | Active |
-| Strict numerical replay | Implemented (requires V1–V10 + plan digest match) | Verified by `REG-014` | Active (synthetic profiles) |
-| Evidence-backed Release Gates A–P | Implemented (`--evidence` / `--bundle`) | Verified by `REG-015` | Active (`NOT_RUN` never passes) |
-| Benchmark CLI (`list`, `inspect`, `run`, `verify`) | Implemented with runtime & memory telemetry | Verified by `REG-023` | Active (synthetic smoke) |
-| Offline Scientific Companion (derived reports) | Implemented (immutable bundle preserved) | Verified by `REG-019` / `REG-030` | Active |
-
 ## Scientific engines
 
 | Engine | Imported Version | Package Path | Domain |
@@ -28,29 +15,49 @@ Unified computational genomics, causal identification, multi-omic evidence integ
 | **ENTER-COLOC** | `3.1.0` | `packages/enter-coloc` | Dense-locus genetic signal sharing and colocalization |
 | **ENTER-MR** | `1.0.0` | `packages/enter-mr` | Causal identification and instrumental-variable inference |
 | **CGR-Enter** | `8.1.0` | `packages/cgr-enter` | Biological-context evidence integration and fail-closed adjudication |
-| **ENTER-Genomics** | `0.1.1` | `src/enter_genomics` | Unified orchestration, seven-ledger governance, and offline Scientific Companion |
+| **ENTER-Genomics** | `0.1.0` | `src/enter_genomics` | Unified orchestration, seven-ledger governance, and offline Scientific Companion |
+
+## Scientific discipline
+
+ENTER-Genomics distinguishes:
+
+- genetic association from causal identification;
+- gene association from molecular mechanism;
+- molecular prediction weights from marginal QTL effects;
+- shared genetic signals from causal mediation;
+- numerical estimation from statistical identification;
+- estimator agreement from independent replication;
+- computational consistency from empirical confirmation;
+- computational evidence from clinical evidence.
 
 ## Standing invariants
 
 - `BAR_INCREMENT = 0`
 - `MISS != 0.0` (no silent zero imputation)
-- Execution mode (`synthetic_validation` vs `empirical`) is mandatory and explicit; no silent synthetic substitution
-- Empirical orchestration is refused fail-closed until independently reviewed
-- Execution plans are deeply immutable (`MappingProxyType` / `tuple`) and digest-verified prior to execution
+- No silent synthetic substitution when empirical paths are missing
+- No unrecorded computational fallback or unsupported method identity
 - No fabricated independent replication (`N_analysis_methods != N_independent_datasets`)
-- No automatic causal or clinical promotion; synthetic outputs carry a mandatory non-empirical banner
-- Verified reproducibility bundles are immutable after finalization; regenerated reports write to `derived/reports/`
+- No automatic causal or clinical promotion
+- Every result carries traceable provenance and execution witnesses
+- Experimental research is quarantined (`ADR-005`) and non-promotable by default
 - All scientific guards remain active under `python -O`
 
 ## Installation
+
+### Local development workspace (recommended)
 
 ```bash
 git clone https://github.com/cheungngo/enter-genomics.git
 cd enter-genomics
 
-pip install -e '.[dev]' -e packages/enter-core -e packages/enter-ldsc -e packages/enter-magma \
-    -e packages/enter-twas -e packages/enter-coloc -e packages/enter-mr -e packages/cgr-enter
+# Install root umbrella + all 7 workspace engines in editable mode:
+pip install -e . -e packages/enter-core -e packages/enter-ldsc -e packages/enter-magma     -e packages/enter-twas -e packages/enter-coloc -e packages/enter-mr -e packages/cgr-enter
+
+# Or with uv workspaces:
+uv sync --all-packages
 ```
+
+All seven legacy Python namespaces (`enter_core`, `enter_ldsc`, `enter_magma`, `enter_twas`, `enter_coloc`, `enter_mr`, `cgr_enter`) remain preserved alongside the unified `enter_genomics` API.
 
 ## Quick start
 
@@ -62,33 +69,24 @@ enter-genomics plan studies/synthetic_end_to_end/study.json
 enter-genomics run studies/synthetic_end_to_end/study.json --out results/demo
 enter-genomics verify-ledger results/demo
 enter-genomics report results/demo --mode grounded --offline
-enter-genomics replay results/demo --out results/demo_replay
 ```
-
-## CLI exit-code contract
-
-| Exit code | Meaning |
-|---:|---|
-| `0` | Successful operation |
-| `1` | General execution failure |
-| `2` | Invalid arguments |
-| `3` | Invalid manifest or unsupported configuration |
-| `4` | Missing dependency or unavailable capability |
-| `5` | Verification failure (bundle, registry, AST, or replay) |
-| `6` | Governance refusal (e.g., disabled empirical mode) |
-| `7` | Incomplete execution |
-| `8` | Incompatible schema or version |
-| `9` | Release gate failure (`verify-gates --strict`) |
 
 ## Scientific verification
 
 ```bash
-enter-genomics verify-gates --all --bundle results/demo
+enter-genomics verify-gates --all
 enter-genomics lint-ast src/
-enter-genomics benchmark list
-enter-genomics benchmark run --profile smoke
+enter-genomics benchmark --profile 103e
 pytest tests/
 python -O -m pytest tests/
+```
+
+## Preserving full upstream Git history
+
+To attach the full non-squashed commit ancestry of all seven upstream repositories on GitHub into this monorepo, run:
+
+```bash
+bash tools/migration/import_git_histories.sh
 ```
 
 ## License & Citation

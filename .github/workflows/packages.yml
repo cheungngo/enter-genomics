@@ -20,7 +20,7 @@ jobs:
       - name: Install workspace and test dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install pytest numpy scipy pyyaml sympy jsonschema mpmath hypothesis pandas
+          pip install pytest numpy scipy pyyaml packaging sympy jsonschema mpmath hypothesis pandas shapely pyarrow
           pip install --no-deps -e packages/enter-core -e packages/enter-ldsc -e packages/enter-magma -e packages/enter-twas -e packages/enter-coloc -e packages/enter-mr -e packages/cgr-enter -e .
       - name: Run ${{ matrix.package }} tests
         working-directory: packages/${{ matrix.package }}
