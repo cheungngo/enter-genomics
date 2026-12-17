@@ -222,7 +222,7 @@ def test_metadata_and_compatibility_toml_v210() -> None:
     assert enter_core.__version__ == "2.1.0"
     assert enter_core.BAR_INCREMENT == 0
     assert (root / "compatibility.toml").exists()
-    assert (root / ".github" / "workflows" / "ci.yml").exists()
+    assert (root / ".github" / "workflows" / "ci.yml").exists() or (root.parents[1] / ".github" / "workflows" / "ci.yml").exists()
     assert 'version: "2.1.0"' in (root / "CITATION.cff").read_text(encoding="utf-8")
     assert "2.1.0" in (root / "README.md").read_text(encoding="utf-8")
     assert len(CANONICAL_METHOD_IDS) >= 10

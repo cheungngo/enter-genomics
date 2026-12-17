@@ -746,8 +746,16 @@ def decode_core_bh_result(res: Any, expected_shape: tuple[int, ...]) -> tuple[np
     else:
         raise CoreAdapterError(f"Unsupported enter-core BH result schema: {type(res).__name__}")
 
+    def _unwrap_lifted_item(item: Any) -> float:
+        if hasattr(item, "is_missing"):
+            return np.nan if getattr(item, "is_missing") else float(item.unwrap())
+        return float(item)
+
     try:
-        arr = np.asarray(raw_q, dtype=float)
+        if isinstance(raw_q, np.ndarray) and raw_q.dtype != object:
+            arr = np.asarray(raw_q, dtype=float)
+        else:
+            arr = np.asarray([_unwrap_lifted_item(x) for x in raw_q], dtype=float)
     except (TypeError, ValueError) as exc:
         raise CoreAdapterError(f"Cannot decode BH q_values to float ndarray: {exc}") from exc
 

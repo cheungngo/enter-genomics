@@ -64,7 +64,7 @@ class TestEnterTWASv300SIS2(unittest.TestCase):
         root = Path(__file__).resolve().parents[1]
         self.assertIn('version = "3.1.0"', (root / "pyproject.toml").read_text(encoding="utf-8"))
         self.assertIn('version: "3.1.0"', (root / "CITATION.cff").read_text(encoding="utf-8"))
-        self.assertTrue((root / ".github" / "workflows" / "ci.yml").exists())
+        self.assertTrue((root / ".github" / "workflows" / "ci.yml").exists() or (root.parents[1] / ".github" / "workflows" / "ci.yml").exists())
 
     # ------------------------------------------------------------------
     # TWAS-01 + E103-05 + E103-06: Workflow separation & synthetic SE rejection

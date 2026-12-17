@@ -76,9 +76,10 @@ class TestMetamorphicMT049ToMT088(unittest.TestCase):
         saved_r = sys.modules.get("enter_core")
         saved_s = sys.modules.get("enter_core.study_stats")
         try:
-            # MT-051: absent backend -> standalone dispatch
-            sys.modules.pop("enter_core", None)
-            sys.modules.pop("enter_core.study_stats", None)
+            # MT-051: absent backend -> standalone dispatch (block disk re-import)
+            sys.modules["enter_core"] = None  # type: ignore[assignment]
+            sys.modules["enter_core.study_stats"] = None  # type: ignore[assignment]
+            _refresh_module_globals()
             d_abs = backend_info()
             # Present backend -> wired dispatch
             sys.modules["enter_core"] = fake_root
@@ -113,20 +114,28 @@ class TestMetamorphicMT049ToMT088(unittest.TestCase):
         # Missing acat_array & bh_fdr_array
         saved_r = sys.modules.get("enter_core")
         saved_s = sys.modules.get("enter_core.study_stats")
+        saved_c = sys.modules.get("enter_core.combine")
+        saved_m = sys.modules.get("enter_core.multitest")
         try:
             sys.modules["enter_core"] = fake_root
             sys.modules["enter_core.study_stats"] = fake_stats
+            sys.modules["enter_core.combine"] = None  # type: ignore[assignment]
+            sys.modules["enter_core.multitest"] = None  # type: ignore[assignment]
+            _refresh_module_globals()
             gf = run_gate_f_interoperability(profile=ReleaseProfile.CORE_REQUIRED)
             self.assertEqual(gf.status, GateStatus.FAILED)
         finally:
-            if saved_r is None:
-                sys.modules.pop("enter_core", None)
-            else:
-                sys.modules["enter_core"] = saved_r
-            if saved_s is None:
-                sys.modules.pop("enter_core.study_stats", None)
-            else:
-                sys.modules["enter_core.study_stats"] = saved_s
+            for k, v in (
+                ("enter_core", saved_r),
+                ("enter_core.study_stats", saved_s),
+                ("enter_core.combine", saved_c),
+                ("enter_core.multitest", saved_m),
+            ):
+                if v is None:
+                    sys.modules.pop(k, None)
+                else:
+                    sys.modules[k] = v
+            _refresh_module_globals()
             _refresh_module_globals()
 
         # MT-055: remove reference evidence -> Gate C NOT_RUN

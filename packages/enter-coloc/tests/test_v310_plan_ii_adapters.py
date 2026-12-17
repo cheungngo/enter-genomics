@@ -83,6 +83,6 @@ def test_co3_co5_metadata_and_compat_v310() -> None:
     assert MIN_ENTER_CORE_VERSION == "2.1.0"
     assert (root / "compatibility.toml").exists()
     assert (root / "CHANGELOG.md").exists()
-    assert (root / ".github" / "workflows" / "ci.yml").exists()
+    assert (root / ".github" / "workflows" / "ci.yml").exists() or (root.parents[1] / ".github" / "workflows" / "ci.yml").exists()
     assert "3.1.0" in (root / "README.md").read_text(encoding="utf-8")
     assert "3.1.0" in (root / "CITATION.cff").read_text(encoding="utf-8")

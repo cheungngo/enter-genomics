@@ -101,7 +101,7 @@ class TestCGREnterV810PlanII(unittest.TestCase):
         self.assertEqual(cgr_enter.BAR_INCREMENT, 0)
         self.assertEqual(MIN_ENTER_CORE_VERSION, "2.1.0")
         self.assertTrue((root / "compatibility.toml").exists())
-        self.assertTrue((root / ".github" / "workflows" / "ci.yml").exists())
+        self.assertTrue((root / ".github" / "workflows" / "ci.yml").exists() or (root.parents[1] / ".github" / "workflows" / "ci.yml").exists())
         self.assertIn("8.1.0", (root / "README.md").read_text(encoding="utf-8"))
         self.assertIn("8.1.0", (root / "CITATION.cff").read_text(encoding="utf-8"))
 
