@@ -1,3 +1,25 @@
+<!-- Standardized ENTER-Genomics Package Identity Block -->
+```yaml
+component_id: ENG-MR
+display_name: ENTER-MR
+distribution_name: enter-mr
+python_namespace: enter_mr
+documented_version: "1.0.0"
+repository_path: packages/enter-mr
+component_type: scientific_engine
+implementation_status: IMPLEMENTED
+verification_status: TESTED
+```
+
+## Monorepo & ENTER-SIS 3.0 Integration
+
+- **Platform entry point:** [Root README](../../README.md) · [Engine Guide](../../docs/engines/enter-mr.md) · [Agent Instructions](../../AGENTS.md)
+- **Public interface inventory:** Verified exports for `enter_mr` are indexed in `docs/catalog/public-api.json` and summarized in [docs/reference/python-api.md](../../docs/reference/python-api.md).
+- **Standing invariants:** Preserves `BAR_INCREMENT = 0` (`INV-001`), `MISS != 0.0` (`INV-002`), `ADR-005` experimental quarantine (`INV-011`), and `python -O` scientific guards (`INV-012`).
+- **Interpretation boundaries:** Follow `DISC-001`–`DISC-008` ([docs/governance/interpretation-boundaries.md](../../docs/governance/interpretation-boundaries.md)). Software execution does not independently establish empirical or clinical validation.
+
+---
+
 # enter-mr
 
 Identification-aware Mendelian randomization and instrumental-variable inference for the ENTER computational genomics ecosystem (`v1.0.0`).

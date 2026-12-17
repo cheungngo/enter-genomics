@@ -1,3 +1,25 @@
+<!-- Standardized ENTER-Genomics Package Identity Block -->
+```yaml
+component_id: ENG-COLOC
+display_name: ENTER-COLOC
+distribution_name: enter-coloc
+python_namespace: enter_coloc
+documented_version: "3.1.0"
+repository_path: packages/enter-coloc
+component_type: scientific_engine
+implementation_status: IMPLEMENTED
+verification_status: TESTED
+```
+
+## Monorepo & ENTER-SIS 3.0 Integration
+
+- **Platform entry point:** [Root README](../../README.md) · [Engine Guide](../../docs/engines/enter-coloc.md) · [Agent Instructions](../../AGENTS.md)
+- **Public interface inventory:** Verified exports for `enter_coloc` are indexed in `docs/catalog/public-api.json` and summarized in [docs/reference/python-api.md](../../docs/reference/python-api.md).
+- **Standing invariants:** Preserves `BAR_INCREMENT = 0` (`INV-001`), `MISS != 0.0` (`INV-002`), `ADR-005` experimental quarantine (`INV-011`), and `python -O` scientific guards (`INV-012`).
+- **Interpretation boundaries:** Follow `DISC-001`–`DISC-008` ([docs/governance/interpretation-boundaries.md](../../docs/governance/interpretation-boundaries.md)). Software execution does not independently establish empirical or clinical validation.
+
+---
+
 # Enter-Coloc (`v3.1.0` — ENTER-SIS 2.0)
 
 **Five-Stage, Formally Audited Genomic Colocalization Engine**

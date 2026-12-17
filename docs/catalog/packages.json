@@ -1,0 +1,103 @@
+{
+  "packages": [
+    {
+      "component_type": "shared_scientific_contracts",
+      "display_name": "ENTER-Core",
+      "distribution_name": "enter-core",
+      "domain": "Statistical kernels, typed missingness, and scientific contracts",
+      "id": "ENG-CORE",
+      "installed_version": "2.1.0",
+      "legacy_sis": "2.0",
+      "namespace": "enter_core",
+      "path": "packages/enter-core",
+      "readme": "packages/enter-core/README.md",
+      "target_coordinated_version": "2.2.0",
+      "version": "2.1.0"
+    },
+    {
+      "component_type": "scientific_engine",
+      "display_name": "ENTER-LDSC",
+      "distribution_name": "enter-ldsc",
+      "domain": "Genetic architecture, heritability, genetic correlation, and enrichment",
+      "id": "ENG-LDSC",
+      "installed_version": "3.0.0",
+      "legacy_sis": "2.0",
+      "namespace": "enter_ldsc",
+      "path": "packages/enter-ldsc",
+      "readme": "packages/enter-ldsc/README.md",
+      "target_coordinated_version": "3.1.0",
+      "version": "3.0.0"
+    },
+    {
+      "component_type": "scientific_engine",
+      "display_name": "ENTER-MAGMA",
+      "distribution_name": "enter-magma",
+      "domain": "Gene association, variant-to-gene mapping, and pathway analysis",
+      "id": "ENG-MAGMA",
+      "installed_version": "3.0.0",
+      "legacy_sis": "2.1",
+      "namespace": "enter_magma",
+      "path": "packages/enter-magma",
+      "readme": "packages/enter-magma/README.md",
+      "target_coordinated_version": "3.1.0",
+      "version": "3.0.0"
+    },
+    {
+      "component_type": "scientific_engine",
+      "display_name": "ENTER-TWAS",
+      "distribution_name": "enter-twas",
+      "domain": "Molecular prediction, TWAS, and fine-mapping",
+      "id": "ENG-TWAS",
+      "installed_version": "3.1.0",
+      "legacy_sis": "2.0",
+      "namespace": "enter_twas",
+      "path": "packages/enter-twas",
+      "readme": "packages/enter-twas/README.md",
+      "target_coordinated_version": "3.2.0",
+      "version": "3.1.0"
+    },
+    {
+      "component_type": "scientific_engine",
+      "display_name": "ENTER-COLOC",
+      "distribution_name": "enter-coloc",
+      "domain": "Dense-locus genetic signal sharing and colocalization",
+      "id": "ENG-COLOC",
+      "installed_version": "3.1.0",
+      "legacy_sis": "2.0",
+      "namespace": "enter_coloc",
+      "path": "packages/enter-coloc",
+      "readme": "packages/enter-coloc/README.md",
+      "target_coordinated_version": "3.2.0",
+      "version": "3.1.0"
+    },
+    {
+      "component_type": "scientific_engine",
+      "display_name": "ENTER-MR",
+      "distribution_name": "enter-mr",
+      "domain": "Causal identification and instrumental-variable inference",
+      "id": "ENG-MR",
+      "installed_version": "1.0.0",
+      "legacy_sis": "2.1",
+      "namespace": "enter_mr",
+      "path": "packages/enter-mr",
+      "readme": "packages/enter-mr/README.md",
+      "target_coordinated_version": "1.1.0",
+      "version": "1.0.0"
+    },
+    {
+      "component_type": "scientific_engine",
+      "display_name": "CGR-Enter",
+      "distribution_name": "cgr-enter",
+      "domain": "Biological-context evidence integration and fail-closed adjudication",
+      "id": "ENG-CGR",
+      "installed_version": "8.1.0",
+      "legacy_sis": "2.0",
+      "namespace": "cgr_enter",
+      "path": "packages/cgr-enter",
+      "readme": "packages/cgr-enter/README.md",
+      "target_coordinated_version": "8.2.0",
+      "version": "8.1.0"
+    }
+  ],
+  "schema_version": "1.0.0"
+}

@@ -1,0 +1,180 @@
+{
+  "invariants": [
+    {
+      "documented": true,
+      "enforcement_status": "implemented_and_tested",
+      "id": "INV-001",
+      "meaning": "Standing zero-bar-increment epistemic invariant across platform and all seven engines.",
+      "scope": "repository",
+      "source_refs": [
+        "src/enter_genomics/version.py",
+        "src/enter_genomics/governance/policy.py"
+      ],
+      "statement": "BAR_INCREMENT = 0",
+      "test_refs": [
+        "tests/contracts/test_sis3_contracts.py"
+      ]
+    },
+    {
+      "documented": true,
+      "enforcement_status": "implemented_and_tested",
+      "id": "INV-002",
+      "meaning": "No silent zero imputation; missing quantities carry a MissingWitness and raise on float/int/bool coercion.",
+      "scope": "repository",
+      "source_refs": [
+        "src/enter_genomics/contracts/missingness.py"
+      ],
+      "statement": "MISS != 0.0",
+      "test_refs": [
+        "tests/contracts/test_sis3_contracts.py"
+      ]
+    },
+    {
+      "documented": true,
+      "enforcement_status": "implemented_and_tested",
+      "id": "INV-003",
+      "meaning": "Empirical manifests with missing dataset paths fail validation instead of substituting synthetic data.",
+      "scope": "repository",
+      "source_refs": [
+        "src/enter_genomics/workflow/manifest.py"
+      ],
+      "statement": "No silent synthetic substitution",
+      "test_refs": [
+        "tests/metamorphic/test_platform_metamorphic.py"
+      ]
+    },
+    {
+      "documented": true,
+      "enforcement_status": "implemented_and_tested",
+      "id": "INV-004",
+      "meaning": "Computational alternatives and approximations must be recorded explicitly in provenance and result metadata.",
+      "scope": "repository",
+      "source_refs": [
+        "src/enter_genomics/contracts/results.py",
+        "src/enter_genomics/workflow/manifest.py"
+      ],
+      "statement": "No unrecorded computational fallback",
+      "test_refs": [
+        "tests/metamorphic/test_platform_metamorphic.py"
+      ]
+    },
+    {
+      "documented": true,
+      "enforcement_status": "implemented_and_tested",
+      "id": "INV-005",
+      "meaning": "Method implementations must be registered in registries/methods.json with explicit ImplementationKind.",
+      "scope": "repository",
+      "source_refs": [
+        "registries/methods.json",
+        "src/enter_genomics/registry.py"
+      ],
+      "statement": "No unsupported method identity",
+      "test_refs": [
+        "tests/contracts/test_sis3_contracts.py"
+      ]
+    },
+    {
+      "documented": true,
+      "enforcement_status": "implemented_and_tested",
+      "id": "INV-006",
+      "meaning": "N_analysis_methods != N_independent_datasets; multiple estimators on shared data do not increase independent dataset count.",
+      "scope": "repository",
+      "source_refs": [
+        "src/enter_genomics/evidence/graph.py"
+      ],
+      "statement": "No fabricated independent replication",
+      "test_refs": [
+        "tests/metamorphic/test_platform_metamorphic.py"
+      ]
+    },
+    {
+      "documented": true,
+      "enforcement_status": "implemented_and_tested",
+      "id": "INV-007",
+      "meaning": "Statistical estimation or association does not automatically promote to causal identification.",
+      "scope": "repository",
+      "source_refs": [
+        "src/enter_genomics/governance/policy.py",
+        "src/enter_genomics/governance/linter.py"
+      ],
+      "statement": "No automatic causal promotion",
+      "test_refs": [
+        "tests/metamorphic/test_platform_metamorphic.py"
+      ]
+    },
+    {
+      "documented": true,
+      "enforcement_status": "implemented_and_tested",
+      "id": "INV-008",
+      "meaning": "Computational evidence cannot be automatically promoted to clinical validity or clinical utility.",
+      "scope": "repository",
+      "source_refs": [
+        "src/enter_genomics/governance/linter.py",
+        "src/enter_genomics/companion/companion.py"
+      ],
+      "statement": "No automatic clinical promotion",
+      "test_refs": [
+        "tests/metamorphic/test_platform_metamorphic.py"
+      ]
+    },
+    {
+      "documented": true,
+      "enforcement_status": "implemented_and_tested",
+      "id": "INV-009",
+      "meaning": "Every result and bundle carries SHA-256 checksums, plan digests, and package version records.",
+      "scope": "repository",
+      "source_refs": [
+        "src/enter_genomics/workflow/engine.py"
+      ],
+      "statement": "Traceable provenance",
+      "test_refs": [
+        "tests/workflow/test_end_to_end_study_and_cli.py"
+      ]
+    },
+    {
+      "documented": true,
+      "enforcement_status": "implemented_and_tested",
+      "id": "INV-010",
+      "meaning": "Execution outputs carry explicit witness metadata verified by verify-ledger.",
+      "scope": "repository",
+      "source_refs": [
+        "src/enter_genomics/workflow/engine.py"
+      ],
+      "statement": "Execution witnesses",
+      "test_refs": [
+        "tests/workflow/test_end_to_end_study_and_cli.py"
+      ]
+    },
+    {
+      "documented": true,
+      "enforcement_status": "implemented_and_tested",
+      "id": "INV-011",
+      "meaning": "Experimental modules and results are quarantined and non-promotable to confirmatory evidence by default.",
+      "scope": "repository",
+      "source_refs": [
+        "src/enter_genomics/governance/policy.py",
+        "src/enter_genomics/experimental/__init__.py"
+      ],
+      "statement": "Experimental quarantine (ADR-005)",
+      "test_refs": [
+        "tests/contracts/test_sis3_contracts.py"
+      ]
+    },
+    {
+      "documented": true,
+      "enforcement_status": "implemented_and_tested",
+      "id": "INV-012",
+      "meaning": "Scientific guards use explicit conditional checks and exceptions rather than bare assert statements so they remain active under python -O.",
+      "scope": "repository",
+      "source_refs": [
+        "src/enter_genomics/governance/linter.py",
+        "src/enter_genomics/contracts/missingness.py"
+      ],
+      "statement": "Optimized Python guards (python -O)",
+      "test_refs": [
+        "tests/metamorphic/test_platform_metamorphic.py"
+      ]
+    }
+  ],
+  "schema_version": "1.0.0"
+}

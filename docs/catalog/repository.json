@@ -1,0 +1,42 @@
+{
+  "catalog_schema_version": "1.0.0",
+  "engines": [
+    "ENG-CORE",
+    "ENG-LDSC",
+    "ENG-MAGMA",
+    "ENG-TWAS",
+    "ENG-COLOC",
+    "ENG-MR",
+    "ENG-CGR"
+  ],
+  "inventory": {
+    "build_metadata": "pyproject.toml",
+    "compatibility_metadata": "compatibility.toml",
+    "documentation_path": "docs",
+    "packages_path": "packages",
+    "platform_path": "src/enter_genomics",
+    "registry_path": "registries",
+    "schemas_path": "schemas",
+    "scientific_engine_count": 7,
+    "tests_path": "tests"
+  },
+  "repository": {
+    "cli_executable": "enter-genomics",
+    "documented_version": "0.1.0",
+    "interface_architecture": "ENTER-SIS-3.0",
+    "license": "MIT",
+    "name": "enter-genomics",
+    "owner": "cheungngo",
+    "primary_language": "Python",
+    "primary_namespace": "enter_genomics",
+    "project_name": "ENTER-Genomics",
+    "repository_type": "monorepo",
+    "requires_python": ">=3.11"
+  },
+  "verification": {
+    "metadata_source": "pyproject.toml + compatibility.toml",
+    "runtime_verification": "tested_in_workspace",
+    "scientific_validation": "not_independently_validated",
+    "source_revision": null
+  }
+}

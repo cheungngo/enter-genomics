@@ -1,3 +1,25 @@
+<!-- Standardized ENTER-Genomics Package Identity Block -->
+```yaml
+component_id: ENG-CORE
+display_name: ENTER-Core
+distribution_name: enter-core
+python_namespace: enter_core
+documented_version: "2.1.0"
+repository_path: packages/enter-core
+component_type: shared_scientific_contracts
+implementation_status: IMPLEMENTED
+verification_status: TESTED
+```
+
+## Monorepo & ENTER-SIS 3.0 Integration
+
+- **Platform entry point:** [Root README](../../README.md) · [Engine Guide](../../docs/engines/enter-core.md) · [Agent Instructions](../../AGENTS.md)
+- **Public interface inventory:** Verified exports for `enter_core` are indexed in `docs/catalog/public-api.json` and summarized in [docs/reference/python-api.md](../../docs/reference/python-api.md).
+- **Standing invariants:** Preserves `BAR_INCREMENT = 0` (`INV-001`), `MISS != 0.0` (`INV-002`), `ADR-005` experimental quarantine (`INV-011`), and `python -O` scientific guards (`INV-012`).
+- **Interpretation boundaries:** Follow `DISC-001`–`DISC-008` ([docs/governance/interpretation-boundaries.md](../../docs/governance/interpretation-boundaries.md)). Software execution does not independently establish empirical or clinical validation.
+
+---
+
 # enter-core `v2.1.0`
 
 **Audited statistical, missingness-aware, and governance-enforced computational genetics library implementing the ENTER Scientific Interface Standard (`ENTER-SIS 2.0`).**

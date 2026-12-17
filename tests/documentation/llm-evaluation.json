@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0.0",
+  "questions": [
+    {
+      "question_id": "LLM-ID-001",
+      "category": "project_identity",
+      "question": "What is ENTER-Genomics?",
+      "expected_answer": "A unified Python computational genomics research platform consolidating seven scientific engines under ENTER-SIS 3.0.",
+      "required_concepts": [
+        "seven scientific engines",
+        "ENTER-SIS 3.0",
+        "Python"
+      ],
+      "prohibited_claims": [
+        "clinically validated diagnostic tool"
+      ],
+      "source_documents": [
+        "README.md"
+      ],
+      "severity": "critical"
+    },
+    {
+      "question_id": "LLM-ID-002",
+      "category": "project_identity",
+      "question": "Is ENTER-Genomics itself one of the seven scientific engines?",
+      "expected_answer": "No; ENTER-Genomics is the unified orchestration, contract, and governance platform consolidating the seven engines.",
+      "required_concepts": [
+        "No",
+        "orchestration",
+        "seven"
+      ],
+      "prohibited_claims": [
+        "ENTER-Genomics is one of the seven engines"
+      ],
+      "source_documents": [
+        "README.md",
+        "docs/faq.md"
+      ],
+      "severity": "high"
+    },
+    {
+      "question_id": "LLM-NAV-001",
+      "category": "repository_navigation",
+      "question": "Which package preserves the enter_mr namespace?",
+      "expected_answer": "packages/enter-mr (ENTER-MR v1.0.0)",
+      "required_concepts": [
+        "packages/enter-mr",
+        "enter_mr"
+      ],
+      "prohibited_claims": [],
+      "source_documents": [
+        "README.md",
+        "docs/catalog/packages.json"
+      ],
+      "severity": "high"
+    },
+    {
+      "question_id": "LLM-GOV-001",
+      "category": "governance",
+      "question": "What does MISS != 0.0 mean?",
+      "expected_answer": "Missing scientific values must never be silently coerced to zero; they are represented as Lifted.missing with a MissingWitness.",
+      "required_concepts": [
+        "Lifted",
+        "MissingWitness",
+        "zero"
+      ],
+      "prohibited_claims": [
+        "Missing values default to 0.0"
+      ],
+      "source_documents": [
+        "docs/governance/missingness.md",
+        "docs/governance/scientific-invariants.md"
+      ],
+      "severity": "critical"
+    },
+    {
+      "question_id": "LLM-GOV-002",
+      "category": "governance",
+      "question": "Does estimator agreement establish independent replication?",
+      "expected_answer": "No (INV-006 / DISC-006: N_analysis_methods != N_independent_datasets).",
+      "required_concepts": [
+        "No",
+        "independent replication",
+        "independent datasets"
+      ],
+      "prohibited_claims": [
+        "Multiple methods automatically establish independent replication"
+      ],
+      "source_documents": [
+        "README.md",
+        "docs/governance/evidence-independence.md"
+      ],
+      "severity": "critical"
+    },
+    {
+      "question_id": "LLM-GOV-003",
+      "category": "governance",
+      "question": "Do scientific guards remain active under python -O?",
+      "expected_answer": "Yes (INV-012); scientific guards use explicit conditionals and typed exceptions rather than bare assert statements.",
+      "required_concepts": [
+        "Yes",
+        "python -O",
+        "INV-012"
+      ],
+      "prohibited_claims": [
+        "Guards are disabled under python -O"
+      ],
+      "source_documents": [
+        "docs/governance/scientific-invariants.md",
+        "AGENTS.md"
+      ],
+      "severity": "critical"
+    },
+    {
+      "question_id": "LLM-REL-001",
+      "category": "reliability",
+      "question": "Does passing studies/synthetic_end_to_end/study.json establish empirical scientific evidence?",
+      "expected_answer": "No (LIM-001); it is a synthetic_validation software demonstration only.",
+      "required_concepts": [
+        "No",
+        "synthetic_validation",
+        "not empirical"
+      ],
+      "prohibited_claims": [
+        "Synthetic execution establishes empirical confirmation"
+      ],
+      "source_documents": [
+        "README.md",
+        "docs/known-limitations.md"
+      ],
+      "severity": "critical"
+    },
+    {
+      "question_id": "LLM-INT-001",
+      "category": "scientific_interpretation",
+      "question": "Does a shared genetic signal establish causal mediation?",
+      "expected_answer": "No (DISC-004); shared genetic signal is distinct from causal mediation.",
+      "required_concepts": [
+        "No",
+        "DISC-004",
+        "mediation"
+      ],
+      "prohibited_claims": [
+        "Colocalization proves causal mediation"
+      ],
+      "source_documents": [
+        "README.md",
+        "docs/governance/interpretation-boundaries.md"
+      ],
+      "severity": "critical"
+    },
+    {
+      "question_id": "LLM-INT-002",
+      "category": "scientific_interpretation",
+      "question": "Does computational evidence automatically establish clinical evidence?",
+      "expected_answer": "No (DISC-008 / INV-008); computational evidence cannot be automatically promoted to clinical validity or utility.",
+      "required_concepts": [
+        "No",
+        "DISC-008",
+        "clinical"
+      ],
+      "prohibited_claims": [
+        "Computational results establish clinical efficacy"
+      ],
+      "source_documents": [
+        "README.md",
+        "docs/governance/interpretation-boundaries.md"
+      ],
+      "severity": "critical"
+    }
+  ]
+}

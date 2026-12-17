@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ENTER-Genomics Packages Catalog",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "packages"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "packages": {
+      "type": "array",
+      "minItems": 7,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "display_name",
+          "distribution_name",
+          "namespace",
+          "version",
+          "path"
+        ]
+      }
+    }
+  }
+}

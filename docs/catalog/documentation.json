@@ -1,0 +1,807 @@
+{
+  "document_count": 89,
+  "documents": [
+    {
+      "bytes": 29105,
+      "component": null,
+      "document_id": null,
+      "document_type": null,
+      "path": "README.md",
+      "status": null,
+      "title": null
+    },
+    {
+      "bytes": 6582,
+      "component": null,
+      "document_id": null,
+      "document_type": null,
+      "path": "AGENTS.md",
+      "status": null,
+      "title": null
+    },
+    {
+      "bytes": 579,
+      "component": null,
+      "document_id": null,
+      "document_type": null,
+      "path": "CONTRIBUTING.md",
+      "status": null,
+      "title": null
+    },
+    {
+      "bytes": 1108,
+      "component": null,
+      "document_id": null,
+      "document_type": null,
+      "path": "CHANGELOG.md",
+      "status": null,
+      "title": null
+    },
+    {
+      "bytes": 673,
+      "component": "ENTER-Genomics",
+      "document_id": "ARCH-CAP-001",
+      "document_type": "architecture",
+      "path": "docs/architecture/capability-discovery.md",
+      "status": "active",
+      "title": "Capability Discovery"
+    },
+    {
+      "bytes": 561,
+      "component": "ENTER-Genomics",
+      "document_id": "ARCH-COMPAT-001",
+      "document_type": "architecture",
+      "path": "docs/architecture/compatibility.md",
+      "status": "active",
+      "title": "Compatibility Matrix"
+    },
+    {
+      "bytes": 763,
+      "component": "ENTER-Genomics",
+      "document_id": "ARCH-DEP-001",
+      "document_type": "architecture",
+      "path": "docs/architecture/dependency-graph.md",
+      "status": "active",
+      "title": "Dependency Graph"
+    },
+    {
+      "bytes": 983,
+      "component": "ENTER-Genomics",
+      "document_id": "ARCH-SIS3-001",
+      "document_type": "architecture",
+      "path": "docs/architecture/enter-sis-3.md",
+      "status": "active",
+      "title": "ENTER-SIS 3.0 Specification"
+    },
+    {
+      "bytes": 1045,
+      "component": "ENTER-Genomics",
+      "document_id": "ARCH-LIFE-001",
+      "document_type": "architecture",
+      "path": "docs/architecture/execution-lifecycle.md",
+      "status": "active",
+      "title": "Execution Lifecycle"
+    },
+    {
+      "bytes": 916,
+      "component": "ENTER-Genomics",
+      "document_id": "ARCH-OVER-001",
+      "document_type": "architecture",
+      "path": "docs/architecture/overview.md",
+      "status": "active",
+      "title": "Architecture Overview"
+    },
+    {
+      "bytes": 652,
+      "component": "ENTER-Genomics",
+      "document_id": "ARCH-BOUND-001",
+      "document_type": "architecture",
+      "path": "docs/architecture/package-boundaries.md",
+      "status": "active",
+      "title": "Package Boundaries"
+    },
+    {
+      "bytes": 1287,
+      "component": "ENTER-Genomics",
+      "document_id": "ARCH-MAP-001",
+      "document_type": "architecture",
+      "path": "docs/architecture/repository-map.md",
+      "status": "active",
+      "title": "Repository Map"
+    },
+    {
+      "bytes": 793,
+      "component": "ENTER-Genomics",
+      "document_id": "ARCH-STATE-001",
+      "document_type": "architecture",
+      "path": "docs/architecture/workflow-states.md",
+      "status": "active",
+      "title": "Workflow States"
+    },
+    {
+      "bytes": 1646,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-AUDIT-001",
+      "document_type": "audit",
+      "path": "docs/audit/documentation-baseline.md",
+      "status": "active",
+      "title": "Documentation Baseline Audit"
+    },
+    {
+      "bytes": 598,
+      "component": "ENTER-Genomics",
+      "document_id": "DEV-CONV-001",
+      "document_type": "development",
+      "path": "docs/development/coding-conventions.md",
+      "status": "active",
+      "title": "Coding Conventions"
+    },
+    {
+      "bytes": 543,
+      "component": "ENTER-Genomics",
+      "document_id": "DEV-DBG-001",
+      "document_type": "development",
+      "path": "docs/development/debugging.md",
+      "status": "active",
+      "title": "Debugging Guide"
+    },
+    {
+      "bytes": 458,
+      "component": "ENTER-Genomics",
+      "document_id": "DEV-DEPS-001",
+      "document_type": "development",
+      "path": "docs/development/dependency-management.md",
+      "status": "active",
+      "title": "Dependency Management"
+    },
+    {
+      "bytes": 908,
+      "component": "ENTER-Genomics",
+      "document_id": "DEV-DOC-001",
+      "document_type": "development",
+      "path": "docs/development/documentation.md",
+      "status": "active",
+      "title": "Documentation Maintenance Workflow"
+    },
+    {
+      "bytes": 486,
+      "component": "ENTER-Genomics",
+      "document_id": "DEV-PKG-001",
+      "document_type": "development",
+      "path": "docs/development/package-maintenance.md",
+      "status": "active",
+      "title": "Package Maintenance"
+    },
+    {
+      "bytes": 520,
+      "component": "ENTER-Genomics",
+      "document_id": "DEV-REL-001",
+      "document_type": "development",
+      "path": "docs/development/release-process.md",
+      "status": "active",
+      "title": "Release Process"
+    },
+    {
+      "bytes": 484,
+      "component": "ENTER-Genomics",
+      "document_id": "DEV-SET-001",
+      "document_type": "development",
+      "path": "docs/development/setup.md",
+      "status": "active",
+      "title": "Development Setup"
+    },
+    {
+      "bytes": 743,
+      "component": "ENTER-Genomics",
+      "document_id": "DEV-TEST-001",
+      "document_type": "development",
+      "path": "docs/development/testing.md",
+      "status": "active",
+      "title": "Testing Strategy"
+    },
+    {
+      "bytes": 1301,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-POLICY-001",
+      "document_type": "policy",
+      "path": "docs/documentation-policy.md",
+      "status": "active",
+      "title": "Documentation Policy"
+    },
+    {
+      "bytes": 873,
+      "component": "CGR-Enter",
+      "document_id": "DOC-ENG-CGR-001",
+      "document_type": "engine_guide",
+      "path": "docs/engines/cgr-enter.md",
+      "status": "active",
+      "title": "CGR-Enter Engine Guide"
+    },
+    {
+      "bytes": 876,
+      "component": "ENTER-COLOC",
+      "document_id": "DOC-ENG-COLOC-001",
+      "document_type": "engine_guide",
+      "path": "docs/engines/enter-coloc.md",
+      "status": "active",
+      "title": "ENTER-COLOC Engine Guide"
+    },
+    {
+      "bytes": 865,
+      "component": "ENTER-Core",
+      "document_id": "DOC-ENG-CORE-001",
+      "document_type": "engine_guide",
+      "path": "docs/engines/enter-core.md",
+      "status": "active",
+      "title": "ENTER-Core Engine Guide"
+    },
+    {
+      "bytes": 875,
+      "component": "ENTER-LDSC",
+      "document_id": "DOC-ENG-LDSC-001",
+      "document_type": "engine_guide",
+      "path": "docs/engines/enter-ldsc.md",
+      "status": "active",
+      "title": "ENTER-LDSC Engine Guide"
+    },
+    {
+      "bytes": 875,
+      "component": "ENTER-MAGMA",
+      "document_id": "DOC-ENG-MAGMA-001",
+      "document_type": "engine_guide",
+      "path": "docs/engines/enter-magma.md",
+      "status": "active",
+      "title": "ENTER-MAGMA Engine Guide"
+    },
+    {
+      "bytes": 841,
+      "component": "ENTER-MR",
+      "document_id": "DOC-ENG-MR-001",
+      "document_type": "engine_guide",
+      "path": "docs/engines/enter-mr.md",
+      "status": "active",
+      "title": "ENTER-MR Engine Guide"
+    },
+    {
+      "bytes": 855,
+      "component": "ENTER-TWAS",
+      "document_id": "DOC-ENG-TWAS-001",
+      "document_type": "engine_guide",
+      "path": "docs/engines/enter-twas.md",
+      "status": "active",
+      "title": "ENTER-TWAS Engine Guide"
+    },
+    {
+      "bytes": 1305,
+      "component": "ENTER-Genomics",
+      "document_id": "ENG-INDEX-001",
+      "document_type": "reference",
+      "path": "docs/engines/index.md",
+      "status": "active",
+      "title": "Scientific Engines Index"
+    },
+    {
+      "bytes": 1203,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-FAQ-001",
+      "document_type": "guide",
+      "path": "docs/faq.md",
+      "status": "active",
+      "title": "Frequently Asked Questions"
+    },
+    {
+      "bytes": 682,
+      "component": "ENTER-Genomics",
+      "document_id": "GS-ENV-001",
+      "document_type": "guide",
+      "path": "docs/getting-started/environment.md",
+      "status": "active",
+      "title": "Environment and Runtime Support"
+    },
+    {
+      "bytes": 930,
+      "component": "ENTER-Genomics",
+      "document_id": "GS-INST-001",
+      "document_type": "guide",
+      "path": "docs/getting-started/installation.md",
+      "status": "active",
+      "title": "Installation Guide"
+    },
+    {
+      "bytes": 536,
+      "component": "ENTER-Genomics",
+      "document_id": "GS-OVER-001",
+      "document_type": "guide",
+      "path": "docs/getting-started/overview.md",
+      "status": "active",
+      "title": "Getting Started Overview"
+    },
+    {
+      "bytes": 877,
+      "component": "ENTER-Genomics",
+      "document_id": "GS-DEMO-001",
+      "document_type": "guide",
+      "path": "docs/getting-started/synthetic-demo.md",
+      "status": "active",
+      "title": "Synthetic End-to-End Demonstration"
+    },
+    {
+      "bytes": 900,
+      "component": "ENTER-Genomics",
+      "document_id": "GS-TROUBLE-001",
+      "document_type": "guide",
+      "path": "docs/getting-started/troubleshooting.md",
+      "status": "active",
+      "title": "Troubleshooting"
+    },
+    {
+      "bytes": 1626,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-GLOSS-001",
+      "document_type": "glossary",
+      "path": "docs/glossary.md",
+      "status": "active",
+      "title": "Glossary"
+    },
+    {
+      "bytes": 627,
+      "component": "ENTER-Genomics",
+      "document_id": "GOV-CLAIMS-001",
+      "document_type": "governance",
+      "path": "docs/governance/claims-policy.md",
+      "status": "active",
+      "title": "Claims Policy"
+    },
+    {
+      "bytes": 652,
+      "component": "ENTER-Genomics",
+      "document_id": "GOV-INDEP-001",
+      "document_type": "governance",
+      "path": "docs/governance/evidence-independence.md",
+      "status": "active",
+      "title": "Evidence Independence"
+    },
+    {
+      "bytes": 847,
+      "component": "ENTER-Genomics",
+      "document_id": "GOV-EVID-001",
+      "document_type": "governance",
+      "path": "docs/governance/evidence-model.md",
+      "status": "active",
+      "title": "Evidence Model"
+    },
+    {
+      "bytes": 672,
+      "component": "ENTER-Genomics",
+      "document_id": "GOV-EXP-001",
+      "document_type": "governance",
+      "path": "docs/governance/experimental-quarantine.md",
+      "status": "active",
+      "title": "Experimental Quarantine (ADR-005)"
+    },
+    {
+      "bytes": 940,
+      "component": "ENTER-Genomics",
+      "document_id": "GOV-INTERP-001",
+      "document_type": "governance",
+      "path": "docs/governance/interpretation-boundaries.md",
+      "status": "active",
+      "title": "Scientific Interpretation Boundaries"
+    },
+    {
+      "bytes": 1036,
+      "component": "ENTER-Core",
+      "document_id": "GOV-MISSINGNESS-001",
+      "document_type": "scientific_contract",
+      "path": "docs/governance/missingness.md",
+      "status": "active",
+      "title": "Missingness Semantics"
+    },
+    {
+      "bytes": 817,
+      "component": "ENTER-Genomics",
+      "document_id": "GOV-OVER-001",
+      "document_type": "governance",
+      "path": "docs/governance/overview.md",
+      "status": "active",
+      "title": "Governance Overview"
+    },
+    {
+      "bytes": 870,
+      "component": "ENTER-Genomics",
+      "document_id": "GOV-GATES-001",
+      "document_type": "governance",
+      "path": "docs/governance/release-gates.md",
+      "status": "active",
+      "title": "Platform Release Gates A-P"
+    },
+    {
+      "bytes": 1972,
+      "component": "ENTER-Genomics",
+      "document_id": "GOV-INV-001",
+      "document_type": "scientific_contract",
+      "path": "docs/governance/scientific-invariants.md",
+      "status": "active",
+      "title": "Standing Scientific Invariants"
+    },
+    {
+      "bytes": 1175,
+      "component": "ENTER-Genomics",
+      "document_id": "GOV-LEDGER-001",
+      "document_type": "scientific_contract",
+      "path": "docs/governance/seven-ledgers.md",
+      "status": "active",
+      "title": "Seven-Ledger Governance Specification"
+    },
+    {
+      "bytes": 1804,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-STATUS-001",
+      "document_type": "status",
+      "path": "docs/implementation-status.md",
+      "status": "active",
+      "title": "Implementation Status Matrix"
+    },
+    {
+      "bytes": 3590,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-INDEX-001",
+      "document_type": "index",
+      "path": "docs/index.md",
+      "status": "active",
+      "title": "ENTER-Genomics Documentation Index"
+    },
+    {
+      "bytes": 1544,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-LIMIT-001",
+      "document_type": "reference",
+      "path": "docs/known-limitations.md",
+      "status": "active",
+      "title": "Known Limitations"
+    },
+    {
+      "bytes": 909,
+      "component": "ENTER-Genomics",
+      "document_id": "LLM-INDEX-001",
+      "document_type": "llm_guide",
+      "path": "docs/llm/README.md",
+      "status": "active",
+      "title": "LLM Documentation Index"
+    },
+    {
+      "bytes": 498,
+      "component": "ENTER-Genomics",
+      "document_id": "LLM-CAP-001",
+      "document_type": "llm_guide",
+      "path": "docs/llm/capability-boundaries.md",
+      "status": "active",
+      "title": "Capability Boundaries for LLMs"
+    },
+    {
+      "bytes": 1152,
+      "component": "ENTER-Genomics",
+      "document_id": "LLM-MIST-001",
+      "document_type": "llm_guide",
+      "path": "docs/llm/common-mistakes.md",
+      "status": "active",
+      "title": "Anti-Hallucination Guide: Common Mistakes"
+    },
+    {
+      "bytes": 1824,
+      "component": "ENTER-Genomics",
+      "document_id": "LLM-PACKS-001",
+      "document_type": "llm_guide",
+      "path": "docs/llm/context-packs.md",
+      "status": "active",
+      "title": "Curated LLM Context Packs"
+    },
+    {
+      "bytes": 518,
+      "component": "ENTER-Genomics",
+      "document_id": "LLM-CONTRIB-001",
+      "document_type": "llm_guide",
+      "path": "docs/llm/contribution-context.md",
+      "status": "active",
+      "title": "Contribution Context for LLMs"
+    },
+    {
+      "bytes": 561,
+      "component": "ENTER-Genomics",
+      "document_id": "LLM-DBG-001",
+      "document_type": "llm_guide",
+      "path": "docs/llm/debugging-context.md",
+      "status": "active",
+      "title": "Debugging Context for LLMs"
+    },
+    {
+      "bytes": 1044,
+      "component": "ENTER-Genomics",
+      "document_id": "LLM-EVAL-001",
+      "document_type": "evaluation",
+      "path": "docs/llm/evaluation-questions.md",
+      "status": "active",
+      "title": "LLM Comprehension Benchmark Questions"
+    },
+    {
+      "bytes": 534,
+      "component": "ENTER-Genomics",
+      "document_id": "LLM-INTERP-001",
+      "document_type": "llm_guide",
+      "path": "docs/llm/interpretation-rules.md",
+      "status": "active",
+      "title": "Interpretation Rules for LLMs"
+    },
+    {
+      "bytes": 829,
+      "component": "ENTER-Genomics",
+      "document_id": "LLM-CTX-001",
+      "document_type": "llm_guide",
+      "path": "docs/llm/project-context.md",
+      "status": "active",
+      "title": "Compact Project Context for LLMs"
+    },
+    {
+      "bytes": 466,
+      "component": "ENTER-Genomics",
+      "document_id": "LLM-NAV-001",
+      "document_type": "llm_guide",
+      "path": "docs/llm/repository-navigation.md",
+      "status": "active",
+      "title": "Repository Navigation for LLMs"
+    },
+    {
+      "bytes": 590,
+      "component": "ENTER-Genomics",
+      "document_id": "LLM-RAG-001",
+      "document_type": "llm_guide",
+      "path": "docs/llm/retrieval-index.md",
+      "status": "active",
+      "title": "RAG Retrieval Index Guide"
+    },
+    {
+      "bytes": 1142,
+      "component": "ENTER-Genomics",
+      "document_id": "LLM-SOT-001",
+      "document_type": "llm_guide",
+      "path": "docs/llm/source-of-truth.md",
+      "status": "active",
+      "title": "Source-of-Truth Authority Matrix"
+    },
+    {
+      "bytes": 1323,
+      "component": "ENTER-Genomics",
+      "document_id": "LLM-ROUTE-001",
+      "document_type": "llm_guide",
+      "path": "docs/llm/task-routing.md",
+      "status": "active",
+      "title": "Task Routing Table"
+    },
+    {
+      "bytes": 633,
+      "component": "ENTER-Genomics",
+      "document_id": "LLM-TERM-001",
+      "document_type": "llm_guide",
+      "path": "docs/llm/terminology.md",
+      "status": "active",
+      "title": "Canonical Terminology"
+    },
+    {
+      "bytes": 477,
+      "component": null,
+      "document_id": null,
+      "document_type": null,
+      "path": "docs/migration/LEGACY_REPO_BANNER.md",
+      "status": null,
+      "title": null
+    },
+    {
+      "bytes": 6505,
+      "component": "ENTER-Genomics",
+      "document_id": "REF-CLI-001",
+      "document_type": "technical_reference",
+      "path": "docs/reference/cli.md",
+      "status": "active",
+      "title": "ENTER-Genomics CLI Reference"
+    },
+    {
+      "bytes": 683,
+      "component": "ENTER-Genomics",
+      "document_id": "REF-CFG-001",
+      "document_type": "technical_reference",
+      "path": "docs/reference/configuration.md",
+      "status": "active",
+      "title": "Configuration Reference"
+    },
+    {
+      "bytes": 538,
+      "component": "ENTER-Genomics",
+      "document_id": "REF-ENVVAR-001",
+      "document_type": "technical_reference",
+      "path": "docs/reference/environment-variables.md",
+      "status": "active",
+      "title": "Environment Variables"
+    },
+    {
+      "bytes": 1023,
+      "component": "ENTER-Genomics",
+      "document_id": "REF-ERR-001",
+      "document_type": "technical_reference",
+      "path": "docs/reference/error-codes.md",
+      "status": "active",
+      "title": "Error and Refusal Semantics"
+    },
+    {
+      "bytes": 1133,
+      "component": "ENTER-Genomics",
+      "document_id": "REF-MAN-001",
+      "document_type": "technical_reference",
+      "path": "docs/reference/manifests.md",
+      "status": "active",
+      "title": "Study Manifest v1 Reference"
+    },
+    {
+      "bytes": 25173,
+      "component": "ENTER-Genomics",
+      "document_id": "REF-API-001",
+      "document_type": "technical_reference",
+      "path": "docs/reference/python-api.md",
+      "status": "active",
+      "title": "ENTER-Genomics Public Python API Reference"
+    },
+    {
+      "bytes": 578,
+      "component": "ENTER-Genomics",
+      "document_id": "REF-REG-001",
+      "document_type": "technical_reference",
+      "path": "docs/reference/registry.md",
+      "status": "active",
+      "title": "Centralized Registries Reference"
+    },
+    {
+      "bytes": 861,
+      "component": "ENTER-Genomics",
+      "document_id": "REF-RES-001",
+      "document_type": "technical_reference",
+      "path": "docs/reference/result-types.md",
+      "status": "active",
+      "title": "Result Types Reference"
+    },
+    {
+      "bytes": 451,
+      "component": "ENTER-Genomics",
+      "document_id": "REF-SCH-001",
+      "document_type": "technical_reference",
+      "path": "docs/reference/schemas.md",
+      "status": "active",
+      "title": "Schemas Reference"
+    },
+    {
+      "bytes": 719,
+      "component": "ENTER-Genomics",
+      "document_id": "REF-STAT-001",
+      "document_type": "technical_reference",
+      "path": "docs/reference/status-codes.md",
+      "status": "active",
+      "title": "Status Codes Reference"
+    },
+    {
+      "bytes": 487,
+      "component": "ENTER-Genomics",
+      "document_id": "REPRO-LAY-001",
+      "document_type": "reproducibility",
+      "path": "docs/reproducibility/bundle-layout.md",
+      "status": "active",
+      "title": "Reproducibility Bundle Layout"
+    },
+    {
+      "bytes": 496,
+      "component": "ENTER-Genomics",
+      "document_id": "REPRO-WIT-001",
+      "document_type": "reproducibility",
+      "path": "docs/reproducibility/execution-witnesses.md",
+      "status": "active",
+      "title": "Execution Witnesses"
+    },
+    {
+      "bytes": 541,
+      "component": "ENTER-Genomics",
+      "document_id": "REPRO-OVER-001",
+      "document_type": "reproducibility",
+      "path": "docs/reproducibility/overview.md",
+      "status": "active",
+      "title": "Reproducibility Overview"
+    },
+    {
+      "bytes": 538,
+      "component": "ENTER-Genomics",
+      "document_id": "REPRO-PROV-001",
+      "document_type": "reproducibility",
+      "path": "docs/reproducibility/provenance.md",
+      "status": "active",
+      "title": "Provenance Specification"
+    },
+    {
+      "bytes": 439,
+      "component": "ENTER-Genomics",
+      "document_id": "REPRO-REP-001",
+      "document_type": "reproducibility",
+      "path": "docs/reproducibility/replay.md",
+      "status": "active",
+      "title": "Numerical Replay"
+    },
+    {
+      "bytes": 493,
+      "component": "ENTER-Genomics",
+      "document_id": "REPRO-VER-001",
+      "document_type": "reproducibility",
+      "path": "docs/reproducibility/verification.md",
+      "status": "active",
+      "title": "Bundle Verification"
+    },
+    {
+      "bytes": 6891,
+      "component": null,
+      "document_id": null,
+      "document_type": null,
+      "path": "packages/cgr-enter/README.md",
+      "status": null,
+      "title": null
+    },
+    {
+      "bytes": 7104,
+      "component": null,
+      "document_id": null,
+      "document_type": null,
+      "path": "packages/enter-coloc/README.md",
+      "status": null,
+      "title": null
+    },
+    {
+      "bytes": 8206,
+      "component": null,
+      "document_id": null,
+      "document_type": null,
+      "path": "packages/enter-core/README.md",
+      "status": null,
+      "title": null
+    },
+    {
+      "bytes": 5473,
+      "component": null,
+      "document_id": null,
+      "document_type": null,
+      "path": "packages/enter-ldsc/README.md",
+      "status": null,
+      "title": null
+    },
+    {
+      "bytes": 6542,
+      "component": null,
+      "document_id": null,
+      "document_type": null,
+      "path": "packages/enter-magma/README.md",
+      "status": null,
+      "title": null
+    },
+    {
+      "bytes": 4070,
+      "component": null,
+      "document_id": null,
+      "document_type": null,
+      "path": "packages/enter-mr/README.md",
+      "status": null,
+      "title": null
+    },
+    {
+      "bytes": 8233,
+      "component": null,
+      "document_id": null,
+      "document_type": null,
+      "path": "packages/enter-twas/README.md",
+      "status": null,
+      "title": null
+    }
+  ],
+  "schema_version": "1.0.0"
+}

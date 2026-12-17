@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ENTER-Genomics Invariants Catalog",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "invariants"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "invariants": {
+      "type": "array",
+      "minItems": 12,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "statement",
+          "scope",
+          "documented",
+          "enforcement_status"
+        ]
+      }
+    }
+  }
+}

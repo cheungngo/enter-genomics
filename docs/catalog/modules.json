@@ -1,0 +1,185 @@
+{
+  "platform_modules": [
+    {
+      "module": "enter_genomics",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/__init__.py"
+    },
+    {
+      "module": "enter_genomics.__main__",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/__main__.py"
+    },
+    {
+      "module": "enter_genomics.api",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/api/__init__.py"
+    },
+    {
+      "module": "enter_genomics.api.facades",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/api/facades.py"
+    },
+    {
+      "module": "enter_genomics.api.study",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/api/study.py"
+    },
+    {
+      "module": "enter_genomics.capabilities",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/capabilities.py"
+    },
+    {
+      "module": "enter_genomics.cli",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/cli/__init__.py"
+    },
+    {
+      "module": "enter_genomics.cli.main",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/cli/main.py"
+    },
+    {
+      "module": "enter_genomics.companion",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/companion/__init__.py"
+    },
+    {
+      "module": "enter_genomics.companion.companion",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/companion/companion.py"
+    },
+    {
+      "module": "enter_genomics.contracts",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/contracts/__init__.py"
+    },
+    {
+      "module": "enter_genomics.contracts.exchanges",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/contracts/exchanges.py"
+    },
+    {
+      "module": "enter_genomics.contracts.missingness",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/contracts/missingness.py"
+    },
+    {
+      "module": "enter_genomics.contracts.results",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/contracts/results.py"
+    },
+    {
+      "module": "enter_genomics.contracts.variants",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/contracts/variants.py"
+    },
+    {
+      "module": "enter_genomics.evidence",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/evidence/__init__.py"
+    },
+    {
+      "module": "enter_genomics.evidence.axes",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/evidence/axes.py"
+    },
+    {
+      "module": "enter_genomics.evidence.contradictions",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/evidence/contradictions.py"
+    },
+    {
+      "module": "enter_genomics.evidence.graph",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/evidence/graph.py"
+    },
+    {
+      "module": "enter_genomics.evidence.ledgers",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/evidence/ledgers.py"
+    },
+    {
+      "module": "enter_genomics.experimental",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/experimental/__init__.py"
+    },
+    {
+      "module": "enter_genomics.governance",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/governance/__init__.py"
+    },
+    {
+      "module": "enter_genomics.governance.gates",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/governance/gates.py"
+    },
+    {
+      "module": "enter_genomics.governance.linter",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/governance/linter.py"
+    },
+    {
+      "module": "enter_genomics.governance.policy",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/governance/policy.py"
+    },
+    {
+      "module": "enter_genomics.integration",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/integration/__init__.py"
+    },
+    {
+      "module": "enter_genomics.registry",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/registry.py"
+    },
+    {
+      "module": "enter_genomics.reporting",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/reporting/__init__.py"
+    },
+    {
+      "module": "enter_genomics.validation",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/validation/__init__.py"
+    },
+    {
+      "module": "enter_genomics.validation.study_103e",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/validation/study_103e.py"
+    },
+    {
+      "module": "enter_genomics.version",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/version.py"
+    },
+    {
+      "module": "enter_genomics.workflow",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/workflow/__init__.py"
+    },
+    {
+      "module": "enter_genomics.workflow.cache",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/workflow/cache.py"
+    },
+    {
+      "module": "enter_genomics.workflow.engine",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/workflow/engine.py"
+    },
+    {
+      "module": "enter_genomics.workflow.manifest",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/workflow/manifest.py"
+    },
+    {
+      "module": "enter_genomics.workflow.rng",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/workflow/rng.py"
+    }
+  ],
+  "schema_version": "1.0.0"
+}

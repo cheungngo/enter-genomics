@@ -1,0 +1,36 @@
+{
+  "contracts": [
+    {
+      "id": "SIS-301",
+      "name": "Typed Missingness Algebra (Lifted / MissingWitness / MissingReason)",
+      "source": "src/enter_genomics/contracts/missingness.py"
+    },
+    {
+      "id": "SIS-302",
+      "name": "Canonical Variant & VariantUniverse Harmonization",
+      "source": "src/enter_genomics/contracts/variants.py"
+    },
+    {
+      "id": "SIS-303",
+      "name": "MatrixCertificate & Signed LD Matrix Semantics",
+      "source": "src/enter_genomics/contracts/variants.py"
+    },
+    {
+      "id": "SIS-306",
+      "name": "ScientificResultV3 Immutable Result Envelope",
+      "source": "src/enter_genomics/contracts/results.py"
+    },
+    {
+      "id": "SIS-307",
+      "name": "Explicit Observation, Identification, and Validation States",
+      "source": "src/enter_genomics/contracts/results.py"
+    },
+    {
+      "id": "SIS-308",
+      "name": "Typed Cross-Engine Exchange Records",
+      "source": "src/enter_genomics/contracts/exchanges.py"
+    }
+  ],
+  "interface_architecture": "ENTER-SIS 3.0",
+  "schema_version": "1.0.0"
+}

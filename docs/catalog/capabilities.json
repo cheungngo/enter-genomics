@@ -1,0 +1,194 @@
+{
+  "capabilities": [
+    {
+      "documentation_refs": [
+        "README.md",
+        "docs/reference/python-api.md"
+      ],
+      "documented": true,
+      "experimental": false,
+      "id": "CAP-PLATFORM-001",
+      "implementation_status": "IMPLEMENTED",
+      "limitations": [
+        "Optional domain engines raise CapabilityUnavailableError if not installed."
+      ],
+      "name": "Unified Python namespace and lazy engine facades",
+      "owner": "ENTER-Genomics",
+      "source_refs": [
+        "src/enter_genomics/__init__.py",
+        "src/enter_genomics/api/facades.py"
+      ],
+      "test_refs": [
+        "tests/migration/test_migration_integrity.py"
+      ],
+      "test_status": "TESTED",
+      "validation_status": "not_applicable"
+    },
+    {
+      "documentation_refs": [
+        "README.md",
+        "docs/architecture/compatibility.md"
+      ],
+      "documented": true,
+      "experimental": false,
+      "id": "CAP-PLATFORM-002",
+      "implementation_status": "IMPLEMENTED",
+      "limitations": [
+        "Upstream git histories require running tools/migration/import_git_histories.sh."
+      ],
+      "name": "Seven-package monorepo workspace preserving legacy namespaces",
+      "owner": "ENTER-Genomics",
+      "source_refs": [
+        "pyproject.toml",
+        "compatibility.toml"
+      ],
+      "test_refs": [
+        "tests/migration/test_migration_integrity.py"
+      ],
+      "test_status": "TESTED",
+      "validation_status": "not_applicable"
+    },
+    {
+      "documentation_refs": [
+        "README.md",
+        "docs/getting-started/synthetic-demo.md"
+      ],
+      "documented": true,
+      "experimental": false,
+      "id": "CAP-PLATFORM-003",
+      "implementation_status": "IMPLEMENTED",
+      "limitations": [
+        "Synthetic execution does not establish empirical evidence or scientific validation."
+      ],
+      "name": "Synthetic end-to-end study demonstration",
+      "owner": "ENTER-Genomics",
+      "source_refs": [
+        "studies/synthetic_end_to_end/study.json",
+        "src/enter_genomics/workflow/engine.py"
+      ],
+      "test_refs": [
+        "tests/workflow/test_end_to_end_study_and_cli.py"
+      ],
+      "test_status": "TESTED",
+      "validation_status": "not_empirical"
+    },
+    {
+      "documentation_refs": [
+        "docs/reference/manifests.md",
+        "docs/architecture/execution-lifecycle.md"
+      ],
+      "documented": true,
+      "experimental": false,
+      "id": "CAP-PLATFORM-004",
+      "implementation_status": "IMPLEMENTED",
+      "limitations": [
+        "YAML manifests require optional PyYAML dependency."
+      ],
+      "name": "Study Manifest v1 validation and frozen execution planning",
+      "owner": "ENTER-Genomics",
+      "source_refs": [
+        "src/enter_genomics/workflow/manifest.py"
+      ],
+      "test_refs": [
+        "tests/workflow/test_end_to_end_study_and_cli.py",
+        "tests/metamorphic/test_platform_metamorphic.py"
+      ],
+      "test_status": "TESTED",
+      "validation_status": "not_applicable"
+    },
+    {
+      "documentation_refs": [
+        "docs/governance/seven-ledgers.md",
+        "docs/governance/release-gates.md"
+      ],
+      "documented": true,
+      "experimental": false,
+      "id": "CAP-PLATFORM-005",
+      "implementation_status": "IMPLEMENTED",
+      "limitations": [
+        "Gates without supplied empirical evidence report NOT_RUN or INCONCLUSIVE rather than PASSED."
+      ],
+      "name": "Seven-ledger governance and Platform Gates A-P",
+      "owner": "ENTER-Genomics",
+      "source_refs": [
+        "src/enter_genomics/evidence/ledgers.py",
+        "src/enter_genomics/governance/gates.py"
+      ],
+      "test_refs": [
+        "tests/contracts/test_sis3_contracts.py",
+        "tests/metamorphic/test_platform_metamorphic.py"
+      ],
+      "test_status": "TESTED",
+      "validation_status": "requires_review"
+    },
+    {
+      "documentation_refs": [
+        "README.md",
+        "docs/reproducibility/bundle-layout.md"
+      ],
+      "documented": true,
+      "experimental": false,
+      "id": "CAP-PLATFORM-006",
+      "implementation_status": "IMPLEMENTED",
+      "limitations": [
+        "Reporting presents recorded artifacts without establishing clinical or causal conclusions."
+      ],
+      "name": "Offline 24-section Scientific Companion reporting",
+      "owner": "ENTER-Genomics",
+      "source_refs": [
+        "src/enter_genomics/companion/companion.py"
+      ],
+      "test_refs": [
+        "tests/workflow/test_end_to_end_study_and_cli.py"
+      ],
+      "test_status": "TESTED",
+      "validation_status": "not_applicable"
+    },
+    {
+      "documentation_refs": [
+        "benchmarks/studies/103e/README.md"
+      ],
+      "documented": true,
+      "experimental": false,
+      "id": "CAP-PLATFORM-007",
+      "implementation_status": "PARTIAL",
+      "limitations": [
+        "Benchmark asset discovery is implemented; full empirical benchmark execution requires external datasets."
+      ],
+      "name": "Study 103E consolidated benchmark profile",
+      "owner": "ENTER-Genomics",
+      "source_refs": [
+        "src/enter_genomics/validation/study_103e.py"
+      ],
+      "test_refs": [
+        "tests/workflow/test_end_to_end_study_and_cli.py"
+      ],
+      "test_status": "TESTED",
+      "validation_status": "unknown"
+    },
+    {
+      "documentation_refs": [
+        "docs/implementation-status.md",
+        "docs/known-limitations.md"
+      ],
+      "documented": true,
+      "experimental": false,
+      "id": "CAP-PLATFORM-008",
+      "implementation_status": "PARTIAL",
+      "limitations": [
+        "Empirical runs fail closed if declared dataset files are absent; external cohort runs are not included in CI."
+      ],
+      "name": "Empirical multi-engine orchestration on external cohorts",
+      "owner": "ENTER-Genomics",
+      "source_refs": [
+        "src/enter_genomics/workflow/engine.py"
+      ],
+      "test_refs": [
+        "tests/metamorphic/test_platform_metamorphic.py"
+      ],
+      "test_status": "UNKNOWN",
+      "validation_status": "unknown"
+    }
+  ],
+  "schema_version": "1.0.0"
+}

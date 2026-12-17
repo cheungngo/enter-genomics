@@ -1,0 +1,303 @@
+{
+  "commands": [
+    {
+      "arguments": [],
+      "command_id": "CLI-VERSION",
+      "description": "",
+      "name": "version",
+      "source": "src/enter_genomics/cli/main.py",
+      "syntax": "enter-genomics version"
+    },
+    {
+      "arguments": [
+        {
+          "choices": null,
+          "default": false,
+          "dest": "as_json",
+          "help": "",
+          "option_strings": [
+            "--json"
+          ],
+          "required": false
+        }
+      ],
+      "command_id": "CLI-DOCTOR",
+      "description": "",
+      "name": "doctor",
+      "source": "src/enter_genomics/cli/main.py",
+      "syntax": "enter-genomics doctor"
+    },
+    {
+      "arguments": [],
+      "command_id": "CLI-CAPABILITIES",
+      "description": "",
+      "name": "capabilities",
+      "source": "src/enter_genomics/cli/main.py",
+      "syntax": "enter-genomics capabilities"
+    },
+    {
+      "arguments": [
+        {
+          "choices": [
+            "list",
+            "verify"
+          ],
+          "default": null,
+          "dest": "action",
+          "help": "",
+          "option_strings": [],
+          "required": true
+        }
+      ],
+      "command_id": "CLI-REGISTRY",
+      "description": "",
+      "name": "registry",
+      "source": "src/enter_genomics/cli/main.py",
+      "syntax": "enter-genomics registry"
+    },
+    {
+      "arguments": [
+        {
+          "choices": null,
+          "default": null,
+          "dest": "manifest",
+          "help": "",
+          "option_strings": [],
+          "required": true
+        }
+      ],
+      "command_id": "CLI-VALIDATE",
+      "description": "",
+      "name": "validate",
+      "source": "src/enter_genomics/cli/main.py",
+      "syntax": "enter-genomics validate"
+    },
+    {
+      "arguments": [
+        {
+          "choices": null,
+          "default": null,
+          "dest": "manifest",
+          "help": "",
+          "option_strings": [],
+          "required": true
+        }
+      ],
+      "command_id": "CLI-PLAN",
+      "description": "",
+      "name": "plan",
+      "source": "src/enter_genomics/cli/main.py",
+      "syntax": "enter-genomics plan"
+    },
+    {
+      "arguments": [
+        {
+          "choices": null,
+          "default": null,
+          "dest": "manifest",
+          "help": "",
+          "option_strings": [],
+          "required": true
+        },
+        {
+          "choices": null,
+          "default": null,
+          "dest": "out",
+          "help": "",
+          "option_strings": [
+            "--out"
+          ],
+          "required": true
+        }
+      ],
+      "command_id": "CLI-RUN",
+      "description": "",
+      "name": "run",
+      "source": "src/enter_genomics/cli/main.py",
+      "syntax": "enter-genomics run"
+    },
+    {
+      "arguments": [
+        {
+          "choices": null,
+          "default": null,
+          "dest": "bundle_dir",
+          "help": "",
+          "option_strings": [],
+          "required": true
+        }
+      ],
+      "command_id": "CLI-VERIFY_LEDGER",
+      "description": "",
+      "name": "verify-ledger",
+      "source": "src/enter_genomics/cli/main.py",
+      "syntax": "enter-genomics verify-ledger"
+    },
+    {
+      "arguments": [
+        {
+          "choices": null,
+          "default": false,
+          "dest": "all",
+          "help": "",
+          "option_strings": [
+            "--all"
+          ],
+          "required": false
+        },
+        {
+          "choices": null,
+          "default": false,
+          "dest": "strict",
+          "help": "",
+          "option_strings": [
+            "--strict"
+          ],
+          "required": false
+        },
+        {
+          "choices": null,
+          "default": "integrated",
+          "dest": "profile",
+          "help": "",
+          "option_strings": [
+            "--profile"
+          ],
+          "required": false
+        }
+      ],
+      "command_id": "CLI-VERIFY_GATES",
+      "description": "",
+      "name": "verify-gates",
+      "source": "src/enter_genomics/cli/main.py",
+      "syntax": "enter-genomics verify-gates"
+    },
+    {
+      "arguments": [
+        {
+          "choices": null,
+          "default": "src",
+          "dest": "target",
+          "help": "",
+          "option_strings": [],
+          "required": false
+        }
+      ],
+      "command_id": "CLI-LINT_AST",
+      "description": "",
+      "name": "lint-ast",
+      "source": "src/enter_genomics/cli/main.py",
+      "syntax": "enter-genomics lint-ast"
+    },
+    {
+      "arguments": [
+        {
+          "choices": null,
+          "default": null,
+          "dest": "manuscript",
+          "help": "",
+          "option_strings": [],
+          "required": true
+        }
+      ],
+      "command_id": "CLI-LINT_CLAIMS",
+      "description": "",
+      "name": "lint-claims",
+      "source": "src/enter_genomics/cli/main.py",
+      "syntax": "enter-genomics lint-claims"
+    },
+    {
+      "arguments": [
+        {
+          "choices": null,
+          "default": null,
+          "dest": "bundle_dir",
+          "help": "",
+          "option_strings": [],
+          "required": true
+        },
+        {
+          "choices": [
+            "grounded",
+            "develop",
+            "plain"
+          ],
+          "default": "grounded",
+          "dest": "mode",
+          "help": "",
+          "option_strings": [
+            "--mode"
+          ],
+          "required": false
+        },
+        {
+          "choices": null,
+          "default": false,
+          "dest": "offline",
+          "help": "",
+          "option_strings": [
+            "--offline"
+          ],
+          "required": false
+        }
+      ],
+      "command_id": "CLI-REPORT",
+      "description": "",
+      "name": "report",
+      "source": "src/enter_genomics/cli/main.py",
+      "syntax": "enter-genomics report"
+    },
+    {
+      "arguments": [
+        {
+          "choices": null,
+          "default": null,
+          "dest": "bundle_dir",
+          "help": "",
+          "option_strings": [],
+          "required": true
+        },
+        {
+          "choices": null,
+          "default": null,
+          "dest": "out",
+          "help": "",
+          "option_strings": [
+            "--out"
+          ],
+          "required": true
+        }
+      ],
+      "command_id": "CLI-REPLAY",
+      "description": "",
+      "name": "replay",
+      "source": "src/enter_genomics/cli/main.py",
+      "syntax": "enter-genomics replay"
+    },
+    {
+      "arguments": [
+        {
+          "choices": [
+            "smoke",
+            "analytical",
+            "103e"
+          ],
+          "default": "smoke",
+          "dest": "profile",
+          "help": "",
+          "option_strings": [
+            "--profile"
+          ],
+          "required": false
+        }
+      ],
+      "command_id": "CLI-BENCHMARK",
+      "description": "",
+      "name": "benchmark",
+      "source": "src/enter_genomics/cli/main.py",
+      "syntax": "enter-genomics benchmark"
+    }
+  ],
+  "executable": "enter-genomics",
+  "schema_version": "1.0.0"
+}

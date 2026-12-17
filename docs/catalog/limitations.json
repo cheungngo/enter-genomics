@@ -1,0 +1,41 @@
+{
+  "limitations": [
+    {
+      "detail": "Passing the synthetic end-to-end study proves software orchestration and ledger integrity only, not empirical scientific validity.",
+      "id": "LIM-001",
+      "scope": "studies/synthetic_end_to_end/study.json",
+      "title": "Synthetic demonstration is not empirical validation"
+    },
+    {
+      "detail": "Without supplied external reference-parity or calibration artifacts, several gates honestly report NOT_RUN or INCONCLUSIVE.",
+      "id": "LIM-002",
+      "scope": "src/enter_genomics/governance/gates.py",
+      "title": "Platform Gates A-P require empirical artifacts for full empirical sign-off"
+    },
+    {
+      "detail": "The packaged archive contains consolidated source trees and SHA-256 baseline manifests; full upstream commit history is attached by running the migration script against GitHub.",
+      "id": "LIM-003",
+      "scope": "tools/migration/import_git_histories.sh",
+      "title": "Upstream git history requires separate subtree/merge import"
+    },
+    {
+      "detail": "JSON manifests work with standard-library json; YAML manifests require installing enter-genomics[dev] or pyyaml.",
+      "id": "LIM-004",
+      "scope": "src/enter_genomics/workflow/manifest.py",
+      "title": "YAML manifests require optional PyYAML dependency"
+    },
+    {
+      "detail": "Accessing enter_genomics.ldsc or other facades without installing the corresponding package raises CapabilityUnavailableError.",
+      "id": "LIM-005",
+      "scope": "src/enter_genomics/api/facades.py",
+      "title": "Optional domain engines must be installed to use lazy facades"
+    },
+    {
+      "detail": "Cross-engine contracts are bridged at the ENTER-Genomics platform boundary until coordinated minor releases (2.2.0/3.1.0/3.2.0/1.1.0/8.2.0) complete.",
+      "id": "LIM-006",
+      "scope": "compatibility.toml",
+      "title": "Legacy engines target ENTER-SIS 2.0/2.1 while platform targets ENTER-SIS 3.0"
+    }
+  ],
+  "schema_version": "1.0.0"
+}

@@ -1,0 +1,76 @@
+{
+  "packs": {
+    "pack_a_minimal": {
+      "files": [
+        "llms.txt",
+        "docs/llm/project-context.md",
+        "docs/implementation-status.md",
+        "docs/known-limitations.md"
+      ],
+      "name": "Minimal project understanding",
+      "target_tokens": "2000-4000"
+    },
+    "pack_b_development": {
+      "files": [
+        "AGENTS.md",
+        "CONTRIBUTING.md",
+        "docs/architecture/overview.md",
+        "docs/architecture/repository-map.md",
+        "docs/development/coding-conventions.md",
+        "docs/development/testing.md",
+        "docs/governance/scientific-invariants.md"
+      ],
+      "name": "Software development",
+      "target_tokens": "5000-10000"
+    },
+    "pack_c_debugging": {
+      "files": [
+        "docs/llm/debugging-context.md",
+        "docs/architecture/execution-lifecycle.md",
+        "docs/reference/error-codes.md",
+        "docs/reference/status-codes.md",
+        "docs/development/debugging.md",
+        "docs/development/testing.md",
+        "docs/known-limitations.md"
+      ],
+      "name": "Debugging",
+      "target_tokens": "4000-8000"
+    },
+    "pack_d_governance": {
+      "files": [
+        "docs/governance/overview.md",
+        "docs/governance/scientific-invariants.md",
+        "docs/governance/evidence-model.md",
+        "docs/governance/claims-policy.md",
+        "docs/governance/interpretation-boundaries.md",
+        "docs/governance/experimental-quarantine.md",
+        "docs/governance/seven-ledgers.md"
+      ],
+      "name": "Governance and interpretation",
+      "target_tokens": "5000-10000"
+    },
+    "pack_e_package_maintenance": {
+      "files": [
+        "AGENTS.md",
+        "docs/architecture/package-boundaries.md",
+        "docs/architecture/compatibility.md",
+        "docs/development/package-maintenance.md",
+        "docs/engines/index.md"
+      ],
+      "name": "Package maintenance",
+      "target_tokens": "4000-8000"
+    },
+    "pack_f_documentation": {
+      "files": [
+        "README.md",
+        "docs/documentation-policy.md",
+        "docs/llm/source-of-truth.md",
+        "docs/development/documentation.md",
+        "docs/catalog/documentation.json"
+      ],
+      "name": "Documentation authoring",
+      "target_tokens": "4000-8000"
+    }
+  },
+  "schema_version": "1.0.0"
+}

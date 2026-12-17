@@ -1,0 +1,37 @@
+name: Documentation QA
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    paths:
+      - "README.md"
+      - "AGENTS.md"
+      - "llms.txt"
+      - "pyproject.toml"
+      - "compatibility.toml"
+      - "docs/**"
+      - "packages/*/README.md"
+      - "src/enter_genomics/cli/**"
+      - "tools/documentation/**"
+      - "tests/documentation/**"
+
+jobs:
+  documentation-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install workspace packages
+        run: |
+          pip install -e ".[dev]"             -e packages/enter-core -e packages/enter-ldsc -e packages/enter-magma             -e packages/enter-twas -e packages/enter-coloc -e packages/enter-mr             -e packages/cgr-enter
+      - name: Validate documentation links, IDs, and catalogs
+        run: python tools/documentation/validate_documentation.py
+      - name: Validate documented examples
+        run: python tools/documentation/validate_examples.py
+      - name: Check documentation drift
+        run: python tools/documentation/check_documentation_drift.py
+      - name: Run documentation test suite
+        run: pytest -v tests/documentation/

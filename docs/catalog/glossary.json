@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0.0",
+  "terms": [
+    {
+      "expansion": "ENTER Scientific Interface Specification 3.0",
+      "meaning": "Unified contract layer defining typed missingness, variant harmonization, ScientificResultV3, seven ledgers, and Platform Gates A-P.",
+      "term": "ENTER-SIS 3.0"
+    },
+    {
+      "expansion": "Linkage Disequilibrium Score Regression",
+      "meaning": "Summary-statistic framework for SNP heritability, genetic correlation, and partitioned enrichment (packages/enter-ldsc).",
+      "term": "LDSC"
+    },
+    {
+      "expansion": "Multi-marker Analysis of GenoMic Annotation",
+      "meaning": "Gene-level and gene-set association analysis from GWAS summary statistics (packages/enter-magma).",
+      "term": "MAGMA"
+    },
+    {
+      "expansion": "Transcriptome-Wide Association Study",
+      "meaning": "Molecular prediction and expression-trait association with fine-mapping integration (packages/enter-twas).",
+      "term": "TWAS"
+    },
+    {
+      "expansion": "Colocalization",
+      "meaning": "Statistical evaluation of whether two or more traits share genetic signal in a genomic locus (packages/enter-coloc).",
+      "term": "COLOC"
+    },
+    {
+      "expansion": "Mendelian Randomization",
+      "meaning": "Instrumental-variable causal identification framework using genetic variants (packages/enter-mr).",
+      "term": "MR"
+    },
+    {
+      "expansion": "Context-Guided / Biological-Context Evidence Governance Engine",
+      "meaning": "Multi-omic biological-context integration, perturbation/spatial geometry, and fail-closed adjudication engine (packages/cgr-enter).",
+      "term": "CGR-Enter"
+    },
+    {
+      "expansion": "Quantitative Trait Locus",
+      "meaning": "Genomic locus associated with variation in a quantitative molecular or organismal trait.",
+      "term": "QTL"
+    },
+    {
+      "expansion": "Genome-Wide Association Study",
+      "meaning": "Population-scale association scan of genetic variants against a phenotype.",
+      "term": "GWAS"
+    },
+    {
+      "expansion": "Architecture Decision Record",
+      "meaning": "Versioned engineering record of architectural and governance decisions (for example, ADR-005 experimental quarantine).",
+      "term": "ADR"
+    },
+    {
+      "expansion": "Typed Missingness Sentinel",
+      "meaning": "Explicit non-numeric missing state represented by Lifted.missing(...) with a MissingWitness; strictly unequal to 0.0.",
+      "term": "MISS"
+    },
+    {
+      "expansion": "Standing Epistemic Bar-Increment Invariant",
+      "meaning": "Integer constant fixed at 0 across ENTER-Genomics and all seven engines signifying that automation must not silently lower evidentiary bars.",
+      "term": "BAR_INCREMENT"
+    },
+    {
+      "expansion": "Command-Line Interface",
+      "meaning": "The enter-genomics executable defined in src/enter_genomics/cli/main.py.",
+      "term": "CLI"
+    },
+    {
+      "expansion": "Application Programming Interface",
+      "meaning": "Public Python interfaces exported by enter_genomics and the seven legacy namespaces.",
+      "term": "API"
+    },
+    {
+      "expansion": "Large Language Model",
+      "meaning": "Automated language model consumer of the repository documentation and structured catalogs.",
+      "term": "LLM"
+    },
+    {
+      "expansion": "Retrieval-Augmented Generation",
+      "meaning": "Selective chunk retrieval over docs/ and docs/catalog/retrieval-index.jsonl.",
+      "term": "RAG"
+    }
+  ]
+}
