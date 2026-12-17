@@ -18,7 +18,7 @@ related_documents:
 
 # Public Python API Reference
 
-This reference is generated from verified `__all__` exports across all eight Python namespaces (867 public symbols total). Full machine-readable signatures live in `docs/catalog/public-api.json`.
+This reference is generated from verified `__all__` exports across all eight Python namespaces (905 public symbols total). Full machine-readable signatures live in `docs/catalog/public-api.json`.
 
 ## Namespace export counts
 

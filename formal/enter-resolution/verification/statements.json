@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0.0",
+  "formal_kernel_checked": false,
+  "status": "PROPOSED",
+  "statements": [
+    {
+      "id": "RES-FORM-001",
+      "statement": "Equality of observation records defines an equivalence relation",
+      "status": "PROPOSED",
+      "kernel_checked": false
+    },
+    {
+      "id": "RES-FORM-002",
+      "statement": "Targets constant on observation fibres descend to a quotient",
+      "status": "PROPOSED",
+      "kernel_checked": false
+    },
+    {
+      "id": "RES-FORM-003",
+      "statement": "Nonconstant targets are not uniquely identified on the relevant fibre",
+      "status": "PROPOSED",
+      "kernel_checked": false
+    },
+    {
+      "id": "RES-FORM-004",
+      "statement": "Compatible refinement induces fibre inclusion",
+      "status": "PROPOSED",
+      "kernel_checked": false
+    },
+    {
+      "id": "RES-FORM-005",
+      "statement": "Fibre inclusion induces identified-set inclusion",
+      "status": "PROPOSED",
+      "kernel_checked": false
+    },
+    {
+      "id": "RES-FORM-006",
+      "statement": "Strict representation refinement need not imply strict target refinement",
+      "status": "PROPOSED",
+      "kernel_checked": false
+    },
+    {
+      "id": "RES-FORM-007",
+      "statement": "Approximate similarity is not necessarily transitive",
+      "status": "PROPOSED",
+      "kernel_checked": false
+    },
+    {
+      "id": "RES-FORM-008",
+      "statement": "Missing observations remain distinct from measured zero",
+      "status": "PROPOSED",
+      "kernel_checked": false
+    },
+    {
+      "id": "RES-FORM-009",
+      "statement": "A compatibility witness does not establish uniqueness",
+      "status": "PROPOSED",
+      "kernel_checked": false
+    },
+    {
+      "id": "RES-FORM-010",
+      "statement": "Nonempty alternatives do not necessarily imply a singleton target",
+      "status": "PROPOSED",
+      "kernel_checked": false
+    },
+    {
+      "id": "RES-FORM-011",
+      "statement": "Null-space invariance characterizes estimable linear targets in the declared linear setting",
+      "status": "PROPOSED",
+      "kernel_checked": false
+    },
+    {
+      "id": "RES-FORM-012",
+      "statement": "Duplicate evidence records cannot create independent observations",
+      "status": "PROPOSED",
+      "kernel_checked": false
+    },
+    {
+      "id": "RES-FORM-013",
+      "statement": "An unmet mandatory obligation prevents certification",
+      "status": "PROPOSED",
+      "kernel_checked": false
+    },
+    {
+      "id": "RES-FORM-014",
+      "statement": "Certification of a restricted claim does not establish a stronger unrelated claim",
+      "status": "PROPOSED",
+      "kernel_checked": false
+    },
+    {
+      "id": "RES-FORM-015",
+      "statement": "Experimental status prevents automatic promotion",
+      "status": "PROPOSED",
+      "kernel_checked": false
+    }
+  ]
+}

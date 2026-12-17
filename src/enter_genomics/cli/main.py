@@ -1,16 +1,23 @@
-"""Unified ENTER-Genomics command-line interface (EG-024)."""
+"""Unified ENTER-Genomics command-line interface (EG-024 + ENTER-RESOLVE)."""
 
 from __future__ import annotations
 
 import argparse
 import json
-import sys
 from pathlib import Path
 
 from enter_genomics.api.study import Study
 from enter_genomics.capabilities import discover_capabilities
+from enter_genomics.contracts.resolution import validate_resolution_evidence_dict
 from enter_genomics.governance import evaluate_platform_gates, lint_ast_tree, lint_manuscript_claims
 from enter_genomics.registry import find_repo_root, load_method_registry, verify_registries
+from enter_genomics.research_registry import (
+    get_research_program,
+    load_manuscript_lineage,
+    load_proof_obligations,
+    load_research_programs,
+    verify_research_registries,
+)
 from enter_genomics.validation import locate_103e_assets
 from enter_genomics.version import BAR_INCREMENT, ENTER_SIS_VERSION, __version__
 from enter_genomics.workflow.engine import replay_bundle, verify_bundle
@@ -70,6 +77,24 @@ def build_parser() -> argparse.ArgumentParser:
     bm = sub.add_parser("benchmark", help="Inspect or run registered benchmark profiles.")
     bm.add_argument("--profile", choices=["smoke", "analytical", "103e"], default="smoke")
 
+    # ENTER-RESOLVE research commands
+    res_cmd = sub.add_parser("research", help="Inspect and verify ENTER-RESOLVE research programs, manuscript lineage, and proof obligations.")
+    res_cmd.add_argument("action", choices=["list", "inspect", "status", "lineage", "obligations", "verify"])
+    res_cmd.add_argument("research_id", nargs="?", default=None)
+    res_cmd.add_argument("--all", action="store_true", dest="verify_all")
+
+    # ENTER-RESOLVE resolution artifact commands
+    rsv_cmd = sub.add_parser("resolve", help="Inspect, validate, compare, verify, and report ENTER-RESOLVE evidence artifacts.")
+    rsv_cmd.add_argument("action", choices=["inspect", "validate", "compare", "verify", "report"])
+    rsv_cmd.add_argument("target", nargs="?", default=None)
+    rsv_cmd.add_argument("--mode", choices=["grounded", "plain"], default="grounded")
+    rsv_cmd.add_argument("--offline", action="store_true")
+
+    # ENTER-RESOLVE evidence inspection commands
+    ev_cmd = sub.add_parser("evidence", help="Inspect resolution, equivalence, missingness, and identification sections of an evidence artifact.")
+    ev_cmd.add_argument("action", choices=["inspect-resolution", "inspect-equivalence", "inspect-missingness", "inspect-identification"])
+    ev_cmd.add_argument("evidence_file")
+
     return p
 
 
@@ -87,7 +112,15 @@ def main(argv: list[str] | None = None) -> int:
     if args.command == "doctor":
         caps = {k: v.to_dict() for k, v in discover_capabilities().items()}
         reg_status = verify_registries()
-        payload = {"version": __version__, "sis_target": ENTER_SIS_VERSION, "bar_increment": BAR_INCREMENT, "registries": reg_status, "engines": caps}
+        res_reg = verify_research_registries()
+        payload = {
+            "version": __version__,
+            "sis_target": ENTER_SIS_VERSION,
+            "bar_increment": BAR_INCREMENT,
+            "registries": reg_status,
+            "research_registries": res_reg,
+            "engines": caps,
+        }
         if args.as_json:
             _print_json(payload)
         else:
@@ -95,6 +128,7 @@ def main(argv: list[str] | None = None) -> int:
             for name, info in caps.items():
                 print(f"  {name:12s} {info['availability']:14s} installed={info['installed_version']} (baseline={info['baseline_version']})")
             print(f"  registries   ok={reg_status['ok']} ({len(reg_status['present'])} present)")
+            print(f"  research_reg ok={res_reg['ok']} (programs={res_reg.get('program_count', 0)}, manuscripts={res_reg.get('manuscript_count', 0)})")
         return 0
 
     if args.command == "capabilities":
@@ -103,11 +137,13 @@ def main(argv: list[str] | None = None) -> int:
 
     if args.command == "registry":
         if args.action == "list":
-            _print_json({"methods": load_method_registry()})
+            _print_json({"methods": load_method_registry(), "research_programs": load_research_programs()})
             return 0
         res = verify_registries()
-        _print_json(res)
-        return 0 if res["ok"] else 1
+        res_reg = verify_research_registries()
+        out = {"ok": bool(res["ok"] and res_reg["ok"]), "core": res, "research": res_reg}
+        _print_json(out)
+        return 0 if out["ok"] else 1
 
     if args.command == "validate":
         res = Study.load(args.manifest).validate()
@@ -174,6 +210,71 @@ def main(argv: list[str] | None = None) -> int:
             _print_json({"profile": "103e", "assets": locate_103e_assets(find_repo_root())})
             return 0
         _print_json({"profile": args.profile, "status": "REGISTERED_READY"})
+        return 0
+
+    if args.command == "research":
+        if args.action == "list":
+            _print_json({"programs": load_research_programs()})
+            return 0
+        if args.action in {"inspect", "status"}:
+            if not args.research_id:
+                _print_json({"error": "research_id is required for inspect/status"})
+                return 2
+            _print_json(get_research_program(args.research_id))
+            return 0
+        if args.action == "lineage":
+            _print_json(load_manuscript_lineage(args.research_id))
+            return 0
+        if args.action == "obligations":
+            _print_json({"obligations": load_proof_obligations(args.research_id)})
+            return 0
+        if args.action == "verify":
+            res = verify_research_registries()
+            _print_json(res)
+            return 0 if res["ok"] else 1
+
+    if args.command == "resolve":
+        if not args.target:
+            _print_json({"error": "target path is required for resolve commands"})
+            return 2
+        p = Path(args.target)
+        data = json.loads(p.read_text(encoding="utf-8"))
+        if args.action == "inspect":
+            _print_json(data)
+            return 0
+        if args.action in {"validate", "verify"}:
+            res = validate_resolution_evidence_dict(data)
+            _print_json(res)
+            return 0 if res["valid"] else 1
+        if args.action == "compare":
+            from enter_fmap.resolution import compare_identified_sets
+            cmp = compare_identified_sets(
+                target_id=str(data["target_id"]),
+                coarse_observation_id=str(data["coarse_observation_id"]),
+                fine_observation_id=str(data["fine_observation_id"]),
+                coarse_identified_set=data.get("coarse_identified_set", ()),
+                fine_identified_set=data.get("fine_identified_set", ()),
+                common_parameter_space=bool(data.get("common_parameter_space", True)),
+                additional_assumptions=data.get("additional_assumptions", ()),
+                witness_ids=data.get("witness_ids", ()),
+            )
+            _print_json(cmp.to_dict())
+            return 0
+        if args.action == "report":
+            from enter_genomics.companion.companion import render_resolve_report
+            print(render_resolve_report(data, mode=args.mode))
+            return 0
+
+    if args.command == "evidence":
+        data = json.loads(Path(args.evidence_file).read_text(encoding="utf-8"))
+        section_map = {
+            "inspect-resolution": "resolution",
+            "inspect-equivalence": "identification",
+            "inspect-missingness": "observation",
+            "inspect-identification": "identification",
+        }
+        key = section_map[args.action]
+        _print_json({key: data.get(key, {})})
         return 0
 
     return 0

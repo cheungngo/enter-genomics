@@ -1,0 +1,122 @@
+schema_version = "1.0.0"
+preserves_core_invariants = "INV-001..INV-012"
+
+[[invariants]]
+id = "RES-INV-001"
+statement = "Increased representation dimension does not establish increased information"
+enforcement_status = "TESTED"
+
+[[invariants]]
+id = "RES-INV-002"
+statement = "Marginal compatibility does not establish a unique joint law"
+enforcement_status = "TESTED"
+
+[[invariants]]
+id = "RES-INV-003"
+statement = "Shared predictor support does not establish equivalence"
+enforcement_status = "TESTED"
+
+[[invariants]]
+id = "RES-INV-004"
+statement = "Approximate similarity is not automatically transitive"
+enforcement_status = "TESTED"
+
+[[invariants]]
+id = "RES-INV-005"
+statement = "Original representation membership must remain recoverable"
+enforcement_status = "TESTED"
+
+[[invariants]]
+id = "RES-INV-006"
+statement = "Missing observations cannot support exclusion"
+enforcement_status = "TESTED"
+
+[[invariants]]
+id = "RES-INV-007"
+statement = "Prediction weights are not marginal effects"
+enforcement_status = "TESTED"
+
+[[invariants]]
+id = "RES-INV-008"
+statement = "Statistical selection must remain traceable"
+enforcement_status = "TESTED"
+
+[[invariants]]
+id = "RES-INV-009"
+statement = "Within-family uncertainty cannot silently become global uncertainty"
+enforcement_status = "TESTED"
+
+[[invariants]]
+id = "RES-INV-010"
+statement = "Multi-layer association is not directed mediation"
+enforcement_status = "TESTED"
+
+[[invariants]]
+id = "RES-INV-011"
+statement = "Statistical non-rejection is not proof of equivalence"
+enforcement_status = "TESTED"
+
+[[invariants]]
+id = "RES-INV-012"
+statement = "Compatibility does not imply unique closure"
+enforcement_status = "TESTED"
+
+[[invariants]]
+id = "RES-INV-013"
+statement = "Numerical rank does not establish causal identification"
+enforcement_status = "TESTED"
+
+[[invariants]]
+id = "RES-INV-014"
+statement = "Meta-regression is not Mendelian randomization"
+enforcement_status = "TESTED"
+
+[[invariants]]
+id = "RES-INV-015"
+statement = "Study-level association is not individual-level interaction"
+enforcement_status = "TESTED"
+
+[[invariants]]
+id = "RES-INV-016"
+statement = "Ancestry labels do not establish a universal transfer order"
+enforcement_status = "TESTED"
+
+[[invariants]]
+id = "RES-INV-017"
+statement = "Any directional transfer claim must state its assumptions"
+enforcement_status = "TESTED"
+
+[[invariants]]
+id = "RES-INV-018"
+statement = "A claimed optimum must identify its objective and admissible domain"
+enforcement_status = "DOCUMENTED"
+
+[[invariants]]
+id = "RES-INV-019"
+statement = "Numerical stability does not establish scientific adequacy"
+enforcement_status = "TESTED"
+
+[[invariants]]
+id = "RES-INV-020"
+statement = "Mathematical inspiration is not proof inheritance"
+enforcement_status = "TESTED"
+
+[[invariants]]
+id = "RES-INV-021"
+statement = "Statistical certification must be claim-specific"
+enforcement_status = "TESTED"
+
+[[invariants]]
+id = "RES-INV-022"
+statement = "Unresolved alternatives must remain visible"
+enforcement_status = "TESTED"
+
+[[invariants]]
+id = "RES-INV-023"
+statement = "Experimental outputs cannot silently alter stable evidence tiers"
+enforcement_status = "TESTED"
+
+[[invariants]]
+id = "RES-INV-024"
+statement = "A result from another method cannot supply the missing uncertainty of a new method"
+enforcement_status = "DOCUMENTED"

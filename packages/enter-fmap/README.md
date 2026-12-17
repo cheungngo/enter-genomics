@@ -1,3 +1,12 @@
+---
+document_id: DOC-PKG-FMAP
+title: ENTER-FMAP
+document_type: package_readme
+component: enter-fmap
+component_id: ENG-FMAP
+status: active
+---
+
 # ENTER-FMAP
 
 ENTER-FMAP is an experimental statistical research framework for fine-mapping evidence representation, partial identification, numerical reliability, uncertainty assessment, and scientific governance.

@@ -1,0 +1,427 @@
+schema_version = "1.0.0"
+policy = "DOCUMENTARY_INSPIRATION_ONLY_UNTIL_INDEPENDENT_TARGET_PROOF"
+
+[[transfers]]
+id = "TRANSFER-RESOLVE-001"
+source_manuscript = "Big-Obs-Fibre-A"
+source_version = "2"
+original_domain = "Observational ambiguity (marginal vs joint laws)"
+target_program = "RESOLVE-R1"
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = true
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+limitations = ["Documentary inspiration only; target-domain theorem and statistical assumptions remain to be independently established."]
+
+[[transfers]]
+id = "TRANSFER-RESOLVE-002"
+source_manuscript = "I-B-VP-5-Ex1-B"
+source_version = "unverified"
+original_domain = "Information invisible after projection"
+target_program = "RESOLVE-R1"
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = false
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+limitations = ["Documentary inspiration only; target-domain theorem and statistical assumptions remain to be independently established."]
+
+[[transfers]]
+id = "TRANSFER-RESOLVE-003"
+source_manuscript = "En02-A"
+source_version = "unverified"
+original_domain = "Fine-graining cost"
+target_program = "RESOLVE-R1"
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = false
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+limitations = ["Documentary inspiration only; target-domain theorem and statistical assumptions remain to be independently established."]
+
+[[transfers]]
+id = "TRANSFER-RESOLVE-004"
+source_manuscript = "Psy03-D"
+source_version = "unverified"
+original_domain = "Duplicate representation"
+target_program = "RESOLVE-R1"
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = false
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+limitations = ["Documentary inspiration only; target-domain theorem and statistical assumptions remain to be independently established."]
+
+[[transfers]]
+id = "TRANSFER-RESOLVE-005"
+source_manuscript = "Psy03-C"
+source_version = "unverified"
+original_domain = "Non-monotonic effects of added information"
+target_program = "RESOLVE-R1"
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = false
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+limitations = ["Documentary inspiration only; target-domain theorem and statistical assumptions remain to be independently established."]
+
+[[transfers]]
+id = "TRANSFER-RESOLVE-006"
+source_manuscript = "Series-IX-Enter-A"
+source_version = "unverified"
+original_domain = "Finite-stage descent defect"
+target_program = "RESOLVE-R1"
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = false
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+limitations = ["Documentary inspiration only; target-domain theorem and statistical assumptions remain to be independently established."]
+
+[[transfers]]
+id = "TRANSFER-RESOLVE-007"
+source_manuscript = "Oai280-C"
+source_version = "unverified"
+original_domain = "Simultaneous uncertainty"
+target_program = "RESOLVE-R1"
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = false
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+limitations = ["Documentary inspiration only; target-domain theorem and statistical assumptions remain to be independently established."]
+
+[[transfers]]
+id = "TRANSFER-RESOLVE-008"
+source_manuscript = "Oai212-A"
+source_version = "1"
+original_domain = "Quantum transport and first-passage interfaces (serial vs concurrent)"
+target_program = "RESOLVE-R2"
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = true
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+limitations = ["Documentary inspiration only; target-domain theorem and statistical assumptions remain to be independently established."]
+
+[[transfers]]
+id = "TRANSFER-RESOLVE-009"
+source_manuscript = "VII-C-Sep-A"
+source_version = "unverified"
+original_domain = "Insufficiency of a negative diagnostic"
+target_program = "RESOLVE-R2"
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = false
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+limitations = ["Documentary inspiration only; target-domain theorem and statistical assumptions remain to be independently established."]
+
+[[transfers]]
+id = "TRANSFER-RESOLVE-010"
+source_manuscript = "Psy04-B"
+source_version = "unverified"
+original_domain = "Scheduling and factorization"
+target_program = "RESOLVE-R2"
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = false
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+limitations = ["Documentary inspiration only; target-domain theorem and statistical assumptions remain to be independently established."]
+
+[[transfers]]
+id = "TRANSFER-RESOLVE-011"
+source_manuscript = "Big05-A-DM"
+source_version = "unverified"
+original_domain = "Product structure and spectators"
+target_program = "RESOLVE-R2"
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = false
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+limitations = ["Documentary inspiration only; target-domain theorem and statistical assumptions remain to be independently established."]
+
+[[transfers]]
+id = "TRANSFER-RESOLVE-012"
+source_manuscript = "En05-C"
+source_version = "unverified"
+original_domain = "Shared-center compatibility"
+target_program = "RESOLVE-R2"
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = false
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+limitations = ["Documentary inspiration only; target-domain theorem and statistical assumptions remain to be independently established."]
+
+[[transfers]]
+id = "TRANSFER-RESOLVE-013"
+source_manuscript = "En06-A"
+source_version = "unverified"
+original_domain = "Cross-representation comparison"
+target_program = "RESOLVE-R2"
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = false
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+limitations = ["Documentary inspiration only; target-domain theorem and statistical assumptions remain to be independently established."]
+
+[[transfers]]
+id = "TRANSFER-RESOLVE-014"
+source_manuscript = "Red10-A"
+source_version = "unverified"
+original_domain = "Compatibility without uniqueness"
+target_program = "RESOLVE-R2"
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = false
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+limitations = ["Documentary inspiration only; target-domain theorem and statistical assumptions remain to be independently established."]
+
+[[transfers]]
+id = "TRANSFER-RESOLVE-015"
+source_manuscript = "X-Spec-A"
+source_version = "unverified"
+original_domain = "Missing observations"
+target_program = "RESOLVE-R2"
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = false
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+limitations = ["Documentary inspiration only; target-domain theorem and statistical assumptions remain to be independently established."]
+
+[[transfers]]
+id = "TRANSFER-RESOLVE-016"
+source_manuscript = "En01-B"
+source_version = "unverified"
+original_domain = "Calibration overlap"
+target_program = "RESOLVE-R3"
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = false
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+limitations = ["Documentary inspiration only; target-domain theorem and statistical assumptions remain to be independently established."]
+
+[[transfers]]
+id = "TRANSFER-RESOLVE-017"
+source_manuscript = "En10-B"
+source_version = "unverified"
+original_domain = "Competition and nuisance overlap"
+target_program = "RESOLVE-R3"
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = true
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+limitations = ["Documentary inspiration only; target-domain theorem and statistical assumptions remain to be independently established."]
+
+[[transfers]]
+id = "TRANSFER-RESOLVE-018"
+source_manuscript = "Big-Rad-Current-A"
+source_version = "unverified"
+original_domain = "Calibration scope (split vs target quantity)"
+target_program = "RESOLVE-R3"
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = true
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+limitations = ["Documentary inspiration only; target-domain theorem and statistical assumptions remain to be independently established."]
+
+[[transfers]]
+id = "TRANSFER-RESOLVE-019"
+source_manuscript = "V-DST-Host"
+source_version = "unverified"
+original_domain = "Gram geometry"
+target_program = "RESOLVE-R3"
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = false
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+limitations = ["Documentary inspiration only; target-domain theorem and statistical assumptions remain to be independently established."]
+
+[[transfers]]
+id = "TRANSFER-RESOLVE-020"
+source_manuscript = "V-DST-G-B"
+source_version = "unverified"
+original_domain = "Design imbalance"
+target_program = "RESOLVE-R3"
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = false
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+limitations = ["Documentary inspiration only; target-domain theorem and statistical assumptions remain to be independently established."]
+
+[[transfers]]
+id = "TRANSFER-RESOLVE-021"
+source_manuscript = "Res03-A"
+source_version = "unverified"
+original_domain = "Moment compatibility"
+target_program = "RESOLVE-R3"
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = false
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+limitations = ["Documentary inspiration only; target-domain theorem and statistical assumptions remain to be independently established."]
+
+[[transfers]]
+id = "TRANSFER-RESOLVE-022"
+source_manuscript = "Dual-Ledger-Host-Transfer-A"
+source_version = "unverified"
+original_domain = "Directional transfer"
+target_program = "RESOLVE-R3"
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = false
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+limitations = ["Documentary inspiration only; target-domain theorem and statistical assumptions remain to be independently established."]
+
+[[transfers]]
+id = "TRANSFER-RESOLVE-023"
+source_manuscript = "Dual-Ledger-Cosmo-Tension-A"
+source_version = "unverified"
+original_domain = "Dependence on discrepancy measure"
+target_program = "RESOLVE-R3"
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = false
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+limitations = ["Documentary inspiration only; target-domain theorem and statistical assumptions remain to be independently established."]
+
+[[transfers]]
+id = "TRANSFER-RESOLVE-024"
+source_manuscript = "Enter-Core-Formal-Bridge-0"
+source_version = "unverified"
+original_domain = "Explicit mathematical and numerical contracts"
+target_program = "RESOLVE-R5"
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = false
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+limitations = ["Documentary inspiration only; target-domain theorem and statistical assumptions remain to be independently established."]
+
+[[transfers]]
+id = "TRANSFER-RESOLVE-025"
+source_manuscript = "Oai290-A"
+source_version = "unverified"
+original_domain = "Typed claim adjudication"
+target_program = "RESOLVE-R4"
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = false
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+limitations = ["Documentary inspiration only; target-domain theorem and statistical assumptions remain to be independently established."]

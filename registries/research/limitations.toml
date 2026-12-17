@@ -1,0 +1,21 @@
+schema_version = "1.0.0"
+
+[[limitations]]
+id = "RES-LIM-001"
+scope = "ENTER-RESOLVE"
+detail = "All five ENTER-RESOLVE programs are experimental assessment and representation contracts; none registers an executable genomic estimator in registries/methods.json."
+
+[[limitations]]
+id = "RES-LIM-002"
+scope = "manuscript_transfers"
+detail = "All 25 referenced Enter Calculus Companion sheets are recorded as documentary analogies only (ANALOGY_DECLARED); target-domain theorems remain open proof obligations."
+
+[[limitations]]
+id = "RES-LIM-003"
+scope = "formal_verification"
+detail = "Formal statements RES-FORM-001..015 in formal/enter-resolution/ are proposed specifications only and are not yet Lean kernel-checked."
+
+[[limitations]]
+id = "RES-LIM-004"
+scope = "empirical_evaluation"
+detail = "Public regression tests use abstract non-biological fixtures labeled synthetic_validation and do not constitute empirical validation on GTEx, PsychENCODE, xQTL, or GWAS cohorts."

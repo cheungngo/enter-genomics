@@ -97,6 +97,20 @@
       "readme": "packages/cgr-enter/README.md",
       "target_coordinated_version": "8.2.0",
       "version": "8.1.0"
+    },
+    {
+      "component_type": "research_certification_engine",
+      "display_name": "ENTER-FMAP",
+      "distribution_name": "enter-fmap",
+      "domain": "Fine-mapping uncertainty, partial identification, observation resolution, and claim certification",
+      "id": "ENG-FMAP",
+      "installed_version": "0.1.0",
+      "legacy_sis": "3.0-target",
+      "namespace": "enter_fmap",
+      "path": "packages/enter-fmap",
+      "readme": "packages/enter-fmap/README.md",
+      "target_coordinated_version": "0.1.0",
+      "version": "0.1.0"
     }
   ],
   "schema_version": "1.0.0"

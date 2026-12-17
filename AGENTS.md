@@ -123,3 +123,26 @@ Every completed engineering or documentation change should summarize:
 - Problem addressed and compatibility impact.
 - Exact tests and validation checks executed (and any not executed).
 - Remaining limitations and updated documentation artifacts.
+
+
+## ENTER-RESOLVE
+
+ENTER-RESOLVE is a coordinated experimental research initiative across the 8 workspace packages (7 legacy engines + `enter-fmap`).
+
+Registered research programs (`registries/research/programs.toml`):
+- `RESOLVE-R1`: Fibre-isoTWAS (`ENG-TWAS`)
+- `RESOLVE-R2`: Cascade-OPERA (`ENG-COLOC`)
+- `RESOLVE-R3`: Margin-MEGA (`ENTER-GENOMICS` statistical meta-analysis)
+- `RESOLVE-R4`: Resolution-Cert (`ENG-FMAP` / `FMAP-R5`)
+- `RESOLVE-R5`: ENTER-Observation (`ENG-CORE`)
+
+Standing rules:
+- Do not assume a research program is executable merely because it has a registry entry.
+- Do not interpret increased resolution as increased information without applicable evidence.
+- Do not infer a joint distribution from marginal compatibility alone.
+- Do not equate shared predictor support with observational equivalence.
+- Do not infer unique causal ordering from multi-layer association.
+- Do not confuse meta-regression with Mendelian randomization.
+- Do not interpret study-level heterogeneity as an individual-level causal interaction.
+- Do not promote mathematical manuscript analogies to established target-domain theorems.
+- Preserve ADR-005 quarantine, `BAR_INCREMENT = 0`, and `python -O` scientific guards.

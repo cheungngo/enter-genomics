@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ENTER-FMAP Observation Refinement v1",
+  "type": "object",
+  "required": [
+    "target_id",
+    "coarse_observation_id",
+    "fine_observation_id",
+    "resolution_class"
+  ],
+  "properties": {
+    "target_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "coarse_observation_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "fine_observation_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "resolution_class": {
+      "type": "string",
+      "enum": [
+        "strict_refinement",
+        "equivalent_resolution",
+        "information_loss",
+        "incomparable_models",
+        "assumption_driven_refinement",
+        "unresolved_refinement",
+        "invalid_comparison",
+        "not_assessed"
+      ]
+    },
+    "experimental": {
+      "type": "boolean",
+      "const": true
+    }
+  }
+}

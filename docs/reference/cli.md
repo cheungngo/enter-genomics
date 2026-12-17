@@ -39,6 +39,9 @@ This reference is generated directly from `enter_genomics.cli.main.build_parser(
 | `CLI-REPORT` | `enter-genomics report` | `bundle_dir, --mode, --offline` | `src/enter_genomics/cli/main.py` |
 | `CLI-REPLAY` | `enter-genomics replay` | `bundle_dir, --out` | `src/enter_genomics/cli/main.py` |
 | `CLI-BENCHMARK` | `enter-genomics benchmark` | `--profile` | `src/enter_genomics/cli/main.py` |
+| `CLI-RESEARCH` | `enter-genomics research` | `action, research_id, --all` | `src/enter_genomics/cli/main.py` |
+| `CLI-RESOLVE` | `enter-genomics resolve` | `action, target, --mode, --offline` | `src/enter_genomics/cli/main.py` |
+| `CLI-EVIDENCE` | `enter-genomics evidence` | `action, evidence_file` | `src/enter_genomics/cli/main.py` |
 
 ## CLI-VERSION — `enter-genomics version`
 
@@ -181,3 +184,39 @@ Takes no command-specific arguments or options.
 | Parameter | Option flags | Required | Default | Choices |
 |---|---|---|---|---|
 | `profile` | `--profile` | `False` | `smoke` | `smoke, analytical, 103e` |
+
+## CLI-RESEARCH — `enter-genomics research`
+
+- **Command ID:** `CLI-RESEARCH`
+- **Syntax:** `enter-genomics research`
+- **Source:** `src/enter_genomics/cli/main.py`
+
+| Parameter | Option flags | Required | Default | Choices |
+|---|---|---|---|---|
+| `action` | `(positional)` | `True` | `None` | `list, inspect, status, lineage, obligations, verify` |
+| `research_id` | `(positional)` | `False` | `None` | `—` |
+| `verify_all` | `--all` | `False` | `False` | `—` |
+
+## CLI-RESOLVE — `enter-genomics resolve`
+
+- **Command ID:** `CLI-RESOLVE`
+- **Syntax:** `enter-genomics resolve`
+- **Source:** `src/enter_genomics/cli/main.py`
+
+| Parameter | Option flags | Required | Default | Choices |
+|---|---|---|---|---|
+| `action` | `(positional)` | `True` | `None` | `inspect, validate, compare, verify, report` |
+| `target` | `(positional)` | `False` | `None` | `—` |
+| `mode` | `--mode` | `False` | `grounded` | `grounded, plain` |
+| `offline` | `--offline` | `False` | `False` | `—` |
+
+## CLI-EVIDENCE — `enter-genomics evidence`
+
+- **Command ID:** `CLI-EVIDENCE`
+- **Syntax:** `enter-genomics evidence`
+- **Source:** `src/enter_genomics/cli/main.py`
+
+| Parameter | Option flags | Required | Default | Choices |
+|---|---|---|---|---|
+| `action` | `(positional)` | `True` | `None` | `inspect-resolution, inspect-equivalence, inspect-missingness, inspect-identification` |
+| `evidence_file` | `(positional)` | `True` | `None` | `—` |

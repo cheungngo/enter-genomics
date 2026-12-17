@@ -296,6 +296,132 @@
       "name": "benchmark",
       "source": "src/enter_genomics/cli/main.py",
       "syntax": "enter-genomics benchmark"
+    },
+    {
+      "arguments": [
+        {
+          "choices": [
+            "list",
+            "inspect",
+            "status",
+            "lineage",
+            "obligations",
+            "verify"
+          ],
+          "default": null,
+          "dest": "action",
+          "help": "",
+          "option_strings": [],
+          "required": true
+        },
+        {
+          "choices": null,
+          "default": null,
+          "dest": "research_id",
+          "help": "",
+          "option_strings": [],
+          "required": false
+        },
+        {
+          "choices": null,
+          "default": false,
+          "dest": "verify_all",
+          "help": "",
+          "option_strings": [
+            "--all"
+          ],
+          "required": false
+        }
+      ],
+      "command_id": "CLI-RESEARCH",
+      "description": "",
+      "name": "research",
+      "source": "src/enter_genomics/cli/main.py",
+      "syntax": "enter-genomics research"
+    },
+    {
+      "arguments": [
+        {
+          "choices": [
+            "inspect",
+            "validate",
+            "compare",
+            "verify",
+            "report"
+          ],
+          "default": null,
+          "dest": "action",
+          "help": "",
+          "option_strings": [],
+          "required": true
+        },
+        {
+          "choices": null,
+          "default": null,
+          "dest": "target",
+          "help": "",
+          "option_strings": [],
+          "required": false
+        },
+        {
+          "choices": [
+            "grounded",
+            "plain"
+          ],
+          "default": "grounded",
+          "dest": "mode",
+          "help": "",
+          "option_strings": [
+            "--mode"
+          ],
+          "required": false
+        },
+        {
+          "choices": null,
+          "default": false,
+          "dest": "offline",
+          "help": "",
+          "option_strings": [
+            "--offline"
+          ],
+          "required": false
+        }
+      ],
+      "command_id": "CLI-RESOLVE",
+      "description": "",
+      "name": "resolve",
+      "source": "src/enter_genomics/cli/main.py",
+      "syntax": "enter-genomics resolve"
+    },
+    {
+      "arguments": [
+        {
+          "choices": [
+            "inspect-resolution",
+            "inspect-equivalence",
+            "inspect-missingness",
+            "inspect-identification"
+          ],
+          "default": null,
+          "dest": "action",
+          "help": "",
+          "option_strings": [],
+          "required": true
+        },
+        {
+          "choices": null,
+          "default": null,
+          "dest": "evidence_file",
+          "help": "",
+          "option_strings": [],
+          "required": true
+        }
+      ],
+      "command_id": "CLI-EVIDENCE",
+      "description": "",
+      "name": "evidence",
+      "source": "src/enter_genomics/cli/main.py",
+      "syntax": "enter-genomics evidence"
     }
   ],
   "executable": "enter-genomics",

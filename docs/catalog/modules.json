@@ -66,6 +66,11 @@
       "path": "src/enter_genomics/contracts/missingness.py"
     },
     {
+      "module": "enter_genomics.contracts.resolution",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/contracts/resolution.py"
+    },
+    {
       "module": "enter_genomics.contracts.results",
       "package": "enter-genomics",
       "path": "src/enter_genomics/contracts/results.py"
@@ -106,6 +111,26 @@
       "path": "src/enter_genomics/experimental/__init__.py"
     },
     {
+      "module": "enter_genomics.experimental.meta_analysis",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/experimental/meta_analysis/__init__.py"
+    },
+    {
+      "module": "enter_genomics.experimental.meta_analysis.contracts",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/experimental/meta_analysis/contracts.py"
+    },
+    {
+      "module": "enter_genomics.experimental.meta_analysis.identity",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/experimental/meta_analysis/identity.py"
+    },
+    {
+      "module": "enter_genomics.experimental.meta_analysis.margin_mega",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/experimental/meta_analysis/margin_mega/__init__.py"
+    },
+    {
       "module": "enter_genomics.governance",
       "package": "enter-genomics",
       "path": "src/enter_genomics/governance/__init__.py"
@@ -139,6 +164,11 @@
       "module": "enter_genomics.reporting",
       "package": "enter-genomics",
       "path": "src/enter_genomics/reporting/__init__.py"
+    },
+    {
+      "module": "enter_genomics.research_registry",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/research_registry.py"
     },
     {
       "module": "enter_genomics.validation",

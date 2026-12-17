@@ -1,0 +1,225 @@
+schema_version = "1.0.0"
+
+[[obligations]]
+id = "R1-PO-001"
+program = "RESOLVE-R1"
+description = "Formal definition of the aggregation operator"
+status = "OPEN"
+blocks_promotion = true
+
+[[obligations]]
+id = "R1-PO-002"
+program = "RESOLVE-R1"
+description = "Characterization of information lost through aggregation"
+status = "OPEN"
+blocks_promotion = true
+
+[[obligations]]
+id = "R1-PO-003"
+program = "RESOLVE-R1"
+description = "Definition of the target-domain resolution cost"
+status = "OPEN"
+blocks_promotion = true
+
+[[obligations]]
+id = "R1-PO-004"
+program = "RESOLVE-R1"
+description = "Distinction between shared support and observational equivalence"
+status = "OPEN"
+blocks_promotion = true
+
+[[obligations]]
+id = "R1-PO-005"
+program = "RESOLVE-R1"
+description = "Conditions under which equivalent representations can be grouped"
+status = "OPEN"
+blocks_promotion = true
+
+[[obligations]]
+id = "R1-PO-006"
+program = "RESOLVE-R1"
+description = "Preservation of original membership and unresolved attribution"
+status = "OPEN"
+blocks_promotion = true
+
+[[obligations]]
+id = "R1-PO-007"
+program = "RESOLVE-R1"
+description = "Treatment of data-dependent selection"
+status = "OPEN"
+blocks_promotion = true
+
+[[obligations]]
+id = "R1-PO-008"
+program = "RESOLVE-R1"
+description = "Precise definition of the multiplicity target"
+status = "OPEN"
+blocks_promotion = true
+
+[[obligations]]
+id = "R1-PO-009"
+program = "RESOLVE-R1"
+description = "Independent derivation of any claimed uncertainty guarantee"
+status = "OPEN"
+blocks_promotion = true
+
+[[obligations]]
+id = "R1-PO-010"
+program = "RESOLVE-R1"
+description = "Counterexamples to unconditional benefits of fine-graining"
+status = "OPEN"
+blocks_promotion = true
+
+[[obligations]]
+id = "R2-PO-001"
+program = "RESOLVE-R2"
+description = "Define the multi-layer observation space"
+status = "OPEN"
+blocks_promotion = true
+
+[[obligations]]
+id = "R2-PO-002"
+program = "RESOLVE-R2"
+description = "Distinguish configurations from directed structures"
+status = "OPEN"
+blocks_promotion = true
+
+[[obligations]]
+id = "R2-PO-003"
+program = "RESOLVE-R2"
+description = "Establish conditions for valid factorization"
+status = "OPEN"
+blocks_promotion = true
+
+[[obligations]]
+id = "R2-PO-004"
+program = "RESOLVE-R2"
+description = "Establish when removing a representation preserves the target"
+status = "OPEN"
+blocks_promotion = true
+
+[[obligations]]
+id = "R2-PO-005"
+program = "RESOLVE-R2"
+description = "Define missing-layer semantics"
+status = "OPEN"
+blocks_promotion = true
+
+[[obligations]]
+id = "R2-PO-006"
+program = "RESOLVE-R2"
+description = "Characterize observationally equivalent explanations"
+status = "OPEN"
+blocks_promotion = true
+
+[[obligations]]
+id = "R2-PO-007"
+program = "RESOLVE-R2"
+description = "Distinguish linkage compatibility from causal ordering"
+status = "OPEN"
+blocks_promotion = true
+
+[[obligations]]
+id = "R2-PO-008"
+program = "RESOLVE-R2"
+description = "Establish the scope of any serial-composition restriction"
+status = "OPEN"
+blocks_promotion = true
+
+[[obligations]]
+id = "R2-PO-009"
+program = "RESOLVE-R2"
+description = "Demonstrate counterexamples to unique closure"
+status = "OPEN"
+blocks_promotion = true
+
+[[obligations]]
+id = "R2-PO-010"
+program = "RESOLVE-R2"
+description = "Establish independent requirements for causal interpretation"
+status = "OPEN"
+blocks_promotion = true
+
+[[obligations]]
+id = "R3-PO-001"
+program = "RESOLVE-R3"
+description = "Define the study-level observation model"
+status = "OPEN"
+blocks_promotion = true
+
+[[obligations]]
+id = "R3-PO-002"
+program = "RESOLVE-R3"
+description = "Define the target contrasts independently of the parameterization"
+status = "OPEN"
+blocks_promotion = true
+
+[[obligations]]
+id = "R3-PO-003"
+program = "RESOLVE-R3"
+description = "Characterize exact non-identification"
+status = "OPEN"
+blocks_promotion = true
+
+[[obligations]]
+id = "R3-PO-004"
+program = "RESOLVE-R3"
+description = "Distinguish numerical sensitivity from statistical ambiguity"
+status = "OPEN"
+blocks_promotion = true
+
+[[obligations]]
+id = "R3-PO-005"
+program = "RESOLVE-R3"
+description = "Specify the nuisance and calibration classes"
+status = "OPEN"
+blocks_promotion = true
+
+[[obligations]]
+id = "R3-PO-006"
+program = "RESOLVE-R3"
+description = "Define the precise meaning of a separation margin"
+status = "OPEN"
+blocks_promotion = true
+
+[[obligations]]
+id = "R3-PO-007"
+program = "RESOLVE-R3"
+description = "Establish the assumptions of any moment estimator"
+status = "OPEN"
+blocks_promotion = true
+
+[[obligations]]
+id = "R3-PO-008"
+program = "RESOLVE-R3"
+description = "Define the objective behind any claimed optimal weighting"
+status = "OPEN"
+blocks_promotion = true
+
+[[obligations]]
+id = "R3-PO-009"
+program = "RESOLVE-R3"
+description = "Characterize conditions for directional transfer"
+status = "OPEN"
+blocks_promotion = true
+
+[[obligations]]
+id = "R3-PO-010"
+program = "RESOLVE-R3"
+description = "Demonstrate counterexamples to universal ancestry-based ordering"
+status = "OPEN"
+blocks_promotion = true
+
+[[obligations]]
+id = "R3-PO-011"
+program = "RESOLVE-R3"
+description = "Distinguish ecological association from individual-level interaction"
+status = "OPEN"
+blocks_promotion = true
+
+[[obligations]]
+id = "R3-PO-012"
+program = "RESOLVE-R3"
+description = "Establish the scope of any uncertainty guarantee"
+status = "OPEN"
+blocks_promotion = true

@@ -1,8 +1,8 @@
 {
-  "document_count": 89,
+  "document_count": 93,
   "documents": [
     {
-      "bytes": 29105,
+      "bytes": 31849,
       "component": null,
       "document_id": null,
       "document_type": null,
@@ -11,7 +11,7 @@
       "title": null
     },
     {
-      "bytes": 6582,
+      "bytes": 7806,
       "component": null,
       "document_id": null,
       "document_type": null,
@@ -36,6 +36,15 @@
       "path": "CHANGELOG.md",
       "status": null,
       "title": null
+    },
+    {
+      "bytes": 1560,
+      "component": "enter-genomics",
+      "document_id": "DOC-ADR-RESOLVE",
+      "document_type": "adr",
+      "path": "docs/adr/RES-ADR-001-to-018.md",
+      "status": "active",
+      "title": "ENTER-RESOLVE Architecture Decision Records (RES-ADR-001 to RES-ADR-018)"
     },
     {
       "bytes": 673,
@@ -416,6 +425,15 @@
       "title": "Platform Release Gates A-P"
     },
     {
+      "bytes": 1406,
+      "component": "enter-genomics",
+      "document_id": "DOC-GOV-RES-INV",
+      "document_type": "governance",
+      "path": "docs/governance/resolution-invariants.md",
+      "status": "active",
+      "title": "ENTER-RESOLVE Extension Invariants (RES-INV-001 to RES-INV-024)"
+    },
+    {
       "bytes": 1972,
       "component": "ENTER-Genomics",
       "document_id": "GOV-INV-001",
@@ -740,6 +758,15 @@
       "title": "Bundle Verification"
     },
     {
+      "bytes": 1462,
+      "component": "enter-genomics",
+      "document_id": "DOC-RES-INDEX",
+      "document_type": "research_overview",
+      "path": "docs/research/resolve/index.md",
+      "status": "experimental",
+      "title": "ENTER-RESOLVE Research Initiative"
+    },
+    {
       "bytes": 6891,
       "component": null,
       "document_id": null,
@@ -765,6 +792,15 @@
       "path": "packages/enter-core/README.md",
       "status": null,
       "title": null
+    },
+    {
+      "bytes": 4815,
+      "component": "enter-fmap",
+      "document_id": "DOC-PKG-FMAP",
+      "document_type": "package_readme",
+      "path": "packages/enter-fmap/README.md",
+      "status": "active",
+      "title": "ENTER-FMAP"
     },
     {
       "bytes": 5473,

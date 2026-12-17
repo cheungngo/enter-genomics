@@ -1,0 +1,51 @@
+schema_version = "1.0.0"
+
+[[capabilities]]
+research_id = "RESOLVE-R1"
+name = "Fibre-isoTWAS"
+discoverable = true
+executable_estimator = false
+assessment_contracts_available = true
+scientifically_validated = false
+experimental = true
+promotable = false
+
+[[capabilities]]
+research_id = "RESOLVE-R2"
+name = "Cascade-OPERA"
+discoverable = true
+executable_estimator = false
+assessment_contracts_available = true
+scientifically_validated = false
+experimental = true
+promotable = false
+
+[[capabilities]]
+research_id = "RESOLVE-R3"
+name = "Margin-MEGA"
+discoverable = true
+executable_estimator = false
+assessment_contracts_available = true
+scientifically_validated = false
+experimental = true
+promotable = false
+
+[[capabilities]]
+research_id = "RESOLVE-R4"
+name = "Resolution-Cert"
+discoverable = true
+executable_estimator = false
+assessment_contracts_available = true
+scientifically_validated = false
+experimental = true
+promotable = false
+
+[[capabilities]]
+research_id = "RESOLVE-R5"
+name = "ENTER-Observation"
+discoverable = true
+executable_estimator = false
+assessment_contracts_available = true
+scientifically_validated = false
+experimental = true
+promotable = false

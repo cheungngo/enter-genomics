@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0.0",
+  "evidence_id": "RESOLVE-EXAMPLE-001",
+  "research_program_id": "RESOLVE-R2",
+  "evidence_origin": "synthetic_validation",
+  "method_identity": {
+    "name": "Cascade-OPERA",
+    "implementation_status": "CONTRACTS_IMPLEMENTED",
+    "experimental": true
+  },
+  "original_method_identity": {
+    "name": "abstract_multi_layer_fixture",
+    "executable_estimator": false
+  },
+  "execution": {
+    "status": "NOT_ASSESSED",
+    "witnesses": []
+  },
+  "observation": {
+    "scope": "abstract_fixture",
+    "missingness_preserved": true,
+    "original_membership_preserved": true
+  },
+  "identification": {
+    "status": "inconclusive",
+    "point_identified": null,
+    "compatible_explanations": [
+      "SERIAL",
+      "CONCURRENT"
+    ]
+  },
+  "resolution": {
+    "status": "unresolved_refinement",
+    "information_gain_established": false
+  },
+  "calibration": {
+    "status": "not_assessed",
+    "guarantee": null
+  },
+  "certification": {
+    "decision": "INCONCLUSIVE",
+    "certified_claims": []
+  },
+  "governance": {
+    "experimental": true,
+    "promotable": false,
+    "causal_promotion": false,
+    "clinical_promotion": false,
+    "bar_increment": 0
+  }
+}

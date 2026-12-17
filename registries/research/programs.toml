@@ -1,0 +1,125 @@
+schema_version = "1.0.0"
+initiative = "ENTER-RESOLVE"
+full_name = "ENTER Resolution, Observational Equivalence and Scientific Validation Extensions"
+interface_architecture = "ENTER-SIS-3.0"
+bar_increment = 0
+
+[[programs]]
+research_id = "RESOLVE-R1"
+name = "Fibre-isoTWAS"
+full_name = "Resolution-Aware and Equivalence-Preserving Isoform Evidence Assessment"
+owner = "ENG-TWAS"
+supporting_components = ["ENG-CORE", "ENG-FMAP", "ENTER-GENOMICS"]
+scientific_scope = "Gene-level versus isoform-level attribution, aggregation information loss, equivalence membership, and selection history."
+implementation_status = "CONTRACTS_IMPLEMENTED"
+software_test_status = "TESTED_ABSTRACT_FIXTURES"
+mathematical_maturity = "OPEN_OBLIGATIONS"
+empirical_validation_status = "NOT_EVALUATED"
+experimental = true
+discoverable = true
+executable_estimator = false
+assessment_contracts_available = true
+promotable = false
+bar_increment = 0
+outstanding_obligations = ["R1-PO-001", "R1-PO-002", "R1-PO-003", "R1-PO-004", "R1-PO-005", "R1-PO-006", "R1-PO-007", "R1-PO-008", "R1-PO-009", "R1-PO-010"]
+limitations = [
+  "Contracts represent resolution and equivalence only; no isoform prediction estimator is claimed.",
+  "Increased isoform dimensionality does not automatically establish increased information.",
+  "Within-family error control does not imply global simultaneous error control."
+]
+
+[[programs]]
+research_id = "RESOLVE-R2"
+name = "Cascade-OPERA"
+full_name = "Missingness-Aware Multi-Layer Evidence and Causal-Structure Ambiguity Assessment"
+owner = "ENG-COLOC"
+supporting_components = ["ENG-TWAS", "ENG-MR", "ENG-FMAP", "ENG-CGR"]
+scientific_scope = "Multi-layer association configurations versus serial/concurrent structural compatibility, missing-layer semantics, and non-unique closure."
+implementation_status = "CONTRACTS_IMPLEMENTED"
+software_test_status = "TESTED_ABSTRACT_FIXTURES"
+mathematical_maturity = "OPEN_OBLIGATIONS"
+empirical_validation_status = "NOT_EVALUATED"
+experimental = true
+discoverable = true
+executable_estimator = false
+assessment_contracts_available = true
+promotable = false
+bar_increment = 0
+outstanding_obligations = ["R2-PO-001", "R2-PO-002", "R2-PO-003", "R2-PO-004", "R2-PO-005", "R2-PO-006", "R2-PO-007", "R2-PO-008", "R2-PO-009", "R2-PO-010"]
+limitations = [
+  "Multi-layer association configurations are not directed causal graphs.",
+  "Statistical non-rejection (e.g., HEIDI) does not prove a shared causal variant.",
+  "Premature causal cascade certificates are disallowed."
+]
+
+[[programs]]
+research_id = "RESOLVE-R3"
+name = "Margin-MEGA"
+full_name = "Design-Audited Meta-Regression and Heterogeneity Identification Assessment"
+owner = "ENTER-GENOMICS"
+domain = "statistical_meta_analysis"
+supporting_components = ["ENG-CORE", "ENG-MR", "ENG-FMAP"]
+scientific_scope = "Study-level meta-regression design geometry, target-contrast estimability, covariate overlap, and conditional transfer assumptions."
+implementation_status = "CONTRACTS_IMPLEMENTED"
+software_test_status = "TESTED_ABSTRACT_FIXTURES"
+mathematical_maturity = "OPEN_OBLIGATIONS"
+empirical_validation_status = "NOT_EVALUATED"
+experimental = true
+discoverable = true
+executable_estimator = false
+assessment_contracts_available = true
+promotable = false
+bar_increment = 0
+outstanding_obligations = ["R3-PO-001", "R3-PO-002", "R3-PO-003", "R3-PO-004", "R3-PO-005", "R3-PO-006", "R3-PO-007", "R3-PO-008", "R3-PO-009", "R3-PO-010", "R3-PO-011", "R3-PO-012"]
+limitations = [
+  "MR in MR-MEGA means meta-regression, not Mendelian randomization.",
+  "Study-level environmental correlation does not establish individual-level GxE interaction.",
+  "No unconditional ancestry-based transfer hierarchy is permitted."
+]
+
+[[programs]]
+research_id = "RESOLVE-R4"
+name = "Resolution-Cert"
+full_name = "ENTER Resolution and Observation-Refinement Certification (FMAP-R5)"
+owner = "ENG-FMAP"
+fmap_program_id = "FMAP-R5"
+supporting_components = ["ENG-CORE", "ENTER-GENOMICS"]
+scientific_scope = "Target-specific coarse-vs-fine resolution comparison, projection-loss witnesses, membership preservation, and claim-specific certification restrictions."
+implementation_status = "CONTRACTS_IMPLEMENTED"
+software_test_status = "TESTED_ABSTRACT_FIXTURES"
+mathematical_maturity = "FOUNDATIONS_PROPOSED"
+empirical_validation_status = "NOT_APPLICABLE"
+experimental = true
+discoverable = true
+executable_estimator = false
+assessment_contracts_available = true
+promotable = false
+bar_increment = 0
+outstanding_obligations = []
+limitations = [
+  "Schema validity and witness presence alone do not establish empirical statistical guarantees.",
+  "Formal Lean statements remain PROPOSED until kernel-checked."
+]
+
+[[programs]]
+research_id = "RESOLVE-R5"
+name = "ENTER-Observation"
+full_name = "Shared Observation Fibre, Projection and Design-Geometry Contracts"
+owner = "ENG-CORE"
+supporting_components = ["ENG-FMAP", "ENTER-GENOMICS"]
+scientific_scope = "Domain-independent observation maps, projection descriptors, target functionals, null-space witnesses, and linear estimability primitives."
+implementation_status = "CONTRACTS_IMPLEMENTED"
+software_test_status = "TESTED_ABSTRACT_FIXTURES"
+mathematical_maturity = "ELEMENTARY_LINEAR_ALGEBRA_VERIFIED"
+empirical_validation_status = "NOT_APPLICABLE"
+experimental = true
+discoverable = true
+executable_estimator = false
+assessment_contracts_available = true
+promotable = false
+bar_increment = 0
+outstanding_obligations = []
+limitations = [
+  "Linear null-space identifiability applies strictly within the declared linear observation model.",
+  "Finite-sample distributional identification is not inferred from one realized dataset."
+]

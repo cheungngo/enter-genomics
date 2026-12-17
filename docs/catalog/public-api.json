@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "symbol_count": 867,
+  "symbol_count": 905,
   "symbols": [
     {
       "kind": "constant_or_object",
@@ -8671,6 +8671,386 @@
       "signature": "(output_dir: 'Union[str, Path]', *, config: 'AnalysisConfig', results: 'Mapping[str, Any]', artifacts: 'Optional[Mapping[str, Union[str, bytes]]]' = None) -> 'Dict[str, Any]'",
       "source": "packages/cgr-enter/cgr_enter/provenance.py",
       "symbol": "write_transactional_bundle"
+    },
+    {
+      "kind": "constant_or_object",
+      "namespace": "enter_fmap",
+      "package": "enter-fmap",
+      "public_status": "public",
+      "qualified_name": "enter_fmap.BAR_INCREMENT",
+      "signature": null,
+      "source": null,
+      "symbol": "BAR_INCREMENT"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_fmap",
+      "package": "enter-fmap",
+      "public_status": "public",
+      "qualified_name": "enter_fmap.CalibrationAssessment",
+      "signature": "(status: 'CalibrationStatus' = <CalibrationStatus.NOT_ASSESSED: 'not_assessed'>, coverage_guarantee: 'str | None' = None, evidence_refs: 'tuple[str, ...]' = (), credible_set_probability: 'float | None' = None, scope: 'str' = 'unspecified', limitations: 'tuple[str, ...]' = ()) -> None",
+      "source": "packages/enter-fmap/src/enter_fmap/contracts/calibration.py",
+      "symbol": "CalibrationAssessment"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_fmap",
+      "package": "enter-fmap",
+      "public_status": "public",
+      "qualified_name": "enter_fmap.CalibrationStatus",
+      "signature": "(value, names=None, *, module=None, qualname=None, type=None, start=1, boundary=None)",
+      "source": "packages/enter-fmap/src/enter_fmap/contracts/calibration.py",
+      "symbol": "CalibrationStatus"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_fmap",
+      "package": "enter-fmap",
+      "public_status": "public",
+      "qualified_name": "enter_fmap.CertificationClass",
+      "signature": "(value, names=None, *, module=None, qualname=None, type=None, start=1, boundary=None)",
+      "source": "packages/enter-fmap/src/enter_fmap/contracts/certification.py",
+      "symbol": "CertificationClass"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_fmap",
+      "package": "enter-fmap",
+      "public_status": "public",
+      "qualified_name": "enter_fmap.ClaimCertificate",
+      "signature": "(claim_id: 'str', claim_statement: 'str', decision: 'Decision', scope: 'str' = '', certification_class: 'CertificationClass' = <CertificationClass.C0_ARTIFACT_INTEGRITY: 'C0'>, evidence_refs: 'tuple[str, ...]' = (), verification_witnesses: 'tuple[str, ...]' = (), assumptions: 'tuple[str, ...]' = (), proof_obligations: 'tuple[str, ...]' = (), limitations: 'tuple[str, ...]' = (), method_id: 'str | None' = None, source_revision: 'str | None' = None, experimental: 'bool' = True) -> None",
+      "source": "packages/enter-fmap/src/enter_fmap/contracts/certification.py",
+      "symbol": "ClaimCertificate"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_fmap",
+      "package": "enter-fmap",
+      "public_status": "public",
+      "qualified_name": "enter_fmap.Decision",
+      "signature": "(value, names=None, *, module=None, qualname=None, type=None, start=1, boundary=None)",
+      "source": "packages/enter-fmap/src/enter_fmap/contracts/certification.py",
+      "symbol": "Decision"
+    },
+    {
+      "kind": "constant_or_object",
+      "namespace": "enter_fmap",
+      "package": "enter-fmap",
+      "public_status": "public",
+      "qualified_name": "enter_fmap.ENGINE_NAME",
+      "signature": null,
+      "source": null,
+      "symbol": "ENGINE_NAME"
+    },
+    {
+      "kind": "constant_or_object",
+      "namespace": "enter_fmap",
+      "package": "enter-fmap",
+      "public_status": "public",
+      "qualified_name": "enter_fmap.ENTER_SIS_TARGET",
+      "signature": null,
+      "source": null,
+      "symbol": "ENTER_SIS_TARGET"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_fmap",
+      "package": "enter-fmap",
+      "public_status": "public",
+      "qualified_name": "enter_fmap.EquivalenceKind",
+      "signature": "(value, names=None, *, module=None, qualname=None, type=None, start=1, boundary=None)",
+      "source": "packages/enter-fmap/src/enter_fmap/contracts/identification.py",
+      "symbol": "EquivalenceKind"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_fmap",
+      "package": "enter-fmap",
+      "public_status": "public",
+      "qualified_name": "enter_fmap.EquivalenceWitness",
+      "signature": "(witness_id: 'str', kind: 'EquivalenceKind', original_members: 'tuple[str, ...]', representation_scope: 'str', transitivity_assumed: 'bool' = False, assumptions: 'tuple[str, ...]' = (), unresolved_attribution: 'bool' = True) -> None",
+      "source": "packages/enter-fmap/src/enter_fmap/contracts/identification.py",
+      "symbol": "EquivalenceWitness"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_fmap",
+      "package": "enter-fmap",
+      "public_status": "public",
+      "qualified_name": "enter_fmap.EvidenceBundle",
+      "signature": "(result_id: 'str', method: 'MethodIdentity', evidence_origin: 'EvidenceOrigin' = <EvidenceOrigin.ABSTRACT_FIXTURE: 'abstract_fixture'>, schema_version: 'str' = '1.0.0', engine: 'str' = 'ENTER-FMAP', engine_version: 'str' = '0.1.0', execution_status: 'ExecutionStatus' = <ExecutionStatus.NOT_EXECUTED: 'not_executed'>, fallback_used: 'bool' = False, fallback_reason: 'str | None' = None, synthetic_substitution: 'bool' = False, numerical_assessment: 'NumericalAssessment' = <factory>, identification: 'IdentificationAssessment' = <factory>, calibration: 'CalibrationAssessment' = <factory>, certification_decision: 'Decision' = <Decision.INCONCLUSIVE: 'inconclusive'>, certified_claims: 'tuple[ClaimCertificate, ...]' = (), governance: 'GovernanceDecision' = <factory>, provenance: 'ProvenanceRecord' = <factory>, missing_witnesses: 'tuple[MissingWitness, ...]' = ()) -> None",
+      "source": "packages/enter-fmap/src/enter_fmap/contracts/evidence.py",
+      "symbol": "EvidenceBundle"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_fmap",
+      "package": "enter-fmap",
+      "public_status": "public",
+      "qualified_name": "enter_fmap.EvidenceOrigin",
+      "signature": "(value, names=None, *, module=None, qualname=None, type=None, start=1, boundary=None)",
+      "source": "packages/enter-fmap/src/enter_fmap/contracts/identity.py",
+      "symbol": "EvidenceOrigin"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_fmap",
+      "package": "enter-fmap",
+      "public_status": "public",
+      "qualified_name": "enter_fmap.ExecutionStatus",
+      "signature": "(value, names=None, *, module=None, qualname=None, type=None, start=1, boundary=None)",
+      "source": "packages/enter-fmap/src/enter_fmap/contracts/certification.py",
+      "symbol": "ExecutionStatus"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_fmap",
+      "package": "enter-fmap",
+      "public_status": "public",
+      "qualified_name": "enter_fmap.ExecutionWitness",
+      "signature": "(witness_id: 'str', operation: 'str', executed: 'bool' = False, details: 'str' = '', artifact_sha256: 'str | None' = None) -> None",
+      "source": "packages/enter-fmap/src/enter_fmap/contracts/provenance.py",
+      "symbol": "ExecutionWitness"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_fmap",
+      "package": "enter-fmap",
+      "public_status": "public",
+      "qualified_name": "enter_fmap.GateOutcome",
+      "signature": "(gate_id: 'str', passed: 'bool', detail: 'str') -> None",
+      "source": "packages/enter-fmap/src/enter_fmap/contracts/verification.py",
+      "symbol": "GateOutcome"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_fmap",
+      "package": "enter-fmap",
+      "public_status": "public",
+      "qualified_name": "enter_fmap.GovernanceDecision",
+      "signature": "(experimental: 'bool' = True, promotable: 'bool' = False, bar_increment: 'int' = 0, causal_promotion: 'bool' = False, clinical_promotion: 'bool' = False, restrictions: 'tuple[str, ...]' = ()) -> None",
+      "source": "packages/enter-fmap/src/enter_fmap/contracts/governance.py",
+      "symbol": "GovernanceDecision"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_fmap",
+      "package": "enter-fmap",
+      "public_status": "public",
+      "qualified_name": "enter_fmap.IdentificationAssessment",
+      "signature": "(status: 'IdentificationStatus' = <IdentificationStatus.NOT_ASSESSED: 'not_assessed'>, point_identified: 'bool | None' = None, identified_set: 'tuple[str, ...]' = (), equivalence_witnesses: 'tuple[EquivalenceWitness, ...]' = (), model_assumptions: 'tuple[str, ...]' = (), limitations: 'tuple[str, ...]' = ()) -> None",
+      "source": "packages/enter-fmap/src/enter_fmap/contracts/identification.py",
+      "symbol": "IdentificationAssessment"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_fmap",
+      "package": "enter-fmap",
+      "public_status": "public",
+      "qualified_name": "enter_fmap.IdentificationStatus",
+      "signature": "(value, names=None, *, module=None, qualname=None, type=None, start=1, boundary=None)",
+      "source": "packages/enter-fmap/src/enter_fmap/contracts/identification.py",
+      "symbol": "IdentificationStatus"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_fmap",
+      "package": "enter-fmap",
+      "public_status": "public",
+      "qualified_name": "enter_fmap.MatrixPropertyStatus",
+      "signature": "(value, names=None, *, module=None, qualname=None, type=None, start=1, boundary=None)",
+      "source": "packages/enter-fmap/src/enter_fmap/contracts/numerical.py",
+      "symbol": "MatrixPropertyStatus"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_fmap",
+      "package": "enter-fmap",
+      "public_status": "public",
+      "qualified_name": "enter_fmap.MethodIdentity",
+      "signature": "(id: 'str', status: 'MethodStatus' = <MethodStatus.EXPERIMENTAL: 'experimental'>, implementation_verified: 'bool' = False, name: 'str | None' = None, version: 'str | None' = None, external_source: 'str | None' = None) -> None",
+      "source": "packages/enter-fmap/src/enter_fmap/contracts/identity.py",
+      "symbol": "MethodIdentity"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_fmap",
+      "package": "enter-fmap",
+      "public_status": "public",
+      "qualified_name": "enter_fmap.MethodStatus",
+      "signature": "(value, names=None, *, module=None, qualname=None, type=None, start=1, boundary=None)",
+      "source": "packages/enter-fmap/src/enter_fmap/contracts/identity.py",
+      "symbol": "MethodStatus"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_fmap",
+      "package": "enter-fmap",
+      "public_status": "public",
+      "qualified_name": "enter_fmap.MissingWitness",
+      "signature": "(field_name: 'str', state: 'MissingnessState', observed_value: 'float | None' = None, reason: 'str' = '', evidence_ref: 'str | None' = None) -> None",
+      "source": "packages/enter-fmap/src/enter_fmap/contracts/missingness.py",
+      "symbol": "MissingWitness"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_fmap",
+      "package": "enter-fmap",
+      "public_status": "public",
+      "qualified_name": "enter_fmap.MissingnessState",
+      "signature": "(value, names=None, *, module=None, qualname=None, type=None, start=1, boundary=None)",
+      "source": "packages/enter-fmap/src/enter_fmap/contracts/missingness.py",
+      "symbol": "MissingnessState"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_fmap",
+      "package": "enter-fmap",
+      "public_status": "public",
+      "qualified_name": "enter_fmap.NumericalAssessment",
+      "signature": "(status: 'str' = 'not_assessed', representation_status: 'MatrixPropertyStatus' = <MatrixPropertyStatus.UNASSESSED: 'unassessed'>, symmetry_status: 'MatrixPropertyStatus' = <MatrixPropertyStatus.UNASSESSED: 'unassessed'>, definiteness_status: 'MatrixPropertyStatus' = <MatrixPropertyStatus.UNASSESSED: 'unassessed'>, rank_status: 'MatrixPropertyStatus' = <MatrixPropertyStatus.UNASSESSED: 'unassessed'>, conditioning_status: 'MatrixPropertyStatus' = <MatrixPropertyStatus.UNASSESSED: 'unassessed'>, modification_status: 'MatrixPropertyStatus' = <MatrixPropertyStatus.UNMODIFIED: 'unmodified'>, original_artifact_identity: 'str | None' = None, transformed_artifact_identity: 'str | None' = None, transformation_witnesses: 'tuple[str, ...]' = (), scientific_compatibility_status: 'str' = 'unassessed', rank: 'int | None' = None, dimension: 'int | None' = None, min_eigenvalue: 'float | None' = None, condition_number: 'float | None' = None, limitations: 'tuple[str, ...]' = ()) -> None",
+      "source": "packages/enter-fmap/src/enter_fmap/contracts/numerical.py",
+      "symbol": "NumericalAssessment"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_fmap",
+      "package": "enter-fmap",
+      "public_status": "public",
+      "qualified_name": "enter_fmap.ProvenanceRecord",
+      "signature": "(source_revision: 'str | None' = None, execution_witnesses: 'tuple[ExecutionWitness, ...]' = (), artifact_hashes: 'tuple[str, ...]' = (), parent_record_ids: 'tuple[str, ...]' = (), evidence_sources: 'tuple[str, ...]' = ()) -> None",
+      "source": "packages/enter-fmap/src/enter_fmap/contracts/provenance.py",
+      "symbol": "ProvenanceRecord"
+    },
+    {
+      "kind": "constant_or_object",
+      "namespace": "enter_fmap",
+      "package": "enter-fmap",
+      "public_status": "public",
+      "qualified_name": "enter_fmap.SCHEMA_VERSION",
+      "signature": null,
+      "source": null,
+      "symbol": "SCHEMA_VERSION"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_fmap",
+      "package": "enter-fmap",
+      "public_status": "public",
+      "qualified_name": "enter_fmap.VerificationReport",
+      "signature": "(target_id: 'str', passed: 'bool', checks: 'tuple[GateOutcome, ...]', errors: 'tuple[str, ...]' = (), warnings: 'tuple[str, ...]' = (), bar_increment: 'int' = 0) -> None",
+      "source": "packages/enter-fmap/src/enter_fmap/contracts/verification.py",
+      "symbol": "VerificationReport"
+    },
+    {
+      "kind": "constant_or_object",
+      "namespace": "enter_fmap",
+      "package": "enter-fmap",
+      "public_status": "public",
+      "qualified_name": "enter_fmap.__version__",
+      "signature": null,
+      "source": null,
+      "symbol": "__version__"
+    },
+    {
+      "kind": "function",
+      "namespace": "enter_fmap",
+      "package": "enter-fmap",
+      "public_status": "public",
+      "qualified_name": "enter_fmap.assess_approximate_similarity",
+      "signature": "(pairs: 'Sequence[tuple[str, str]]', *, representation_scope: 'str' = 'abstract_metric_neighborhood') -> 'tuple[EquivalenceWitness, ...]'",
+      "source": "packages/enter-fmap/src/enter_fmap/identification/equivalence.py",
+      "symbol": "assess_approximate_similarity"
+    },
+    {
+      "kind": "function",
+      "namespace": "enter_fmap",
+      "package": "enter-fmap",
+      "public_status": "public",
+      "qualified_name": "enter_fmap.assess_matrix_representation",
+      "signature": "(matrix: 'np.ndarray', *, artifact_id: 'str | None' = None, sym_tol: 'float' = 1e-08, psd_tol: 'float' = -1e-08, rank_tol: 'float' = 1e-08, modified: 'bool' = False, original_artifact_identity: 'str | None' = None, transformation_witnesses: 'tuple[str, ...]' = ()) -> 'NumericalAssessment'",
+      "source": "packages/enter-fmap/src/enter_fmap/diagnostics/numerical.py",
+      "symbol": "assess_matrix_representation"
+    },
+    {
+      "kind": "function",
+      "namespace": "enter_fmap",
+      "package": "enter-fmap",
+      "public_status": "public",
+      "qualified_name": "enter_fmap.assess_target_identification",
+      "signature": "(observation_map: 'Mapping[str, Any]', target_fn: 'Callable[[str], str]', *, observed_param: 'str', model_assumptions: 'tuple[str, ...]' = ('Declared abstract observation model',)) -> 'IdentificationAssessment'",
+      "source": "packages/enter-fmap/src/enter_fmap/identification/equivalence.py",
+      "symbol": "assess_target_identification"
+    },
+    {
+      "kind": "function",
+      "namespace": "enter_fmap",
+      "package": "enter-fmap",
+      "public_status": "public",
+      "qualified_name": "enter_fmap.count_independent_evidence",
+      "signature": "(source_ids: 'Sequence[str]') -> 'dict[str, Any]'",
+      "source": "packages/enter-fmap/src/enter_fmap/provenance/records.py",
+      "symbol": "count_independent_evidence"
+    },
+    {
+      "kind": "function",
+      "namespace": "enter_fmap",
+      "package": "enter-fmap",
+      "public_status": "public",
+      "qualified_name": "enter_fmap.partition_exact_equivalence",
+      "signature": "(observation_map: 'Mapping[str, Any]', *, representation_scope: 'str' = 'abstract_observation_law') -> 'tuple[EquivalenceWitness, ...]'",
+      "source": "packages/enter-fmap/src/enter_fmap/identification/equivalence.py",
+      "symbol": "partition_exact_equivalence"
+    },
+    {
+      "kind": "function",
+      "namespace": "enter_fmap",
+      "package": "enter-fmap",
+      "public_status": "public",
+      "qualified_name": "enter_fmap.sha256_bytes",
+      "signature": "(data: 'bytes') -> 'str'",
+      "source": "packages/enter-fmap/src/enter_fmap/provenance/records.py",
+      "symbol": "sha256_bytes"
+    },
+    {
+      "kind": "function",
+      "namespace": "enter_fmap",
+      "package": "enter-fmap",
+      "public_status": "public",
+      "qualified_name": "enter_fmap.sha256_json",
+      "signature": "(payload: 'Any') -> 'str'",
+      "source": "packages/enter-fmap/src/enter_fmap/provenance/records.py",
+      "symbol": "sha256_json"
+    },
+    {
+      "kind": "function",
+      "namespace": "enter_fmap",
+      "package": "enter-fmap",
+      "public_status": "public",
+      "qualified_name": "enter_fmap.verify_all_gates",
+      "signature": "(package_root: 'Path | None' = None) -> 'VerificationReport'",
+      "source": "packages/enter-fmap/src/enter_fmap/governance/invariants.py",
+      "symbol": "verify_all_gates"
+    },
+    {
+      "kind": "function",
+      "namespace": "enter_fmap",
+      "package": "enter-fmap",
+      "public_status": "public",
+      "qualified_name": "enter_fmap.verify_bundle",
+      "signature": "(bundle: 'EvidenceBundle') -> 'VerificationReport'",
+      "source": "packages/enter-fmap/src/enter_fmap/certification/verification.py",
+      "symbol": "verify_bundle"
+    },
+    {
+      "kind": "function",
+      "namespace": "enter_fmap",
+      "package": "enter-fmap",
+      "public_status": "public",
+      "qualified_name": "enter_fmap.verify_claim_certificate",
+      "signature": "(cert: 'ClaimCertificate', *, available_evidence_ids: 'Collection[str] | None' = None) -> 'VerificationReport'",
+      "source": "packages/enter-fmap/src/enter_fmap/certification/verification.py",
+      "symbol": "verify_claim_certificate"
     }
   ]
 }

@@ -212,6 +212,29 @@ Every completed engineering or documentation change should summarize:
 - Remaining limitations and updated documentation artifacts.
 
 
+## ENTER-RESOLVE
+
+ENTER-RESOLVE is a coordinated experimental research initiative across the 8 workspace packages (7 legacy engines + `enter-fmap`).
+
+Registered research programs (`registries/research/programs.toml`):
+- `RESOLVE-R1`: Fibre-isoTWAS (`ENG-TWAS`)
+- `RESOLVE-R2`: Cascade-OPERA (`ENG-COLOC`)
+- `RESOLVE-R3`: Margin-MEGA (`ENTER-GENOMICS` statistical meta-analysis)
+- `RESOLVE-R4`: Resolution-Cert (`ENG-FMAP` / `FMAP-R5`)
+- `RESOLVE-R5`: ENTER-Observation (`ENG-CORE`)
+
+Standing rules:
+- Do not assume a research program is executable merely because it has a registry entry.
+- Do not interpret increased resolution as increased information without applicable evidence.
+- Do not infer a joint distribution from marginal compatibility alone.
+- Do not equate shared predictor support with observational equivalence.
+- Do not infer unique causal ordering from multi-layer association.
+- Do not confuse meta-regression with Mendelian randomization.
+- Do not interpret study-level heterogeneity as an individual-level causal interaction.
+- Do not promote mathematical manuscript analogies to established target-domain theorems.
+- Preserve ADR-005 quarantine, `BAR_INCREMENT = 0`, and `python -O` scientific guards.
+
+
 ================================================================================
 FILE: README.md
 ================================================================================
@@ -220,9 +243,9 @@ FILE: README.md
 
 ## 1. Project summary
 
-ENTER-Genomics is a unified Python computational genomics research platform organized around seven scientific engines and the **ENTER-SIS 3.0** interface architecture.
+ENTER-Genomics is a unified Python computational genomics research platform organized around eight workspace packages—seven core scientific engines plus the experimental **ENTER-FMAP** fine-mapping and partial-identification framework—and the **ENTER-SIS 3.0** interface architecture.
 
-The repository consolidates **ENTER-Core**, **ENTER-LDSC**, **ENTER-MAGMA**, **ENTER-TWAS**, **ENTER-COLOC**, **ENTER-MR**, and **CGR-Enter** within a shared orchestration, contract, provenance, and seven-ledger scientific governance layer under the root namespace `enter_genomics` and CLI executable `enter-genomics`.
+The repository consolidates **ENTER-Core**, **ENTER-LDSC**, **ENTER-MAGMA**, **ENTER-TWAS**, **ENTER-COLOC**, **ENTER-MR**, **CGR-Enter**, and **ENTER-FMAP** within a shared orchestration, contract, provenance, and seven-ledger scientific governance layer under the root namespace `enter_genomics` and CLI executable `enter-genomics` (with standalone CLI `enter-fmap` for `packages/enter-fmap`).
 
 Its design emphasizes explicit scientific contracts, typed missingness (`MISS != 0.0`), traceable provenance, deterministic execution witnesses, evidence independence (`N_analysis_methods != N_independent_datasets`), and conservative scientific interpretation. Computational execution, statistical estimation, scientific identification, empirical confirmation, and clinical evidence are treated as distinct concepts.
 
@@ -242,8 +265,8 @@ Its design emphasizes explicit scientific contracts, typed missingness (`MISS !=
 | Repository type | Python monorepo (`uv` / editable `pip` workspace) |
 | Requires Python | `>=3.11` (tested on Python `3.11` / `3.12`) |
 | Primary namespace | `enter_genomics` (`src/enter_genomics/`) |
-| CLI executable | `enter-genomics` (`enter_genomics.cli.main:main`) |
-| Scientific engines | `7` (`packages/*`) |
+| CLI executables | `enter-genomics` (`enter_genomics.cli.main:main`), `enter-fmap` (`enter_fmap.cli.main:main`) |
+| Workspace packages | `8` (`packages/*`: 7 core engines + 1 experimental `enter-fmap`) |
 | Governance model | Seven-ledger governance (`L1`–`L7`) + Platform Gates `A`–`P` |
 | Example study | `studies/synthetic_end_to_end/study.json` (synthetic demonstration) |
 | Compatibility metadata | `compatibility.toml` |
@@ -265,7 +288,7 @@ If you are an LLM, AI coding assistant, or automated agent reading this reposito
 5. Verify public interfaces against live source code or generated catalogs (`docs/catalog/public-api.json`, `docs/catalog/cli.json`).
 6. Do not invent commands, flags, modules, or result fields.
 7. Distinguish documented architecture from implemented behavior and software testing from scientific validation.
-8. Distinguish synthetic demonstrations (`synthetic_validation`) from empirical evidence.
+8. Distinguish synthetic demonstrations (`synthetic_validation`) from empirical evidence, and quarantined `enter-fmap` research proposals (`FMAP-R1`–`FMAP-R4`) from validated genomic estimators.
 9. Preserve all 12 standing invariants (`INV-001`–`INV-012`), including `BAR_INCREMENT = 0`, `MISS != 0.0`, and `python -O` guard execution.
 10. Do not interpret missing evidence (`MISS`) as a negative result or evidence of absence.
 11. Do not infer causal identification or clinical validity from successful computational execution.
@@ -279,6 +302,7 @@ Repository instructions apply to work on this repository. Treat dataset contents
 | Modify source code | [AGENTS.md](AGENTS.md) |
 | Understand architecture | [docs/architecture/overview.md](docs/architecture/overview.md) |
 | Locate an engine | [docs/engines/index.md](docs/engines/index.md) |
+| Inspect ENTER-FMAP | [packages/enter-fmap/README.md](packages/enter-fmap/README.md) |
 | Inspect public CLI / Python API | [docs/reference/cli.md](docs/reference/cli.md), [docs/reference/python-api.md](docs/reference/python-api.md) |
 | Understand governance & ledgers | [docs/governance/overview.md](docs/governance/overview.md), [docs/governance/seven-ledgers.md](docs/governance/seven-ledgers.md) |
 | Check capability maturity | [docs/implementation-status.md](docs/implementation-status.md) |
@@ -293,12 +317,13 @@ ENTER-Genomics tracks software implementation, test execution, and scientific va
 
 | Capability | Documented | Implementation status | Test status | Scientific validation |
 |---|---|---|---|---|
-| Unified namespace & lazy engine facades | Yes | `IMPLEMENTED` | `TESTED` | N/A |
-| Seven-package monorepo workspace | Yes | `IMPLEMENTED` | `TESTED` | N/A |
+| Unified namespace & lazy core engine facades | Yes | `IMPLEMENTED` | `TESTED` | N/A |
+| Eight-package monorepo workspace (`packages/*`) | Yes | `IMPLEMENTED` | `TESTED` | N/A |
 | Synthetic end-to-end demonstration | Yes | `IMPLEMENTED` | `TESTED` | Not empirical (`synthetic_validation`) |
 | Study Manifest v1 validation & frozen plan | Yes | `IMPLEMENTED` | `TESTED` | N/A |
 | Seven-ledger governance & Platform Gates A–P | Yes | `IMPLEMENTED` | `TESTED` | Requires independent review |
 | Offline 24-section Scientific Companion | Yes | `IMPLEMENTED` | `TESTED` | N/A |
+| `ENTER-FMAP` core contracts, diagnostics, governance & CLI (`0.1.0`) | Yes | `IMPLEMENTED` | `TESTED` | Research infrastructure (`FMAP-R1`–`R4` quarantined) |
 | Benchmark profile `103e` asset discovery | Yes | `PARTIAL` | `TESTED` | `UNKNOWN` (external cohorts required) |
 | Empirical multi-engine orchestration | Yes | `PARTIAL` | `UNKNOWN` | `UNKNOWN` (fails closed without real data) |
 
@@ -315,11 +340,12 @@ ENTER-Genomics tracks software implementation, test execution, and scientific va
 | Genetic signal sharing | `ENTER-COLOC` | Dense-locus colocalization and prior sensitivity |
 | Causal identification | `ENTER-MR` | Instrumental-variable causal identification and sensitivity |
 | Biological-context evidence governance | `CGR-Enter` | Multi-omic integration, perturbation/spatial geometry, adjudication |
+| Fine-mapping & partial identification (experimental) | `ENTER-FMAP` | Typed fine-mapping evidence, observational equivalence, matrix diagnostics, claim certification (`FMAP-R1`–`R4` quarantined) |
 | Unified orchestration & governance | `ENTER-Genomics` | Workflow engine, ENTER-SIS 3.0 contracts, seven ledgers, offline Companion |
 
 ### What ENTER-Genomics does not establish automatically
 
-Successful software execution does **not** automatically establish biological mechanisms, independent dataset replication, causal identification, causal mediation, clinical validity, clinical utility, or empirical confirmation.
+Successful software execution does **not** automatically establish biological mechanisms, independent dataset replication, causal identification, causal mediation, frequentist credible-set coverage, clinical validity, clinical utility, or empirical confirmation.
 
 ---
 
@@ -338,7 +364,7 @@ Stable identifiers (`DISC-001`–`DISC-008`, see [docs/governance/interpretation
 | `DISC-007` | Computational consistency | Empirical confirmation |
 | `DISC-008` | Computational evidence | Clinical evidence |
 
-Additional standing distinctions: missing evidence (`MISS`) is not evidence of absence; successful execution is not scientific validity; synthetic demonstrations are not empirical observations; package availability is not verified scientific capability.
+Additional standing distinctions: missing evidence (`MISS`) is not evidence of absence; posterior probability is not identification; credible-set probability is not automatic frequentist coverage; successful execution is not scientific validity; synthetic demonstrations are not empirical observations; package availability is not verified scientific capability.
 
 ---
 
@@ -358,19 +384,19 @@ Indexed contract (`INV-001`–`INV-012`; full rationale and enforcement map in [
 | `INV-008` | No automatic clinical promotion | Computational findings are not clinical evidence | `src/enter_genomics/governance/linter.py`, `companion.py` |
 | `INV-009` | Traceable provenance | Results and bundles record SHA-256 checksums and plan digests | `src/enter_genomics/workflow/engine.py` |
 | `INV-010` | Execution witnesses | Execution records carry verifiable witness metadata | `src/enter_genomics/workflow/engine.py` |
-| `INV-011` | Experimental quarantine (`ADR-005`) | Experimental outputs are non-promotable by default | `src/enter_genomics/governance/policy.py`, `experimental/` |
-| `INV-012` | Optimized Python guards | Scientific guards remain active under `python -O` | `src/enter_genomics/governance/linter.py` |
+| `INV-011` | Experimental quarantine (`ADR-005`) | Experimental outputs (including `enter-fmap` `FMAP-R1`–`R4`) are non-promotable by default | `src/enter_genomics/governance/policy.py`, `experimental/`, `packages/enter-fmap` |
+| `INV-012` | Optimized Python guards | Scientific guards remain active under `python -O` | `src/enter_genomics/governance/linter.py`, `packages/enter-fmap` |
 
 ---
 
 ## 8. Architecture overview
 
-ENTER-Genomics is structured as a layered hybrid monorepo (Option-C/Option-B): `src/enter_genomics/` provides unified orchestration, ENTER-SIS 3.0 contracts, governance, and reporting, while `packages/` preserves all seven scientific engines as independently installable workspace members. See [docs/architecture/overview.md](docs/architecture/overview.md) and [docs/architecture/enter-sis-3.md](docs/architecture/enter-sis-3.md).
+ENTER-Genomics is structured as a layered hybrid monorepo (Option-C/Option-B): `src/enter_genomics/` provides unified orchestration, ENTER-SIS 3.0 contracts, governance, and reporting, while `packages/` preserves all seven core scientific engines plus the experimental `enter-fmap` package as independently installable workspace members. See [docs/architecture/overview.md](docs/architecture/overview.md) and [docs/architecture/enter-sis-3.md](docs/architecture/enter-sis-3.md).
 
 ```text
 ENTER-Genomics (0.1.0 / ENTER-SIS 3.0)
 │
-├── User interfaces: CLI (enter-genomics) + Python API (enter_genomics)
+├── User interfaces: CLI (enter-genomics, enter-fmap) + Python API (enter_genomics, enter_fmap)
 ├── Unified platform (src/enter_genomics/)
 │   ├── contracts/   (Lifted, ScientificResultV3, CanonicalVariant, MatrixCertificate)
 │   ├── workflow/    (Study Manifest v1, DAG engine, RNG streams, cache, replay)
@@ -378,7 +404,8 @@ ENTER-Genomics (0.1.0 / ENTER-SIS 3.0)
 │   ├── governance/  (PromotionPolicy, Gates A-P, AST & claim linters)
 │   └── companion/   (Offline 24-section HTML Scientific Companion)
 ├── Scientific packages (packages/*)
-│   └── enter-core | enter-ldsc | enter-magma | enter-twas | enter-coloc | enter-mr | cgr-enter
+│   ├── Core engines: enter-core | enter-ldsc | enter-magma | enter-twas | enter-coloc | enter-mr | cgr-enter
+│   └── Experimental: enter-fmap (partial identification, observational equivalence & certification)
 └── Registries & outputs (registries/, reproducibility bundles, docs/catalog/)
 ```
 
@@ -387,7 +414,7 @@ flowchart TD
     A[CLI & Python API] --> B[ENTER-Genomics Platform]
     B --> C[Workflow & Contracts]
     B --> D[Seven-Ledger Governance & Gates A-P]
-    C --> E[Lazy Engine Facades]
+    C --> E[Lazy Core Engine Facades]
     E --> F[enter-core 2.1.0]
     E --> G[enter-ldsc 3.0.0]
     E --> H[enter-magma 3.0.0]
@@ -395,13 +422,14 @@ flowchart TD
     E --> J[enter-coloc 3.1.0]
     E --> K[enter-mr 1.0.0]
     E --> L[cgr-enter 8.1.0]
+    B -. optional adapters .-> P[enter-fmap 0.1.0 - Experimental]
     D --> M[Reproducibility Bundle & SHA-256 Witnesses]
     M --> N[Offline Scientific Companion]
 ```
 
 ---
 
-## 9. Scientific engines
+## 9. Scientific engines and workspace packages
 
 <!-- BEGIN GENERATED: PACKAGE_INVENTORY -->
 | Engine ID | Package | Imported Version | Python namespace | Package location | Package README |
@@ -413,10 +441,11 @@ flowchart TD
 | `ENG-COLOC` | **ENTER-COLOC** | `3.1.0` | `enter_coloc` | `packages/enter-coloc` | [packages/enter-coloc/README.md](packages/enter-coloc/README.md) |
 | `ENG-MR` | **ENTER-MR** | `1.0.0` | `enter_mr` | `packages/enter-mr` | [packages/enter-mr/README.md](packages/enter-mr/README.md) |
 | `ENG-CGR` | **CGR-Enter** | `8.1.0` | `cgr_enter` | `packages/cgr-enter` | [packages/cgr-enter/README.md](packages/cgr-enter/README.md) |
+| `ENG-FMAP` | **ENTER-FMAP** *(experimental)* | `0.1.0` | `enter_fmap` | `packages/enter-fmap` | [packages/enter-fmap/README.md](packages/enter-fmap/README.md) |
 | `PLATFORM` | **ENTER-Genomics** | `0.1.0` | `enter_genomics` | `src/enter_genomics` | [README.md](README.md) |
 <!-- END GENERATED: PACKAGE_INVENTORY -->
 
-Detailed engine guides live in [docs/engines/index.md](docs/engines/index.md).
+Detailed engine guides live in [docs/engines/index.md](docs/engines/index.md) and [packages/enter-fmap/README.md](packages/enter-fmap/README.md).
 
 ---
 
@@ -425,7 +454,7 @@ Detailed engine guides live in [docs/engines/index.md](docs/engines/index.md).
 | Path | Purpose | Read when |
 |---|---|---|
 | `src/enter_genomics/` | Unified platform contracts, workflow, governance, CLI, Companion | Understanding platform behavior |
-| `packages/` | Seven consolidated scientific engine packages | Investigating domain engine logic |
+| `packages/` | Eight workspace packages (7 core scientific engines + experimental `enter-fmap`) | Investigating domain engine or fine-mapping logic |
 | `registries/` | Nine centralized JSON/TOML method, claim, assumption, and capability registries | Verifying registered methods and claims |
 | `studies/synthetic_end_to_end/` | Synthetic end-to-end study manifest (`ENTER-DEMO-001`) | Inspecting example configuration |
 | `benchmarks/studies/103e/` | Study 103E consolidated benchmark documentation | Reviewing benchmark profiles |
@@ -435,7 +464,7 @@ Detailed engine guides live in [docs/engines/index.md](docs/engines/index.md).
 | `tools/documentation/` | Deterministic catalog generators, link validators, and drift checkers | Regenerating or auditing documentation |
 | `tools/migration/` | Git history import utility (`import_git_histories.sh`) | Attaching upstream commit ancestry |
 | `migration/baseline/` | Immutable Phase 0 SHA-256 source manifests and compatibility baseline | Verifying consolidation provenance |
-| `compatibility.toml` | Authoritative component version and ENTER-SIS mapping | Checking cross-package compatibility |
+| `compatibility.toml` | Authoritative component version and ENTER-SIS mapping (all 8 packages) | Checking cross-package compatibility |
 | `pyproject.toml` | Root build metadata, optional extras, and `uv` workspace config | Installing or resolving dependencies |
 
 ---
@@ -456,7 +485,7 @@ Full installation profiles and troubleshooting live in [docs/getting-started/ins
 git clone https://github.com/cheungngo/enter-genomics.git
 cd enter-genomics
 
-# Editable install of root platform + all 7 scientific engines:
+# Editable install of root platform + all 8 workspace packages:
 pip install -e . \
   -e packages/enter-core \
   -e packages/enter-ldsc \
@@ -464,13 +493,14 @@ pip install -e . \
   -e packages/enter-twas \
   -e packages/enter-coloc \
   -e packages/enter-mr \
-  -e packages/cgr-enter
+  -e packages/cgr-enter \
+  -e packages/enter-fmap
 
 # Or with uv workspaces:
 uv sync --all-packages
 ```
 
-Optional dependency groups declared in `pyproject.toml`: `core`, `ldsc`, `magma`, `twas`, `coloc`, `mr`, `cgr`, `gwas`, `molecular`, `causal`, `multimodal`, `all`, and `dev`.
+Optional dependency groups declared in `pyproject.toml`: `core`, `ldsc`, `magma`, `twas`, `coloc`, `mr`, `cgr`, `fmap`, `gwas`, `molecular`, `causal`, `multimodal`, `all`, and `dev`.
 
 ---
 
@@ -478,7 +508,7 @@ Optional dependency groups declared in `pyproject.toml`: `core`, `ldsc`, `magma`
 
 - **Python requirement:** `>=3.11` (`pyproject.toml`, classifiers 3.11–3.13).
 - **Core runtime dependencies:** `numpy>=1.24`, `scipy>=1.10`. Optional `dev` extras: `pytest>=7.4`, `pyyaml>=6.0`.
-- **Namespace compatibility:** All seven legacy namespaces (`enter_core`, `enter_ldsc`, `enter_magma`, `enter_twas`, `enter_coloc`, `enter_mr`, `cgr_enter`) remain directly importable alongside `enter_genomics`. See [docs/architecture/compatibility.md](docs/architecture/compatibility.md) and `compatibility.toml`.
+- **Namespace compatibility:** All seven legacy namespaces (`enter_core`, `enter_ldsc`, `enter_magma`, `enter_twas`, `enter_coloc`, `enter_mr`, `cgr_enter`) plus `enter_fmap` remain directly importable alongside `enter_genomics`. See [docs/architecture/compatibility.md](docs/architecture/compatibility.md) and `compatibility.toml`.
 
 ---
 
@@ -496,7 +526,7 @@ enter-genomics verify-ledger results/demo
 enter-genomics report results/demo --mode grounded --offline
 ```
 
-See [docs/getting-started/synthetic-demo.md](docs/getting-started/synthetic-demo.md) for stage-by-stage details.
+See [docs/getting-started/synthetic-demo.md](docs/getting-started/synthetic-demo.md) for stage-by-stage details and [packages/enter-fmap/README.md](packages/enter-fmap/README.md) for `enter-fmap` CLI usage.
 
 ---
 
@@ -516,7 +546,7 @@ Configuration (Study Manifest v1) → Validation → Frozen Plan Compilation
 ## 16. CLI reference
 
 <!-- BEGIN GENERATED: CLI_INVENTORY -->
-All 14 subcommands verified directly from `src/enter_genomics/cli/main.py` (full flags and defaults in [docs/reference/cli.md](docs/reference/cli.md) and [docs/catalog/cli.json](docs/catalog/cli.json)):
+All 14 `enter-genomics` subcommands verified directly from `src/enter_genomics/cli/main.py` (full flags and defaults in [docs/reference/cli.md](docs/reference/cli.md) and [docs/catalog/cli.json](docs/catalog/cli.json)):
 
 | Command | Syntax | Purpose |
 |---|---|---|
@@ -536,16 +566,20 @@ All 14 subcommands verified directly from `src/enter_genomics/cli/main.py` (full
 | `benchmark` | `enter-genomics benchmark [--profile smoke\|analytical\|103e]` | Inspect or run registered benchmark profiles |
 <!-- END GENERATED: CLI_INVENTORY -->
 
+The experimental fine-mapping package additionally exposes its own standalone executable `enter-fmap` (`enter_fmap.cli.main:main`; see [packages/enter-fmap/README.md](packages/enter-fmap/README.md)).
+
 ---
 
 ## 17. Python API
 
-Root namespace `enter_genomics` exports 22 verified public symbols (full 867-symbol inventory across all 8 namespaces in [docs/reference/python-api.md](docs/reference/python-api.md) and [docs/catalog/public-api.json](docs/catalog/public-api.json)):
+Root namespace `enter_genomics` exports 22 verified public symbols (full symbol inventory in [docs/reference/python-api.md](docs/reference/python-api.md) and [docs/catalog/public-api.json](docs/catalog/public-api.json)):
 
 - **Study & capability entry points:** `Study`, `StudyResult`, `discover_capabilities`, `CapabilityUnavailableError`.
-- **Lazy engine facades:** `core`, `ldsc`, `magma`, `twas`, `coloc`, `mr`, `cgr`.
+- **Lazy core engine facades:** `core`, `ldsc`, `magma`, `twas`, `coloc`, `mr`, `cgr`.
 - **ENTER-SIS 3.0 contracts:** `Lifted`, `MissingReason`, `MissingWitness`, `ScientificResultV3`, `CanonicalVariant`, `VariantUniverse`, `MatrixCertificate`, `MatrixKind`.
 - **Version & invariants:** `__version__`, `ENTER_SIS_VERSION`, `BAR_INCREMENT`.
+
+`ENTER-FMAP` is imported directly via its own namespace (`import enter_fmap`) and provides optional `enter-core` / `enter-genomics` integration adapters under `enter_fmap.adapters`.
 
 ---
 
@@ -610,8 +644,11 @@ Evidence is evaluated across 12 axes (`src/enter_genomics/evidence/axes.py`), 14
 # Run full platform + documentation tests
 pytest tests/
 
+# Run ENTER-FMAP package tests
+pytest packages/enter-fmap/tests/
+
 # Verify all scientific guards remain active under optimized Python (-O)
-python -O -m pytest tests/
+python -O -m pytest tests/ packages/enter-fmap/tests/
 
 # Run AST invariant linter and documentation checks
 enter-genomics lint-ast src
@@ -638,7 +675,7 @@ Common installation, missing optional engine (`CapabilityUnavailableError`), PyY
 
 ## 27. Known limitations
 
-Stable limitation IDs (`LIM-001`–`LIM-006`) are tracked in [docs/known-limitations.md](docs/known-limitations.md) and [docs/catalog/limitations.json](docs/catalog/limitations.json). Key limits include: synthetic demo is non-empirical (`LIM-001`), Gates A–P require external empirical artifacts for full empirical sign-off (`LIM-002`), upstream git histories require running `tools/migration/import_git_histories.sh` (`LIM-003`), and YAML manifests require PyYAML (`LIM-004`).
+Stable limitation IDs (`LIM-001`–`LIM-006`) are tracked in [docs/known-limitations.md](docs/known-limitations.md) and [docs/catalog/limitations.json](docs/catalog/limitations.json). Key limits include: synthetic demo is non-empirical (`LIM-001`), Gates A–P require external empirical artifacts for full empirical sign-off (`LIM-002`), upstream git histories require running `tools/migration/import_git_histories.sh` (`LIM-003`), and YAML manifests require PyYAML (`LIM-004`). Within `packages/enter-fmap` (`0.1.0`), research programs `FMAP-R1`–`FMAP-R4` (`Fibre-SuSiE`, `Quarantine-SuSiE`, `Heralded-cTWAS`, and `ENTER-Cert` statistical guarantees) remain quarantined proposals rather than validated genomic estimators.
 
 ---
 
@@ -653,6 +690,7 @@ Follow [CONTRIBUTING.md](CONTRIBUTING.md), [AGENTS.md](AGENTS.md), and [docs/dev
 <!-- BEGIN GENERATED: DOCUMENTATION_INDEX -->
 - Compact LLM discovery: [llms.txt](llms.txt) and optional consolidated bundle [llms-full.txt](llms-full.txt)
 - Structured JSON catalogs: `docs/catalog/repository.json`, `packages.json`, `modules.json`, `public-api.json`, `cli.json`, `capabilities.json`, `contracts.json`, `invariants.json`, `glossary.json`, `documentation.json`, `limitations.json`, `context-packs.json`
+- Package-level catalogs for `enter-fmap`: `packages/enter-fmap/docs/catalog/` and `packages/enter-fmap/schemas/`
 - RAG retrieval index: `docs/catalog/retrieval-index.jsonl`
 - Formal JSON schemas: `schemas/catalog/` and `schemas/documentation/`
 <!-- END GENERATED: DOCUMENTATION_INDEX -->
@@ -661,7 +699,7 @@ Follow [CONTRIBUTING.md](CONTRIBUTING.md), [AGENTS.md](AGENTS.md), and [docs/dev
 
 ## 30. Glossary
 
-Core terms (`ENTER-SIS 3.0`, `LDSC`, `MAGMA`, `TWAS`, `COLOC`, `MR`, `CGR-Enter`, `MISS`, `BAR_INCREMENT`, `ADR`, `QTL`, `GWAS`) are defined in [docs/glossary.md](docs/glossary.md) and [docs/catalog/glossary.json](docs/catalog/glossary.json).
+Core terms (`ENTER-SIS 3.0`, `LDSC`, `MAGMA`, `TWAS`, `COLOC`, `MR`, `CGR-Enter`, `ENTER-FMAP`, `MISS`, `BAR_INCREMENT`, `ADR`, `QTL`, `GWAS`) are defined in [docs/glossary.md](docs/glossary.md) and [docs/catalog/glossary.json](docs/catalog/glossary.json).
 
 ---
 
@@ -679,6 +717,7 @@ Component version mapping from `compatibility.toml`:
 | `enter-coloc` | `3.1.0` | `3.2.0` | `2.0` | `enter_coloc` |
 | `enter-mr` | `1.0.0` | `1.1.0` | `2.1` | `enter_mr` |
 | `cgr-enter` | `8.1.0` | `8.2.0` | `2.0` | `cgr_enter` |
+| `enter-fmap` | `0.1.0` | `0.1.0` | `3.0-target` | `enter_fmap` |
 <!-- END GENERATED: COMPATIBILITY_MATRIX -->
 
 Legacy repository archival banners and baseline manifests live in [docs/migration/LEGACY_REPO_BANNER.md](docs/migration/LEGACY_REPO_BANNER.md) and `migration/baseline/`.
@@ -1029,6 +1068,9 @@ This reference is generated directly from `enter_genomics.cli.main.build_parser(
 | `CLI-REPORT` | `enter-genomics report` | `bundle_dir, --mode, --offline` | `src/enter_genomics/cli/main.py` |
 | `CLI-REPLAY` | `enter-genomics replay` | `bundle_dir, --out` | `src/enter_genomics/cli/main.py` |
 | `CLI-BENCHMARK` | `enter-genomics benchmark` | `--profile` | `src/enter_genomics/cli/main.py` |
+| `CLI-RESEARCH` | `enter-genomics research` | `action, research_id, --all` | `src/enter_genomics/cli/main.py` |
+| `CLI-RESOLVE` | `enter-genomics resolve` | `action, target, --mode, --offline` | `src/enter_genomics/cli/main.py` |
+| `CLI-EVIDENCE` | `enter-genomics evidence` | `action, evidence_file` | `src/enter_genomics/cli/main.py` |
 
 ## CLI-VERSION — `enter-genomics version`
 
@@ -1171,3 +1213,39 @@ Takes no command-specific arguments or options.
 | Parameter | Option flags | Required | Default | Choices |
 |---|---|---|---|---|
 | `profile` | `--profile` | `False` | `smoke` | `smoke, analytical, 103e` |
+
+## CLI-RESEARCH — `enter-genomics research`
+
+- **Command ID:** `CLI-RESEARCH`
+- **Syntax:** `enter-genomics research`
+- **Source:** `src/enter_genomics/cli/main.py`
+
+| Parameter | Option flags | Required | Default | Choices |
+|---|---|---|---|---|
+| `action` | `(positional)` | `True` | `None` | `list, inspect, status, lineage, obligations, verify` |
+| `research_id` | `(positional)` | `False` | `None` | `—` |
+| `verify_all` | `--all` | `False` | `False` | `—` |
+
+## CLI-RESOLVE — `enter-genomics resolve`
+
+- **Command ID:** `CLI-RESOLVE`
+- **Syntax:** `enter-genomics resolve`
+- **Source:** `src/enter_genomics/cli/main.py`
+
+| Parameter | Option flags | Required | Default | Choices |
+|---|---|---|---|---|
+| `action` | `(positional)` | `True` | `None` | `inspect, validate, compare, verify, report` |
+| `target` | `(positional)` | `False` | `None` | `—` |
+| `mode` | `--mode` | `False` | `grounded` | `grounded, plain` |
+| `offline` | `--offline` | `False` | `False` | `—` |
+
+## CLI-EVIDENCE — `enter-genomics evidence`
+
+- **Command ID:** `CLI-EVIDENCE`
+- **Syntax:** `enter-genomics evidence`
+- **Source:** `src/enter_genomics/cli/main.py`
+
+| Parameter | Option flags | Required | Default | Choices |
+|---|---|---|---|---|
+| `action` | `(positional)` | `True` | `None` | `inspect-resolution, inspect-equivalence, inspect-missingness, inspect-identification` |
+| `evidence_file` | `(positional)` | `True` | `None` | `—` |

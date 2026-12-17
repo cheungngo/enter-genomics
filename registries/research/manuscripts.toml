@@ -1,0 +1,253 @@
+schema_version = "1.0.0"
+reconciliation_note = "Reconciles 25 distinct manuscript identifiers across the proposal enhancement table and algorithm descriptions (7 R1 + 8 R2 + 8 R3 + 2 shared). No unverified global companion sheet count is hard-coded."
+distinct_manuscript_count = 25
+
+[[manuscripts]]
+id = "Big-Obs-Fibre-A"
+source_version = "2"
+target_program = "RESOLVE-R1"
+original_domain = "Observational ambiguity (marginal vs joint laws)"
+proposed_research_object = "JointObservationAssessment"
+source_description_reviewed = true
+source_proof_independently_verified = false
+status = "DOCUMENTARY_REFERENCE_ONLY"
+
+[[manuscripts]]
+id = "I-B-VP-5-Ex1-B"
+source_version = "unverified"
+target_program = "RESOLVE-R1"
+original_domain = "Information invisible after projection"
+proposed_research_object = "ProjectionLossWitness"
+source_description_reviewed = false
+source_proof_independently_verified = false
+status = "DOCUMENTARY_REFERENCE_ONLY"
+
+[[manuscripts]]
+id = "En02-A"
+source_version = "unverified"
+target_program = "RESOLVE-R1"
+original_domain = "Fine-graining cost"
+proposed_research_object = "ResolutionBudget"
+source_description_reviewed = false
+source_proof_independently_verified = false
+status = "DOCUMENTARY_REFERENCE_ONLY"
+
+[[manuscripts]]
+id = "Psy03-D"
+source_version = "unverified"
+target_program = "RESOLVE-R1"
+original_domain = "Duplicate representation"
+proposed_research_object = "EquivalenceWitness"
+source_description_reviewed = false
+source_proof_independently_verified = false
+status = "DOCUMENTARY_REFERENCE_ONLY"
+
+[[manuscripts]]
+id = "Psy03-C"
+source_version = "unverified"
+target_program = "RESOLVE-R1"
+original_domain = "Non-monotonic effects of added information"
+proposed_research_object = "RepresentationSensitivity"
+source_description_reviewed = false
+source_proof_independently_verified = false
+status = "DOCUMENTARY_REFERENCE_ONLY"
+
+[[manuscripts]]
+id = "Series-IX-Enter-A"
+source_version = "unverified"
+target_program = "RESOLVE-R1"
+original_domain = "Finite-stage descent defect"
+proposed_research_object = "SelectionHistory"
+source_description_reviewed = false
+source_proof_independently_verified = false
+status = "DOCUMENTARY_REFERENCE_ONLY"
+
+[[manuscripts]]
+id = "Oai280-C"
+source_version = "unverified"
+target_program = "RESOLVE-R1"
+original_domain = "Simultaneous uncertainty"
+proposed_research_object = "MultiplicityAssessment"
+source_description_reviewed = false
+source_proof_independently_verified = false
+status = "DOCUMENTARY_REFERENCE_ONLY"
+
+[[manuscripts]]
+id = "Oai212-A"
+source_version = "1"
+target_program = "RESOLVE-R2"
+original_domain = "Quantum transport and first-passage interfaces (serial vs concurrent)"
+proposed_research_object = "CompositionHypothesis"
+source_description_reviewed = true
+source_proof_independently_verified = false
+status = "DOCUMENTARY_REFERENCE_ONLY"
+
+[[manuscripts]]
+id = "VII-C-Sep-A"
+source_version = "unverified"
+target_program = "RESOLVE-R2"
+original_domain = "Insufficiency of a negative diagnostic"
+proposed_research_object = "NonRejectionWitness"
+source_description_reviewed = false
+source_proof_independently_verified = false
+status = "DOCUMENTARY_REFERENCE_ONLY"
+
+[[manuscripts]]
+id = "Psy04-B"
+source_version = "unverified"
+target_program = "RESOLVE-R2"
+original_domain = "Scheduling and factorization"
+proposed_research_object = "OrderingAssumption"
+source_description_reviewed = false
+source_proof_independently_verified = false
+status = "DOCUMENTARY_REFERENCE_ONLY"
+
+[[manuscripts]]
+id = "Big05-A-DM"
+source_version = "unverified"
+target_program = "RESOLVE-R2"
+original_domain = "Product structure and spectators"
+proposed_research_object = "FactorizationAssessment"
+source_description_reviewed = false
+source_proof_independently_verified = false
+status = "DOCUMENTARY_REFERENCE_ONLY"
+
+[[manuscripts]]
+id = "En05-C"
+source_version = "unverified"
+target_program = "RESOLVE-R2"
+original_domain = "Shared-center compatibility"
+proposed_research_object = "SharedStructureWitness"
+source_description_reviewed = false
+source_proof_independently_verified = false
+status = "DOCUMENTARY_REFERENCE_ONLY"
+
+[[manuscripts]]
+id = "En06-A"
+source_version = "unverified"
+target_program = "RESOLVE-R2"
+original_domain = "Cross-representation comparison"
+proposed_research_object = "ComparisonContract"
+source_description_reviewed = false
+source_proof_independently_verified = false
+status = "DOCUMENTARY_REFERENCE_ONLY"
+
+[[manuscripts]]
+id = "Red10-A"
+source_version = "unverified"
+target_program = "RESOLVE-R2"
+original_domain = "Compatibility without uniqueness"
+proposed_research_object = "ClosureAssessment"
+source_description_reviewed = false
+source_proof_independently_verified = false
+status = "DOCUMENTARY_REFERENCE_ONLY"
+
+[[manuscripts]]
+id = "X-Spec-A"
+source_version = "unverified"
+target_program = "RESOLVE-R2"
+original_domain = "Missing observations"
+proposed_research_object = "LayerAvailability"
+source_description_reviewed = false
+source_proof_independently_verified = false
+status = "DOCUMENTARY_REFERENCE_ONLY"
+
+[[manuscripts]]
+id = "En01-B"
+source_version = "unverified"
+target_program = "RESOLVE-R3"
+original_domain = "Calibration overlap"
+proposed_research_object = "OverlapWitness"
+source_description_reviewed = false
+source_proof_independently_verified = false
+status = "DOCUMENTARY_REFERENCE_ONLY"
+
+[[manuscripts]]
+id = "En10-B"
+source_version = "unverified"
+target_program = "RESOLVE-R3"
+original_domain = "Competition and nuisance overlap"
+proposed_research_object = "SeparationAssessment"
+source_description_reviewed = true
+source_proof_independently_verified = false
+status = "DOCUMENTARY_REFERENCE_ONLY"
+
+[[manuscripts]]
+id = "Big-Rad-Current-A"
+source_version = "unverified"
+target_program = "RESOLVE-R3"
+original_domain = "Calibration scope (split vs target quantity)"
+proposed_research_object = "CalibrationTarget"
+source_description_reviewed = true
+source_proof_independently_verified = false
+status = "DOCUMENTARY_REFERENCE_ONLY"
+
+[[manuscripts]]
+id = "V-DST-Host"
+source_version = "unverified"
+target_program = "RESOLVE-R3"
+original_domain = "Gram geometry"
+proposed_research_object = "DesignGeometryAssessment"
+source_description_reviewed = false
+source_proof_independently_verified = false
+status = "DOCUMENTARY_REFERENCE_ONLY"
+
+[[manuscripts]]
+id = "V-DST-G-B"
+source_version = "unverified"
+target_program = "RESOLVE-R3"
+original_domain = "Design imbalance"
+proposed_research_object = "DesignBalanceReport"
+source_description_reviewed = false
+source_proof_independently_verified = false
+status = "DOCUMENTARY_REFERENCE_ONLY"
+
+[[manuscripts]]
+id = "Res03-A"
+source_version = "unverified"
+target_program = "RESOLVE-R3"
+original_domain = "Moment compatibility"
+proposed_research_object = "MomentCompatibilityAssessment"
+source_description_reviewed = false
+source_proof_independently_verified = false
+status = "DOCUMENTARY_REFERENCE_ONLY"
+
+[[manuscripts]]
+id = "Dual-Ledger-Host-Transfer-A"
+source_version = "unverified"
+target_program = "RESOLVE-R3"
+original_domain = "Directional transfer"
+proposed_research_object = "TransferAssumption"
+source_description_reviewed = false
+source_proof_independently_verified = false
+status = "DOCUMENTARY_REFERENCE_ONLY"
+
+[[manuscripts]]
+id = "Dual-Ledger-Cosmo-Tension-A"
+source_version = "unverified"
+target_program = "RESOLVE-R3"
+original_domain = "Dependence on discrepancy measure"
+proposed_research_object = "DiscrepancyDefinition"
+source_description_reviewed = false
+source_proof_independently_verified = false
+status = "DOCUMENTARY_REFERENCE_ONLY"
+
+[[manuscripts]]
+id = "Enter-Core-Formal-Bridge-0"
+source_version = "unverified"
+target_program = "RESOLVE-R5"
+original_domain = "Explicit mathematical and numerical contracts"
+proposed_research_object = "ObservationDescriptor"
+source_description_reviewed = false
+source_proof_independently_verified = false
+status = "DOCUMENTARY_REFERENCE_ONLY"
+
+[[manuscripts]]
+id = "Oai290-A"
+source_version = "unverified"
+target_program = "RESOLVE-R4"
+original_domain = "Typed claim adjudication"
+proposed_research_object = "ResolutionAssessment"
+source_description_reviewed = false
+source_proof_independently_verified = false
+status = "DOCUMENTARY_REFERENCE_ONLY"

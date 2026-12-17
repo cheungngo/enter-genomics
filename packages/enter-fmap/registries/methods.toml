@@ -31,3 +31,11 @@ full_name = "Typed Statistical Evidence and Claim Certification Framework"
 status = ["EXPERIMENTAL", "CONTRACTS_IMPLEMENTED", "STATISTICAL_GUARANTEES_CLAIM_SPECIFIC", "NON_PROMOTABLE"]
 implemented_as_estimator = false
 bar_increment = 0
+
+[[methods]]
+id = "FMAP-R5"
+name = "Resolution-Cert"
+full_name = "ENTER Resolution and Observation-Refinement Certification"
+status = ["EXPERIMENTAL", "CONTRACTS_IMPLEMENTED", "STATISTICAL_GUARANTEES_CLAIM_SPECIFIC", "NON_PROMOTABLE"]
+implemented_as_estimator = false
+bar_increment = 0

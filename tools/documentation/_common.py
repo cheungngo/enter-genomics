@@ -20,6 +20,7 @@ PACKAGE_SPECS: tuple[dict[str, str], ...] = (
     {"id": "ENG-COLOC", "display_name": "ENTER-COLOC", "dist": "enter-coloc", "namespace": "enter_coloc", "path": "packages/enter-coloc", "src": "packages/enter-coloc/src", "type": "scientific_engine", "domain": "Dense-locus genetic signal sharing and colocalization"},
     {"id": "ENG-MR", "display_name": "ENTER-MR", "dist": "enter-mr", "namespace": "enter_mr", "path": "packages/enter-mr", "src": "packages/enter-mr/src", "type": "scientific_engine", "domain": "Causal identification and instrumental-variable inference"},
     {"id": "ENG-CGR", "display_name": "CGR-Enter", "dist": "cgr-enter", "namespace": "cgr_enter", "path": "packages/cgr-enter", "src": "packages/cgr-enter", "type": "scientific_engine", "domain": "Biological-context evidence integration and fail-closed adjudication"},
+    {"id": "ENG-FMAP", "display_name": "ENTER-FMAP", "dist": "enter-fmap", "namespace": "enter_fmap", "path": "packages/enter-fmap", "src": "packages/enter-fmap/src", "type": "research_certification_engine", "domain": "Fine-mapping uncertainty, partial identification, observation resolution, and claim certification"},
 )
 
 

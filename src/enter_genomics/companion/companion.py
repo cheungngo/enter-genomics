@@ -158,3 +158,41 @@ code {{ font-family: ui-monospace, monospace; font-size: 12.5px; }}
 </body>
 </html>
 """
+
+
+def render_resolve_report(evidence_data: dict[str, Any], *, mode: str = "grounded") -> str:
+    """Render deterministic grounded or plain-language ENTER-RESOLVE assessment report (Section 22)."""
+    if mode not in {"grounded", "plain"}:
+        raise ValueError(f"Unsupported resolve report mode: {mode!r}")
+    prog_id = evidence_data.get("research_program_id", "UNKNOWN")
+    ident = evidence_data.get("identification", {})
+    obs = evidence_data.get("observation", {})
+    res = evidence_data.get("resolution", {})
+    cert = evidence_data.get("certification", {})
+    gov = evidence_data.get("governance", {})
+    compat = ident.get("compatible_explanations", [])
+
+    if mode == "plain":
+        return (
+            "## Resolution assessment (plain language)\n\n"
+            "The available information is consistent with more than one explanation.\n\n"
+            "The analysis does not establish which explanation is correct or whether one observation causes another.\n\n"
+            "Some measurements were unavailable. Their absence does not count as evidence that an effect is absent.\n\n"
+            "The result remains experimental.\n"
+        )
+
+    lines = [
+        "## Resolution assessment",
+        "",
+        f"Research program: {prog_id}",
+        f"Status: {'EXPERIMENTAL' if gov.get('experimental', True) else 'STABLE'}",
+        f"Resolution status: {res.get('status', 'not_assessed')}",
+        f"Compatible explanations ({len(compat)}): {', '.join(compat) if compat else 'none recorded'}",
+        f"Missingness preserved: {obs.get('missingness_preserved', True)}",
+        f"Original membership preserved: {obs.get('original_membership_preserved', True)}",
+        f"Certified claims: {', '.join(cert.get('certified_claims', [])) or 'none'}",
+        f"Promotable: {gov.get('promotable', False)}",
+        f"BAR_INCREMENT = {gov.get('bar_increment', BAR_INCREMENT)}.",
+        "",
+    ]
+    return "\n".join(lines)
