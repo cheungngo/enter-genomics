@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 ENTER_SIS_VERSION = "3.0"
 BAR_INCREMENT: int = 0
 
