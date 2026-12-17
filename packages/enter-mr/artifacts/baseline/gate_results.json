@@ -1,0 +1,62 @@
+[
+  {
+    "detail": "Exact noiseless IVW recovery",
+    "gate_id": "A",
+    "purpose": "Mathematical correctness",
+    "status": "PASSED"
+  },
+  {
+    "detail": "Zero exposure yields typed missingness and MISS != 0.0",
+    "gate_id": "B",
+    "purpose": "Missingness",
+    "status": "PASSED"
+  },
+  {
+    "detail": "D*R*D orientation and r^2 rejection verified",
+    "gate_id": "C",
+    "purpose": "Harmonization",
+    "status": "PASSED"
+  },
+  {
+    "detail": "Rank-deficient MVMR & unbounded Fieller set verified",
+    "gate_id": "D",
+    "purpose": "Identification",
+    "status": "PASSED"
+  },
+  {
+    "detail": "External R reference backends not invoked in standalone mode",
+    "gate_id": "E",
+    "purpose": "Reference equivalence",
+    "status": "NOT_RUN"
+  },
+  {
+    "detail": "Calibration harness verified; run 'enter-mr calibrate' for 10,000-rep Monte Carlo",
+    "gate_id": "F",
+    "purpose": "Statistical calibration",
+    "status": "PASSED"
+  },
+  {
+    "detail": "EPSF sensitivity frontier computed and separated from CI",
+    "gate_id": "G",
+    "purpose": "Sensitivity",
+    "status": "PASSED"
+  },
+  {
+    "detail": "Standalone NumPy/SciPy contract verified; sibling packages witnessed explicitly",
+    "gate_id": "H",
+    "purpose": "Interoperability",
+    "status": "PASSED"
+  },
+  {
+    "detail": "AST linter violations: 0",
+    "gate_id": "I",
+    "purpose": "Reporting",
+    "status": "PASSED"
+  },
+  {
+    "detail": "Deterministic SHA-256 bundle serialization and checksum verification active",
+    "gate_id": "J",
+    "purpose": "Reproducibility",
+    "status": "PASSED"
+  }
+]

@@ -1,0 +1,347 @@
+{
+  "package": "enter-magma",
+  "file_count": 85,
+  "tree_sha256": "6c43fdb99137ff082d23a7ec79585f42937b56d90d7f424f1ef8961a4c30122a",
+  "files": {
+    "CHANGELOG.md": {
+      "sha256": "e05956e0c56c519c5a8154a52c9842860633198a5360051a6b6eb98a7ee4b389",
+      "bytes": 3537
+    },
+    "CITATION.cff": {
+      "sha256": "5cb0cde93a75663191b36d58259b72309989c4f7f0371297660c44f1c51b3782",
+      "bytes": 364
+    },
+    "LICENSE": {
+      "sha256": "8d0834c50f83312ab14d98830db336371413d2b7ba615802cee8555ebddf9131",
+      "bytes": 1066
+    },
+    "README.md": {
+      "sha256": "a31cb984f3dd094c58043d5cf9d7554654123e8311d8d7cb5cde38f2f8890dc7",
+      "bytes": 5351
+    },
+    "artifacts/baseline/baseline.json": {
+      "sha256": "4d5b2ce4dd10a38ac9bf3758cb24e1aef87428f8f84af1fc68e0d10d61cdd9a1",
+      "bytes": 374
+    },
+    "artifacts/baseline/capabilities.json": {
+      "sha256": "5f149b4fed7e05324d3c8915e856cc57f3b20af99345572603321086b2b55abc",
+      "bytes": 1119
+    },
+    "artifacts/baseline/dependency_versions.json": {
+      "sha256": "3cd9fd643a3d7ef6b76a6a5e8d171909ac72f37cf5b9ce9b8f859ceae3372f86",
+      "bytes": 152
+    },
+    "artifacts/baseline/gate_results.json": {
+      "sha256": "96ddaf6d10fd03d72124446329346398df1782c5cbe0e6c4b7be32aa9af2a1e9",
+      "bytes": 1428
+    },
+    "artifacts/baseline/method_registry.json": {
+      "sha256": "7f7f07852c85bd97a94dc280c1c61391ced7c5d19bde7697cfe2f4816d78d737",
+      "bytes": 8582
+    },
+    "artifacts/baseline/source_manifest.sha256": {
+      "sha256": "b33f6b7e5cf99eb9a57d117815bc67a129a1754cf096595d483085b198433b8c",
+      "bytes": 6642
+    },
+    "benchmarks/studies/103e/historical_contract.json": {
+      "sha256": "4ad9df8d39cacc38be9d53b4547bad112ac81dd61e8f99015d28f56bfbea7343",
+      "bytes": 1050
+    },
+    "compatibility.toml": {
+      "sha256": "b39804fcb8378c74f3158c86d768cb8532f9de46228b0c7449d06163af37ba88",
+      "bytes": 461
+    },
+    "docs/ADR-001-enter-magma-architecture.md": {
+      "sha256": "171c647f63457214bda77249f4671f64948951aacb1e3dcadfd3abcc61c803b0",
+      "bytes": 3105
+    },
+    "docs/ENTER_COMPANION_CROSSWALK.md": {
+      "sha256": "1dbe101eba19c1f07188f4b50d7c5e1724b2a105aa792df617d8f3332c6bea2b",
+      "bytes": 867
+    },
+    "docs/FORMAL_BRIDGE_MAP.json": {
+      "sha256": "cae07b1bc702a19ac8b361c0e617109941876b658c3e45ded489d3dfd99f1626",
+      "bytes": 2767
+    },
+    "docs/KNOWN_LIMITATIONS.md": {
+      "sha256": "ee0220c4177c2ee1db8df47e52f9759fcc61969550118ec811452cfd1f10efda",
+      "bytes": 2250
+    },
+    "docs/MATHEMATICAL_APPLICABILITY_REGISTER.md": {
+      "sha256": "c3b0f5e1c8d54a54dd1cadfc91c2863c4d4d469e87d7fa81f3593809e534575a",
+      "bytes": 1247
+    },
+    "docs/RELEASE_CRITERIA.md": {
+      "sha256": "3d3be9baddd92b3eb8fe2a91c9366b7b56a41471240b719668370c5fd379045f",
+      "bytes": 1334
+    },
+    "examples/empirical.yaml": {
+      "sha256": "2b897f8b14a5838c0797a302d81b67c1ab08b156860726cc512f51de77fc14ab",
+      "bytes": 319
+    },
+    "examples/study.yaml": {
+      "sha256": "8bef462e314178307b4de6f1d2b9879fad6334f4df1285f273f8f6ee2595345a",
+      "bytes": 803
+    },
+    "examples/synthetic.yaml": {
+      "sha256": "d080baca83bea8cb7b5c82893a34310337170d776258cd2cf09a04d1ba0f0410",
+      "bytes": 222
+    },
+    "pyproject.toml": {
+      "sha256": "3af858fbc85f4e3f8e29f94038ba18170d793ffec23822de30f25730d029c3c9",
+      "bytes": 1755
+    },
+    "schemas/study.schema.json": {
+      "sha256": "cc2fc54025af15500b45e39fb8c6d17f446db543f765dab94dbc712bbf8393d5",
+      "bytes": 3954
+    },
+    "src/enter_magma/__init__.py": {
+      "sha256": "e5236157a73106ad4d19dc186ac5d6fda92e76dd7a5f25a80d45e7c2693c722d",
+      "bytes": 2296
+    },
+    "src/enter_magma/__main__.py": {
+      "sha256": "92333f997102edde95b4ef4e6f1cce60f3c843496571f6caea5c0796d7fd2a0b",
+      "bytes": 146
+    },
+    "src/enter_magma/_compat.py": {
+      "sha256": "08d6e6fcc9db5b68ee9f417f869da3b2443f2ecc0f2e1e3ee5c9b842186107dd",
+      "bytes": 40725
+    },
+    "src/enter_magma/audit/__init__.py": {
+      "sha256": "3846f04a5b0c1dcc1611ba199a7b4cc732751ac31f0b144835739fc63a02e111",
+      "bytes": 814
+    },
+    "src/enter_magma/audit/ablation.py": {
+      "sha256": "6ec3ada8c6c5592d43c6408c02941fa8711f9dc3edf9b3c890b2659a8748d196",
+      "bytes": 8296
+    },
+    "src/enter_magma/audit/claim_linter.py": {
+      "sha256": "5c668ec3fc0bb4d54054ac92119bfd41afd034975a71ac8efbf86b7ed5571712",
+      "bytes": 17481
+    },
+    "src/enter_magma/audit/gates.py": {
+      "sha256": "80b5e56f979a28db9c384466f549b9487cfbf40f83f774475ba5291eacb386b9",
+      "bytes": 26651
+    },
+    "src/enter_magma/calibration/__init__.py": {
+      "sha256": "db9e3cd03bb4a53dbc180f4456cac536c276163d10b18a02a9495bc8bb41186e",
+      "bytes": 546
+    },
+    "src/enter_magma/calibration/benchmarks.py": {
+      "sha256": "d0f7bde470976dcfa534943d2b5fdcb6335ae8e77e5a8c8ab8f83dcf8fb681c8",
+      "bytes": 19763
+    },
+    "src/enter_magma/cellular/__init__.py": {
+      "sha256": "c7278406005ebcb875d402079593372321f0808b75085893fc5adb5324c802a5",
+      "bytes": 895
+    },
+    "src/enter_magma/cellular/single_cell.py": {
+      "sha256": "00dd3f340db88e6597155b3af6973979f8f807ba3a430d778c65c31466446426",
+      "bytes": 18706
+    },
+    "src/enter_magma/cellular/spatial.py": {
+      "sha256": "72e3b44e4410a7fa4b3cc87d064f15c8962ef69c80cca4f7cd3e31017d1569ca",
+      "bytes": 16723
+    },
+    "src/enter_magma/cli.py": {
+      "sha256": "517902eccbca1ab80f5b9b2e9bf53cdd78931b62743254d7ac4e20f31b38d4af",
+      "bytes": 20825
+    },
+    "src/enter_magma/contracts/__init__.py": {
+      "sha256": "46fedd7276285a90cfe25716f676142ae3446781b3107d54d3d0faf836407361",
+      "bytes": 1222
+    },
+    "src/enter_magma/contracts/obligations.py": {
+      "sha256": "35599d328c3f80b3ee04af5a51855a457814d9491107b229479cd2e4419e7100",
+      "bytes": 6403
+    },
+    "src/enter_magma/contracts/schemas.py": {
+      "sha256": "a0f77265b2dcb2e2f129b6b9dff80936827fe9fa7df9f09832bf8863fc20fab4",
+      "bytes": 23285
+    },
+    "src/enter_magma/effector/__init__.py": {
+      "sha256": "96a711a15df7a3189dbc0479aaf0b54e78dd0b43620b6f7989c310bd6db6beb9",
+      "bytes": 493
+    },
+    "src/enter_magma/effector/flames.py": {
+      "sha256": "b54b027008573a329de0abb8f7f088bfb6de1dde183e08a121cec0d45ced84e7",
+      "bytes": 17756
+    },
+    "src/enter_magma/experimental/__init__.py": {
+      "sha256": "9a6ea61b7d442be808dd7a443dbd6712894fab22809cdf57ee85b16cd8798f6d",
+      "bytes": 564
+    },
+    "src/enter_magma/experimental/bivariate_gsa_mixer.py": {
+      "sha256": "63c3ef1ae051aecec64196b4ecc9fb2545476c98a14d9cf8cf90f2abf178cd36",
+      "bytes": 2808
+    },
+    "src/enter_magma/experimental/gsmap_3d.py": {
+      "sha256": "d89626acd1399972f87f1d42df7aed58e13cc3bc8ac19e709438a314fa5ead0b",
+      "bytes": 2137
+    },
+    "src/enter_magma/experimental/kpops.py": {
+      "sha256": "b83650b285935f3d75c26661a6965e6f568c4b14a5b595808e8f06bd70025216",
+      "bytes": 3656
+    },
+    "src/enter_magma/gene/__init__.py": {
+      "sha256": "8862a47b33b76d08d6333f571bf5caf7d6665b6159da8c7f0887a686c9f0c101",
+      "bytes": 458
+    },
+    "src/enter_magma/gene/engine.py": {
+      "sha256": "8b9068cb15b784f121a9ebd9fe36afbe0c0de9c15d1deab579ecf6948659f1ad",
+      "bytes": 19573
+    },
+    "src/enter_magma/gene/quadratic_forms.py": {
+      "sha256": "d873dc4a66359e84f1da7d790f88d3edf12612a035acb5e5ee6d0f5935eac0fb",
+      "bytes": 15583
+    },
+    "src/enter_magma/geometry/__init__.py": {
+      "sha256": "3d52e3cbc01c2f04c49f913aace1ddaa65b2ebee0619c1eccb77fd13d0672e35",
+      "bytes": 565
+    },
+    "src/enter_magma/geometry/evidence_geometry.py": {
+      "sha256": "f0eeeda3dc5394ebe9b025f7a2ca024ea9cf1e735e76c12881d14cf03d1e548e",
+      "bytes": 7269
+    },
+    "src/enter_magma/ingest/__init__.py": {
+      "sha256": "81ba447d043b24dc2c1102af9eb7a677fc05877afb4a54c9e3761a5cdfa55ec2",
+      "bytes": 728
+    },
+    "src/enter_magma/ingest/ancestry.py": {
+      "sha256": "21cacbdd019324855ef5ad86ab9894344fa6cc11cc8c72409c3ad8baf9daef5a",
+      "bytes": 3564
+    },
+    "src/enter_magma/ingest/cache.py": {
+      "sha256": "27c735ebadf7515d21c19e14555c269746d4b37d1df7d8e78ae3139d8806f469",
+      "bytes": 4102
+    },
+    "src/enter_magma/ingest/gwas.py": {
+      "sha256": "57798aeb71bba4655c16b8e0992616ebc65b283e3a2b8ff2880a8b21956c283b",
+      "bytes": 10009
+    },
+    "src/enter_magma/ingest/ld_audit.py": {
+      "sha256": "3f73a1349a8b9e494d2c74769f3983afd40bb32e3296a9bf3cf8dc74f11ea865",
+      "bytes": 21207
+    },
+    "src/enter_magma/ingest/readers.py": {
+      "sha256": "86bcf04d0b2484082ecf22514d96be67d370001a5e151253091fd80c0db6594f",
+      "bytes": 13651
+    },
+    "src/enter_magma/ingest/variant_universe.py": {
+      "sha256": "cda37a69a99611fca88a57029279c21605042c899d29d61660b5e4b27dccae46",
+      "bytes": 3108
+    },
+    "src/enter_magma/integration/__init__.py": {
+      "sha256": "4f129e1dbe8ff0d55946f445d6c49eead99ad39ad2bc38b8000293a74c9c80ed",
+      "bytes": 753
+    },
+    "src/enter_magma/integration/adapters.py": {
+      "sha256": "bd54e6a50dbd6c0a5a12f6577d395dde26742ed5904da29edb06edbb221e73d2",
+      "bytes": 19417
+    },
+    "src/enter_magma/mapping/__init__.py": {
+      "sha256": "39e06c9ba6ea28d7f5c0ae8db1a4ccf53cc8107220e91caf09fcd91370fa8a9b",
+      "bytes": 467
+    },
+    "src/enter_magma/mapping/graph.py": {
+      "sha256": "5eb1b0a78efd55f5b9bd700f00f6435bf50cdf8efd4b36a8248a21e74c01e5ac",
+      "bytes": 18436
+    },
+    "src/enter_magma/pathway/__init__.py": {
+      "sha256": "a44b04f96354f2f6c0c65211e52483bc495471fe78e1979c1cc51f035129b9c0",
+      "bytes": 655
+    },
+    "src/enter_magma/pathway/competitive.py": {
+      "sha256": "44afe44073dde970f9cb640d2a01744688ca8d222d5971aa4dc36e3983db1c50",
+      "bytes": 9002
+    },
+    "src/enter_magma/pathway/cross_trait.py": {
+      "sha256": "e1bf8d87ef3253a95b3680d4ff2269bf78e1186e3e14d911969a6530fa693cbb",
+      "bytes": 5423
+    },
+    "src/enter_magma/pathway/gsa_mixer.py": {
+      "sha256": "3dd83b8181cc6cf7b4324efa15d3f81309e6f1d0be7174cb5134ce154013d856",
+      "bytes": 11677
+    },
+    "src/enter_magma/pathway/overlap_null.py": {
+      "sha256": "c98db2c044067e805d0489170e20a372f29a1ebf38226a2de08df6b583717507",
+      "bytes": 12090
+    },
+    "src/enter_magma/registry/__init__.py": {
+      "sha256": "6872c84e0c3485a09d37d814f0cbf2292e9245be6444059e54a89851f2c60deb",
+      "bytes": 708
+    },
+    "src/enter_magma/registry/applicability.py": {
+      "sha256": "2479e86cf966fe6a8e7984b6723fc173c08125238bf41209a405120bb7750114",
+      "bytes": 7050
+    },
+    "src/enter_magma/registry/methods.py": {
+      "sha256": "3cb05336adaa36c3af6102d7db1e48f7e6282d8676c58d81000010be562dc106",
+      "bytes": 15989
+    },
+    "src/enter_magma/reporting/__init__.py": {
+      "sha256": "528364f49079f37720d873afb205a5604ba51da000217d0626290ec6986009ac",
+      "bytes": 349
+    },
+    "src/enter_magma/reporting/companion.py": {
+      "sha256": "bce4644e7e3415315db0d3e74be23eb2b40fd1a23cd19312d4304796d4f08edd",
+      "bytes": 20640
+    },
+    "src/enter_magma/workflow/__init__.py": {
+      "sha256": "207c9cebeffbed55e13bc4ad93065f4a4ad03fb9a6a8a93fb08fe787422e41e3",
+      "bytes": 762
+    },
+    "src/enter_magma/workflow/executor.py": {
+      "sha256": "6589f14e2aa88e6e78f7138227eae68179e6d200dd18f7d606017ed74937202f",
+      "bytes": 21065
+    },
+    "src/enter_magma/workflow/manifest.py": {
+      "sha256": "01413d8286e6e43c770a7f135ea9584db44324ced9d66219542a305e76ad0635",
+      "bytes": 7899
+    },
+    "src/enter_magma/wrappers/__init__.py": {
+      "sha256": "faa7ad1211bc6f633da5a0d7fc8a3fa065da06f0a4b63c5825cde646c470b2fc",
+      "bytes": 661
+    },
+    "src/enter_magma/wrappers/base.py": {
+      "sha256": "fd9493b90a166b0af9c665a09b8edb8563d74ff922078da84bcec4c465b9cb0a",
+      "bytes": 5571
+    },
+    "tests/symbolic/test_symbolic_identities.py": {
+      "sha256": "74e70a653abd262b7b9fcea82efb18dd155b5bf55bee74893f1d2fa53c61f76a",
+      "bytes": 3446
+    },
+    "tests/test_audit_linter_and_metamorphic.py": {
+      "sha256": "6c8fd361fa154fc783bb789dc3c610a9ec955ff87ce015c66845b8e62c59f939",
+      "bytes": 8833
+    },
+    "tests/test_stage0_ingest_and_contracts.py": {
+      "sha256": "162599aa63c1a33f2780b9fd2419367142e4cd363721861a27f890f047937ff2",
+      "bytes": 6288
+    },
+    "tests/test_stage1_2_mapping_and_gene.py": {
+      "sha256": "8a967b596fef1603f26494a92868ab5cb7805ffede5d490125e1d99defb68878",
+      "bytes": 4247
+    },
+    "tests/test_stage3_4_5_effector_pathway_cellular.py": {
+      "sha256": "98089a7f9bc3ce1feff92e48be0474c72a61a5d10c1ce4294c60b5a7b43c9a20",
+      "bytes": 7585
+    },
+    "tests/test_v2_metamorphic_mt027_to_mt048.py": {
+      "sha256": "7f4646abe6a19a44400ecae5c80abdd7992a471c3a1681414566a23aaa921307",
+      "bytes": 12093
+    },
+    "tests/test_v2_p0_repairs_and_linter.py": {
+      "sha256": "e2304fafbd8cef1ba481d79a43ed21f44273e365a606ebc87a71d84066e40f52",
+      "bytes": 8451
+    },
+    "tests/test_v3_core_interop_and_gates.py": {
+      "sha256": "03b0c558f62ff7fdd9b45a0e3d68d5db0edc0d98347b1d9fddfc2bf50603b09c",
+      "bytes": 14893
+    },
+    "tests/test_v3_metamorphic_mt049_to_mt088.py": {
+      "sha256": "f6ed788af9c66f480efe989b522b732d12402f3f894a351d0ff558086babdd48",
+      "bytes": 17340
+    }
+  }
+}

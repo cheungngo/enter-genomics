@@ -1,0 +1,180 @@
+{
+  "generated_at": "2026-12-16T18:40:02.380502+00:00",
+  "compatibility": {
+    "enter-core": {
+      "scientific_interface": {
+        "minimum": "2.0",
+        "maximum_tested": "2.1"
+      },
+      "package": {
+        "name": "enter-core",
+        "version": "2.1.0"
+      },
+      "capabilities": {
+        "provides": [
+          "multiplicity.bh.v1",
+          "combine.acat.logspace.v1",
+          "mr.wald.first_order.v1",
+          "mr.ivw.fixed.v1",
+          "mr.ivw.mre.v1",
+          "correlation.steiger.dependent.v1",
+          "mr.steiger.directionality.v1",
+          "coloc.pairwise.abf.v1",
+          "enrichment.cis_window.chi2.v1",
+          "ldsc.partitioned.v1",
+          "missingness.lifted.v2",
+          "result.provenance.v2",
+          "lint.ent201_220.v1"
+        ]
+      }
+    },
+    "enter-ldsc": {},
+    "enter-magma": {
+      "package": {
+        "name": "enter-magma",
+        "version": "3.0.0",
+        "sis_version": "2.1",
+        "bar_increment": 0,
+        "python_requires": ">=3.11"
+      },
+      "ecosystem": {
+        "minimum_versions": {
+          "enter-core": "2.1.0",
+          "cgr-enter": "8.1.0",
+          "enter-twas": "3.1.0",
+          "enter-coloc": "3.1.0",
+          "enter-ldsc": "3.0.0"
+        }
+      },
+      "invariants": {
+        "miss_not_zero": true,
+        "no_assert_in_gates": true,
+        "require_matrix_bound_ld_cert": true,
+        "require_operation_witness": true
+      }
+    },
+    "enter-twas": {
+      "scientific_interface": {
+        "minimum": "2.0",
+        "maximum_tested": "2.1"
+      },
+      "package": {
+        "name": "enter-twas",
+        "version": "3.1.0"
+      },
+      "dependencies": {
+        "enter-core": {
+          "minimum": "2.1.0",
+          "required": false
+        },
+        "enter-coloc": {
+          "minimum": "3.1.0",
+          "required": false
+        }
+      },
+      "capabilities": {
+        "required": [
+          "missingness.lifted.v2",
+          "result.provenance.v2",
+          "mr.wald.first_order.v1"
+        ]
+      }
+    },
+    "enter-coloc": {
+      "scientific_interface": {
+        "minimum": "2.0",
+        "maximum_tested": "2.1"
+      },
+      "package": {
+        "name": "enter-coloc",
+        "version": "3.1.0"
+      },
+      "dependencies": {
+        "enter-core": {
+          "minimum": "2.1.0",
+          "required": false
+        }
+      },
+      "capabilities": {
+        "required": [
+          "missingness.lifted.v2",
+          "result.provenance.v2",
+          "coloc.pairwise.abf.v1"
+        ]
+      }
+    },
+    "enter-mr": {
+      "schema_version": "2.0",
+      "package": "enter-mr",
+      "version": "1.0.0",
+      "enter_sis": {
+        "target": "2.1",
+        "status": "candidate",
+        "verified_operations": [],
+        "proposed_extensions": [
+          "execution-witness",
+          "identification-report",
+          "causal-obligation",
+          "evidence-independence"
+        ]
+      },
+      "invariants": {
+        "bar_increment": 0,
+        "miss_ne_zero": true,
+        "identification_before_estimation": true,
+        "experimental_nonpromotable": true,
+        "prohibit_synthetic_substitution": true
+      },
+      "candidate_sibling_floors": {
+        "enter-core": {
+          "min_version": "2.1.0",
+          "status": "candidate"
+        },
+        "enter-ldsc": {
+          "min_version": "3.0.0",
+          "status": "candidate"
+        },
+        "enter-coloc": {
+          "min_version": "3.1.0",
+          "status": "candidate"
+        },
+        "enter-twas": {
+          "min_version": "3.1.0",
+          "status": "candidate"
+        },
+        "enter-magma": {
+          "min_version": "1.0.0",
+          "status": "candidate",
+          "note": "Reconciled against public enter-magma pyproject.toml 1.0.0 (MR-401)"
+        },
+        "cgr-enter": {
+          "min_version": "8.1.0",
+          "status": "candidate"
+        }
+      }
+    },
+    "cgr-enter": {
+      "scientific_interface": {
+        "minimum": "2.0",
+        "maximum_tested": "2.1"
+      },
+      "package": {
+        "name": "cgr-enter",
+        "version": "8.1.0"
+      },
+      "dependencies": {
+        "enter-core": {
+          "minimum": "2.1.0",
+          "required": false
+        }
+      },
+      "capabilities": {
+        "required": [
+          "missingness.lifted.v2",
+          "result.provenance.v2",
+          "multiplicity.bh.v1"
+        ]
+      }
+    }
+  }
+}

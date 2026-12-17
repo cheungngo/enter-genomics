@@ -1,0 +1,7 @@
+[profiles]
+minimal = ["enter-core"]
+gwas = ["enter-core", "enter-ldsc", "enter-magma"]
+molecular = ["enter-core", "enter-twas", "enter-coloc"]
+causal = ["enter-core", "enter-mr"]
+multimodal = ["enter-core", "cgr-enter"]
+all = ["enter-core", "enter-ldsc", "enter-magma", "enter-twas", "enter-coloc", "enter-mr", "cgr-enter"]

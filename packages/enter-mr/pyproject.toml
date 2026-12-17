@@ -1,0 +1,57 @@
+[build-system]
+requires = ["setuptools>=77.0.0", "packaging>=24.2", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "enter-mr"
+version = "1.0.0"
+description = "An ENTER-SIS-aligned, identification-aware, evidence-certified Mendelian randomization and causal inference platform."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [
+  { name = "N. Cheung" }
+]
+keywords = [
+  "mendelian-randomization",
+  "causal-inference",
+  "instrumental-variables",
+  "computational-genomics",
+  "enter-sis",
+  "cis-mr",
+  "mvmr",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = [
+  "numpy>=1.24",
+  "scipy>=1.11",
+]
+
+[project.optional-dependencies]
+core = ["enter-core>=2.1.0"]
+yaml = ["PyYAML>=6.0"]
+stack = [
+  "enter-core>=2.1.0",
+  "enter-ldsc>=3.0.0",
+  "enter-coloc>=3.1.0",
+  "enter-twas>=3.1.0",
+  "enter-magma>=1.0.0",
+  "cgr-enter>=8.1.0",
+]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+enter-mr = "enter_mr.cli:main"
+
+[project.urls]
+Repository = "https://github.com/cheungngo/enter-mr"
+
+[tool.setuptools.packages.find]
+where = ["src"]

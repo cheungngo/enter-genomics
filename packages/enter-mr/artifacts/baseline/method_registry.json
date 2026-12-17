@@ -1,0 +1,306 @@
+[
+  {
+    "correlated_pleiotropy": "No general protection",
+    "family": "classical",
+    "implementation_kind": "native_reimplementation",
+    "ld_aware": false,
+    "method_id": "wald_ratio",
+    "outside_validated_domain": [
+      "pleiotropy",
+      "unknown_sample_overlap"
+    ],
+    "primary_role": "Single-instrument ratio",
+    "sample_covariance": "Delta method accepts C_XY",
+    "validated_domain": [
+      "single_instrument",
+      "valid_iv"
+    ],
+    "weak_instruments": "Fieller set preserves unbounded topology"
+  },
+  {
+    "correlated_pleiotropy": "No general protection",
+    "family": "classical",
+    "implementation_kind": "native_reimplementation",
+    "ld_aware": false,
+    "method_id": "ivw",
+    "outside_validated_domain": [
+      "correlated_pleiotropy",
+      "weak_instruments",
+      "unknown_sample_overlap"
+    ],
+    "primary_role": "Baseline",
+    "sample_covariance": "Requires extension",
+    "validated_domain": [
+      "independent_instruments",
+      "strong_regime",
+      "no_pleiotropy",
+      "no_sample_overlap"
+    ],
+    "weak_instruments": "Limited"
+  },
+  {
+    "correlated_pleiotropy": "No general protection",
+    "family": "cis",
+    "implementation_kind": "native_reimplementation",
+    "ld_aware": true,
+    "method_id": "generalized_ivw",
+    "outside_validated_domain": [
+      "ld_reference_mismatch",
+      "correlated_pleiotropy"
+    ],
+    "primary_role": "Correlated cis-MR baseline",
+    "sample_covariance": "Outcome covariance Sigma_Y",
+    "validated_domain": [
+      "signed_ld_verified",
+      "strong_regime",
+      "no_pleiotropy"
+    ],
+    "weak_instruments": "Limited"
+  },
+  {
+    "correlated_pleiotropy": "Conditional on InSIDE",
+    "family": "classical_sensitivity",
+    "implementation_kind": "native_reimplementation",
+    "ld_aware": false,
+    "method_id": "egger",
+    "outside_validated_domain": [
+      "correlated_pleiotropy",
+      "weak_instruments"
+    ],
+    "primary_role": "Directional pleiotropy sensitivity",
+    "sample_covariance": "Requires extension",
+    "validated_domain": [
+      "independent_instruments",
+      "inside_assumption",
+      "high_i2_gx"
+    ],
+    "weak_instruments": "Sensitive (I^2_GX diagnostic)"
+  },
+  {
+    "correlated_pleiotropy": "Under >=50% valid weight condition",
+    "family": "classical_sensitivity",
+    "implementation_kind": "native_reimplementation",
+    "ld_aware": false,
+    "method_id": "weighted_median",
+    "outside_validated_domain": [
+      "majority_invalid",
+      "strong_ld"
+    ],
+    "primary_role": "Majority-valid sensitivity",
+    "sample_covariance": "Not default",
+    "validated_domain": [
+      "independent_instruments",
+      "majority_valid_weight"
+    ],
+    "weak_instruments": "Limited"
+  },
+  {
+    "correlated_pleiotropy": "Under zero-modal-pleiotropy assumption",
+    "family": "classical_sensitivity",
+    "implementation_kind": "native_reimplementation",
+    "ld_aware": false,
+    "method_id": "weighted_mode",
+    "outside_validated_domain": [
+      "multimodal_pleiotropy",
+      "strong_ld"
+    ],
+    "primary_role": "Plurality-valid sensitivity",
+    "sample_covariance": "Not default",
+    "validated_domain": [
+      "independent_instruments",
+      "zemp_assumption"
+    ],
+    "weak_instruments": "Limited"
+  },
+  {
+    "correlated_pleiotropy": "Not robust to invalid instruments",
+    "family": "weak_instrument",
+    "implementation_kind": "native_reimplementation",
+    "ld_aware": true,
+    "method_id": "anderson_rubin",
+    "outside_validated_domain": [
+      "horizontal_pleiotropy",
+      "misspecified_covariance"
+    ],
+    "primary_role": "Weak-instrument-robust confidence set",
+    "sample_covariance": "Supports Sigma_X, Sigma_Y, Sigma_XY",
+    "validated_domain": [
+      "valid_iv",
+      "known_covariance"
+    ],
+    "weak_instruments": "Exact weak-instrument robust under valid IV"
+  },
+  {
+    "correlated_pleiotropy": "Under model restrictions",
+    "family": "robust",
+    "implementation_kind": "official_backend",
+    "ld_aware": false,
+    "method_id": "mr_cml",
+    "outside_validated_domain": [
+      "reference_backend_unavailable"
+    ],
+    "primary_role": "Invalid-instrument modeling (reference-first)",
+    "sample_covariance": "Version-dependent",
+    "validated_domain": [
+      "independent_instruments",
+      "plurality_valid"
+    ],
+    "weak_instruments": "Method-dependent"
+  },
+  {
+    "correlated_pleiotropy": "Explicit sharing model",
+    "family": "robust",
+    "implementation_kind": "official_backend",
+    "ld_aware": true,
+    "method_id": "cause",
+    "outside_validated_domain": [
+      "preselected_instruments_only",
+      "reference_backend_unavailable"
+    ],
+    "primary_role": "Causal versus sharing comparison (reference adapter)",
+    "sample_covariance": "Modeled within framework",
+    "validated_domain": [
+      "genome_wide_summary_statistics"
+    ],
+    "weak_instruments": "Genome-wide modeling"
+  },
+  {
+    "correlated_pleiotropy": "Background model",
+    "family": "robust",
+    "implementation_kind": "official_backend",
+    "ld_aware": true,
+    "method_id": "mr_apss",
+    "outside_validated_domain": [
+      "preselected_instruments_only",
+      "reference_backend_unavailable"
+    ],
+    "primary_role": "Structure and selection (reference adapter)",
+    "sample_covariance": "Modeled",
+    "validated_domain": [
+      "genome_wide_summary_statistics",
+      "ldsc_background"
+    ],
+    "weak_instruments": "Model-dependent"
+  },
+  {
+    "correlated_pleiotropy": "Explicit model",
+    "family": "robust",
+    "implementation_kind": "official_backend",
+    "ld_aware": true,
+    "method_id": "mraid",
+    "outside_validated_domain": [
+      "reference_backend_unavailable"
+    ],
+    "primary_role": "Joint instrument selection (reference adapter)",
+    "sample_covariance": "Verify exact backend",
+    "validated_domain": [
+      "exposure_and_outcome_ld_verified"
+    ],
+    "weak_instruments": "Method-dependent"
+  },
+  {
+    "correlated_pleiotropy": "Model-dependent",
+    "family": "robust_mvmr",
+    "implementation_kind": "official_backend",
+    "ld_aware": false,
+    "method_id": "mrbee",
+    "outside_validated_domain": [
+      "reference_backend_unavailable"
+    ],
+    "primary_role": "Bias-corrected MVMR (reference adapter)",
+    "sample_covariance": "Explicit correction",
+    "validated_domain": [
+      "known_measurement_error_covariance"
+    ],
+    "weak_instruments": "Explicit correction"
+  },
+  {
+    "correlated_pleiotropy": "No general protection",
+    "family": "cis",
+    "implementation_kind": "native_reimplementation",
+    "ld_aware": true,
+    "method_id": "pca_ivw",
+    "outside_validated_domain": [
+      "post_hoc_rank_selection",
+      "correlated_pleiotropy"
+    ],
+    "primary_role": "Local correlated cis-MR projection",
+    "sample_covariance": "Weighted LD projection",
+    "validated_domain": [
+      "signed_ld_verified",
+      "predeclared_rank_policy"
+    ],
+    "weak_instruments": "Diagnose separately"
+  },
+  {
+    "correlated_pleiotropy": "Overdispersion model only",
+    "family": "cis",
+    "implementation_kind": "native_extension",
+    "ld_aware": true,
+    "method_id": "pc_gmm",
+    "outside_validated_domain": [
+      "post_hoc_rank_selection"
+    ],
+    "primary_role": "Continuously updating principal-component GMM",
+    "sample_covariance": "Weighted LD projection",
+    "validated_domain": [
+      "signed_ld_verified",
+      "predeclared_rank_policy"
+    ],
+    "weak_instruments": "Weak-instrument robust via CUE-GMM"
+  },
+  {
+    "correlated_pleiotropy": "Conditional joint effects",
+    "family": "cis",
+    "implementation_kind": "official_backend",
+    "ld_aware": true,
+    "method_id": "cis_mr_cml",
+    "outside_validated_domain": [
+      "untransformed_marginal_mixing",
+      "reference_backend_unavailable"
+    ],
+    "primary_role": "Local correlated instruments (reference-first)",
+    "sample_covariance": "Verify exact backend",
+    "validated_domain": [
+      "joint_association_representation",
+      "signed_ld_verified"
+    ],
+    "weak_instruments": "Diagnose separately"
+  },
+  {
+    "correlated_pleiotropy": "Infinitesimal independent pleiotropy model",
+    "family": "cis",
+    "implementation_kind": "official_backend",
+    "ld_aware": true,
+    "method_id": "mr_link2",
+    "outside_validated_domain": [
+      "correlated_pleiotropy",
+      "reference_backend_unavailable"
+    ],
+    "primary_role": "Regional molecular MR (reference adapter)",
+    "sample_covariance": "Verify exact backend",
+    "validated_domain": [
+      "error_free_ld_approximation",
+      "infinitesimal_pleiotropy"
+    ],
+    "weak_instruments": "Model-dependent"
+  },
+  {
+    "correlated_pleiotropy": "Only through included exposures",
+    "family": "multivariable",
+    "implementation_kind": "native_reimplementation",
+    "ld_aware": false,
+    "method_id": "mvmr_ivw",
+    "outside_validated_domain": [
+      "rank_deficient_exposures",
+      "weak_conditional_strength"
+    ],
+    "primary_role": "Multivariable direct-effect baseline",
+    "sample_covariance": "Supports cross-exposure covariance",
+    "validated_domain": [
+      "full_conditional_rank",
+      "strong_conditional_instruments"
+    ],
+    "weak_instruments": "Requires conditional strength F"
+  }
+]

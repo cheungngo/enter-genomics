@@ -1,0 +1,138 @@
+"""ENTER-Genomics Study Manifest v1 loader, validator, and frozen plan compiler (EG-017)."""
+
+from __future__ import annotations
+
+import hashlib
+import json
+from dataclasses import dataclass
+from pathlib import Path
+from typing import Any
+
+from enter_genomics.version import ENTER_SIS_VERSION
+
+
+class ManifestValidationError(ValueError):
+    """Raised when a study manifest fails schema or scientific validation."""
+
+
+@dataclass(frozen=True)
+class FrozenExecutionPlan:
+    study_id: str
+    title: str
+    mode: str
+    seed: int
+    genome_build: str
+    enabled_engines: tuple[str, ...]
+    tasks: tuple[dict[str, Any], ...]
+    normalized_manifest: dict[str, Any]
+    plan_digest: str
+
+    def to_dict(self) -> dict[str, Any]:
+        return {
+            "study_id": self.study_id,
+            "title": self.title,
+            "mode": self.mode,
+            "seed": self.seed,
+            "genome_build": self.genome_build,
+            "enabled_engines": list(self.enabled_engines),
+            "tasks": list(self.tasks),
+            "plan_digest": self.plan_digest,
+        }
+
+
+def load_manifest(path: str | Path) -> dict[str, Any]:
+    p = Path(path)
+    if not p.exists():
+        raise FileNotFoundError(f"Study manifest not found: {p}")
+    text = p.read_text(encoding="utf-8")
+    if p.suffix.lower() in {".yaml", ".yml"}:
+        try:
+            import yaml  # type: ignore
+            return yaml.safe_load(text)
+        except ImportError as exc:
+            raise ManifestValidationError("PyYAML is required to load .yaml manifests; use .json or install pyyaml.") from exc
+    return json.loads(text)
+
+
+def validate_manifest(manifest: dict[str, Any]) -> dict[str, Any]:
+    errors: list[str] = []
+    if str(manifest.get("schema_version", "")) != "1.0":
+        errors.append("schema_version must be '1.0'.")
+    study = manifest.get("study")
+    if not isinstance(study, dict) or not study.get("id"):
+        errors.append("study.id is required.")
+    data = manifest.get("data")
+    if not isinstance(data, dict) or not data.get("genome_build"):
+        errors.append("data.genome_build is required.")
+    analysis = manifest.get("analysis")
+    if not isinstance(analysis, dict) or not analysis:
+        errors.append("analysis section must enable at least one engine.")
+    gov = manifest.get("governance", {})
+    if gov.get("experimental_promotion", False) is True:
+        errors.append("governance.experimental_promotion=true is prohibited by ADR-005.")
+    # Check empirical dataset paths if mode is empirical (EG-MT-026: no silent synthetic fallback)
+    mode = (study or {}).get("mode", "synthetic_validation")
+    if mode == "empirical":
+        datasets = (data or {}).get("datasets", {})
+        for ds_name, ds_cfg in datasets.items():
+            if isinstance(ds_cfg, dict) and ds_cfg.get("path"):
+                if not Path(ds_cfg["path"]).exists():
+                    errors.append(
+                        f"Empirical dataset {ds_name!r} path does not exist ({ds_cfg['path']}); silent synthetic fallback is prohibited."
+                    )
+    return {"valid": len(errors) == 0, "errors": errors, "sis_target": ENTER_SIS_VERSION}
+
+
+def compile_plan(manifest: dict[str, Any]) -> FrozenExecutionPlan:
+    val = validate_manifest(manifest)
+    if not val["valid"]:
+        raise ManifestValidationError("; ".join(val["errors"]))
+    study = manifest["study"]
+    data = manifest["data"]
+    analysis = manifest["analysis"]
+    engine_order = ["ldsc", "magma", "twas", "coloc", "mr", "cgr"]
+    enabled = tuple(e for e in engine_order if isinstance(analysis.get(e), dict) and analysis[e].get("enabled", False))
+    tasks: list[dict[str, Any]] = [
+        {"task_id": "input_validation", "engine": "core", "depends_on": []},
+    ]
+    for e in enabled:
+        deps = ["input_validation"]
+        if e == "coloc" and "twas" in enabled:
+            deps.append("twas")
+        if e == "mr":
+            if "ldsc" in enabled:
+                deps.append("ldsc")
+            if "coloc" in enabled:
+                deps.append("coloc")
+        if e == "cgr":
+            deps.extend([x for x in enabled if x != "cgr"])
+        tasks.append({"task_id": e, "engine": e, "depends_on": deps, "config": analysis[e]})
+    tasks.append({"task_id": "governance_and_companion", "engine": "enter-genomics", "depends_on": [t["task_id"] for t in tasks]})
+
+    normalized = {
+        "schema_version": "1.0",
+        "study": study,
+        "scientific_interface": manifest.get("scientific_interface", {"target": f"ENTER-SIS-{ENTER_SIS_VERSION}"}),
+        "data": data,
+        "analysis": analysis,
+        "governance": manifest.get("governance", {
+            "preserve_missingness": True,
+            "require_execution_witnesses": True,
+            "require_overlap_audit": True,
+            "prohibit_silent_fallback": True,
+            "experimental_promotion": False,
+        }),
+        "reporting": manifest.get("reporting", {"companion": True, "offline": True, "modes": ["grounded", "develop", "plain"]}),
+    }
+    digest = hashlib.sha256(json.dumps({"manifest": normalized, "tasks": tasks}, sort_keys=True).encode("utf-8")).hexdigest()
+    return FrozenExecutionPlan(
+        study_id=str(study["id"]),
+        title=str(study.get("title", study["id"])),
+        mode=str(study.get("mode", "synthetic_validation")),
+        seed=int(study.get("seed", 2026)),
+        genome_build=str(data["genome_build"]),
+        enabled_engines=enabled,
+        tasks=tuple(tasks),
+        normalized_manifest=normalized,
+        plan_digest=digest,
+    )

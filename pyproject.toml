@@ -1,0 +1,81 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "enter-genomics"
+version = "0.1.0"
+description = "Unified, identification-aware computational genomics platform for GWAS architecture, gene and pathway association, TWAS, fine-mapping, colocalization, Mendelian randomization, multi-omic evidence integration and reproducible scientific auditing."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [
+    { name = "Ngo Cheung" },
+]
+keywords = ["computational-genomics", "gwas", "ldsc", "magma", "twas", "coloc", "mendelian-randomization", "evidence-governance"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+]
+
+[project.optional-dependencies]
+core = ["enter-core>=2.1.0"]
+ldsc = ["enter-ldsc>=3.0.0"]
+magma = ["enter-magma>=3.0.0"]
+twas = ["enter-twas>=3.1.0"]
+coloc = ["enter-coloc>=3.1.0"]
+mr = ["enter-mr>=1.0.0"]
+cgr = ["cgr-enter>=8.1.0"]
+gwas = ["enter-core>=2.1.0", "enter-ldsc>=3.0.0", "enter-magma>=3.0.0"]
+molecular = ["enter-core>=2.1.0", "enter-twas>=3.1.0", "enter-coloc>=3.1.0"]
+causal = ["enter-core>=2.1.0", "enter-mr>=1.0.0"]
+multimodal = ["enter-core>=2.1.0", "cgr-enter>=8.1.0"]
+all = [
+    "enter-core>=2.1.0",
+    "enter-ldsc>=3.0.0",
+    "enter-magma>=3.0.0",
+    "enter-twas>=3.1.0",
+    "enter-coloc>=3.1.0",
+    "enter-mr>=1.0.0",
+    "cgr-enter>=8.1.0",
+]
+dev = [
+    "pytest>=7.4",
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+enter-genomics = "enter_genomics.cli.main:main"
+
+[project.urls]
+Homepage = "https://github.com/cheungngo/enter-genomics"
+Repository = "https://github.com/cheungngo/enter-genomics"
+Issues = "https://github.com/cheungngo/enter-genomics/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.uv.workspace]
+members = ["packages/*"]
+
+[tool.uv.sources]
+enter-core = { workspace = true }
+enter-ldsc = { workspace = true }
+enter-magma = { workspace = true }
+enter-twas = { workspace = true }
+enter-coloc = { workspace = true }
+enter-mr = { workspace = true }
+cgr-enter = { workspace = true }

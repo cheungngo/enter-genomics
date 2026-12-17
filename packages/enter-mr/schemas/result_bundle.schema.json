@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ENTER-MR Result Bundle",
+  "type": "object",
+  "required": [
+    "manifest.frozen.json",
+    "environment.json",
+    "software_versions.json",
+    "input_certificates.json",
+    "harmonization.json",
+    "selection_history.json",
+    "instrument_summary.json",
+    "sample_overlap.json",
+    "covariance.json",
+    "identification.json",
+    "assumptions.json",
+    "estimands.json",
+    "estimator_results.json",
+    "confidence_sets.json",
+    "sensitivity.json",
+    "multiplicity.json",
+    "evidence_graph.json",
+    "execution_witnesses.json",
+    "reference_validation.json",
+    "unresolved_obligations.json",
+    "claims.json",
+    "strobe_mr.json",
+    "checksums.sha256",
+    "report.html"
+  ]
+}

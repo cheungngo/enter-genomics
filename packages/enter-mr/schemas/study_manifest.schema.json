@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ENTER-MR Study Manifest",
+  "type": "object",
+  "required": ["schema_version", "study", "estimand"],
+  "properties": {
+    "schema_version": { "type": "string" },
+    "study": {
+      "type": "object",
+      "required": ["id", "bar_increment"],
+      "properties": {
+        "id": { "type": "string" },
+        "mode": { "type": "string" },
+        "bar_increment": { "const": 0 }
+      }
+    },
+    "estimand": {
+      "type": "object",
+      "required": ["type", "exposure", "outcome", "exposure_scale", "outcome_scale", "population"],
+      "properties": {
+        "type": { "type": "string" },
+        "exposure": { "type": "string" },
+        "outcome": { "type": "string" },
+        "exposure_scale": { "type": "string" },
+        "outcome_scale": { "type": "string" },
+        "population": { "type": "string" }
+      }
+    }
+  }
+}

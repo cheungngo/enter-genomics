@@ -1,0 +1,23 @@
+{
+  "n_scenarios": 18,
+  "scenarios": {
+    "SIM-001": "Strong valid instruments, null causal effect",
+    "SIM-002": "Strong valid instruments, nonzero causal effect",
+    "SIM-003": "Balanced horizontal pleiotropy",
+    "SIM-004": "Directional horizontal pleiotropy",
+    "SIM-005": "Correlated horizontal pleiotropy",
+    "SIM-006": "Single dominant invalid instrument",
+    "SIM-007": "Valid majority",
+    "SIM-008": "Valid plurality without valid majority",
+    "SIM-009": "Weak exposure associations",
+    "SIM-010": "Reverse-direction association",
+    "SIM-019": "Independent instruments",
+    "SIM-020": "Moderate LD",
+    "SIM-021": "Strong LD",
+    "SIM-029": "Strong marginal but weak conditional instruments",
+    "SIM-030": "Exact exposure collinearity",
+    "SIM-038": "Linear exposure-outcome relationship",
+    "SIM-039": "Nonlinear exposure effect",
+    "SIM-042": "Population stratification"
+  }
+}

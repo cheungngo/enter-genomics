@@ -1,0 +1,137 @@
+{
+  "schema": "ENTER-SIS-3.0/MethodRegistry",
+  "methods": [
+    {
+      "method_id": "core.lifted.algebra",
+      "engine": "enter-core",
+      "implementation_kind": "native_extension",
+      "availability": "available",
+      "parameter_kind": "missingness_contract",
+      "required_input": "any_value",
+      "reference_comparison": "NOT_RUN",
+      "calibration": "NOT_RUN",
+      "claim_ceiling": "CONTRACTUAL"
+    },
+    {
+      "method_id": "core.acat.combine",
+      "engine": "enter-core",
+      "implementation_kind": "native_reimplementation",
+      "availability": "available",
+      "parameter_kind": "combined_p_value",
+      "required_input": "p_value_vector",
+      "reference_comparison": "NOT_RUN",
+      "calibration": "NOT_RUN",
+      "claim_ceiling": "MODEL_CONDITIONAL"
+    },
+    {
+      "method_id": "ldsc.h2.snp",
+      "engine": "enter-ldsc",
+      "implementation_kind": "native_reimplementation",
+      "availability": "available",
+      "parameter_kind": "snp_heritability",
+      "required_input": "gwas_sumstats_and_ld_scores",
+      "reference_comparison": "NOT_RUN",
+      "calibration": "NOT_RUN",
+      "claim_ceiling": "MODEL_CONDITIONAL"
+    },
+    {
+      "method_id": "ldsc.rg.cross_trait",
+      "engine": "enter-ldsc",
+      "implementation_kind": "native_reimplementation",
+      "availability": "available",
+      "parameter_kind": "genetic_correlation",
+      "required_input": "paired_gwas_sumstats",
+      "reference_comparison": "NOT_RUN",
+      "calibration": "NOT_RUN",
+      "claim_ceiling": "NON_CAUSAL_ARCHITECTURE"
+    },
+    {
+      "method_id": "magma.gene.association",
+      "engine": "enter-magma",
+      "implementation_kind": "native_reimplementation",
+      "availability": "available",
+      "parameter_kind": "gene_level_association",
+      "required_input": "gwas_sumstats_and_ld_matrix",
+      "reference_comparison": "NOT_RUN",
+      "calibration": "NOT_RUN",
+      "claim_ceiling": "GENE_ASSOCIATION_ONLY"
+    },
+    {
+      "method_id": "magma.mbat.combo",
+      "engine": "enter-magma",
+      "implementation_kind": "native_reimplementation",
+      "availability": "available",
+      "parameter_kind": "gene_level_association",
+      "required_input": "gwas_sumstats_and_ld_matrix",
+      "reference_comparison": "NOT_RUN",
+      "calibration": "NOT_RUN",
+      "claim_ceiling": "GENE_ASSOCIATION_ONLY"
+    },
+    {
+      "method_id": "twas.summary.association",
+      "engine": "enter-twas",
+      "implementation_kind": "native_reimplementation",
+      "availability": "available",
+      "parameter_kind": "genetically_predicted_expression_association",
+      "required_input": "prediction_weights_and_gwas",
+      "reference_comparison": "NOT_RUN",
+      "calibration": "NOT_RUN",
+      "claim_ceiling": "MOLECULAR_ASSOCIATION_ONLY"
+    },
+    {
+      "method_id": "coloc.abf.regional",
+      "engine": "enter-coloc",
+      "implementation_kind": "native_reimplementation",
+      "availability": "available",
+      "parameter_kind": "signal_sharing_posterior",
+      "required_input": "dense_locus_paired_sumstats",
+      "reference_comparison": "NOT_RUN",
+      "calibration": "NOT_RUN",
+      "claim_ceiling": "SIGNAL_SHARING_ONLY"
+    },
+    {
+      "method_id": "coloc.hyprcoloc.multi_trait",
+      "engine": "enter-coloc",
+      "implementation_kind": "native_reimplementation",
+      "availability": "available",
+      "parameter_kind": "multi_trait_signal_sharing",
+      "required_input": "dense_locus_multi_trait_sumstats",
+      "reference_comparison": "NOT_RUN",
+      "calibration": "NOT_RUN",
+      "claim_ceiling": "SIGNAL_SHARING_ONLY"
+    },
+    {
+      "method_id": "mr.ivw.fixed",
+      "engine": "enter-mr",
+      "implementation_kind": "native_reimplementation",
+      "availability": "available",
+      "parameter_kind": "causal_effect_under_assumptions",
+      "required_input": "harmonized_associations",
+      "reference_comparison": "NOT_RUN",
+      "calibration": "NOT_RUN",
+      "claim_ceiling": "MODEL_CONDITIONAL"
+    },
+    {
+      "method_id": "mr.identification.audit",
+      "engine": "enter-mr",
+      "implementation_kind": "native_extension",
+      "availability": "available",
+      "parameter_kind": "identification_status",
+      "required_input": "instrument_set_and_ld",
+      "reference_comparison": "NOT_RUN",
+      "calibration": "NOT_RUN",
+      "claim_ceiling": "IDENTIFICATION_DIAGNOSTIC"
+    },
+    {
+      "method_id": "cgr.evidence.adjudicate",
+      "engine": "cgr-enter",
+      "implementation_kind": "native_extension",
+      "availability": "available",
+      "parameter_kind": "multimodal_adjudication",
+      "required_input": "domain_evidence_envelopes",
+      "reference_comparison": "NOT_RUN",
+      "calibration": "NOT_RUN",
+      "claim_ceiling": "COMPUTATIONAL_SYNTHESIS_ONLY"
+    }
+  ]
+}

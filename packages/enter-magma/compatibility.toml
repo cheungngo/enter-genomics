@@ -1,0 +1,20 @@
+# Single source of truth for ENTER-MAGMA v2.0.0 ecosystem compatibility (MAG-902)
+[package]
+name = "enter-magma"
+version = "3.0.0"
+sis_version = "2.1"
+bar_increment = 0
+python_requires = ">=3.11"
+
+[ecosystem.minimum_versions]
+enter-core = "2.1.0"
+cgr-enter = "8.1.0"
+enter-twas = "3.1.0"
+enter-coloc = "3.1.0"
+enter-ldsc = "3.0.0"
+
+[invariants]
+miss_not_zero = true
+no_assert_in_gates = true
+require_matrix_bound_ld_cert = true
+require_operation_witness = true

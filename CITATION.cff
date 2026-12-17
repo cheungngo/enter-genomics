@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "ENTER-Genomics: Unified Computational Genomics and Scientific Evidence-Governance Platform"
+message: "If you use ENTER-Genomics or any of its consolidated analytical engines, please cite this repository."
+type: software
+authors:
+  - family-names: Cheung
+    given-names: Ngo
+version: "0.1.0"
+date-released: "2026-12-17"
+license: MIT
+repository-code: "https://github.com/cheungngo/enter-genomics"

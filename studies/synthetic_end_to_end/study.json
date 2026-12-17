@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "study": {
+    "id": "ENTER-DEMO-001",
+    "title": "Integrated computational genetics demonstration",
+    "mode": "synthetic_validation",
+    "seed": 2026
+  },
+  "scientific_interface": {
+    "target": "ENTER-SIS-3.0"
+  },
+  "data": {
+    "genome_build": "GRCh38",
+    "datasets": {
+      "exposure": {
+        "source": "synthetic",
+        "dataset_id": "SYNTHETIC_EXPOSURE"
+      },
+      "outcome": {
+        "source": "synthetic",
+        "dataset_id": "SYNTHETIC_OUTCOME"
+      },
+      "molecular": {
+        "source": "synthetic",
+        "dataset_id": "SYNTHETIC_MOLECULAR"
+      }
+    },
+    "ld_reference": {
+      "source": "synthetic",
+      "matrix_kind": "SIGNED_LD_R"
+    }
+  },
+  "analysis": {
+    "ldsc": {
+      "enabled": true,
+      "profile": "synthetic_validation"
+    },
+    "magma": {
+      "enabled": true,
+      "profile": "synthetic_validation"
+    },
+    "twas": {
+      "enabled": true,
+      "profile": "synthetic_validation"
+    },
+    "coloc": {
+      "enabled": true,
+      "coverage_audit": "required",
+      "prior_sensitivity": "required"
+    },
+    "mr": {
+      "enabled": true,
+      "identification_audit": "required",
+      "allow_synthetic_fallback": false
+    },
+    "cgr": {
+      "enabled": true,
+      "adjudication": "required"
+    }
+  },
+  "governance": {
+    "preserve_missingness": true,
+    "require_execution_witnesses": true,
+    "require_overlap_audit": true,
+    "prohibit_silent_fallback": true,
+    "experimental_promotion": false
+  },
+  "reporting": {
+    "companion": true,
+    "offline": true,
+    "modes": [
+      "grounded",
+      "develop",
+      "plain"
+    ]
+  }
+}

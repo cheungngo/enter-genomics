@@ -1,0 +1,10 @@
+"""Single source of truth for enter-core package and ENTER-SIS 2.0 schema versions."""
+
+__distribution__ = "enter-core"
+__maintainer__ = "Ngo Cheung"
+__version__ = "2.1.0"
+__sis_version__ = "2.0"
+__numerical_policy_version__ = "2.0"
+__result_schema_version__ = "2.0"
+__missingness_schema_version__ = "2.0"
+__evidence_schema_version__ = "2.0"

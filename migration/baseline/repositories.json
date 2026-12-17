@@ -1,0 +1,68 @@
+{
+  "generated_at": "2026-12-16T18:40:02.380502+00:00",
+  "repositories": {
+    "enter-core": {
+      "repository": "https://github.com/cheungngo/enter-core",
+      "package_path": "packages/enter-core",
+      "python_module": "enter_core",
+      "imported_version": "2.1.0",
+      "responsibility": "Shared statistical kernels, numerical stability, missingness and scientific contracts",
+      "tree_sha256": "94f65353403079d2b0e1bb2a301234463367151942335ef73eacdc01c7f6bf4f",
+      "license": "MIT"
+    },
+    "enter-ldsc": {
+      "repository": "https://github.com/cheungngo/enter-ldsc",
+      "package_path": "packages/enter-ldsc",
+      "python_module": "enter_ldsc",
+      "imported_version": "3.0.0",
+      "responsibility": "Genetic architecture, heritability, genetic correlation and enrichment",
+      "tree_sha256": "d384a7b7ecc3da786da6f37a149d80f97d6256b59a0278d3adcf5d22d8a5bda0",
+      "license": "MIT"
+    },
+    "enter-magma": {
+      "repository": "https://github.com/cheungngo/enter-magma",
+      "package_path": "packages/enter-magma",
+      "python_module": "enter_magma",
+      "imported_version": "3.0.0",
+      "responsibility": "Gene association, variant-to-gene mapping and pathway analysis",
+      "tree_sha256": "6c43fdb99137ff082d23a7ec79585f42937b56d90d7f424f1ef8961a4c30122a",
+      "license": "MIT"
+    },
+    "enter-twas": {
+      "repository": "https://github.com/cheungngo/enter-twas",
+      "package_path": "packages/enter-twas",
+      "python_module": "enter_twas",
+      "imported_version": "3.1.0",
+      "responsibility": "Transcriptome-wide and molecular association analysis",
+      "tree_sha256": "abc3dd824d4d6faa6c4363cb680ab6bd14e25d1d10a7348e959c747ddb3a26b5",
+      "license": "MIT"
+    },
+    "enter-coloc": {
+      "repository": "https://github.com/cheungngo/enter-coloc",
+      "package_path": "packages/enter-coloc",
+      "python_module": "enter_coloc",
+      "imported_version": "3.1.0",
+      "responsibility": "Genetic signal sharing and colocalization",
+      "tree_sha256": "f771cb0a64b4dd9cb4b7af30f2352ae4af3f45b10b443feab4827924e11c40bb",
+      "license": "MIT"
+    },
+    "enter-mr": {
+      "repository": "https://github.com/cheungngo/enter-mr",
+      "package_path": "packages/enter-mr",
+      "python_module": "enter_mr",
+      "imported_version": "1.0.0",
+      "responsibility": "Mendelian randomization and causal identification",
+      "tree_sha256": "e3fcbd4b443911067d94e8fabca779438c64eebe3e8251f34dd4c718f67c0874",
+      "license": "MIT"
+    },
+    "cgr-enter": {
+      "repository": "https://github.com/cheungngo/cgr-enter",
+      "package_path": "packages/cgr-enter",
+      "python_module": "cgr_enter",
+      "imported_version": "8.1.0",
+      "responsibility": "Multi-omic evidence integration, donor-aware inference, adjudication and scientific reporting",
+      "tree_sha256": "a081b91838dc838bf9a1129078e86c2c1a50de2c95ddf9e6b168f3f52c90ceac",
+      "license": "MIT"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+schema_version: "1.0"
+
+study:
+  id: ENTER_MR_SYNTHETIC_001
+  mode: synthetic_validation
+  bar_increment: 0
+
+estimand:
+  type: linear_total_effect
+  exposure: synthetic_exposure_A
+  outcome: synthetic_outcome_B
+  exposure_scale: standard_deviation
+  outcome_scale: continuous
+  population: synthetic_population
+
+execution:
+  backend_policy: explicit
+  allow_silent_fallback: false
+  seed: 2026
+  memory_mb: 8192
+
+inputs:
+  require_content_hash: true
+  require_variant_identity: true
+  require_allele_orientation: true
+  require_genome_build: true
+
+selection:
+  mode: independent_discovery
+  freeze_before_outcome: true
+  record_selection_history: true
+
+sample_overlap:
+  unknown_policy: restrict_interpretation
+  require_covariance_provenance: true
+
+identification:
+  require_strength_report: true
+  require_rank_report: true
+  preserve_unbounded_sets: true
+  allow_unidentified_point_claim: false
+
+estimators:
+  primary:
+    - ivw
+  sensitivity:
+    - egger
+    - weighted_median
+    - weighted_mode
+  weak_instrument:
+    - anderson_rubin
+
+multiplicity:
+  family_id: synthetic_primary
+  method: holm
+
+reporting:
+  include_assumption_ledger: true
+  include_unresolved_obligations: true
+  include_reference_status: true
+  include_execution_witnesses: true
+  separate_experimental: true

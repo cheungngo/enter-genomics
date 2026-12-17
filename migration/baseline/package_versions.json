@@ -1,0 +1,61 @@
+{
+  "generated_at": "2026-12-16T18:40:02.380502+00:00",
+  "packages": {
+    "enter-core": {
+      "module": "enter_core",
+      "version": "2.1.0",
+      "requires_python": ">=3.10",
+      "source_layout": "src/enter_core",
+      "tree_sha256": "94f65353403079d2b0e1bb2a301234463367151942335ef73eacdc01c7f6bf4f",
+      "file_count": 172
+    },
+    "enter-ldsc": {
+      "module": "enter_ldsc",
+      "version": "3.0.0",
+      "requires_python": ">=3.10",
+      "source_layout": "enter_ldsc",
+      "tree_sha256": "d384a7b7ecc3da786da6f37a149d80f97d6256b59a0278d3adcf5d22d8a5bda0",
+      "file_count": 61
+    },
+    "enter-magma": {
+      "module": "enter_magma",
+      "version": "3.0.0",
+      "requires_python": ">=3.11",
+      "source_layout": "src/enter_magma",
+      "tree_sha256": "6c43fdb99137ff082d23a7ec79585f42937b56d90d7f424f1ef8961a4c30122a",
+      "file_count": 85
+    },
+    "enter-twas": {
+      "module": "enter_twas",
+      "version": "3.1.0",
+      "requires_python": ">=3.10",
+      "source_layout": "enter_twas",
+      "tree_sha256": "abc3dd824d4d6faa6c4363cb680ab6bd14e25d1d10a7348e959c747ddb3a26b5",
+      "file_count": 84
+    },
+    "enter-coloc": {
+      "module": "enter_coloc",
+      "version": "3.1.0",
+      "requires_python": ">=3.10",
+      "source_layout": "src/enter_coloc",
+      "tree_sha256": "f771cb0a64b4dd9cb4b7af30f2352ae4af3f45b10b443feab4827924e11c40bb",
+      "file_count": 114
+    },
+    "enter-mr": {
+      "module": "enter_mr",
+      "version": "1.0.0",
+      "requires_python": ">=3.11",
+      "source_layout": "src/enter_mr",
+      "tree_sha256": "e3fcbd4b443911067d94e8fabca779438c64eebe3e8251f34dd4c718f67c0874",
+      "file_count": 103
+    },
+    "cgr-enter": {
+      "module": "cgr_enter",
+      "version": "8.1.0",
+      "requires_python": ">=3.10",
+      "source_layout": "cgr_enter",
+      "tree_sha256": "a081b91838dc838bf9a1129078e86c2c1a50de2c95ddf9e6b168f3f52c90ceac",
+      "file_count": 67
+    }
+  }
+}

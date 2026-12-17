@@ -1,0 +1,13 @@
+{
+  "strategy": "Option C implemented via Option B",
+  "imported_packages": [
+    "enter-core",
+    "enter-ldsc",
+    "enter-magma",
+    "enter-twas",
+    "enter-coloc",
+    "enter-mr",
+    "cgr-enter"
+  ],
+  "legacy_namespaces_preserved": true
+}

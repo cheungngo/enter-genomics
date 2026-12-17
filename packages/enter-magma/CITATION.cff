@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use ENTER-MAGMA in academic work, please cite this software."
+title: "enter-magma: Audited ENTER-SIS 2.1 Multi-Stage GWAS Downstream Analysis Engine"
+version: "3.0.0"
+date-released: "2026-12-16"
+authors:
+  - family-names: "Cheung"
+    given-names: "N."
+repository-code: "https://github.com/cheungngo/enter-magma"
+license: "MIT"

@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "study": {
+    "id": "ENTER_MR_EMPIRICAL_DEMO_001",
+    "mode": "empirical",
+    "bar_increment": 0
+  },
+  "estimand": {
+    "type": "linear_total_effect",
+    "exposure": "LDL_C_demo",
+    "outcome": "CAD_demo",
+    "exposure_scale": "standard_deviation",
+    "outcome_scale": "log_odds",
+    "population": "EUR"
+  },
+  "execution": {
+    "backend_policy": "explicit",
+    "allow_silent_fallback": false,
+    "seed": 42
+  },
+  "inputs": {
+    "exposure_path": "empirical_exposure.tsv",
+    "outcome_path": "empirical_outcome.tsv",
+    "require_content_hash": true,
+    "require_variant_identity": true,
+    "require_allele_orientation": true,
+    "require_genome_build": true
+  },
+  "selection": {
+    "mode": "independent_gwas",
+    "freeze_before_outcome": true,
+    "record_selection_history": true
+  },
+  "sample_overlap": {
+    "state": "verified_independent",
+    "unknown_policy": "fail_closed",
+    "provenance": "independent_demo_cohorts_verified",
+    "require_covariance_provenance": true
+  },
+  "estimators": {
+    "primary": [
+      "ivw"
+    ],
+    "sensitivity": [
+      "egger",
+      "weighted_median",
+      "weighted_mode"
+    ],
+    "weak_instrument": [
+      "anderson_rubin"
+    ]
+  },
+  "multiplicity": {
+    "family_id": "primary_cardio_family",
+    "method": "bh"
+  }
+}

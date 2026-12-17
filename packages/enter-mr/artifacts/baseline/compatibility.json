@@ -1,0 +1,44 @@
+{
+  "cgr-enter": {
+    "candidate_floor": "8.1.0",
+    "installed": false,
+    "participated_in_analysis": false,
+    "status": "UNAVAILABLE",
+    "version": null
+  },
+  "enter-coloc": {
+    "candidate_floor": "3.1.0",
+    "installed": false,
+    "participated_in_analysis": false,
+    "status": "UNAVAILABLE",
+    "version": null
+  },
+  "enter-core": {
+    "candidate_floor": "2.1.0",
+    "installed": false,
+    "participated_in_analysis": false,
+    "status": "UNAVAILABLE",
+    "version": null
+  },
+  "enter-ldsc": {
+    "candidate_floor": "3.0.0",
+    "installed": false,
+    "participated_in_analysis": false,
+    "status": "UNAVAILABLE",
+    "version": null
+  },
+  "enter-magma": {
+    "candidate_floor": "0.1.0",
+    "installed": false,
+    "participated_in_analysis": false,
+    "status": "UNAVAILABLE",
+    "version": null
+  },
+  "enter-twas": {
+    "candidate_floor": "3.1.0",
+    "installed": false,
+    "participated_in_analysis": false,
+    "status": "UNAVAILABLE",
+    "version": null
+  }
+}

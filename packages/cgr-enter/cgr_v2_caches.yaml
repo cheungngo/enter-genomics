@@ -1,0 +1,86 @@
+# Canonical cache & ontology registry for cgr_enter v4.0.0
+# Paths are strictly relative to root_anchor (00_Studies).
+# Live Google Drive audit paths are isolated from tests/fixtures/.
+
+study_id: "CGR_V2_ENTER_PROGRAM"
+version: "5.4.0"
+root_anchor: "00_Studies"
+lockfile: "cache_manifest.lock.json"
+sidecar_cache: ".cgr_hash_cache.json"
+
+ontology_pins:
+  uberon_version: "2025-05-15"
+  hsapdv_version: "2025-03-01"
+  illumina_450k_manifest: "HumanMethylation450_15017482_v1-2"
+  illumina_epic_v1_manifest: "MethylationEPIC_v-1-0_B4"
+  illumina_epic_v2_manifest: "EPIC-8v2-0_A1"
+
+preregistered_params:
+  delta_l1000: 2.0
+  acat_p_max: 0.999
+  bb_q1: 0.05
+  bb_q2: 0.05
+  replication_required_genes:
+    SLC38A3: "FinnGen_R12"
+
+caches:
+  string_v12_human_400:
+    path: "Z_NETWORK/STRING_v12/string_v12_human_400.parquet"
+    kind: "file"
+    expected_external: false
+    genome_build: "GRCh38"
+    live_check: "parquet_nonempty_rows"
+
+  cgr_v2_enter_engines_legacy:
+    path: "Z_NETWORK/cgr_v2_enter_engines.py"
+    kind: "file"
+    expected_external: false
+
+  cgr_v2_enter_upgrade_runner:
+    path: "Z_NETWORK/cgr_v2_enter_upgrade_runner.py"
+    kind: "file"
+    expected_external: false
+
+  scz_epi_097_450k:
+    path: "097_SCZ_epi/450k_probe_summary.parquet"
+    kind: "file"
+    expected_external: true
+    platform: "450K"
+    live_check: "probe_manifest_450k"
+
+  scz_epi_106_cohort:
+    path: "106_scz_epi"
+    kind: "directory"
+    expected_external: true
+    file_list:
+      - "meta/cohort_summary.tsv"
+      - "meta/probe_qc_log.json"
+
+  spatial_105_visium:
+    path: "105_spatial"
+    kind: "directory"
+    expected_external: true
+    file_list:
+      - "visium/section_manifest.tsv"
+      - "visium/tissue_polygons.json"
+
+  z_enter_twas_root:
+    path: "Z_enter_twas"
+    kind: "directory"
+    expected_external: false
+    genome_build: "GRCh38"
+    live_check: "dir_nonempty"
+
+  scz_pseudobulk_106ave_v3:
+    path: "106_scz_epi/106AvE_v3_results/106AvE_v3_meta_pseudobulk_DE_genomewide.csv"
+    kind: "file"
+    expected_external: false
+    genome_build: "GRCh38"
+    live_check: "csv_nonempty_rows"
+
+  chronic_ap_gse66277_v3:
+    path: "097_SCZ_epi/097DvBxB_v1_cache/ap/GSE66277_empirical_AP_DE_v3.csv"
+    kind: "file"
+    expected_external: false
+    genome_build: "GRCh38"
+    live_check: "csv_nonempty_rows"

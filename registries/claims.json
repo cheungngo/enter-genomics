@@ -1,0 +1,12 @@
+{
+  "schema": "ENTER-SIS-3.0/ClaimsRegistry",
+  "prohibited_promotions": [
+    "genetic_association -> causal_mechanism",
+    "twas_association -> molecular_mediation",
+    "fine_mapping -> experimentally_verified_causal_variant",
+    "colocalization -> causal_direction",
+    "mr_numerical_significance -> verified_instrument_validity",
+    "computational_signatures -> clinical_efficacy"
+  ],
+  "bar_increment": 0
+}

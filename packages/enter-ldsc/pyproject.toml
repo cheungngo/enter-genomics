@@ -1,0 +1,63 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "enter-ldsc"
+version = "3.0.0"
+description = "Audited Python 3 LD Score Regression & ENTER-SIS 2.0 annotation-aware enrichment engine (CBIIT parity, SUMMIT+, LDSC++, AFT-LDSC+, LDSPEC+, PHBC/J-PEP, stratified LDSC, matched-null & overlap audits; BAR_INCREMENT=0, bot_MISS!=0.0)."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [
+    { name = "Ngo Cheung" },
+]
+keywords = [
+    "ldsc",
+    "stratified-ldsc",
+    "genomics",
+    "gwas",
+    "heritability",
+    "genetic-correlation",
+    "summit",
+    "ldspec",
+    "aft-ldsc",
+    "enter-core",
+    "enter-sis-2",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "pandas>=1.5",
+]
+
+[project.optional-dependencies]
+core = ["enter-core>=2.0.0"]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6",
+]
+
+[project.scripts]
+enter-ldsc = "enter_ldsc.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["enter_ldsc*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

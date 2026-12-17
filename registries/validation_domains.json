@@ -1,0 +1,14 @@
+{
+  "families": {
+    "SYN-001..020": "Canonical variants, alignment and missingness",
+    "SYN-021..040": "Matrix operations and LD geometry",
+    "SYN-041..060": "Genetic architecture and enrichment",
+    "SYN-061..080": "Gene association and mapping",
+    "SYN-081..100": "Molecular prediction and TWAS",
+    "SYN-101..120": "Signal sharing and colocalization",
+    "SYN-121..150": "MR identification and estimation",
+    "SYN-151..170": "Donor, measurement and biological-context inference",
+    "SYN-171..190": "Evidence independence and contradictions",
+    "SYN-191..200": "Integrated workflow and reporting"
+  }
+}

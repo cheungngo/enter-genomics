@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use enter-mr in your research, please cite it as below."
+title: "enter-mr: Identification-aware Mendelian randomization and evidence-certified causal inference"
+version: "1.0.0"
+date-released: "2026-12-17"
+license: "MIT"
+repository-code: "https://github.com/cheungngo/enter-mr"
+authors:
+  - family-names: "Cheung"
+    given-names: "N."

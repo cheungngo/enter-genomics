@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cgr-enter"
+version = "8.1.0"
+description = "Auditable statistical integration framework for multi-omics, spatial transcriptomics, genetic evidence, and ENTER-SIS 2.0 evidence governance (standalone + enter-core>=2.1.0 compatible)."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{name = "Ngo Cheung"}]
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "pyyaml>=6.0",
+    "packaging>=23.0",
+]
+
+[project.optional-dependencies]
+core = ["enter-core>=2.1.0"]
+spatial = ["shapely>=2.1"]
+parquet = ["pyarrow>=14.0"]
+dev = ["shapely>=2.1", "pyarrow>=14.0", "pandas>=2.0"]
+
+[project.scripts]
+cgr-enter = "cgr_enter.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["cgr_enter*"]

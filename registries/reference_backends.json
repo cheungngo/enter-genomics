@@ -1,0 +1,20 @@
+{
+  "backends": [
+    {
+      "name": "R_coloc",
+      "status": "CONTRACT_ONLY"
+    },
+    {
+      "name": "R_TwoSampleMR",
+      "status": "CONTRACT_ONLY"
+    },
+    {
+      "name": "MAGMA_binary",
+      "status": "CONTRACT_ONLY"
+    },
+    {
+      "name": "LDSC_reference",
+      "status": "CONTRACT_ONLY"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "assumptions": [
+    {
+      "id": "A_LD_MATCH",
+      "domain": "ldsc",
+      "description": "LD reference matches target GWAS ancestry."
+    },
+    {
+      "id": "A_GENE_WINDOW",
+      "domain": "magma",
+      "description": "Variant-to-gene window accurately captures cis regulation."
+    },
+    {
+      "id": "A_WEIGHT_TRANSFERABILITY",
+      "domain": "twas",
+      "description": "Prediction weights transfer to target cohort without distortion."
+    },
+    {
+      "id": "A_SINGLE_CAUSAL_VARIANT",
+      "domain": "coloc",
+      "description": "ABF single-causal-variant assumption within locus."
+    },
+    {
+      "id": "A_DENSE_COVERAGE",
+      "domain": "coloc",
+      "description": "Dense variant coverage across the tested region."
+    },
+    {
+      "id": "A_IV_RELEVANCE",
+      "domain": "mr",
+      "description": "Instruments are strongly associated with the exposure."
+    },
+    {
+      "id": "A_IV_EXCHANGEABILITY",
+      "domain": "mr",
+      "description": "No unmeasured instrument-outcome confounding."
+    },
+    {
+      "id": "A_IV_EXCLUSION",
+      "domain": "mr",
+      "description": "Instruments affect outcome solely through exposure."
+    },
+    {
+      "id": "A_NONCLINICAL_BOUNDARY",
+      "domain": "cgr",
+      "description": "Computational multi-omic signatures do not establish clinical efficacy."
+    }
+  ]
+}

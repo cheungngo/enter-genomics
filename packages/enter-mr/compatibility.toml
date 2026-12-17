@@ -1,0 +1,31 @@
+schema_version = "2.0"
+package = "enter-mr"
+version = "1.0.0"
+
+[enter_sis]
+target = "2.1"
+status = "candidate"
+verified_operations = []
+proposed_extensions = [
+  "execution-witness",
+  "identification-report",
+  "causal-obligation",
+  "evidence-independence",
+]
+
+[invariants]
+bar_increment = 0
+miss_ne_zero = true
+identification_before_estimation = true
+experimental_nonpromotable = true
+prohibit_synthetic_substitution = true
+
+[candidate_sibling_floors]
+# Candidate compatibility floors reconciled per MR-401.
+# Not declared verified until operation-level integration tests pass in stack-required CI.
+enter-core = { min_version = "2.1.0", status = "candidate" }
+enter-ldsc = { min_version = "3.0.0", status = "candidate" }
+enter-coloc = { min_version = "3.1.0", status = "candidate" }
+enter-twas = { min_version = "3.1.0", status = "candidate" }
+enter-magma = { min_version = "1.0.0", status = "candidate", note = "Reconciled against public enter-magma pyproject.toml 1.0.0 (MR-401)" }
+cgr-enter = { min_version = "8.1.0", status = "candidate" }

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "CGR-Enter: Auditable Statistical Integration for Multi-Omics, Spatial Transcriptomics, and Genetic Evidence"
+message: "If you use CGR-Enter in your research, please cite it using the metadata below."
+type: software
+version: "8.1.0"
+date-released: "2026-12-16"
+license: MIT
+repository-code: "https://github.com/cheungngo/cgr-enter"
+authors:
+  - family-names: "Cheung"
+    given-names: "Ngo"
+keywords:
+  - multi-omics
+  - spatial-transcriptomics
+  - statistical-genetics
+  - cluster-robust-inference
+  - selective-inference
+  - reproducibility
+  - enter-sis-2.0
