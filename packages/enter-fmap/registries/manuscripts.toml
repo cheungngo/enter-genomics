@@ -1,0 +1,408 @@
+schema_version = "1.0.0"
+source_registry = "enter.grok.me"
+
+[[manuscripts]]
+id = "Red06-J"
+family = "Family A - Matrix reliability and perturbation"
+source_registry = "enter.grok.me"
+target_research_program = "FMAP-R2"
+transfer_status = "REFERENCED"
+original_theorem_verified = false
+target_theorem_proved = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+proposed_relevance = "Matrix inertia and structural obstructions"
+
+[[manuscripts]]
+id = "Series-Red06-Enter-A"
+family = "Family A - Matrix reliability and perturbation"
+source_registry = "enter.grok.me"
+target_research_program = "FMAP-R2"
+transfer_status = "REFERENCED"
+original_theorem_verified = false
+target_theorem_proved = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+proposed_relevance = "Robust matrix-distance concepts"
+
+[[manuscripts]]
+id = "Enter-Frame-Perturb-A"
+family = "Family A - Matrix reliability and perturbation"
+source_registry = "enter.grok.me"
+target_research_program = "FMAP-R2"
+transfer_status = "REFERENCED"
+original_theorem_verified = false
+target_theorem_proved = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+proposed_relevance = "Perturbation stability"
+
+[[manuscripts]]
+id = "P1-P2-Spectral-Gram-Lean-A"
+family = "Family A - Matrix reliability and perturbation"
+source_registry = "enter.grok.me"
+target_research_program = "FMAP-R2"
+transfer_status = "REFERENCED"
+original_theorem_verified = false
+target_theorem_proved = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+proposed_relevance = "Gram representation and formalization"
+
+[[manuscripts]]
+id = "Enter-Voronoi-Cone-A"
+family = "Family A - Matrix reliability and perturbation"
+source_registry = "enter.grok.me"
+target_research_program = "FMAP-R1"
+transfer_status = "REFERENCED"
+original_theorem_verified = false
+target_theorem_proved = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+proposed_relevance = "Coherence and geometric distinguishability"
+
+[[manuscripts]]
+id = "Enter-Core-Formal-Bridge-0"
+family = "Family A - Matrix reliability and perturbation"
+source_registry = "enter.grok.me"
+target_research_program = "FMAP-R4"
+transfer_status = "ANALOGY_DECLARED"
+original_theorem_verified = false
+target_theorem_proved = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+proposed_relevance = "Statistical-contract formalization (does not claim compilation or kernel verification)"
+
+[[manuscripts]]
+id = "P2-Rel-Cancel-ST"
+family = "Family B - Cancellation and observational ambiguity"
+source_registry = "enter.grok.me"
+target_research_program = "FMAP-R2"
+transfer_status = "ANALOGY_DECLARED"
+original_theorem_verified = false
+target_theorem_proved = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+proposed_relevance = "Cancellation-induced ambiguity"
+
+[[manuscripts]]
+id = "Big06-B"
+family = "Family B - Cancellation and observational ambiguity"
+source_registry = "enter.grok.me"
+target_research_program = "FMAP-R1"
+transfer_status = "ANALOGY_DECLARED"
+original_theorem_verified = false
+target_theorem_proved = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+proposed_relevance = "Observation fibres and partial identification"
+
+[[manuscripts]]
+id = "XXIII-E"
+family = "Family B - Cancellation and observational ambiguity"
+source_registry = "enter.grok.me"
+target_research_program = "FMAP-R1"
+transfer_status = "REFERENCED"
+original_theorem_verified = false
+target_theorem_proved = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+proposed_relevance = "Quotient structures and blindness"
+
+[[manuscripts]]
+id = "Res03-A"
+family = "Family B - Cancellation and observational ambiguity"
+source_registry = "enter.grok.me"
+target_research_program = "FMAP-R1"
+transfer_status = "REFERENCED"
+original_theorem_verified = false
+target_theorem_proved = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+proposed_relevance = "Information loss and descent"
+
+[[manuscripts]]
+id = "En10-B"
+family = "Family B - Cancellation and observational ambiguity"
+source_registry = "enter.grok.me"
+target_research_program = "FMAP-R1"
+transfer_status = "REFERENCED"
+original_theorem_verified = false
+target_theorem_proved = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+proposed_relevance = "Competing explanations and overlap"
+
+[[manuscripts]]
+id = "En09-B"
+family = "Family B - Cancellation and observational ambiguity"
+source_registry = "enter.grok.me"
+target_research_program = "FMAP-R1"
+transfer_status = "REFERENCED"
+original_theorem_verified = false
+target_theorem_proved = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+proposed_relevance = "Fibre-dependent ambiguity"
+
+[[manuscripts]]
+id = "Dual-Ledger-Vac-Quarantine-A"
+family = "Family C - Background heterogeneity"
+source_registry = "enter.grok.me"
+target_research_program = "FMAP-R2"
+transfer_status = "REFERENCED"
+original_theorem_verified = false
+target_theorem_proved = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+proposed_relevance = "Restricted background-removal principles"
+
+[[manuscripts]]
+id = "Dual-Ledger-Selector-Quarantine-A"
+family = "Family C - Background heterogeneity"
+source_registry = "enter.grok.me"
+target_research_program = "FMAP-R2"
+transfer_status = "REFERENCED"
+original_theorem_verified = false
+target_theorem_proved = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+proposed_relevance = "Separation and selection restrictions"
+
+[[manuscripts]]
+id = "En01-C"
+family = "Family C - Background heterogeneity"
+source_registry = "enter.grok.me"
+target_research_program = "FMAP-R2"
+transfer_status = "REFERENCED"
+original_theorem_verified = false
+target_theorem_proved = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+proposed_relevance = "Cancellation and finite-difference structure"
+
+[[manuscripts]]
+id = "Oai265-B"
+family = "Family D - Certification"
+source_registry = "enter.grok.me"
+target_research_program = "FMAP-R4"
+transfer_status = "REFERENCED"
+original_theorem_verified = false
+target_theorem_proved = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+proposed_relevance = "Conditional coverage and certification"
+
+[[manuscripts]]
+id = "Oai280-C"
+family = "Family D - Certification"
+source_registry = "enter.grok.me"
+target_research_program = "FMAP-R4"
+transfer_status = "ANALOGY_DECLARED"
+original_theorem_verified = false
+target_theorem_proved = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+proposed_relevance = "Simultaneous uncertainty statements"
+
+[[manuscripts]]
+id = "Oai290-A"
+family = "Family D - Certification"
+source_registry = "enter.grok.me"
+target_research_program = "FMAP-R4"
+transfer_status = "ANALOGY_DECLARED"
+original_theorem_verified = false
+target_theorem_proved = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+proposed_relevance = "Typed three-way decisions"
+
+[[manuscripts]]
+id = "Dual-Ledger-Analogue-Metro-A"
+family = "Family D - Certification"
+source_registry = "enter.grok.me"
+target_research_program = "FMAP-R4"
+transfer_status = "REFERENCED"
+original_theorem_verified = false
+target_theorem_proved = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+proposed_relevance = "Sequential evidence concepts"
+
+[[manuscripts]]
+id = "Oai119-A"
+family = "Family D - Certification"
+source_registry = "enter.grok.me"
+target_research_program = "FMAP-R4"
+transfer_status = "REFERENCED"
+original_theorem_verified = false
+target_theorem_proved = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+proposed_relevance = "Information-transfer restrictions"
+
+[[manuscripts]]
+id = "Dual-Ledger-DM-Discovery-A"
+family = "Family D - Certification"
+source_registry = "enter.grok.me"
+target_research_program = "FMAP-R4"
+transfer_status = "REFERENCED"
+original_theorem_verified = false
+target_theorem_proved = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+proposed_relevance = "Evidence recovery and admissibility"
+
+[[manuscripts]]
+id = "X-Spec-A"
+family = "Family E - Missingness and equivalence"
+source_registry = "enter.grok.me"
+target_research_program = "FMAP-R3"
+transfer_status = "REFERENCED"
+original_theorem_verified = false
+target_theorem_proved = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+proposed_relevance = "Empty observations and missingness"
+
+[[manuscripts]]
+id = "P1-Spec-A"
+family = "Family E - Missingness and equivalence"
+source_registry = "enter.grok.me"
+target_research_program = "FMAP-R3"
+transfer_status = "REFERENCED"
+original_theorem_verified = false
+target_theorem_proved = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+proposed_relevance = "Empty-list semantics"
+
+[[manuscripts]]
+id = "Psy03-D"
+family = "Family E - Missingness and equivalence"
+source_registry = "enter.grok.me"
+target_research_program = "FMAP-R3"
+transfer_status = "REFERENCED"
+original_theorem_verified = false
+target_theorem_proved = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+proposed_relevance = "Duplicate and representation dependence"
+
+[[manuscripts]]
+id = "Process-Converse-A"
+family = "Family E - Missingness and equivalence"
+source_registry = "enter.grok.me"
+target_research_program = "FMAP-R3"
+transfer_status = "REFERENCED"
+original_theorem_verified = false
+target_theorem_proved = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+proposed_relevance = "Correlated spectator ambiguity"
+
+[[manuscripts]]
+id = "Heralded-Deadline-A"
+family = "Family E - Missingness and equivalence"
+source_registry = "enter.grok.me"
+target_research_program = "FMAP-R3"
+transfer_status = "REFERENCED"
+original_theorem_verified = false
+target_theorem_proved = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+proposed_relevance = "Coarse-grained evidence states"
+
+[[manuscripts]]
+id = "En10-QFI-A"
+family = "Family F - Information and convergence"
+source_registry = "enter.grok.me"
+target_research_program = "FMAP-R3"
+transfer_status = "REFERENCED"
+original_theorem_verified = false
+target_theorem_proved = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+proposed_relevance = "Information ceilings"
+
+[[manuscripts]]
+id = "I-C-Ex2"
+family = "Family F - Information and convergence"
+source_registry = "enter.grok.me"
+target_research_program = "FMAP-R3"
+transfer_status = "REFERENCED"
+original_theorem_verified = false
+target_theorem_proved = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+proposed_relevance = "Information-bound concepts"
+
+[[manuscripts]]
+id = "Series-X-Enter-A"
+family = "Family F - Information and convergence"
+source_registry = "enter.grok.me"
+target_research_program = "FMAP-R2"
+transfer_status = "REFERENCED"
+original_theorem_verified = false
+target_theorem_proved = false
+formal_kernel_checked = false
+implementation_verified = false
+empirical_validation = false
+bar_increment = 0
+proposed_relevance = "Contractive recursion and convergence"

@@ -1,0 +1,13 @@
+schema_version = "1.0.0"
+
+[[limitations]]
+id = "FMAP-LIM-001"
+summary = "v0.1.0 implements scientific infrastructure and abstract contracts only; no genomic fine-mapping estimator is shipped."
+
+[[limitations]]
+id = "FMAP-LIM-002"
+summary = "All 29 Enter Calculus Companion manuscripts are recorded as research lineage, not inherited proofs."
+
+[[limitations]]
+id = "FMAP-LIM-003"
+summary = "Formal verification statements (FORM-001..FORM-010) are proposed statements only; no Lean 4 kernel check has been executed."

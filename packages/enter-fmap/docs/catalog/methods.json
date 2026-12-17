@@ -1,0 +1,57 @@
+{
+  "methods": [
+    {
+      "bar_increment": 0,
+      "full_name": "Observation-Fibre-Aware Partial Identification for Statistical Fine-Mapping",
+      "id": "FMAP-R1",
+      "implemented_as_estimator": false,
+      "name": "Fibre-SuSiE",
+      "status": [
+        "EXPERIMENTAL",
+        "THEORY_INCOMPLETE",
+        "NOT_EMPIRICALLY_VALIDATED",
+        "NON_PROMOTABLE"
+      ]
+    },
+    {
+      "bar_increment": 0,
+      "full_name": "Numerical Integrity, Background Heterogeneity and Cancellation-Aware Statistical Assessment",
+      "id": "FMAP-R2",
+      "implemented_as_estimator": false,
+      "name": "Quarantine-SuSiE",
+      "status": [
+        "EXPERIMENTAL",
+        "THEORY_INCOMPLETE",
+        "NOT_EMPIRICALLY_VALIDATED",
+        "NON_PROMOTABLE"
+      ]
+    },
+    {
+      "bar_increment": 0,
+      "full_name": "Missingness-Honest and Equivalence-Aware Molecular Evidence Interpretation",
+      "id": "FMAP-R3",
+      "implemented_as_estimator": false,
+      "name": "Heralded-cTWAS",
+      "status": [
+        "EXPERIMENTAL",
+        "THEORY_INCOMPLETE",
+        "NOT_EMPIRICALLY_VALIDATED",
+        "NON_PROMOTABLE"
+      ]
+    },
+    {
+      "bar_increment": 0,
+      "full_name": "Typed Statistical Evidence and Claim Certification Framework",
+      "id": "FMAP-R4",
+      "implemented_as_estimator": false,
+      "name": "ENTER-Cert",
+      "status": [
+        "EXPERIMENTAL",
+        "CONTRACTS_IMPLEMENTED",
+        "STATISTICAL_GUARANTEES_CLAIM_SPECIFIC",
+        "NON_PROMOTABLE"
+      ]
+    }
+  ],
+  "schema_version": "1.0.0"
+}

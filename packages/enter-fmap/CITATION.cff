@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "ENTER-FMAP: ENTER Fine-Mapping and Partial Identification Framework"
+message: "If you use this research software infrastructure, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: Cheung
+    given-names: Ngo
+version: "0.1.0"
+date-released: "2026-12-17"
+license: MIT
+repository-code: "https://github.com/cheungngo/enter-genomics"
+abstract: >-
+  Experimental scientific research infrastructure for fine-mapping evidence
+  representation, partial identification, numerical reliability assessment,
+  claim-specific certification, and reproducible scientific governance under
+  BAR_INCREMENT = 0.

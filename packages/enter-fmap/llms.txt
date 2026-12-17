@@ -1,0 +1,14 @@
+# ENTER-FMAP
+
+> ENTER Fine-Mapping and Partial Identification Framework (`enter-fmap` v0.1.0, Python namespace `enter_fmap`, CLI `enter-fmap`).
+> Status: Experimental research software infrastructure (`BAR_INCREMENT = 0`, `MISS != 0.0`, non-promotable by default).
+
+## Authority Files
+- `SCIENTIFIC_SCOPE.md`: Explicit boundaries of what v0.1.0 establishes and does not establish.
+- `GOVERNANCE.md`: Standing invariants, five evaluation dimensions, and L1-L7 local evidence record families.
+- `AGENTS.md`: Mandatory scientific and repository discipline for automated agents.
+- `registries/invariants.toml`: Canonical 25 standing invariants (`FMAP-INV-001`..`FMAP-INV-025`).
+- `registries/manuscripts.toml`: 29 Enter Calculus Companion manuscript lineage records (research inspiration, not inherited proofs).
+- `registries/methods.toml`: Registered research programs (`FMAP-R1`..`FMAP-R4`).
+- `registries/proof_obligations.toml`: Open mathematical proof obligations (`FMAP-PO-001`, `R1-PO-*`, `R2-PO-*`, `R3-PO-*`).
+- `docs/catalog/`: Deterministic machine-readable JSON catalogs generated from source and registries.

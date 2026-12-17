@@ -1,0 +1,20 @@
+name: enter-fmap-scientific-guards
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  optimized-python-guards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install package
+        run: pip install -e ".[test]"
+      - name: Run full test suite under python -O (FMAP-INV-020)
+        run: python -O -m pytest tests/
+      - name: Run CLI gate verification under python -O
+        run: python -O -m enter_fmap verify-gates --all

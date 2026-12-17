@@ -1,0 +1,9 @@
+{
+  "bar_increment": 0,
+  "engine": "ENTER-FMAP",
+  "enter_sis_target": "3.0",
+  "name": "enter-fmap",
+  "namespace": "enter_fmap",
+  "schema_version": "1.0.0",
+  "version": "0.1.0"
+}

@@ -1,0 +1,30 @@
+{
+  "obligations": [
+    {
+      "automatic_transfer": "PROHIBITED",
+      "id": "FMAP-PO-001",
+      "program": "FMAP-R1",
+      "status": "OPEN",
+      "title": "Matrix perturbation to statistical-distance transfer"
+    },
+    {
+      "id": "R1-PO-001",
+      "program": "FMAP-R1",
+      "status": "OPEN",
+      "title": "Define observation model and common parameter space precisely"
+    },
+    {
+      "id": "R2-PO-001",
+      "program": "FMAP-R2",
+      "status": "OPEN",
+      "title": "Distinguish singularity from invalidity and specify numerical error model"
+    },
+    {
+      "id": "R3-PO-001",
+      "program": "FMAP-R3",
+      "status": "OPEN",
+      "title": "Formalize missingness-honest and duplicate-preserving molecular evidence aggregation"
+    }
+  ],
+  "schema_version": "1.0.0"
+}

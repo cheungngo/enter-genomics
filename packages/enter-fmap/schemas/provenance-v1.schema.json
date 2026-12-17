@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "required": [
+    "source_revision",
+    "execution_witnesses",
+    "artifact_hashes"
+  ],
+  "title": "ENTER-FMAP Provenance Record v1",
+  "type": "object"
+}

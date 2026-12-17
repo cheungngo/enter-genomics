@@ -1,0 +1,28 @@
+name: enter-fmap-ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install package and test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[test]"
+      - name: Run pytest (standard)
+        run: pytest tests/
+      - name: Verify registries and catalogs
+        run: |
+          enter-fmap registry verify
+          enter-fmap verify-gates --all
+          python tools/registry/generate_catalogs.py --check

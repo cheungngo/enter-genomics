@@ -1,0 +1,5 @@
+# FMAP-R4: ENTER-Cert
+
+**Status:** `EXPERIMENTAL`, `THEORY_INCOMPLETE`, `NOT_EMPIRICALLY_VALIDATED`, `NON_PROMOTABLE`.
+
+See `registries/methods.toml` and `registries/proof_obligations.toml`.

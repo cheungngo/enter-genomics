@@ -1,0 +1,9 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "required": [
+    "status",
+    "coverage_guarantee"
+  ],
+  "title": "ENTER-FMAP Calibration Assessment v1",
+  "type": "object"
+}

@@ -101,11 +101,12 @@ def evaluate_platform_gates(
 
     # Gate C: Legacy imports
     avail = [k for k, v in caps.items() if v.availability == ImplementationAvailability.AVAILABLE]
+    legacy_avail = [p for p in expected_pkgs if p in avail]
     results.append(
         PlatformGateResult(
             "C", "Backward compatibility",
-            GateStatus.PASSED if len(avail) == 7 else GateStatus.INCONCLUSIVE,
-            f"{len(avail)}/7 legacy namespaces importable ({', '.join(avail)})",
+            GateStatus.PASSED if len(legacy_avail) == 7 else GateStatus.INCONCLUSIVE,
+            f"{len(legacy_avail)}/7 legacy namespaces importable ({len(avail)} total engines available)",
             executed=True,
         )
     )

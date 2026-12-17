@@ -53,3 +53,10 @@ target_coordinated_version = "8.2.0"
 path = "packages/cgr-enter"
 namespace = "cgr_enter"
 legacy_sis = "2.0"
+
+[components.enter-fmap]
+imported_version = "0.1.0"
+target_coordinated_version = "0.1.0"
+path = "packages/enter-fmap"
+namespace = "enter_fmap"
+legacy_sis = "3.0-target"

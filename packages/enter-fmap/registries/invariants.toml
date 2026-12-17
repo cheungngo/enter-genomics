@@ -1,0 +1,176 @@
+schema_version = "1.0.0"
+
+[[invariants]]
+id = "FMAP-INV-001"
+statement = "BAR_INCREMENT = 0"
+enforcement_status = "ENFORCED"
+mechanism = "GovernanceDecision and version.py"
+independent_review = "PENDING"
+
+[[invariants]]
+id = "FMAP-INV-002"
+statement = "MISS != 0.0"
+enforcement_status = "ENFORCED"
+mechanism = "MissingWitness rejects numeric payloads on non-observed states"
+independent_review = "PENDING"
+
+[[invariants]]
+id = "FMAP-INV-003"
+statement = "No silent synthetic substitution"
+enforcement_status = "ENFORCED"
+mechanism = "EvidenceBundle rejects synthetic_substitution=True"
+independent_review = "PENDING"
+
+[[invariants]]
+id = "FMAP-INV-004"
+statement = "No unrecorded numerical modification"
+enforcement_status = "ENFORCED"
+mechanism = "NumericalAssessment requires original_artifact_identity and transformation_witnesses"
+independent_review = "PENDING"
+
+[[invariants]]
+id = "FMAP-INV-005"
+statement = "No unsupported method identity"
+enforcement_status = "ENFORCED"
+mechanism = "MethodIdentity rejects unverified promotion of research programs"
+independent_review = "PENDING"
+
+[[invariants]]
+id = "FMAP-INV-006"
+statement = "No automatic causal promotion"
+enforcement_status = "ENFORCED"
+mechanism = "GovernanceDecision rejects causal_promotion=True"
+independent_review = "PENDING"
+
+[[invariants]]
+id = "FMAP-INV-007"
+statement = "No automatic clinical promotion"
+enforcement_status = "ENFORCED"
+mechanism = "GovernanceDecision rejects clinical_promotion=True"
+independent_review = "PENDING"
+
+[[invariants]]
+id = "FMAP-INV-008"
+statement = "No fabricated independent replication"
+enforcement_status = "ENFORCED"
+mechanism = "count_independent_evidence deduplicates repeated sources"
+independent_review = "PENDING"
+
+[[invariants]]
+id = "FMAP-INV-009"
+statement = "No posterior-to-identification promotion"
+enforcement_status = "ENFORCED"
+mechanism = "IdentificationAssessment blocks point_identified=True on partial/non-identified sets"
+independent_review = "PENDING"
+
+[[invariants]]
+id = "FMAP-INV-010"
+statement = "No credible-set-to-confidence-set promotion"
+enforcement_status = "ENFORCED"
+mechanism = "CalibrationAssessment separates credible probability from frequentist coverage"
+independent_review = "PENDING"
+
+[[invariants]]
+id = "FMAP-INV-011"
+statement = "No unverified mathematical transfer"
+enforcement_status = "DOCUMENTED_AND_TRACKED"
+mechanism = "registries/manuscripts.toml keeps transfer_status and proof flags explicit"
+independent_review = "PENDING"
+
+[[invariants]]
+id = "FMAP-INV-012"
+statement = "No silent equivalence-class collapse"
+enforcement_status = "ENFORCED"
+mechanism = "EquivalenceWitness rejects transitivity_assumed=True on approximate similarity"
+independent_review = "PENDING"
+
+[[invariants]]
+id = "FMAP-INV-013"
+statement = "No silent loss of candidate membership"
+enforcement_status = "ENFORCED"
+mechanism = "EquivalenceWitness requires non-empty original_members"
+independent_review = "PENDING"
+
+[[invariants]]
+id = "FMAP-INV-014"
+statement = "No unrecorded computational fallback"
+enforcement_status = "ENFORCED"
+mechanism = "EvidenceBundle requires fallback_reason when fallback_used=True"
+independent_review = "PENDING"
+
+[[invariants]]
+id = "FMAP-INV-015"
+statement = "No unqualified certification"
+enforcement_status = "ENFORCED"
+mechanism = "ClaimCertificate requires scope, evidence_refs, and verification_witnesses for CERTIFIED"
+independent_review = "PENDING"
+
+[[invariants]]
+id = "FMAP-INV-016"
+statement = "No fabricated calibration evidence"
+enforcement_status = "ENFORCED"
+mechanism = "CalibrationAssessment rejects coverage_guarantee without evidence_refs"
+independent_review = "PENDING"
+
+[[invariants]]
+id = "FMAP-INV-017"
+statement = "Every result requires traceable provenance"
+enforcement_status = "ENFORCED"
+mechanism = "verify_bundle requires witnesses or hashes for COMPLETED executions"
+independent_review = "PENDING"
+
+[[invariants]]
+id = "FMAP-INV-018"
+statement = "Experimental methods are non-promotable by default"
+enforcement_status = "ENFORCED"
+mechanism = "GovernanceDecision blocks experimental=True with promotable=True"
+independent_review = "PENDING"
+
+[[invariants]]
+id = "FMAP-INV-019"
+statement = "Every verification claim must identify its scope"
+enforcement_status = "ENFORCED"
+mechanism = "ClaimCertificate rejects empty scope on CERTIFIED decisions"
+independent_review = "PENDING"
+
+[[invariants]]
+id = "FMAP-INV-020"
+statement = "All scientific guards remain active under python -O"
+enforcement_status = "ENFORCED"
+mechanism = "Explicit runtime exceptions replace assert statements across all contracts"
+independent_review = "PENDING"
+
+[[invariants]]
+id = "FMAP-INV-021"
+statement = "Missing evidence cannot establish absence"
+enforcement_status = "ENFORCED"
+mechanism = "MissingWitness separates NOT_MEASURED from OBSERVED_ZERO"
+independent_review = "PENDING"
+
+[[invariants]]
+id = "FMAP-INV-022"
+statement = "A numerical repair cannot establish scientific compatibility"
+enforcement_status = "ENFORCED"
+mechanism = "NumericalAssessment blocks scientific_compatibility_status='established_by_repair'"
+independent_review = "PENDING"
+
+[[invariants]]
+id = "FMAP-INV-023"
+statement = "Observational equivalence is model-relative"
+enforcement_status = "ENFORCED"
+mechanism = "IdentificationAssessment records explicit model_assumptions"
+independent_review = "PENDING"
+
+[[invariants]]
+id = "FMAP-INV-024"
+statement = "Methodological novelty requires independent review"
+enforcement_status = "DOCUMENTED_AND_TRACKED"
+mechanism = "research/prior-art/novelty-matrix.md prohibits premature novelty claims"
+independent_review = "PENDING"
+
+[[invariants]]
+id = "FMAP-INV-025"
+statement = "Mathematical inspiration is not an imported premise"
+enforcement_status = "DOCUMENTED_AND_TRACKED"
+mechanism = "registries/manuscripts.toml separates inspiration from target-domain proofs"
+independent_review = "PENDING"

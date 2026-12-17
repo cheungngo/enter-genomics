@@ -1,0 +1,16 @@
+{
+  "commands": [
+    "doctor",
+    "version",
+    "capabilities",
+    "registry list",
+    "registry inspect",
+    "registry verify",
+    "validate",
+    "inspect",
+    "verify",
+    "report",
+    "verify-gates"
+  ],
+  "executable": "enter-fmap"
+}

@@ -1,0 +1,33 @@
+schema_version = "1.0.0"
+
+[[methods]]
+id = "FMAP-R1"
+name = "Fibre-SuSiE"
+full_name = "Observation-Fibre-Aware Partial Identification for Statistical Fine-Mapping"
+status = ["EXPERIMENTAL", "THEORY_INCOMPLETE", "NOT_EMPIRICALLY_VALIDATED", "NON_PROMOTABLE"]
+implemented_as_estimator = false
+bar_increment = 0
+
+[[methods]]
+id = "FMAP-R2"
+name = "Quarantine-SuSiE"
+full_name = "Numerical Integrity, Background Heterogeneity and Cancellation-Aware Statistical Assessment"
+status = ["EXPERIMENTAL", "THEORY_INCOMPLETE", "NOT_EMPIRICALLY_VALIDATED", "NON_PROMOTABLE"]
+implemented_as_estimator = false
+bar_increment = 0
+
+[[methods]]
+id = "FMAP-R3"
+name = "Heralded-cTWAS"
+full_name = "Missingness-Honest and Equivalence-Aware Molecular Evidence Interpretation"
+status = ["EXPERIMENTAL", "THEORY_INCOMPLETE", "NOT_EMPIRICALLY_VALIDATED", "NON_PROMOTABLE"]
+implemented_as_estimator = false
+bar_increment = 0
+
+[[methods]]
+id = "FMAP-R4"
+name = "ENTER-Cert"
+full_name = "Typed Statistical Evidence and Claim Certification Framework"
+status = ["EXPERIMENTAL", "CONTRACTS_IMPLEMENTED", "STATISTICAL_GUARANTEES_CLAIM_SPECIFIC", "NON_PROMOTABLE"]
+implemented_as_estimator = false
+bar_increment = 0

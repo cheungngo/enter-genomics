@@ -1,0 +1,8 @@
+{
+  "terms": {
+    "BAR_INCREMENT": "Standing governance lock fixed at 0.",
+    "Experimental quarantine": "Experimental research programs are non-promotable by default.",
+    "MISS != 0.0": "Missingness is typed and never coerced to numerical zero.",
+    "Observation fibre": "Equivalence class of parameters sharing an identical observation law."
+  }
+}

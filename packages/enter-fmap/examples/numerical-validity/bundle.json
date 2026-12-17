@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0.0",
+  "engine": "ENTER-FMAP",
+  "engine_version": "0.1.0",
+  "result_id": "example-numerical-0001",
+  "evidence_origin": "abstract_fixture",
+  "method": {
+    "id": "FMAP-R2",
+    "name": "Quarantine-SuSiE",
+    "status": "experimental",
+    "implementation_verified": false
+  },
+  "execution": {
+    "status": "not_executed",
+    "fallback_used": false,
+    "fallback_reason": null,
+    "synthetic_substitution": false
+  },
+  "numerical_assessment": {
+    "status": "passed_rank_deficient",
+    "representation_status": "rank_deficient_valid",
+    "symmetry_status": "passed",
+    "definiteness_status": "rank_deficient_valid",
+    "rank_status": "rank_deficient_valid",
+    "conditioning_status": "rank_deficient_valid",
+    "modification_status": "unmodified",
+    "original_artifact_identity": "abstract-rank1-gram",
+    "transformed_artifact_identity": null,
+    "transformation_witnesses": [],
+    "scientific_compatibility_status": "unassessed",
+    "rank": 1,
+    "dimension": 2,
+    "min_eigenvalue": 0.0,
+    "condition_number": null,
+    "limitations": [
+      "Singularity alone is not corruption; numerical validity does not establish population compatibility."
+    ]
+  },
+  "identification": {
+    "status": "not_assessed",
+    "point_identified": null,
+    "identified_set": [],
+    "equivalence_witnesses": []
+  },
+  "calibration": {
+    "status": "not_assessed",
+    "coverage_guarantee": null
+  },
+  "certification": {
+    "decision": "inconclusive",
+    "certified_claims": []
+  },
+  "governance": {
+    "experimental": true,
+    "promotable": false,
+    "bar_increment": 0,
+    "causal_promotion": false,
+    "clinical_promotion": false
+  },
+  "provenance": {
+    "source_revision": null,
+    "execution_witnesses": [],
+    "artifact_hashes": [],
+    "evidence_sources": [
+      "abstract-fixture-001"
+    ]
+  },
+  "missing_witnesses": []
+}

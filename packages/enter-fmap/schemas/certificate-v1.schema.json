@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "required": [
+    "claim_id",
+    "claim_statement",
+    "decision",
+    "certification_class"
+  ],
+  "title": "ENTER-FMAP Claim Certificate v1",
+  "type": "object"
+}

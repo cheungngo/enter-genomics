@@ -1,0 +1,15 @@
+[package]
+name = "enter-fmap"
+namespace = "enter_fmap"
+version = "0.1.0"
+scientific_interface_target = "ENTER-SIS-3.0"
+compatibility_status = "TARGET_UNDER_VERIFICATION"
+requires_python = ">=3.11"
+bar_increment = 0
+experimental_default = true
+
+[ecosystem]
+parent_repository = "cheungngo/enter-genomics"
+enter_core_min_version = "2.1.0"
+enter_genomics_min_version = "0.1.0"
+optional_adapters = ["enter-core", "enter-genomics"]

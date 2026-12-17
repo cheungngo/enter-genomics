@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "required": [
+    "status",
+    "point_identified",
+    "equivalence_witnesses"
+  ],
+  "title": "ENTER-FMAP Identification Assessment v1",
+  "type": "object"
+}

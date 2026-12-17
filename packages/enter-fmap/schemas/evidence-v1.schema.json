@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "required": [
+    "result_id",
+    "evidence_origin",
+    "method",
+    "execution"
+  ],
+  "title": "ENTER-FMAP Evidence v1",
+  "type": "object"
+}

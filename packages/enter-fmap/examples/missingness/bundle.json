@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0.0",
+  "engine": "ENTER-FMAP",
+  "engine_version": "0.1.0",
+  "result_id": "example-missingness-0001",
+  "evidence_origin": "abstract_fixture",
+  "method": {
+    "id": "FMAP-R3",
+    "name": "Heralded-cTWAS",
+    "status": "experimental",
+    "implementation_verified": false
+  },
+  "execution": {
+    "status": "not_executed",
+    "fallback_used": false,
+    "fallback_reason": null,
+    "synthetic_substitution": false
+  },
+  "numerical_assessment": {
+    "status": "not_assessed",
+    "scientific_compatibility_status": "unassessed"
+  },
+  "identification": {
+    "status": "inconclusive",
+    "point_identified": null,
+    "identified_set": [],
+    "equivalence_witnesses": []
+  },
+  "calibration": {
+    "status": "not_assessed",
+    "coverage_guarantee": null
+  },
+  "certification": {
+    "decision": "inconclusive",
+    "certified_claims": []
+  },
+  "governance": {
+    "experimental": true,
+    "promotable": false,
+    "bar_increment": 0,
+    "causal_promotion": false,
+    "clinical_promotion": false
+  },
+  "provenance": {
+    "source_revision": null,
+    "execution_witnesses": [],
+    "artifact_hashes": [],
+    "evidence_sources": [
+      "abstract-fixture-001"
+    ]
+  },
+  "missing_witnesses": [
+    {
+      "field_name": "modality_a_effect",
+      "state": "observed_zero",
+      "observed_value": 0.0,
+      "reason": "Measured zero in abstract fixture."
+    },
+    {
+      "field_name": "modality_b_effect",
+      "state": "not_measured",
+      "observed_value": null,
+      "reason": "Assay not collected; MISS != 0.0."
+    }
+  ]
+}

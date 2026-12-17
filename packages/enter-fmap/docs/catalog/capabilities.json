@@ -1,0 +1,35 @@
+{
+  "capabilities": [
+    {
+      "id": "FMAP-CAP-001",
+      "status": "IMPLEMENTED",
+      "summary": "Typed contracts for evidence bundles, missingness, numerical assessment, identification, calibration, certification, and provenance."
+    },
+    {
+      "id": "FMAP-CAP-002",
+      "status": "IMPLEMENTED",
+      "summary": "Abstract exact observational equivalence partitioning and non-transitive approximate similarity representation."
+    },
+    {
+      "id": "FMAP-CAP-003",
+      "status": "IMPLEMENTED",
+      "summary": "Matrix representation diagnostics distinguishing rank deficiency from corruption and repair from scientific compatibility."
+    },
+    {
+      "id": "FMAP-CAP-004",
+      "status": "IMPLEMENTED",
+      "summary": "Claim-specific certificate verification and duplicate-evidence non-inflation checks."
+    },
+    {
+      "id": "FMAP-CAP-005",
+      "status": "IMPLEMENTED",
+      "summary": "Offline CLI and deterministic JSON/Markdown reporting with python -O invariant enforcement."
+    },
+    {
+      "id": "FMAP-CAP-006",
+      "status": "EXPERIMENTAL_PROPOSAL",
+      "summary": "Fibre-SuSiE, Quarantine-SuSiE, Heralded-cTWAS statistical estimators (non-promotable, unimplemented research programs)."
+    }
+  ],
+  "schema_version": "1.0.0"
+}

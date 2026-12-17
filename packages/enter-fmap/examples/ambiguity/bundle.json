@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0.0",
+  "engine": "ENTER-FMAP",
+  "engine_version": "0.1.0",
+  "result_id": "example-ambiguity-0001",
+  "evidence_origin": "abstract_fixture",
+  "method": {
+    "id": "FMAP-R1",
+    "name": "Fibre-SuSiE",
+    "status": "experimental",
+    "implementation_verified": false
+  },
+  "execution": {
+    "status": "not_executed",
+    "fallback_used": false,
+    "fallback_reason": null,
+    "synthetic_substitution": false
+  },
+  "numerical_assessment": {
+    "status": "not_assessed",
+    "scientific_compatibility_status": "unassessed"
+  },
+  "identification": {
+    "status": "partially_identified",
+    "point_identified": false,
+    "identified_set": [
+      "theta_A",
+      "theta_B"
+    ],
+    "equivalence_witnesses": [
+      {
+        "witness_id": "fibre-001",
+        "kind": "exact_observational",
+        "original_members": [
+          "theta_A",
+          "theta_B"
+        ],
+        "representation_scope": "abstract_observation_law",
+        "transitivity_assumed": true,
+        "assumptions": [
+          "Exact equality of observation law P(theta_A) == P(theta_B)."
+        ],
+        "unresolved_attribution": true
+      }
+    ],
+    "model_assumptions": [
+      "Abstract two-state observation map"
+    ],
+    "limitations": [
+      "Point identification fails on non-trivial observation fibre."
+    ]
+  },
+  "calibration": {
+    "status": "not_assessed",
+    "coverage_guarantee": null
+  },
+  "certification": {
+    "decision": "inconclusive",
+    "certified_claims": []
+  },
+  "governance": {
+    "experimental": true,
+    "promotable": false,
+    "bar_increment": 0,
+    "causal_promotion": false,
+    "clinical_promotion": false
+  },
+  "provenance": {
+    "source_revision": null,
+    "execution_witnesses": [],
+    "artifact_hashes": [],
+    "evidence_sources": [
+      "abstract-fixture-001"
+    ]
+  },
+  "missing_witnesses": []
+}

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "required": [
+    "schema_version",
+    "engine",
+    "engine_version",
+    "result_id",
+    "evidence_origin",
+    "method",
+    "execution",
+    "numerical_assessment",
+    "identification",
+    "calibration",
+    "certification",
+    "governance",
+    "provenance"
+  ],
+  "title": "ENTER-FMAP Evidence Bundle v1",
+  "type": "object"
+}

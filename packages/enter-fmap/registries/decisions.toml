@@ -1,0 +1,16 @@
+schema_version = "1.0.0"
+
+[[decisions]]
+id = "CERTIFIED"
+category = "scientific_decision"
+meaning = "Declared claim satisfies its documented certification requirements within its declared scope."
+
+[[decisions]]
+id = "EXCLUDED"
+category = "scientific_decision"
+meaning = "Declared claim is contradicted under the applicable contract."
+
+[[decisions]]
+id = "INCONCLUSIVE"
+category = "scientific_decision"
+meaning = "Neither certification nor exclusion is justified."
