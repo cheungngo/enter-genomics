@@ -125,9 +125,14 @@ class TestEnterMRv100Plan(unittest.TestCase):
         self.assertEqual(__version__, "1.0.0")
         eco = inspect_sibling_ecosystem(probe=True)
         self.assertEqual(eco["enter-magma"]["candidate_floor"], "1.0.0")
+        expected_core_status = (
+            SiblingParticipationStatus.PROBE_EXECUTED.value
+            if eco["enter-core"]["installed"]
+            else SiblingParticipationStatus.NOT_INSTALLED.value
+        )
         self.assertEqual(
             eco["enter-core"]["participation_status"],
-            SiblingParticipationStatus.NOT_INSTALLED.value,
+            expected_core_status,
         )
         self.assertEqual(EXTRA_STATUS_REGISTRY["bayes"]["status"], "RESERVED")
         self.assertEqual(
