@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0.0",
+  "evidence_id": "ATLAS-ABSTRACT-001",
+  "research_program_id": "ATLAS-R1",
+  "data_origin": "synthetic_validation",
+  "method": {
+    "name": "Boundary-gsMap",
+    "implementation_status": "CONTRACTS_IMPLEMENTED",
+    "experimental": true,
+    "reference_parity": "NOT_VERIFIED"
+  },
+  "observation": {
+    "representation": "abstract_spatial_fixture",
+    "original_membership_preserved": true,
+    "missingness_preserved": true
+  },
+  "observations": [
+    {
+      "observation_id": "OBS-001",
+      "availability": "OBSERVED_ZERO",
+      "value": 0.0,
+      "source_id": "ATLAS-ABSTRACT-001"
+    },
+    {
+      "observation_id": "OBS-002",
+      "availability": "OBSERVED_POSITIVE",
+      "value": 3.0,
+      "source_id": "ATLAS-ABSTRACT-001"
+    },
+    {
+      "observation_id": "OBS-003",
+      "availability": "NOT_ASSAYED",
+      "value": null,
+      "source_id": "ATLAS-ABSTRACT-001",
+      "reason": "Outside declared panel"
+    }
+  ],
+  "geometry": {
+    "coordinate_frame": "ABSTRACT_2D",
+    "boundary_provenance": "DECLARED",
+    "directional_sensitivity": "NOT_ASSESSED",
+    "registration_status": "COORDINATES_AVAILABLE",
+    "indirect_mixing_assessed": false
+  },
+  "independence": {
+    "n_observations": 1000,
+    "n_cells": 0,
+    "n_spots": 1000,
+    "n_sections": 12,
+    "n_slides": 4,
+    "n_specimens": 3,
+    "n_unique_donors": 3,
+    "n_primary_atlases": 1,
+    "n_primary_gwas": 1,
+    "n_independent_gwas": 1,
+    "n_analysis_methods": 3
+  },
+  "annotation_weights": [
+    0.97,
+    0.01,
+    0.01,
+    0.01
+  ],
+  "dependence": {
+    "spatial_dependence": "PRESENT",
+    "independent_replication": "NOT_ESTABLISHED"
+  },
+  "identification": {
+    "status": "INCONCLUSIVE",
+    "unique_localization": null,
+    "alternative_explanations_preserved": true
+  },
+  "calibration": {
+    "marginal": "NOT_ASSESSED",
+    "regional": "NOT_ASSESSED",
+    "joint": "NOT_ASSESSED"
+  },
+  "governance": {
+    "bar_increment": 0,
+    "experimental": true,
+    "promotable": false,
+    "causal_promotion": false,
+    "clinical_promotion": false
+  }
+}

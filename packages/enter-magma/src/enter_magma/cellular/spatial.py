@@ -373,7 +373,7 @@ def _run_spatial_regression(
                 mean_tau_star=Lifted.observed(mean_tau),
                 cert_interval=ci,
                 estimator_kind=estimator_kind,
-                regional_se_kind="block_jackknife_plus_spot_dispersion" if r2_matrix is not None else "naive_spot_dispersion_uncalibrated",
+                regional_se_kind="spot_dispersion_heuristic_uncalibrated" if r2_matrix is not None else "naive_spot_dispersion_uncalibrated",
             )
         )
 
@@ -391,8 +391,32 @@ def gsmap_spatial_bridge(
     n_gwas: int,
     n_ld: int,
     ld_matrix: np.ndarray | None = None,
+    requested_method: str | None = None,
+    fallback_policy: str = "allow",
 ) -> tuple[tuple[GSMapSpotResult, ...], tuple[GSMapRegionResult, ...]]:
-    """Dispatch to ``spatial_sldsc_bridge`` when ``ld_matrix`` is supplied, else ``spatial_annotation_ols`` (MAG-705)."""
+    """Dispatch to ``spatial_sldsc_bridge`` when ``ld_matrix`` is supplied, else ``spatial_annotation_ols`` (MAG-705).
+
+    When ``requested_method="spatial.sldsc_bridge.v1"`` and ``fallback_policy="forbid"``,
+    missing ``ld_matrix`` raises ValueError("REQUESTED_METHOD_UNAVAILABLE: ...") rather than
+    silently substituting descriptive OLS (ENTER-ATLAS PR 6).
+    """
+    if fallback_policy not in ("allow", "forbid"):
+        raise ValueError(f"fallback_policy must be 'allow' or 'forbid', got {fallback_policy!r}.")
+    if requested_method == "spatial.sldsc_bridge.v1" and ld_matrix is None and fallback_policy == "forbid":
+        raise ValueError(
+            "REQUESTED_METHOD_UNAVAILABLE: spatial.sldsc_bridge.v1 requires ld_matrix and fallback_policy='forbid'."
+        )
+    if requested_method == "spatial.annotation_ols.v1":
+        return spatial_annotation_ols(
+            spot_gss,
+            spot_ids,
+            region_ids,
+            snp_to_gene_weights,
+            gwas_chi2,
+            baseline_ld_scores,
+            n_gwas=n_gwas,
+            n_ld=n_ld,
+        )
     if ld_matrix is not None:
         return spatial_sldsc_bridge(
             spot_gss,

@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 import hashlib
-import json
 from dataclasses import dataclass
 from enum import Enum
 from typing import Any, Sequence
@@ -213,6 +212,34 @@ class MatrixCertificate:
         }
 
 
+def _verify_parent_transform_inputs(
+    matrix: np.ndarray,
+    effects: np.ndarray,
+    variants: Sequence[CanonicalVariant],
+    cert: MatrixCertificate,
+    *,
+    expected_kind: MatrixKind | None = None,
+) -> tuple[np.ndarray, np.ndarray]:
+    arr = np.asarray(matrix, dtype=np.float64)
+    eff = np.asarray(effects, dtype=np.float64)
+    n = len(variants)
+    if arr.ndim != 2 or arr.shape != (n, n):
+        raise MatrixCertificateError(
+            f"Matrix shape {arr.shape} does not match square variant count ({n}, {n})."
+        )
+    if eff.ndim != 1 or eff.shape[0] != n:
+        raise MatrixCertificateError(
+            f"Effects vector shape {eff.shape} does not match variant count ({n},)."
+        )
+    orig_u = VariantUniverse.from_variants(
+        f"{cert.matrix_id}:parent_check",
+        variants,
+        source_dataset=cert.matrix_id,
+    )
+    cert.verify(arr, orig_u, expected_kind=expected_kind)
+    return arr, eff
+
+
 def reorient_alleles(
     matrix: np.ndarray,
     effects: np.ndarray,
@@ -220,13 +247,18 @@ def reorient_alleles(
     flip_mask: Sequence[bool],
     cert: MatrixCertificate,
 ) -> tuple[np.ndarray, np.ndarray, tuple[CanonicalVariant, ...], MatrixCertificate]:
-    """Co-transform signed LD R' = D R D and effects beta' = D beta with a derived certificate."""
-    if cert.matrix_kind != MatrixKind.SIGNED_LD_R:
-        raise MatrixCertificateError("Allele reorientation requires a SIGNED_LD_R matrix certificate.")
+    """Co-transform signed LD R' = D R D and effects beta' = D beta with verified parent certificate."""
+    arr, eff = _verify_parent_transform_inputs(
+        matrix, effects, variants, cert, expected_kind=MatrixKind.SIGNED_LD_R
+    )
+    if len(flip_mask) != len(variants):
+        raise MatrixCertificateError(
+            f"flip_mask length ({len(flip_mask)}) does not match variant count ({len(variants)})."
+        )
     signs = np.where(np.asarray(flip_mask, dtype=bool), -1.0, 1.0)
     d = np.diag(signs)
-    r_prime = d @ np.asarray(matrix, dtype=np.float64) @ d
-    b_prime = signs * np.asarray(effects, dtype=np.float64)
+    r_prime = d @ arr @ d
+    b_prime = signs * eff
     new_variants = tuple(v.flipped() if f else v for v, f in zip(variants, flip_mask))
     new_u = VariantUniverse.from_variants(
         f"{cert.matrix_id}:reoriented",
@@ -254,12 +286,19 @@ def permute_ld_and_effects(
     perm: Sequence[int],
     cert: MatrixCertificate,
 ) -> tuple[np.ndarray, np.ndarray, tuple[CanonicalVariant, ...], MatrixCertificate]:
-    """Co-transform R' = P R P^T and beta' = P beta with a derived certificate."""
-    idx = np.asarray(perm, dtype=int)
-    arr = np.asarray(matrix, dtype=np.float64)
+    """Co-transform R' = P R P^T and beta' = P beta for a verified complete bijection perm."""
+    arr, eff = _verify_parent_transform_inputs(matrix, effects, variants, cert)
+    n = len(variants)
+    perm_list = [int(i) for i in perm]
+    if len(perm_list) != n or set(perm_list) != set(range(n)):
+        raise MatrixCertificateError(
+            f"perm must be a complete bijection of 0..{n - 1} (no duplicates, omissions, or out-of-range indices); "
+            f"got {perm_list!r}. Use subset_ld_and_effects for subset selection."
+        )
+    idx = np.asarray(perm_list, dtype=int)
     r_prime = arr[np.ix_(idx, idx)]
-    b_prime = np.asarray(effects, dtype=np.float64)[idx]
-    new_variants = tuple(variants[i] for i in idx)
+    b_prime = eff[idx]
+    new_variants = tuple(variants[i] for i in perm_list)
     new_u = VariantUniverse.from_variants(
         f"{cert.matrix_id}:permuted",
         new_variants,
@@ -277,3 +316,48 @@ def permute_ld_and_effects(
         transformations=cert.transformations + ("permutation:P*R*P.T",),
     )
     return r_prime, b_prime, new_variants, new_cert
+
+
+def subset_ld_and_effects(
+    matrix: np.ndarray,
+    effects: np.ndarray,
+    variants: Sequence[CanonicalVariant],
+    indices: Sequence[int],
+    cert: MatrixCertificate,
+    *,
+    reason: str = "variant_subset_selection",
+) -> tuple[np.ndarray, np.ndarray, tuple[CanonicalVariant, ...], MatrixCertificate]:
+    """Explicit subset selection (distinct from bijection permutation) with parent certificate verification."""
+    arr, eff = _verify_parent_transform_inputs(matrix, effects, variants, cert)
+    n = len(variants)
+    idx_list = [int(i) for i in indices]
+    if not idx_list:
+        raise MatrixCertificateError("Subset selection requires at least one variant index.")
+    if any(i < 0 or i >= n for i in idx_list):
+        raise MatrixCertificateError(f"Subset indices out of range 0..{n - 1}: {idx_list!r}")
+    if len(set(idx_list)) != len(idx_list):
+        raise MatrixCertificateError(f"Subset selection cannot contain duplicate indices: {idx_list!r}")
+
+    idx = np.asarray(idx_list, dtype=int)
+    r_sub = arr[np.ix_(idx, idx)]
+    b_sub = eff[idx]
+    new_variants = tuple(variants[i] for i in idx_list)
+    excluded = tuple(variants[i].variant_id for i in range(n) if i not in set(idx_list))
+    new_u = VariantUniverse.from_variants(
+        f"{cert.matrix_id}:subset",
+        new_variants,
+        source_dataset=cert.matrix_id,
+        selection_history=(reason,),
+        exclusions=excluded,
+    )
+    new_cert = MatrixCertificate.issue(
+        r_sub,
+        matrix_id=f"{cert.matrix_id}:subset",
+        matrix_kind=cert.matrix_kind,
+        universe=new_u,
+        reference_population=cert.reference_population,
+        sample_size=cert.sample_size,
+        parent_certificate=cert.matrix_sha256,
+        transformations=cert.transformations + (f"subset_selection:{reason}",),
+    )
+    return r_sub, b_sub, new_variants, new_cert

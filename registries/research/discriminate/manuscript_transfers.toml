@@ -1,0 +1,12 @@
+schema_version = "1.0.0"
+initiative = "ENTER-DISCRIMINATE"
+
+[[transfers]]
+id = "TR-DISC-001"
+manuscript_id = "ALGOS-A-V11"
+target_program = "DISC-R11"
+transfer_status = "ABSTRACT_FORMULATED"
+target_proof_reviewed = false
+numerical_constant_transferred = false
+target_statistical_theorem_proved = false
+bar_increment = 0

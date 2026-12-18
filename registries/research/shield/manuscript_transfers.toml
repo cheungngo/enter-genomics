@@ -1,0 +1,422 @@
+schema_version = "1.0.0"
+initiative = "ENTER-SHIELD"
+
+[[transfers]]
+id = "SHIELD-TRANSFER-001"
+transfer_id = "SHIELD-TRANSFER-001"
+source_manuscript = "En08-ST-DSS-CERT"
+source_version = "10"
+target_program = "SHIELD-R1"
+proposed_object = "SpectralBracketAssessment"
+proposed_inspiration = "Spectral limitations and incomplete brackets"
+source_description_reviewed = true
+source_proof_independently_verified = false
+transfer_status = "ANALOGY_DECLARED"
+target_statistical_theorem_proved = false
+target_proof_reviewed = false
+target_formally_verified = false
+implementation_verified = false
+statistical_calibration = false
+empirical_validation = false
+numerical_constant_transferred = false
+bar_increment = 0
+limitations = ["No universal 5/9 local correlation ceiling or inherited local heritability bound."]
+
+[[transfers]]
+id = "SHIELD-TRANSFER-002"
+transfer_id = "SHIELD-TRANSFER-002"
+source_manuscript = "Red06-J"
+source_version = "1"
+target_program = "SHIELD-R5"
+proposed_object = "MatrixInertiaWitness"
+proposed_inspiration = "Inertia changes under diagonal modification"
+source_description_reviewed = true
+source_proof_independently_verified = false
+transfer_status = "ANALOGY_DECLARED"
+target_statistical_theorem_proved = false
+target_proof_reviewed = false
+target_formally_verified = false
+implementation_verified = false
+statistical_calibration = false
+empirical_validation = false
+numerical_constant_transferred = false
+bar_increment = 0
+limitations = ["Repaired matrix is a distinct mathematical object; source (14,1,0) inertia does not transfer."]
+
+[[transfers]]
+id = "SHIELD-TRANSFER-003"
+transfer_id = "SHIELD-TRANSFER-003"
+source_manuscript = "Enter-Core-Formal-Bridge-0"
+source_version = "3.11"
+target_program = "SHIELD-R8"
+proposed_object = "FormalTransferRecord"
+proposed_inspiration = "Formal and computational maturity separation"
+source_description_reviewed = true
+source_proof_independently_verified = false
+transfer_status = "ANALOGY_DECLARED"
+target_statistical_theorem_proved = false
+target_proof_reviewed = false
+target_formally_verified = false
+implementation_verified = false
+statistical_calibration = false
+empirical_validation = false
+numerical_constant_transferred = false
+bar_increment = 0
+limitations = ["Mathematical bridge note is not a Lean kernel check."]
+
+[[transfers]]
+id = "SHIELD-TRANSFER-004"
+transfer_id = "SHIELD-TRANSFER-004"
+source_manuscript = "Process-Converse-A"
+source_version = "1"
+target_program = "SHIELD-R1"
+proposed_object = "SpectatorDependenceAssessment"
+proposed_inspiration = "Correlated auxiliary information exposes hidden differences"
+source_description_reviewed = true
+source_proof_independently_verified = false
+transfer_status = "ANALOGY_DECLARED"
+target_statistical_theorem_proved = false
+target_proof_reviewed = false
+target_formally_verified = false
+implementation_verified = false
+statistical_calibration = false
+empirical_validation = false
+numerical_constant_transferred = false
+bar_increment = 0
+limitations = ["External-dependence discrepancy does not uniquely identify assortative mating."]
+
+[[transfers]]
+id = "SHIELD-TRANSFER-005"
+transfer_id = "SHIELD-TRANSFER-005"
+source_manuscript = "Oai227-A"
+source_version = "1"
+target_program = "SHIELD-R1"
+proposed_object = "DistributionSensitivityAudit"
+proposed_inspiration = "Different distributional families may remain distinguishable"
+source_description_reviewed = true
+source_proof_independently_verified = false
+transfer_status = "ANALOGY_DECLARED"
+target_statistical_theorem_proved = false
+target_proof_reviewed = false
+target_formally_verified = false
+implementation_verified = false
+statistical_calibration = false
+empirical_validation = false
+numerical_constant_transferred = false
+bar_increment = 0
+limitations = ["Latent-distribution TV distance does not automatically quantify observed-statistic error."]
+
+[[transfers]]
+id = "SHIELD-TRANSFER-006"
+transfer_id = "SHIELD-TRANSFER-006"
+source_manuscript = "Oai265-A"
+source_version = "1"
+target_program = "SHIELD-R2"
+proposed_object = "NetworkBoundaryAssessment"
+proposed_inspiration = "Boundary and growth contributions"
+source_description_reviewed = true
+source_proof_independently_verified = false
+transfer_status = "ANALOGY_DECLARED"
+target_statistical_theorem_proved = false
+target_proof_reviewed = false
+target_formally_verified = false
+implementation_verified = false
+statistical_calibration = false
+empirical_validation = false
+numerical_constant_transferred = false
+bar_increment = 0
+limitations = ["Boundary fraction alone is not a certified biological significance test."]
+
+[[transfers]]
+id = "SHIELD-TRANSFER-007"
+transfer_id = "SHIELD-TRANSFER-007"
+source_manuscript = "Oai211-A"
+source_version = "1"
+target_program = "SHIELD-R2"
+proposed_object = "RootAttributionAssessment"
+proposed_inspiration = "Aggregate concentration versus individual attribution"
+source_description_reviewed = true
+source_proof_independently_verified = false
+transfer_status = "ANALOGY_DECLARED"
+target_statistical_theorem_proved = false
+target_proof_reviewed = false
+target_formally_verified = false
+implementation_verified = false
+statistical_calibration = false
+empirical_validation = false
+numerical_constant_transferred = false
+bar_increment = 0
+limitations = ["Module-level enrichment does not identify individual member genes."]
+
+[[transfers]]
+id = "SHIELD-TRANSFER-008"
+transfer_id = "SHIELD-TRANSFER-008"
+source_manuscript = "Psy03-A"
+source_version = "1"
+target_program = "SHIELD-R2"
+proposed_object = "PruningSensitivityAssessment"
+proposed_inspiration = "Ranking and evaluation stability"
+source_description_reviewed = true
+source_proof_independently_verified = false
+transfer_status = "ANALOGY_DECLARED"
+target_statistical_theorem_proved = false
+target_proof_reviewed = false
+target_formally_verified = false
+implementation_verified = false
+statistical_calibration = false
+empirical_validation = false
+numerical_constant_transferred = false
+bar_increment = 0
+limitations = ["Neural pruning stability results do not establish gene-network schedule invariance."]
+
+[[transfers]]
+id = "SHIELD-TRANSFER-009"
+transfer_id = "SHIELD-TRANSFER-009"
+source_manuscript = "Psy01-A"
+source_version = "1"
+target_program = "SHIELD-R2"
+proposed_object = "NestedSelectionWitness"
+proposed_inspiration = "Nested selection and margin restrictions"
+source_description_reviewed = true
+source_proof_independently_verified = false
+transfer_status = "ANALOGY_DECLARED"
+target_statistical_theorem_proved = false
+target_proof_reviewed = false
+target_formally_verified = false
+implementation_verified = false
+statistical_calibration = false
+empirical_validation = false
+numerical_constant_transferred = false
+bar_increment = 0
+limitations = ["Fixed-order nesting does not imply adaptive re-ranking invariance."]
+
+[[transfers]]
+id = "SHIELD-TRANSFER-010"
+transfer_id = "SHIELD-TRANSFER-010"
+source_manuscript = "Oai280-C"
+source_version = "1"
+target_program = "SHIELD-R2"
+proposed_object = "NetworkScopeAssessment"
+proposed_inspiration = "Failure within one declared interface"
+source_description_reviewed = true
+source_proof_independently_verified = false
+transfer_status = "ANALOGY_DECLARED"
+target_statistical_theorem_proved = false
+target_proof_reviewed = false
+target_formally_verified = false
+implementation_verified = false
+statistical_calibration = false
+empirical_validation = false
+numerical_constant_transferred = false
+bar_increment = 0
+limitations = ["Failure within one network representation is not universal biological absence."]
+
+[[transfers]]
+id = "SHIELD-TRANSFER-011"
+transfer_id = "SHIELD-TRANSFER-011"
+source_manuscript = "V-DST-G"
+source_version = "1"
+target_program = "SHIELD-R3"
+proposed_object = "TransferUncertaintyBudget"
+proposed_inspiration = "Calibration versus finite-observation uncertainty"
+source_description_reviewed = true
+source_proof_independently_verified = false
+transfer_status = "ANALOGY_DECLARED"
+target_statistical_theorem_proved = false
+target_proof_reviewed = false
+target_formally_verified = false
+implementation_verified = false
+statistical_calibration = false
+empirical_validation = false
+numerical_constant_transferred = false
+bar_increment = 0
+limitations = ["Uncorrelated variance summation is prohibited when error covariance is unknown."]
+
+[[transfers]]
+id = "SHIELD-TRANSFER-012"
+transfer_id = "SHIELD-TRANSFER-012"
+source_manuscript = "Big06-B"
+source_version = "1"
+target_program = "SHIELD-R3"
+proposed_object = "DistributionalRiskAssessment"
+proposed_inspiration = "Distributional indistinguishability and decision risk"
+source_description_reviewed = true
+source_proof_independently_verified = false
+transfer_status = "ANALOGY_DECLARED"
+target_statistical_theorem_proved = false
+target_proof_reviewed = false
+target_formally_verified = false
+implementation_verified = false
+statistical_calibration = false
+empirical_validation = false
+numerical_constant_transferred = false
+bar_increment = 0
+limitations = ["The 1-eta relative-risk constant is not a universal PRS borrowing weight."]
+
+[[transfers]]
+id = "SHIELD-TRANSFER-013"
+transfer_id = "SHIELD-TRANSFER-013"
+source_manuscript = "Big03-A"
+source_version = "1"
+target_program = "SHIELD-R3"
+proposed_object = "RelativeScalingAssessment"
+proposed_inspiration = "Relative-error sensitivity"
+source_description_reviewed = true
+source_proof_independently_verified = false
+transfer_status = "ANALOGY_DECLARED"
+target_statistical_theorem_proved = false
+target_proof_reviewed = false
+target_formally_verified = false
+implementation_verified = false
+statistical_calibration = false
+empirical_validation = false
+numerical_constant_transferred = false
+bar_increment = 0
+limitations = ["tanh(|p| artanh delta) is not a PRS borrowing ceiling."]
+
+[[transfers]]
+id = "SHIELD-TRANSFER-014"
+transfer_id = "SHIELD-TRANSFER-014"
+source_manuscript = "Dual-Ledger-Host-Transfer-A"
+source_version = "1"
+target_program = "SHIELD-R3"
+proposed_object = "DirectedTransferContract"
+proposed_inspiration = "Directed transfer and transformed quantities"
+source_description_reviewed = true
+source_proof_independently_verified = false
+transfer_status = "ANALOGY_DECLARED"
+target_statistical_theorem_proved = false
+target_proof_reviewed = false
+target_formally_verified = false
+implementation_verified = false
+statistical_calibration = false
+empirical_validation = false
+numerical_constant_transferred = false
+bar_increment = 0
+limitations = ["Cosmological A^4 sqrt(D) and A^6 sqrt(D) weights do not transfer to population genetics."]
+
+[[transfers]]
+id = "SHIELD-TRANSFER-015"
+transfer_id = "SHIELD-TRANSFER-015"
+source_manuscript = "En10-B"
+source_version = "1"
+target_program = "SHIELD-R3"
+proposed_object = "StackingIdentifiabilityAssessment"
+proposed_inspiration = "Overlap and competing components"
+source_description_reviewed = true
+source_proof_independently_verified = false
+transfer_status = "ANALOGY_DECLARED"
+target_statistical_theorem_proved = false
+target_proof_reviewed = false
+target_formally_verified = false
+implementation_verified = false
+statistical_calibration = false
+empirical_validation = false
+numerical_constant_transferred = false
+bar_increment = 0
+limitations = ["Combined prediction stability is distinct from component weight identifiability."]
+
+[[transfers]]
+id = "SHIELD-TRANSFER-016"
+transfer_id = "SHIELD-TRANSFER-016"
+source_manuscript = "XVI-O1-ST"
+source_version = "1"
+target_program = "SHIELD-R4"
+proposed_object = "SignedRepresentationWitness"
+proposed_inspiration = "Representation and sign-integrity checks"
+source_description_reviewed = true
+source_proof_independently_verified = false
+transfer_status = "ANALOGY_DECLARED"
+target_statistical_theorem_proved = false
+target_proof_reviewed = false
+target_formally_verified = false
+implementation_verified = false
+statistical_calibration = false
+empirical_validation = false
+numerical_constant_transferred = false
+bar_increment = 0
+limitations = ["Spectral checks cannot detect sign flips when R = I."]
+
+[[transfers]]
+id = "SHIELD-TRANSFER-017"
+transfer_id = "SHIELD-TRANSFER-017"
+source_manuscript = "X-A-ST"
+source_version = "1"
+target_program = "SHIELD-R4"
+proposed_object = "BoundaryApplicabilityAudit"
+proposed_inspiration = "Restricted preflight and boundary counterexamples"
+source_description_reviewed = true
+source_proof_independently_verified = false
+transfer_status = "ANALOGY_DECLARED"
+target_statistical_theorem_proved = false
+target_proof_reviewed = false
+target_formally_verified = false
+implementation_verified = false
+statistical_calibration = false
+empirical_validation = false
+numerical_constant_transferred = false
+bar_increment = 0
+limitations = ["Applying a diagnostic outside its declared domain must yield inconclusive or applicability warning."]
+
+[[transfers]]
+id = "SHIELD-TRANSFER-018"
+transfer_id = "SHIELD-TRANSFER-018"
+source_manuscript = "X-Residual-B"
+source_version = "1"
+target_program = "SHIELD-R4"
+proposed_object = "DefectClassification"
+proposed_inspiration = "Mathematical discrepancy versus observed anomaly"
+source_description_reviewed = true
+source_proof_independently_verified = false
+transfer_status = "ANALOGY_DECLARED"
+target_statistical_theorem_proved = false
+target_proof_reviewed = false
+target_formally_verified = false
+implementation_verified = false
+statistical_calibration = false
+empirical_validation = false
+numerical_constant_transferred = false
+bar_increment = 0
+limitations = ["Statistical residual alone does not prove an allele flip or data corruption."]
+
+[[transfers]]
+id = "SHIELD-TRANSFER-019"
+transfer_id = "SHIELD-TRANSFER-019"
+source_manuscript = "Series-Red06-Enter-A"
+source_version = "1"
+target_program = "SHIELD-R4"
+proposed_object = "MatrixDiscrepancyWitness"
+proposed_inspiration = "Robust matrix representation assessment"
+source_description_reviewed = true
+source_proof_independently_verified = false
+transfer_status = "ANALOGY_DECLARED"
+target_statistical_theorem_proved = false
+target_proof_reviewed = false
+target_formally_verified = false
+implementation_verified = false
+statistical_calibration = false
+empirical_validation = false
+numerical_constant_transferred = false
+bar_increment = 0
+limitations = ["Numerical conditioning does not establish empirical reference validity."]
+
+[[transfers]]
+id = "SHIELD-TRANSFER-020"
+transfer_id = "SHIELD-TRANSFER-020"
+source_manuscript = "Oai290-A"
+source_version = "1"
+target_program = "SHIELD-R4"
+proposed_object = "AssessmentComposition"
+proposed_inspiration = "Composition of separately scoped assessments"
+source_description_reviewed = true
+source_proof_independently_verified = false
+transfer_status = "ANALOGY_DECLARED"
+target_statistical_theorem_proved = false
+target_proof_reviewed = false
+target_formally_verified = false
+implementation_verified = false
+statistical_calibration = false
+empirical_validation = false
+numerical_constant_transferred = false
+bar_increment = 0
+limitations = ["Passing one check layer does not override missingness or defects in another."]

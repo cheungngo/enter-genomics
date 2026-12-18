@@ -1,10 +1,9 @@
-"""Offline ENTER Scientific Companion report generator (EG-023 / 24 sections / 3 modes)."""
+"""Offline ENTER Scientific Companion report generator (EG-023 / EG-718 / 24 sections / 3 modes)."""
 
 from __future__ import annotations
 
 import html
 import json
-from pathlib import Path
 from typing import Any
 
 from enter_genomics.version import BAR_INCREMENT, ENTER_SIS_VERSION, __version__
@@ -47,6 +46,16 @@ def build_companion_model(bundle_data: dict[str, Any], *, mode: str = "grounded"
     indep = evidence.get("graph", {}).get("independence_summary", {})
     contradictions = evidence.get("contradictions", [])
     obligations = evidence.get("open_obligations", [])
+    abstentions = bundle_data.get("abstentions", [])
+    exec_mode = str(study.get("mode", "synthetic_validation"))
+
+    # Automatic proposal / non-empirical banner (EG-718)
+    proposal_banner: str | None = None
+    if exec_mode in {"synthetic_validation", "abstract_contract_validation", "experimental_research"}:
+        proposal_banner = (
+            f"PROPOSAL / NON-EMPIRICAL EXECUTION BANNER (EG-718): execution_mode={exec_mode}. "
+            f"Results are quarantined for contract or synthetic verification only; BAR_INCREMENT = {BAR_INCREMENT}."
+        )
 
     if mode == "grounded":
         narrative = (
@@ -74,9 +83,11 @@ def build_companion_model(bundle_data: dict[str, Any], *, mode: str = "grounded"
         "study_id": study.get("study_id"),
         "title": study.get("title"),
         "plan_digest": study.get("plan_digest"),
+        "proposal_banner": proposal_banner,
         "narrative_summary": narrative,
         "numerical_results": ledgers.get("statistical", []),
         "independence_summary": indep,
+        "abstentions": abstentions,
         "contradictions": contradictions,
         "open_obligations": obligations,
         "sections": [{"number": num, "title": title} for num, title in COMPANION_SECTIONS],
@@ -90,6 +101,10 @@ def render_companion_html(bundle_data: dict[str, Any], *, mode: str = "grounded"
     title = esc(str(model.get("title", "ENTER-Genomics Study")))
     plan_digest = esc(str(model.get("plan_digest", "")))
     indep = model["independence_summary"]
+    banner_html = ""
+    if model.get("proposal_banner"):
+        banner_html = f'<div class="banner">{esc(str(model["proposal_banner"]))}</div>'
+
     stat_rows = []
     for r in model["numerical_results"]:
         stat_rows.append(
@@ -121,22 +136,24 @@ def render_companion_html(bundle_data: dict[str, Any], *, mode: str = "grounded"
 body {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; color: #0f172a; background: #fff; max-width: 1080px; margin: 0 auto; padding: 32px 24px; line-height: 1.55; }}
 h1 {{ font-size: 28px; margin: 0 0 8px; }}
 h2 {{ font-size: 20px; margin: 32px 0 12px; border-top: 1px solid #cbd5e1; padding-top: 16px; }}
-.meta {{ font-family: ui-monospace, monospace; font-size: 13px; color: #475569; margin-bottom: 20px; }}
+.meta {{ font-family: ui-monospace, monospace; font-size: 13px; color: #475569; margin-bottom: 16px; }}
+.banner {{ background: #fef3c7; border-left: 4px solid #d97706; padding: 12px 16px; margin: 16px 0; font-size: 13.5px; color: #92400e; }}
 .nav {{ columns: 3; list-style: none; padding: 0; font-size: 13px; }}
 .nav li {{ margin-bottom: 4px; }}
 table {{ width: 100%; border-collapse: collapse; font-size: 13.5px; margin-top: 12px; }}
 th, td {{ text-align: left; padding: 8px 10px; border-bottom: 1px solid #e2e8f0; vertical-align: top; }}
-th {{ border-top: 2px solid #0f172a; border-bottom: 1px solid #0f172a; font-family: ui-monospace, monospace; font-size: 12px; }}
+th {{ border-top: 2px solid #0f172a; border-bottom: 2px solid #0f172a; font-family: ui-monospace, monospace; font-size: 12px; }}
 code {{ font-family: ui-monospace, monospace; font-size: 12.5px; }}
 </style>
 </head>
 <body>
 <h1>ENTER-Genomics Scientific Companion — {title}</h1>
 <div class="meta">Study: {study_id} | Mode: {esc(mode)} | ENTER-SIS {ENTER_SIS_VERSION} | Plan Digest: {plan_digest[:16]} | BAR_INCREMENT = {BAR_INCREMENT} | Offline Static Report</div>
+{banner_html}
 
 <h2 id="sec-01">01 Overview &amp; Study Readiness</h2>
 <p>{esc(model["narrative_summary"])}</p>
-<p><strong>Independent Primary Datasets:</strong> {indep.get("independent_primary_datasets", 0)} | <strong>Total Analysis Methods:</strong> {indep.get("total_analysis_methods", 0)} | <strong>Causal Assumptions:</strong> UNRESOLVED | <strong>Clinical Evidence:</strong> NOT_EVALUATED | <strong>BAR_INCREMENT:</strong> {BAR_INCREMENT}</p>
+<p><strong>Independent Primary Datasets:</strong> {indep.get("independent_primary_datasets", 0)} | <strong>Unknown Dependence Pairs:</strong> {indep.get("unknown_dependence_pairs", 0)} | <strong>Total Analysis Methods:</strong> {indep.get("total_analysis_methods", 0)} | <strong>Abstentions:</strong> {len(model["abstentions"])} | <strong>Causal Assumptions:</strong> UNRESOLVED | <strong>Clinical Evidence:</strong> NOT_EVALUATED | <strong>BAR_INCREMENT:</strong> {BAR_INCREMENT}</p>
 
 <h2>Navigation (24 Registered Companion Sections)</h2>
 <ul class="nav">{sec_nav}</ul>

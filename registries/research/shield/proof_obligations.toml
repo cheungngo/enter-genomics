@@ -1,0 +1,338 @@
+schema_version = "1.0.0"
+initiative = "ENTER-SHIELD"
+
+[[obligations]]
+id = "S1-PO-001"
+program = "SHIELD-R1"
+statement = "Define the local genetic target"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S1-PO-002"
+program = "SHIELD-R1"
+statement = "Define the statistical model and null hypothesis"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S1-PO-003"
+program = "SHIELD-R1"
+statement = "State conditions for local covariance identification"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S1-PO-004"
+program = "SHIELD-R1"
+statement = "Establish conditions for correlation denominator adequacy"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S1-PO-005"
+program = "SHIELD-R1"
+statement = "Define spectral projection loss"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S1-PO-006"
+program = "SHIELD-R1"
+statement = "Establish a target-specific approximation bound"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S1-PO-007"
+program = "SHIELD-R1"
+statement = "Characterize reference-sample uncertainty"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S1-PO-008"
+program = "SHIELD-R1"
+statement = "Define extended observation and dependence information"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S1-PO-009"
+program = "SHIELD-R1"
+statement = "Characterize alternative explanations for long-range discrepancy"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S1-PO-010"
+program = "SHIELD-R1"
+statement = "Establish the applicability of any knockoff comparison"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S1-PO-011"
+program = "SHIELD-R1"
+statement = "Establish statistical calibration under the declared model"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S1-PO-012"
+program = "SHIELD-R1"
+statement = "Distinguish local inference from shared causal-variant identification"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S2-PO-001"
+program = "SHIELD-R2"
+statement = "Define network semantics"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S2-PO-002"
+program = "SHIELD-R2"
+statement = "Define node and edge universes"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S2-PO-003"
+program = "SHIELD-R2"
+statement = "Establish applicability of boundary measures"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S2-PO-004"
+program = "SHIELD-R2"
+statement = "Define neighborhood-growth quantities"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S2-PO-005"
+program = "SHIELD-R2"
+statement = "Distinguish network concentration from genetic association"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S2-PO-006"
+program = "SHIELD-R2"
+statement = "Establish fixed-ranking nesting"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S2-PO-007"
+program = "SHIELD-R2"
+statement = "Characterize adaptive ranking non-invariance"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S2-PO-008"
+program = "SHIELD-R2"
+statement = "Define module selection history"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S2-PO-009"
+program = "SHIELD-R2"
+statement = "Establish applicable evaluation independence"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S2-PO-010"
+program = "SHIELD-R2"
+statement = "Demonstrate aggregate-to-component non-identification"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S2-PO-011"
+program = "SHIELD-R2"
+statement = "Account for network representation dependence"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S2-PO-012"
+program = "SHIELD-R2"
+statement = "Define evidence required for gene-level attribution"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S3-PO-001"
+program = "SHIELD-R3"
+statement = "Define source and target populations"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S3-PO-002"
+program = "SHIELD-R3"
+statement = "Define the target prediction functional"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S3-PO-003"
+program = "SHIELD-R3"
+statement = "Define transfer direction"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S3-PO-004"
+program = "SHIELD-R3"
+statement = "Define phenotype and measurement comparability"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S3-PO-005"
+program = "SHIELD-R3"
+statement = "Distinguish feature and joint distributional distance"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S3-PO-006"
+program = "SHIELD-R3"
+statement = "Specify a target-appropriate decision loss"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S3-PO-007"
+program = "SHIELD-R3"
+statement = "Establish any applicable transfer-risk bound"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S3-PO-008"
+program = "SHIELD-R3"
+statement = "Characterize reference calibration uncertainty"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S3-PO-009"
+program = "SHIELD-R3"
+statement = "Characterize target sampling uncertainty"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S3-PO-010"
+program = "SHIELD-R3"
+statement = "Define ensemble component identifiability"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S3-PO-011"
+program = "SHIELD-R3"
+statement = "Establish evaluation independence"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S3-PO-012"
+program = "SHIELD-R3"
+statement = "Independently assess prediction calibration and limitations"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S4-PO-001"
+program = "SHIELD-R4"
+statement = "Define canonical variant identity"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S4-PO-002"
+program = "SHIELD-R4"
+statement = "Establish signed representation invariance"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S4-PO-003"
+program = "SHIELD-R4"
+statement = "Establish joint permutation invariance"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S4-PO-004"
+program = "SHIELD-R4"
+statement = "Demonstrate signed information loss under squaring"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S4-PO-005"
+program = "SHIELD-R4"
+statement = "Characterize detectable and undetectable orientation errors"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S4-PO-006"
+program = "SHIELD-R4"
+statement = "Define matrix numerical validity"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S4-PO-007"
+program = "SHIELD-R4"
+statement = "Define reference compatibility"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S4-PO-008"
+program = "SHIELD-R4"
+statement = "Establish diagnostic applicability domains"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S4-PO-009"
+program = "SHIELD-R4"
+statement = "Characterize boundary-context limitations"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S4-PO-010"
+program = "SHIELD-R4"
+statement = "Distinguish statistical discrepancy from verified defect"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S4-PO-011"
+program = "SHIELD-R4"
+statement = "Establish scientific behavior of three-state adjudication"
+status = "OPEN"
+bar_increment = 0
+
+[[obligations]]
+id = "S4-PO-012"
+program = "SHIELD-R4"
+statement = "Characterize downstream selection and uncertainty consequences"
+status = "OPEN"
+bar_increment = 0

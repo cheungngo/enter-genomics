@@ -345,6 +345,131 @@
           "choices": [
             "inspect",
             "validate",
+            "audit-observations",
+            "audit-geometry",
+            "audit-boundaries",
+            "audit-registration",
+            "audit-coverage",
+            "audit-dependence",
+            "audit-annotations",
+            "audit-independence",
+            "compare",
+            "verify",
+            "report"
+          ],
+          "default": null,
+          "dest": "action",
+          "help": "",
+          "option_strings": [],
+          "required": true
+        },
+        {
+          "choices": null,
+          "default": null,
+          "dest": "target",
+          "help": "",
+          "option_strings": [],
+          "required": false
+        },
+        {
+          "choices": [
+            "grounded",
+            "plain"
+          ],
+          "default": "grounded",
+          "dest": "mode",
+          "help": "",
+          "option_strings": [
+            "--mode"
+          ],
+          "required": false
+        },
+        {
+          "choices": null,
+          "default": false,
+          "dest": "offline",
+          "help": "",
+          "option_strings": [
+            "--offline"
+          ],
+          "required": false
+        }
+      ],
+      "command_id": "CLI-ATLAS",
+      "description": "",
+      "name": "atlas",
+      "source": "src/enter_genomics/cli/main.py",
+      "syntax": "enter-genomics atlas"
+    },
+    {
+      "arguments": [
+        {
+          "choices": [
+            "inspect",
+            "validate",
+            "audit-representation",
+            "audit-matrix",
+            "audit-orientation",
+            "audit-boundaries",
+            "audit-reference",
+            "audit-dependence",
+            "audit-network",
+            "audit-transfer",
+            "audit-independence",
+            "compare",
+            "verify",
+            "report"
+          ],
+          "default": null,
+          "dest": "action",
+          "help": "",
+          "option_strings": [],
+          "required": true
+        },
+        {
+          "choices": null,
+          "default": null,
+          "dest": "target",
+          "help": "",
+          "option_strings": [],
+          "required": false
+        },
+        {
+          "choices": [
+            "grounded",
+            "plain"
+          ],
+          "default": "grounded",
+          "dest": "mode",
+          "help": "",
+          "option_strings": [
+            "--mode"
+          ],
+          "required": false
+        },
+        {
+          "choices": null,
+          "default": false,
+          "dest": "offline",
+          "help": "",
+          "option_strings": [
+            "--offline"
+          ],
+          "required": false
+        }
+      ],
+      "command_id": "CLI-SHIELD",
+      "description": "",
+      "name": "shield",
+      "source": "src/enter_genomics/cli/main.py",
+      "syntax": "enter-genomics shield"
+    },
+    {
+      "arguments": [
+        {
+          "choices": [
+            "inspect",
+            "validate",
             "compare",
             "verify",
             "report"
@@ -422,6 +547,27 @@
       "name": "evidence",
       "source": "src/enter_genomics/cli/main.py",
       "syntax": "enter-genomics evidence"
+    },
+    {
+      "arguments": [
+        {
+          "choices": [
+            "inspect",
+            "verify",
+            "errata"
+          ],
+          "default": null,
+          "dest": "action",
+          "help": "",
+          "option_strings": [],
+          "required": true
+        }
+      ],
+      "command_id": "CLI-DISCRIMINATE",
+      "description": "",
+      "name": "discriminate",
+      "source": "src/enter_genomics/cli/main.py",
+      "syntax": "enter-genomics discriminate"
     }
   ],
   "executable": "enter-genomics",

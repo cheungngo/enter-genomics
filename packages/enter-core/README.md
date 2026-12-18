@@ -109,3 +109,8 @@ python -m enter_core.cli.main release readiness   # Go/No-Go release readiness J
 - Added `enter_core.study_stats` (EC-1/EC-2): `bh_fdr_array`, `acat_array`, `mr_wald_ratio`, `mr_ivw`, and `steiger_directionality_test`.
 - Added `enter_core.contracts.semantic_registry` (EC-3/EC-4/EC-7..EC-14): canonical semantic registry, multidimensional availability algebra, uncertainty & parameter-kind type system, execution witnesses, precision budgets, calibration scope certificates, `ScientificResultV2`, and study manifest validation.
 - Added Scientific Claim Linter 2.0 (`ENT201`–`ENT220`), `compatibility.toml`, and GitHub Actions CI.
+
+
+## ENTER-SHIELD Experimental Namespaces
+- `enter_core.experimental.edgegate` (`SHIELD-R4: EdgeGate-SLALOM`, ADR-005 quarantined, `BAR_INCREMENT = 0`).
+- `enter_core.experimental.spectral_cert` (`SHIELD-R5: Spectral-Cert`, ADR-005 quarantined, `BAR_INCREMENT = 0`).

@@ -1,0 +1,267 @@
+schema_version = "1.0.0"
+initiative = "ENTER-DISCRIMINATE"
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-001"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-001"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-002"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-002"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-003"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-003"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-004"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-004"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-005"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-005"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-006"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-006"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-007"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-007"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-008"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-008"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-009"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-009"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-010"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-010"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-011"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-011"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-012"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-012"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-013"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-013"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-014"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-014"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-015"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-015"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-016"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-016"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-017"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-017"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-018"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-018"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-019"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-019"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-020"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-020"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-021"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-021"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-022"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-022"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-023"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-023"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-024"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-024"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-025"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-025"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-026"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-026"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-027"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-027"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-028"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-028"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-029"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-029"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-030"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-030"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-031"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-031"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-032"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-032"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-033"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-033"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-034"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-034"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-035"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-035"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-036"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-036"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-037"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-037"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-038"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-038"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-039"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-039"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-040"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-040"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-041"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-041"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-042"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-042"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-043"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-043"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "DISC-INV-044"
+summary = "ENTER-DISCRIMINATE quantitative identification invariant DISC-INV-044"
+active_under_python_O = true
+bar_increment = 0

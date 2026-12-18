@@ -83,6 +83,36 @@ def build_parser() -> argparse.ArgumentParser:
     res_cmd.add_argument("research_id", nargs="?", default=None)
     res_cmd.add_argument("--all", action="store_true", dest="verify_all")
 
+    # ENTER-ATLAS spatial, cellular, and continuous-annotation infrastructure commands
+    atl_cmd = sub.add_parser("atlas", help="Inspect, validate, audit, compare, verify, and report ENTER-ATLAS artifacts.")
+    atl_cmd.add_argument(
+        "action",
+        choices=[
+            "inspect", "validate", "audit-observations", "audit-geometry",
+            "audit-boundaries", "audit-registration", "audit-coverage",
+            "audit-dependence", "audit-annotations", "audit-independence",
+            "compare", "verify", "report",
+        ],
+    )
+    atl_cmd.add_argument("target", nargs="?", default=None)
+    atl_cmd.add_argument("--mode", choices=["grounded", "plain"], default="grounded")
+    atl_cmd.add_argument("--offline", action="store_true")
+
+    # ENTER-SHIELD LD, spectral, network, and distributional-transfer assessment commands
+    shd_cmd = sub.add_parser("shield", help="Inspect, validate, audit, compare, verify, and report ENTER-SHIELD artifacts.")
+    shd_cmd.add_argument(
+        "action",
+        choices=[
+            "inspect", "validate", "audit-representation", "audit-matrix",
+            "audit-orientation", "audit-boundaries", "audit-reference",
+            "audit-dependence", "audit-network", "audit-transfer",
+            "audit-independence", "compare", "verify", "report",
+        ],
+    )
+    shd_cmd.add_argument("target", nargs="?", default=None)
+    shd_cmd.add_argument("--mode", choices=["grounded", "plain"], default="grounded")
+    shd_cmd.add_argument("--offline", action="store_true")
+
     # ENTER-RESOLVE resolution artifact commands
     rsv_cmd = sub.add_parser("resolve", help="Inspect, validate, compare, verify, and report ENTER-RESOLVE evidence artifacts.")
     rsv_cmd.add_argument("action", choices=["inspect", "validate", "compare", "verify", "report"])
@@ -94,6 +124,10 @@ def build_parser() -> argparse.ArgumentParser:
     ev_cmd = sub.add_parser("evidence", help="Inspect resolution, equivalence, missingness, and identification sections of an evidence artifact.")
     ev_cmd.add_argument("action", choices=["inspect-resolution", "inspect-equivalence", "inspect-missingness", "inspect-identification"])
     ev_cmd.add_argument("evidence_file")
+
+    # ENTER-DISCRIMINATE quantitative identification commands
+    disc_cmd = sub.add_parser("discriminate", help="Inspect and verify ENTER-DISCRIMINATE programs, solvers, and errata.")
+    disc_cmd.add_argument("action", choices=["inspect", "verify", "errata"])
 
     return p
 
@@ -265,6 +299,92 @@ def main(argv: list[str] | None = None) -> int:
             print(render_resolve_report(data, mode=args.mode))
             return 0
 
+    if args.command == "atlas":
+        from enter_genomics.atlas import (
+            audit_annotations,
+            audit_boundaries,
+            audit_coverage,
+            audit_dependence,
+            audit_geometry,
+            audit_independence,
+            audit_observations,
+            audit_registration,
+            compare_atlas_target,
+            inspect_atlas_target,
+            render_atlas_report,
+            validate_atlas_target,
+            verify_atlas_target,
+        )
+        if args.action == "inspect":
+            _print_json(inspect_atlas_target(args.target))
+            return 0
+        if not args.target:
+            _print_json({"error": f"target path is required for atlas {args.action}"})
+            return 2
+        if args.action == "report":
+            print(render_atlas_report(args.target, mode=args.mode))
+            return 0
+        dispatch = {
+            "validate": validate_atlas_target,
+            "audit-observations": audit_observations,
+            "audit-geometry": audit_geometry,
+            "audit-boundaries": audit_boundaries,
+            "audit-registration": audit_registration,
+            "audit-coverage": audit_coverage,
+            "audit-dependence": audit_dependence,
+            "audit-annotations": audit_annotations,
+            "audit-independence": audit_independence,
+            "compare": compare_atlas_target,
+            "verify": verify_atlas_target,
+        }
+        res = dispatch[args.action](args.target)
+        _print_json(res)
+        return 0 if res.get("ok", True) else 1
+
+    if args.command == "shield":
+        from enter_genomics.shield import (
+            audit_boundaries,
+            audit_dependence,
+            audit_independence,
+            audit_matrix,
+            audit_network,
+            audit_orientation,
+            audit_reference,
+            audit_representation,
+            audit_transfer,
+            compare_shield_target,
+            inspect_shield_target,
+            render_shield_report,
+            validate_shield_target,
+            verify_shield_target,
+        )
+        if args.action == "inspect":
+            _print_json(inspect_shield_target(args.target))
+            return 0
+        if not args.target:
+            _print_json({"error": f"target path is required for shield {args.action}"})
+            return 2
+        if args.action == "report":
+            print(render_shield_report(args.target, mode=args.mode))
+            return 0
+        dispatch = {
+            "validate": validate_shield_target,
+            "audit-representation": audit_representation,
+            "audit-matrix": audit_matrix,
+            "audit-orientation": audit_orientation,
+            "audit-boundaries": audit_boundaries,
+            "audit-reference": audit_reference,
+            "audit-dependence": audit_dependence,
+            "audit-network": audit_network,
+            "audit-transfer": audit_transfer,
+            "audit-independence": audit_independence,
+            "compare": compare_shield_target,
+            "verify": verify_shield_target,
+        }
+        res = dispatch[args.action](args.target)
+        _print_json(res)
+        return 0 if res.get("ok", True) else 1
+
     if args.command == "evidence":
         data = json.loads(Path(args.evidence_file).read_text(encoding="utf-8"))
         section_map = {
@@ -275,6 +395,24 @@ def main(argv: list[str] | None = None) -> int:
         }
         key = section_map[args.action]
         _print_json({key: data.get(key, {})})
+        return 0
+
+    if args.command == "discriminate":
+        from enter_genomics.governance.errata import list_canonical_errata
+        if args.action == "errata":
+            _print_json({"errata": list_canonical_errata()})
+            return 0
+        if args.action == "verify":
+            res = verify_research_registries()
+            _print_json({
+                "ok": res["ok"],
+                "discriminate": res.get("discriminate", {}),
+                "evidence": res.get("evidence", {}),
+                "errors": res.get("errors", []),
+            })
+            return 0 if res["ok"] else 1
+        progs = [p for p in load_research_programs() if str(p.get("research_id", "")).startswith(("DISC-", "EV-"))]
+        _print_json({"programs": progs, "errata_count": len(list_canonical_errata())})
         return 0
 
     return 0

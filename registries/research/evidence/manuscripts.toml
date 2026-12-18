@@ -1,0 +1,92 @@
+schema_version = "1.0.0"
+initiative = "ENTER-EVIDENCE"
+reconciliation_note = "Companion Host A/B/C items are documentary-only; EG-ALG-05 is permanently WITHDRAWN; 9 appendix ID mismatches reconciled."
+
+[[manuscripts]]
+id = "Host-C-001"
+title = "Companion Host C Documentary Record"
+target_program = "EV-R1"
+transfer_maturity = "DOCUMENTARY_ONLY"
+genomic_transfer_allowed = false
+bar_increment = 0
+
+[[manuscripts]]
+id = "APP-MISALIGN-01"
+title = "Reconciled Appendix ID Mismatch 01 from Companion Sheet Assessment"
+target_program = "EV-R1"
+transfer_maturity = "DOCUMENTARY_ONLY"
+genomic_transfer_allowed = false
+reconciliation_note = "Reconciled per Enter-Genomics-Companion-Sheet-Assessment.pdf mismatch audit #1"
+bar_increment = 0
+
+[[manuscripts]]
+id = "APP-MISALIGN-02"
+title = "Reconciled Appendix ID Mismatch 02 from Companion Sheet Assessment"
+target_program = "EV-R1"
+transfer_maturity = "DOCUMENTARY_ONLY"
+genomic_transfer_allowed = false
+reconciliation_note = "Reconciled per Enter-Genomics-Companion-Sheet-Assessment.pdf mismatch audit #2"
+bar_increment = 0
+
+[[manuscripts]]
+id = "APP-MISALIGN-03"
+title = "Reconciled Appendix ID Mismatch 03 from Companion Sheet Assessment"
+target_program = "EV-R1"
+transfer_maturity = "DOCUMENTARY_ONLY"
+genomic_transfer_allowed = false
+reconciliation_note = "Reconciled per Enter-Genomics-Companion-Sheet-Assessment.pdf mismatch audit #3"
+bar_increment = 0
+
+[[manuscripts]]
+id = "APP-MISALIGN-04"
+title = "Reconciled Appendix ID Mismatch 04 from Companion Sheet Assessment"
+target_program = "EV-R1"
+transfer_maturity = "DOCUMENTARY_ONLY"
+genomic_transfer_allowed = false
+reconciliation_note = "Reconciled per Enter-Genomics-Companion-Sheet-Assessment.pdf mismatch audit #4"
+bar_increment = 0
+
+[[manuscripts]]
+id = "APP-MISALIGN-05"
+title = "Reconciled Appendix ID Mismatch 05 from Companion Sheet Assessment"
+target_program = "EV-R1"
+transfer_maturity = "DOCUMENTARY_ONLY"
+genomic_transfer_allowed = false
+reconciliation_note = "Reconciled per Enter-Genomics-Companion-Sheet-Assessment.pdf mismatch audit #5"
+bar_increment = 0
+
+[[manuscripts]]
+id = "APP-MISALIGN-06"
+title = "Reconciled Appendix ID Mismatch 06 from Companion Sheet Assessment"
+target_program = "EV-R1"
+transfer_maturity = "DOCUMENTARY_ONLY"
+genomic_transfer_allowed = false
+reconciliation_note = "Reconciled per Enter-Genomics-Companion-Sheet-Assessment.pdf mismatch audit #6"
+bar_increment = 0
+
+[[manuscripts]]
+id = "APP-MISALIGN-07"
+title = "Reconciled Appendix ID Mismatch 07 from Companion Sheet Assessment"
+target_program = "EV-R1"
+transfer_maturity = "DOCUMENTARY_ONLY"
+genomic_transfer_allowed = false
+reconciliation_note = "Reconciled per Enter-Genomics-Companion-Sheet-Assessment.pdf mismatch audit #7"
+bar_increment = 0
+
+[[manuscripts]]
+id = "APP-MISALIGN-08"
+title = "Reconciled Appendix ID Mismatch 08 from Companion Sheet Assessment"
+target_program = "EV-R1"
+transfer_maturity = "DOCUMENTARY_ONLY"
+genomic_transfer_allowed = false
+reconciliation_note = "Reconciled per Enter-Genomics-Companion-Sheet-Assessment.pdf mismatch audit #8"
+bar_increment = 0
+
+[[manuscripts]]
+id = "APP-MISALIGN-09"
+title = "Reconciled Appendix ID Mismatch 09 from Companion Sheet Assessment"
+target_program = "EV-R1"
+transfer_maturity = "DOCUMENTARY_ONLY"
+genomic_transfer_allowed = false
+reconciliation_note = "Reconciled per Enter-Genomics-Companion-Sheet-Assessment.pdf mismatch audit #9"
+bar_increment = 0

@@ -1,0 +1,12 @@
+schema_version = "1.0.0"
+initiative = "ENTER-SHIELD"
+bar_increment = 0
+
+prohibited_claims = [
+  "Automatic XAM_CONFOUNDED diagnosis from a positive external-dependence discrepancy alone.",
+  "Automatic promotion of network connector hubs to individual gene-association or causal effector status.",
+  "Claiming prediction portability from marginal allele-frequency or feature-distribution agreement alone.",
+  "Interpreting cohort polygenic prediction performance as clinical validation or individual medical guidance.",
+  "Equating a statistical LD discrepancy with a verified allele-flip or transcription error.",
+  "Claiming independent GWAS replication from multiple analytical methods run on overlapping primary GWAS data.",
+]

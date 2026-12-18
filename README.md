@@ -2,9 +2,9 @@
 
 ## 1. Project summary
 
-ENTER-Genomics is a unified Python computational genomics research platform organized around eight workspace packages—seven core scientific engines plus the experimental **ENTER-FMAP** fine-mapping and partial-identification framework—and the **ENTER-SIS 3.0** interface architecture.
+ENTER-Genomics is a unified Python computational genomics research platform organized around nine workspace packages—seven core scientific engines plus the experimental **ENTER-FMAP** fine-mapping/identification engine and **ENTER-PRS** polygenic prediction transfer engine—and the **ENTER-SIS 3.0** interface architecture.
 
-The repository consolidates **ENTER-Core**, **ENTER-LDSC**, **ENTER-MAGMA**, **ENTER-TWAS**, **ENTER-COLOC**, **ENTER-MR**, **CGR-Enter**, and **ENTER-FMAP** within a shared orchestration, contract, provenance, and seven-ledger scientific governance layer under the root namespace `enter_genomics` and CLI executable `enter-genomics` (with standalone CLI `enter-fmap` for `packages/enter-fmap`).
+The repository consolidates **ENTER-Core**, **ENTER-LDSC**, **ENTER-MAGMA**, **ENTER-TWAS**, **ENTER-COLOC**, **ENTER-MR**, **CGR-Enter**, **ENTER-FMAP**, and **ENTER-PRS** within a shared orchestration, contract, provenance, and seven-ledger scientific governance layer under the root namespace `enter_genomics` and CLI executable `enter-genomics` (with standalone CLI `enter-fmap` for `packages/enter-fmap`).
 
 Its design emphasizes explicit scientific contracts, typed missingness (`MISS != 0.0`), traceable provenance, deterministic execution witnesses, evidence independence (`N_analysis_methods != N_independent_datasets`), and conservative scientific interpretation. Computational execution, statistical estimation, scientific identification, empirical confirmation, and clinical evidence are treated as distinct concepts.
 
@@ -25,7 +25,7 @@ Its design emphasizes explicit scientific contracts, typed missingness (`MISS !=
 | Requires Python | `>=3.11` (tested on Python `3.11` / `3.12`) |
 | Primary namespace | `enter_genomics` (`src/enter_genomics/`) |
 | CLI executables | `enter-genomics` (`enter_genomics.cli.main:main`), `enter-fmap` (`enter_fmap.cli.main:main`) |
-| Workspace packages | `8` (`packages/*`: 7 core engines + 1 experimental `enter-fmap`) |
+| Workspace packages | `9` (`packages/*`: 7 core engines + 2 experimental: `enter-fmap`, `enter-prs`) |
 | Governance model | Seven-ledger governance (`L1`–`L7`) + Platform Gates `A`–`P` |
 | Example study | `studies/synthetic_end_to_end/study.json` (synthetic demonstration) |
 | Compatibility metadata | `compatibility.toml` |
@@ -77,7 +77,7 @@ ENTER-Genomics tracks software implementation, test execution, and scientific va
 | Capability | Documented | Implementation status | Test status | Scientific validation |
 |---|---|---|---|---|
 | Unified namespace & lazy core engine facades | Yes | `IMPLEMENTED` | `TESTED` | N/A |
-| Eight-package monorepo workspace (`packages/*`) | Yes | `IMPLEMENTED` | `TESTED` | N/A |
+| Nine-package monorepo workspace (`packages/*`) | Yes | `IMPLEMENTED` | `TESTED` | N/A |
 | Synthetic end-to-end demonstration | Yes | `IMPLEMENTED` | `TESTED` | Not empirical (`synthetic_validation`) |
 | Study Manifest v1 validation & frozen plan | Yes | `IMPLEMENTED` | `TESTED` | N/A |
 | Seven-ledger governance & Platform Gates A–P | Yes | `IMPLEMENTED` | `TESTED` | Requires independent review |
@@ -100,6 +100,7 @@ ENTER-Genomics tracks software implementation, test execution, and scientific va
 | Causal identification | `ENTER-MR` | Instrumental-variable causal identification and sensitivity |
 | Biological-context evidence governance | `CGR-Enter` | Multi-omic integration, perturbation/spatial geometry, adjudication |
 | Fine-mapping & partial identification (experimental) | `ENTER-FMAP` | Typed fine-mapping evidence, observational equivalence, matrix diagnostics, claim certification (`FMAP-R1`–`R4` quarantined) |
+| Polygenic prediction & transfer (experimental) | `ENTER-PRS` (`enter_prs` `0.1.0`) | Directional transfer contracts, bounded-loss TV sensitivity, ensemble identifiability (`SHIELD-R3` quarantined) |
 | Unified orchestration & governance | `ENTER-Genomics` | Workflow engine, ENTER-SIS 3.0 contracts, seven ledgers, offline Companion |
 
 ### What ENTER-Genomics does not establish automatically
@@ -492,3 +493,33 @@ Platform releases follow semantic versioning (`0.1.0` in `pyproject.toml`, `src/
 ## 33. License and citation
 
 Licensed under the MIT License ([LICENSE](LICENSE); third-party notices in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)). Cite using [CITATION.cff](CITATION.cff).
+
+---
+
+## ENTER-SHIELD Research Initiative (`SHIELD-R1`–`SHIELD-R8`)
+
+ENTER-SHIELD extends **ENTER-RESOLVE** and **ENTER-ATLAS** under **ENTER-SIS 3.0** (`BAR_INCREMENT = 0`, ADR-005 quarantined, non-promotable) with:
+
+- **Execution dispatch integrity (`SHIELD-INV-030`):** `src/enter_genomics/workflow/dispatch.py` refuses empirical-to-synthetic fallback and supports task-oriented multi-method plans per engine.
+- **Ninth workspace package (`packages/enter-prs`, `enter_prs` `0.1.0`, `ENG-PRS`):** experimental polygenic prediction contracts (`PolygenicWeightSet`, `DirectedTransferContract`, `StackingGeometryAssessment`) explicitly isolated from TWAS `PredictionWeightSet`.
+- **Four experimental research programs & four shared foundations:** `Spectator-LAVA` (`SHIELD-R1`), `CutCert-Plexus` (`SHIELD-R2`), `Pullback-XPASS` (`SHIELD-R3`), `EdgeGate-SLALOM` (`SHIELD-R4`), `Spectral-Cert` (`SHIELD-R5`), `Transfer-Cert` (`SHIELD-R6`), `Network-Cert` (`SHIELD-R7`), and `SHIELD-Governance` (`SHIELD-R8`).
+- **Registries & abstract verification:** `registries/research/initiatives.toml`, `registries/research/shield/*.toml` (20 primary + 2 supplementary manuscripts, 48 obligations, 36 invariants), `studies/shield_abstract/`, and `enter-genomics shield` CLI commands. See [docs/research/shield/index.md](docs/research/shield/index.md).
+
+## ENTER-DISCRIMINATE, ENTER-EVIDENCE, ENTER-VERIFY & ENTER-LINEAGE
+
+Building on `ENTER-RESOLVE`, `ENTER-ATLAS`, and `ENTER-SHIELD` without introducing unnecessary Python distributions, this release adds platform-wide correctness upgrades and two new quarantined research initiatives (`BAR_INCREMENT = 0`, ADR-005 non-promotable, `executable_estimator = false`):
+
+- **Platform Correctness & Governance (P0)**:
+  - **Exact Set-Membership Gates A/B/C & Profile-Aware Gate P** (`src/enter_genomics/governance/membership.py`, `gates.py`): separates `MIGRATION_PACKAGES` (7 originally migrated repos), `WORKSPACE_PACKAGES` (all 9 declared workspace packages from `compatibility.toml`), and `LEGACY_NAMESPACES`, and requires `status == PASSED`, `executed == True`, and `evidence_verified == True` for every profile-required gate.
+  - **Typed Computational Abstention & Per-Result Provenance** (`src/enter_genomics/workflow/abstention.py`, `engine.py`): `AbstentionRecord` (`ENTER-ABSTAIN` / `EG-704`) prevents timeout/non-convergence coercion to `0.0`; tracks task-specific `input_artifact_ids`, result-derived `EvidenceAxes`, and per-result claim ceilings.
+  - **Five Mathematical & Contract Fixes**: scale-invariant linear target estimability and coverage $\kappa_c + \rho_c^2 = 1$ (`packages/enter-core/src/enter_core/observation/geometry.py`), matrix inertia $(n_+, n_-, n_0)$ separated from full rank (`packages/enter-fmap/src/enter_fmap/diagnostics/numerical.py`), structured `ObservationRefinementWitness` (`packages/enter-fmap/src/enter_fmap/resolution/refinement.py`), explicit `DependenceStatus` where missing edges mean `UNKNOWN_DEPENDENCE` (`src/enter_genomics/evidence/graph.py`), and parent `MatrixCertificate` verification + strict bijection permutation + explicit `subset_ld_and_effects` (`src/enter_genomics/contracts/variants.py`).
+- **ENTER-DISCRIMINATE (`DISC-R1`–`DISC-R14`) & `Enter-Genomics-Algos-A` v1.1** (`src/enter_genomics/discriminate/`, [docs/research/discriminate/index.md](docs/research/discriminate/index.md)):
+  - Implements corrected v1.1 solvers (`Enter-FibreMinimax`, `Enter-ReuseBudget`, `Enter-ChronoDAG`, `Enter-MultiWidth` A/B/C) and abstract diagnostics (`DISC-R1`–`DISC-R10`), registered with 44 invariants (`DISC-INV-001..044`) and 70 proof obligations (`DISC-PO-001..070`).
+- **ENTER-EVIDENCE (`EV-R1`–`EV-R12`), ENTER-VERIFY & ENTER-LINEAGE** (`src/enter_genomics/contracts/evidence_integrity.py`, `src/enter_genomics/evidence/integrity.py`, `src/enter_genomics/governance/errata.py`, `tools/research/manuscript_identity.py`, [docs/research/evidence/index.md](docs/research/evidence/index.md)):
+  - Enforces `DOES_NOT_IMPLY != IMPLIES_NOT` (`EG-702`), `Identifiability-Gate-MR` (`EG-703`), `ENTER-Cert` three-way decisions (`EG-709`), structural single-scalar insufficiency (`ENTER-CLAIM-LINT` / `EG-710`), `ERR-001..010` append-only errata (`EG-715`), permanent `EG-ALG-05` withdrawal & `Host-C-*` documentary-only exclusion (`EG-705`), and automatic `EG-718` proposal banners in the offline Scientific Companion.
+
+```bash
+enter-genomics discriminate inspect
+enter-genomics discriminate verify
+enter-genomics discriminate errata
+```

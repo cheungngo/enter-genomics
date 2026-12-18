@@ -18,6 +18,37 @@ class ResolutionClass(str, Enum):
     NOT_ASSESSED = "not_assessed"
 
 
+class RefinementClassification(str, Enum):
+    OBSERVATION_REFINEMENT_VERIFIED = "OBSERVATION_REFINEMENT_VERIFIED"
+    ASSUMPTION_DRIVEN_REFINEMENT = "ASSUMPTION_DRIVEN_REFINEMENT"
+    MODEL_CHANGE = "MODEL_CHANGE"
+    INCOMPARABLE_TARGETS = "INCOMPARABLE_TARGETS"
+    UNVERIFIED_REFINEMENT = "UNVERIFIED_REFINEMENT"
+    EQUIVALENT_OBSERVATION = "EQUIVALENT_OBSERVATION"
+
+
+@dataclass(frozen=True)
+class ObservationRefinementWitness:
+    """Structured witness for coarse-vs-fine observation refinement (replaces bare symbolic fallback strings)."""
+
+    witness_id: str
+    witness_kind: str
+    refinement_classification: RefinementClassification
+    projection_verified: bool
+    assumptions_added: tuple[str, ...] = ()
+    detail: str = ""
+
+    def to_dict(self) -> dict[str, Any]:
+        return {
+            "witness_id": self.witness_id,
+            "witness_kind": self.witness_kind,
+            "refinement_classification": self.refinement_classification.value,
+            "projection_verified": self.projection_verified,
+            "assumptions_added": list(self.assumptions_added),
+            "detail": self.detail,
+        }
+
+
 @dataclass(frozen=True)
 class ResolutionComparison:
     target_id: str
@@ -28,6 +59,7 @@ class ResolutionComparison:
     fine_identified_set: tuple[str, ...]
     assumptions: tuple[str, ...] = ()
     witness_ids: tuple[str, ...] = ()
+    refinement_witness: ObservationRefinementWitness | None = None
     limitations: tuple[str, ...] = ()
     experimental: bool = True
 
@@ -51,6 +83,7 @@ class ResolutionComparison:
             "fine_identified_set": list(self.fine_identified_set),
             "assumptions": list(self.assumptions),
             "witness_ids": list(self.witness_ids),
+            "refinement_witness": self.refinement_witness.to_dict() if self.refinement_witness is not None else None,
             "limitations": list(self.limitations),
             "experimental": self.experimental,
         }

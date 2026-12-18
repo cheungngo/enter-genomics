@@ -1,0 +1,19 @@
+schema_version = "1.0.0"
+initiative = "ENTER-DISCRIMINATE"
+reconciliation_note = "Enter-Genomics-Algos-A v1.1 corrected specifications; EG-ALG-05 permanently WITHDRAWN; Host-C strictly documentary-only."
+
+[[manuscripts]]
+id = "ALGOS-A-V11"
+title = "Enter-Genomics-Algos-A v1.1 Corrected Quantitative Identification Specifications"
+target_program = "DISC-R11"
+transfer_maturity = "ABSTRACT_FORMULATED"
+genomic_transfer_allowed = false
+bar_increment = 0
+
+[[manuscripts]]
+id = "EG-ALG-05"
+title = "Withdrawn non-applicable candidate EG-ALG-05"
+target_program = "DISC-R14"
+transfer_maturity = "WITHDRAWN"
+genomic_transfer_allowed = false
+bar_increment = 0

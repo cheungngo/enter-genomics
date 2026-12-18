@@ -70,3 +70,7 @@ enter-ldsc readiness
 pytest -q tests
 python benchmarks/run_phase_benchmarks.py --quick
 ```
+
+
+## ENTER-SHIELD Experimental Namespace
+- `enter_ldsc.experimental.spectator_lava` (`SHIELD-R1: Spectator-LAVA`, ADR-005 quarantined, `BAR_INCREMENT = 0`).

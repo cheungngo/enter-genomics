@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "enter-prs"
+version = "0.1.0"
+description = "Experimental ENTER-SHIELD polygenic prediction contracts, directional distributional transfer assessment, and ensemble identifiability engine."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [{ name = "Ngo Cheung" }]
+dependencies = ["numpy>=1.24"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -15,4 +15,5 @@ COMPONENT_BASELINES: dict[str, dict[str, str]] = {
     "enter-mr": {"module": "enter_mr", "baseline_version": "1.0.0", "role": "Causal identification engine"},
     "cgr-enter": {"module": "cgr_enter", "baseline_version": "8.1.0", "role": "Biological context and evidence adjudication engine"},
     "enter-fmap": {"module": "enter_fmap", "baseline_version": "0.1.0", "role": "Fine-mapping uncertainty, partial identification, and evidence reliability engine"},
+    "enter-prs": {"module": "enter_prs", "baseline_version": "0.1.0", "role": "Experimental polygenic prediction contracts and distributional transfer assessment engine"},
 }

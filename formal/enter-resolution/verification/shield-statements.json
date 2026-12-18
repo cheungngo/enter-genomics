@@ -1,0 +1,128 @@
+{
+  "schema": "ENTER-SHIELD/FormalStatementInventoryV1",
+  "initiative": "ENTER-SHIELD",
+  "lean_kernel_checked": false,
+  "bar_increment": 0,
+  "statements": [
+    {
+      "id": "SH-FORM-001",
+      "candidate_theorem": "A signed diagonal transformation is involutive",
+      "verification_status": "CANDIDATE_NOT_KERNEL_CHECKED",
+      "bar_increment": 0
+    },
+    {
+      "id": "SH-FORM-002",
+      "candidate_theorem": "Signed orthogonal congruence preserves eigenvalues",
+      "verification_status": "CANDIDATE_NOT_KERNEL_CHECKED",
+      "bar_increment": 0
+    },
+    {
+      "id": "SH-FORM-003",
+      "candidate_theorem": "Joint reorientation preserves applicable quadratic forms",
+      "verification_status": "CANDIDATE_NOT_KERNEL_CHECKED",
+      "bar_increment": 0
+    },
+    {
+      "id": "SH-FORM-004",
+      "candidate_theorem": "Permutation preserves matrix rank",
+      "verification_status": "CANDIDATE_NOT_KERNEL_CHECKED",
+      "bar_increment": 0
+    },
+    {
+      "id": "SH-FORM-005",
+      "candidate_theorem": "Elementwise squaring does not uniquely preserve signed correlations",
+      "verification_status": "CANDIDATE_NOT_KERNEL_CHECKED",
+      "bar_increment": 0
+    },
+    {
+      "id": "SH-FORM-006",
+      "candidate_theorem": "Positive semidefiniteness does not imply invertibility",
+      "verification_status": "CANDIDATE_NOT_KERNEL_CHECKED",
+      "bar_increment": 0
+    },
+    {
+      "id": "SH-FORM-007",
+      "candidate_theorem": "Diagonal replacement can change inertia",
+      "verification_status": "CANDIDATE_NOT_KERNEL_CHECKED",
+      "bar_increment": 0
+    },
+    {
+      "id": "SH-FORM-008",
+      "candidate_theorem": "Spectral truncation can discard an entire target direction",
+      "verification_status": "CANDIDATE_NOT_KERNEL_CHECKED",
+      "bar_increment": 0
+    },
+    {
+      "id": "SH-FORM-009",
+      "candidate_theorem": "Quadratic-form perturbation admits a norm bound",
+      "verification_status": "CANDIDATE_NOT_KERNEL_CHECKED",
+      "bar_increment": 0
+    },
+    {
+      "id": "SH-FORM-010",
+      "candidate_theorem": "A zero denominator does not define a correlation",
+      "verification_status": "CANDIDATE_NOT_KERNEL_CHECKED",
+      "bar_increment": 0
+    },
+    {
+      "id": "SH-FORM-011",
+      "candidate_theorem": "Marginalization contracts total variation",
+      "verification_status": "CANDIDATE_NOT_KERNEL_CHECKED",
+      "bar_increment": 0
+    },
+    {
+      "id": "SH-FORM-012",
+      "candidate_theorem": "Equal marginals do not imply equal joint laws",
+      "verification_status": "CANDIDATE_NOT_KERNEL_CHECKED",
+      "bar_increment": 0
+    },
+    {
+      "id": "SH-FORM-013",
+      "candidate_theorem": "Network boundary fraction lies in its declared domain",
+      "verification_status": "CANDIDATE_NOT_KERNEL_CHECKED",
+      "bar_increment": 0
+    },
+    {
+      "id": "SH-FORM-014",
+      "candidate_theorem": "Fixed-order top-k sets are nested",
+      "verification_status": "CANDIDATE_NOT_KERNEL_CHECKED",
+      "bar_increment": 0
+    },
+    {
+      "id": "SH-FORM-015",
+      "candidate_theorem": "Aggregate values do not generally identify components",
+      "verification_status": "CANDIDATE_NOT_KERNEL_CHECKED",
+      "bar_increment": 0
+    },
+    {
+      "id": "SH-FORM-016",
+      "candidate_theorem": "Equal feature distributions do not guarantee equal prediction risks",
+      "verification_status": "CANDIDATE_NOT_KERNEL_CHECKED",
+      "bar_increment": 0
+    },
+    {
+      "id": "SH-FORM-017",
+      "candidate_theorem": "Fixed bounded-loss risk differences admit a total-variation bound",
+      "verification_status": "CANDIDATE_NOT_KERNEL_CHECKED",
+      "bar_increment": 0
+    },
+    {
+      "id": "SH-FORM-018",
+      "candidate_theorem": "Duplicate prediction components produce non-unique coefficients",
+      "verification_status": "CANDIDATE_NOT_KERNEL_CHECKED",
+      "bar_increment": 0
+    },
+    {
+      "id": "SH-FORM-019",
+      "candidate_theorem": "Missing mandatory checks prevent positive certification",
+      "verification_status": "CANDIDATE_NOT_KERNEL_CHECKED",
+      "bar_increment": 0
+    },
+    {
+      "id": "SH-FORM-020",
+      "candidate_theorem": "Experimental evidence cannot automatically establish stronger claims",
+      "verification_status": "CANDIDATE_NOT_KERNEL_CHECKED",
+      "bar_increment": 0
+    }
+  ]
+}

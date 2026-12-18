@@ -1,0 +1,453 @@
+schema_version = "1.0.0"
+initiative = "ENTER-ATLAS"
+bar_increment = 0
+
+[[transfers]]
+id = "TRANSFER-ATLAS-001"
+source_manuscript = "X-Conv-Repair-A"
+source_version = "1"
+source_statement = "thm:fixed-width-nogo"
+original_domain = "Declared mathematical convolution model"
+target_program = "ATLAS-R1"
+proposed_object = "SmoothingDiscrepancyWitness"
+proposed_inspiration = "Persistent convolution discrepancy"
+supplementary = false
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = true
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+statistical_calibration = false
+empirical_validation = false
+bar_increment = 0
+limitations = [
+  "Documentary inspiration only; no source-domain guarantee is inherited automatically.",
+  "Independent target-domain derivation and empirical evaluation remain required."
+]
+
+[[transfers]]
+id = "TRANSFER-ATLAS-002"
+source_manuscript = "XIX-E"
+source_version = "1"
+source_statement = "prop:mult-vs-conv"
+original_domain = "Operator algebra / harmonic analysis"
+target_program = "ATLAS-R1"
+proposed_object = "OperatorIdentity"
+proposed_inspiration = "Multiplication versus convolution"
+supplementary = false
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = true
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+statistical_calibration = false
+empirical_validation = false
+bar_increment = 0
+limitations = [
+  "Documentary inspiration only; no source-domain guarantee is inherited automatically.",
+  "Independent target-domain derivation and empirical evaluation remain required."
+]
+
+[[transfers]]
+id = "TRANSFER-ATLAS-003"
+source_manuscript = "VIII-ST"
+source_version = "1"
+source_statement = "def:guarded-geometry"
+original_domain = "Guarded geometric spaces"
+target_program = "ATLAS-R1"
+proposed_object = "SpatialBoundaryDescriptor"
+proposed_inspiration = "Guarded geometry"
+supplementary = false
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = true
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+statistical_calibration = false
+empirical_validation = false
+bar_increment = 0
+limitations = [
+  "Documentary inspiration only; no source-domain guarantee is inherited automatically.",
+  "Independent target-domain derivation and empirical evaluation remain required."
+]
+
+[[transfers]]
+id = "TRANSFER-ATLAS-004"
+source_manuscript = "En05-A"
+source_version = "1"
+source_statement = "thm:stencil-anisotropy"
+original_domain = "Discrete lattice stencil geometry"
+target_program = "ATLAS-R1"
+proposed_object = "DirectionalGeometryAudit"
+proposed_inspiration = "Finite-stencil anisotropy"
+supplementary = false
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = true
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+statistical_calibration = false
+empirical_validation = false
+bar_increment = 0
+limitations = [
+  "Documentary inspiration only; no source-domain guarantee is inherited automatically.",
+  "Independent target-domain derivation and empirical evaluation remain required."
+]
+
+[[transfers]]
+id = "TRANSFER-ATLAS-005"
+source_manuscript = "En06-B"
+source_version = "1"
+source_statement = "thm:midpoint-graph"
+original_domain = "Midpoint causal-network graph approximation"
+target_program = "ATLAS-R1"
+proposed_object = "GraphApproximationWitness"
+proposed_inspiration = "Midpoint graph approximation"
+supplementary = false
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = true
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+statistical_calibration = false
+empirical_validation = false
+bar_increment = 0
+limitations = [
+  "Documentary inspiration only; no source-domain guarantee is inherited automatically.",
+  "Independent target-domain derivation and empirical evaluation remain required."
+]
+
+[[transfers]]
+id = "TRANSFER-ATLAS-006"
+source_manuscript = "En06-A"
+source_version = "1"
+source_statement = "thm:decomposition-rep"
+original_domain = "Spatial decomposition equivalence"
+target_program = "ATLAS-R1"
+proposed_object = "SectionComparisonAssessment"
+proposed_inspiration = "Representation under different spatial decompositions"
+supplementary = false
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = true
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+statistical_calibration = false
+empirical_validation = false
+bar_increment = 0
+limitations = [
+  "Documentary inspiration only; no source-domain guarantee is inherited automatically.",
+  "Independent target-domain derivation and empirical evaluation remain required."
+]
+
+[[transfers]]
+id = "TRANSFER-ATLAS-007"
+source_manuscript = "En08-B"
+source_version = "1"
+source_statement = "lem:error-accumulation"
+original_domain = "Iterative approximation error bounds"
+target_program = "ATLAS-R1"
+proposed_object = "AccumulationAssessment"
+proposed_inspiration = "Accumulated approximation errors"
+supplementary = false
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = true
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+statistical_calibration = false
+empirical_validation = false
+bar_increment = 0
+limitations = [
+  "Documentary inspiration only; no source-domain guarantee is inherited automatically.",
+  "Independent target-domain derivation and empirical evaluation remain required."
+]
+
+[[transfers]]
+id = "TRANSFER-ATLAS-008"
+source_manuscript = "Psy02-B"
+source_version = "1"
+source_statement = "prop:filter-concentration"
+original_domain = "Filtered concentration model"
+target_program = "ATLAS-R1"
+proposed_object = "DependenceDescriptor"
+proposed_inspiration = "Filtering versus observed concentration"
+supplementary = false
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = true
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+statistical_calibration = false
+empirical_validation = false
+bar_increment = 0
+limitations = [
+  "Documentary inspiration only; no source-domain guarantee is inherited automatically.",
+  "Independent target-domain derivation and empirical evaluation remain required."
+]
+
+[[transfers]]
+id = "TRANSFER-ATLAS-009"
+source_manuscript = "En02-E"
+source_version = "1"
+source_statement = "thm:flagged-occupation"
+original_domain = "Selected-packet Gaussian state occupation"
+target_program = "ATLAS-R2"
+proposed_object = "MeasurementCoverageAudit"
+proposed_inspiration = "Explicitly flagged discarded observations"
+supplementary = false
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = true
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+statistical_calibration = false
+empirical_validation = false
+bar_increment = 0
+limitations = [
+  "Documentary inspiration only; no source-domain guarantee is inherited automatically.",
+  "Independent target-domain derivation and empirical evaluation remain required."
+]
+
+[[transfers]]
+id = "TRANSFER-ATLAS-010"
+source_manuscript = "X-Spec-A"
+source_version = "1"
+source_statement = "ax:miss-ne-zero"
+original_domain = "Typed spectral missingness algebra"
+target_program = "ATLAS-R2"
+proposed_object = "ObservationAvailability"
+proposed_inspiration = "Missing records are not numerical zeros"
+supplementary = false
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = true
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+statistical_calibration = false
+empirical_validation = false
+bar_increment = 0
+limitations = [
+  "Documentary inspiration only; no source-domain guarantee is inherited automatically.",
+  "Independent target-domain derivation and empirical evaluation remain required."
+]
+
+[[transfers]]
+id = "TRANSFER-ATLAS-011"
+source_manuscript = "Em06-B"
+source_version = "1"
+source_statement = "thm:intrinsic-vs-measured"
+original_domain = "Additive-noise concentration model"
+target_program = "ATLAS-R2"
+proposed_object = "VarianceComponentAssessment"
+proposed_inspiration = "Intrinsic versus measured variability"
+supplementary = false
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = true
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+statistical_calibration = false
+empirical_validation = false
+bar_increment = 0
+limitations = [
+  "Documentary inspiration only; no source-domain guarantee is inherited automatically.",
+  "Independent target-domain derivation and empirical evaluation remain required."
+]
+
+[[transfers]]
+id = "TRANSFER-ATLAS-012"
+source_manuscript = "Psy01-A"
+source_version = "1"
+source_statement = "thm:ambiguous-cue"
+original_domain = "Task-gated neural cue obstruction"
+target_program = "ATLAS-R2"
+proposed_object = "TraitContrastAssessment"
+proposed_inspiration = "Ambiguous cues and discontinuous decisions"
+supplementary = false
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = true
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+statistical_calibration = false
+empirical_validation = false
+bar_increment = 0
+limitations = [
+  "Documentary inspiration only; no source-domain guarantee is inherited automatically.",
+  "Independent target-domain derivation and empirical evaluation remain required."
+]
+
+[[transfers]]
+id = "TRANSFER-ATLAS-013"
+source_manuscript = "P1-Spec-A"
+source_version = "1"
+source_statement = "thm:raised-cosine-contrast"
+original_domain = "Raised-cosine spectral window construction"
+target_program = "ATLAS-R3"
+proposed_object = "ContinuousWindowDefinition"
+proposed_inspiration = "Smooth raised-cosine representation"
+supplementary = false
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = true
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+statistical_calibration = false
+empirical_validation = false
+bar_increment = 0
+limitations = [
+  "Documentary inspiration only; no source-domain guarantee is inherited automatically.",
+  "Independent target-domain derivation and empirical evaluation remain required."
+]
+
+[[transfers]]
+id = "TRANSFER-ATLAS-014"
+source_manuscript = "I-B-VP-5-Ex1"
+source_version = "1"
+source_statement = "ex:cutoff-sensitivity"
+original_domain = "Cutoff convention sensitivity example"
+target_program = "ATLAS-R3"
+proposed_object = "CutoffSensitivityWitness"
+proposed_inspiration = "Sensitivity to cutoff conventions"
+supplementary = false
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = true
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+statistical_calibration = false
+empirical_validation = false
+bar_increment = 0
+limitations = [
+  "Documentary inspiration only; no source-domain guarantee is inherited automatically.",
+  "Independent target-domain derivation and empirical evaluation remain required."
+]
+
+[[transfers]]
+id = "TRANSFER-ATLAS-015"
+source_manuscript = "Dual-Ledger-Vac-Quarantine-A"
+source_version = "1"
+source_statement = "thm:nuisance-scope"
+original_domain = "Restricted shift-removal model"
+target_program = "ATLAS-R3"
+proposed_object = "BaselineAssumptionAudit"
+proposed_inspiration = "Scope of removable nuisance components"
+supplementary = false
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = true
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+statistical_calibration = false
+empirical_validation = false
+bar_increment = 0
+limitations = [
+  "Documentary inspiration only; no source-domain guarantee is inherited automatically.",
+  "Independent target-domain derivation and empirical evaluation remain required."
+]
+
+[[transfers]]
+id = "TRANSFER-ATLAS-016"
+source_manuscript = "Big-Obs-Fibre-A"
+source_version = "1"
+source_statement = "thm:marginal-vs-joint"
+original_domain = "Observation fibre marginal vs joint law"
+target_program = "ATLAS-R4"
+proposed_object = "JointObservationAssessment"
+proposed_inspiration = "Marginal versus joint observation determination"
+supplementary = true
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = true
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+statistical_calibration = false
+empirical_validation = false
+bar_increment = 0
+limitations = [
+  "Documentary inspiration only; no source-domain guarantee is inherited automatically.",
+  "Independent target-domain derivation and empirical evaluation remain required."
+]
+
+[[transfers]]
+id = "TRANSFER-ATLAS-017"
+source_manuscript = "Big-Rad-Current-A"
+source_version = "1"
+source_statement = "prop:calibration-scope"
+original_domain = "Representation vs target calibration"
+target_program = "ATLAS-R4"
+proposed_object = "CalibrationScopeAssessment"
+proposed_inspiration = "Calibration scope separation"
+supplementary = true
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = true
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+statistical_calibration = false
+empirical_validation = false
+bar_increment = 0
+limitations = [
+  "Documentary inspiration only; no source-domain guarantee is inherited automatically.",
+  "Independent target-domain derivation and empirical evaluation remain required."
+]
+
+[[transfers]]
+id = "TRANSFER-ATLAS-018"
+source_manuscript = "Psy03-D"
+source_version = "1"
+source_statement = "prop:duplicate-records"
+original_domain = "Duplicate evidence representation"
+target_program = "ATLAS-R6"
+proposed_object = "AtlasIndependenceAssessment"
+proposed_inspiration = "Duplicate observation non-independence"
+supplementary = true
+transfer_status = "ANALOGY_DECLARED"
+source_description_reviewed = true
+source_proof_independently_verified = false
+target_statement_formalized = false
+target_proof_reviewed = false
+formal_kernel_checked = false
+implementation_verified = false
+statistical_calibration = false
+empirical_validation = false
+bar_increment = 0
+limitations = [
+  "Documentary inspiration only; no source-domain guarantee is inherited automatically.",
+  "Independent target-domain derivation and empirical evaluation remain required."
+]

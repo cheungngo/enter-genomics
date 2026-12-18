@@ -1,0 +1,68 @@
+schema_version = "1.0.0"
+initiative = "ENTER-ATLAS"
+
+[[capabilities]]
+research_id = "ATLAS-R1"
+name = "Boundary-gsMap"
+discoverable = true
+implementation_status = "CONTRACTS_IMPLEMENTED"
+executable_estimator = false
+reference_equivalence = false
+empirically_validated = false
+experimental = true
+promotable = false
+
+[[capabilities]]
+research_id = "ATLAS-R2"
+name = "NonVac-scDRS"
+discoverable = true
+implementation_status = "CONTRACTS_IMPLEMENTED"
+executable_estimator = false
+reference_equivalence = false
+empirically_validated = false
+experimental = true
+promotable = false
+
+[[capabilities]]
+research_id = "ATLAS-R3"
+name = "Cosine-LDSC"
+discoverable = true
+implementation_status = "CONTRACTS_IMPLEMENTED"
+executable_estimator = false
+reference_equivalence = false
+empirically_validated = false
+experimental = true
+promotable = false
+
+[[capabilities]]
+research_id = "ATLAS-R4"
+name = "Spatial-Cert"
+discoverable = true
+implementation_status = "CONTRACTS_IMPLEMENTED"
+executable_estimator = false
+reference_equivalence = false
+empirically_validated = false
+experimental = true
+promotable = false
+
+[[capabilities]]
+research_id = "ATLAS-R5"
+name = "Observation-Atlas"
+discoverable = true
+implementation_status = "CONTRACTS_IMPLEMENTED"
+executable_estimator = false
+reference_equivalence = false
+empirically_validated = false
+experimental = true
+promotable = false
+
+[[capabilities]]
+research_id = "ATLAS-R6"
+name = "Atlas-Context"
+discoverable = true
+implementation_status = "CONTRACTS_IMPLEMENTED"
+executable_estimator = false
+reference_equivalence = false
+empirically_validated = false
+experimental = true
+promotable = false

@@ -1,8 +1,8 @@
 {
-  "document_count": 93,
+  "document_count": 99,
   "documents": [
     {
-      "bytes": 31849,
+      "bytes": 36638,
       "component": null,
       "document_id": null,
       "document_type": null,
@@ -11,7 +11,7 @@
       "title": null
     },
     {
-      "bytes": 7806,
+      "bytes": 10228,
       "component": null,
       "document_id": null,
       "document_type": null,
@@ -29,7 +29,7 @@
       "title": null
     },
     {
-      "bytes": 1108,
+      "bytes": 5622,
       "component": null,
       "document_id": null,
       "document_type": null,
@@ -353,6 +353,15 @@
       "title": "Glossary"
     },
     {
+      "bytes": 1308,
+      "component": null,
+      "document_id": "DOC-GOV-ATLAS-001",
+      "document_type": null,
+      "path": "docs/governance/atlas-invariants.md",
+      "status": "active",
+      "title": "ENTER-ATLAS Scientific Invariants"
+    },
+    {
       "bytes": 627,
       "component": "ENTER-Genomics",
       "document_id": "GOV-CLAIMS-001",
@@ -434,7 +443,7 @@
       "title": "ENTER-RESOLVE Extension Invariants (RES-INV-001 to RES-INV-024)"
     },
     {
-      "bytes": 1972,
+      "bytes": 2593,
       "component": "ENTER-Genomics",
       "document_id": "GOV-INV-001",
       "document_type": "scientific_contract",
@@ -452,7 +461,7 @@
       "title": "Seven-Ledger Governance Specification"
     },
     {
-      "bytes": 1804,
+      "bytes": 3893,
       "component": "ENTER-Genomics",
       "document_id": "DOC-STATUS-001",
       "document_type": "status",
@@ -461,7 +470,7 @@
       "title": "Implementation Status Matrix"
     },
     {
-      "bytes": 3590,
+      "bytes": 3716,
       "component": "ENTER-Genomics",
       "document_id": "DOC-INDEX-001",
       "document_type": "index",
@@ -614,7 +623,7 @@
       "title": null
     },
     {
-      "bytes": 6505,
+      "bytes": 9851,
       "component": "ENTER-Genomics",
       "document_id": "REF-CLI-001",
       "document_type": "technical_reference",
@@ -758,6 +767,33 @@
       "title": "Bundle Verification"
     },
     {
+      "bytes": 1672,
+      "component": null,
+      "document_id": "DOC-RES-ATLAS-001",
+      "document_type": null,
+      "path": "docs/research/atlas/index.md",
+      "status": "experimental",
+      "title": "ENTER-ATLAS Research Initiative"
+    },
+    {
+      "bytes": 3160,
+      "component": null,
+      "document_id": "DOC-RES-DISC-001",
+      "document_type": null,
+      "path": "docs/research/discriminate/index.md",
+      "status": "experimental",
+      "title": "ENTER-DISCRIMINATE Research Initiative"
+    },
+    {
+      "bytes": 3749,
+      "component": null,
+      "document_id": "DOC-RES-EVIDENCE-001",
+      "document_type": null,
+      "path": "docs/research/evidence/index.md",
+      "status": "experimental",
+      "title": "ENTER-EVIDENCE, ENTER-VERIFY, and ENTER-LINEAGE Initiative"
+    },
+    {
       "bytes": 1462,
       "component": "enter-genomics",
       "document_id": "DOC-RES-INDEX",
@@ -765,6 +801,15 @@
       "path": "docs/research/resolve/index.md",
       "status": "experimental",
       "title": "ENTER-RESOLVE Research Initiative"
+    },
+    {
+      "bytes": 3039,
+      "component": null,
+      "document_id": "DOC-RES-SHIELD-001",
+      "document_type": null,
+      "path": "docs/research/shield/index.md",
+      "status": "experimental",
+      "title": "ENTER-SHIELD Research Initiative"
     },
     {
       "bytes": 6891,
@@ -785,7 +830,7 @@
       "title": null
     },
     {
-      "bytes": 8206,
+      "bytes": 8473,
       "component": null,
       "document_id": null,
       "document_type": null,
@@ -803,7 +848,7 @@
       "title": "ENTER-FMAP"
     },
     {
-      "bytes": 5473,
+      "bytes": 5630,
       "component": null,
       "document_id": null,
       "document_type": null,
@@ -812,7 +857,7 @@
       "title": null
     },
     {
-      "bytes": 6542,
+      "bytes": 6772,
       "component": null,
       "document_id": null,
       "document_type": null,
@@ -828,6 +873,15 @@
       "path": "packages/enter-mr/README.md",
       "status": null,
       "title": null
+    },
+    {
+      "bytes": 1738,
+      "component": "enter-prs",
+      "document_id": "DOC-PKG-PRS",
+      "document_type": "package_readme",
+      "path": "packages/enter-prs/README.md",
+      "status": "active",
+      "title": "ENTER-PRS"
     },
     {
       "bytes": 8233,

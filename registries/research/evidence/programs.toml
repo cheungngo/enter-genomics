@@ -1,0 +1,135 @@
+schema_version = "1.0.0"
+initiative = "ENTER-EVIDENCE"
+bar_increment = 0
+
+[[programs]]
+research_id = "EV-R1"
+name = "ENTER-WITNESS"
+owner_package = "enter-genomics"
+description = "Typed counterexample witnesses enforcing DOES_NOT_IMPLY != IMPLIES_NOT (EG-702)"
+status = "EXPERIMENTAL_VERIFIER_IMPLEMENTED"
+experimental = true
+promotable = false
+executable_estimator = false
+bar_increment = 0
+
+[[programs]]
+research_id = "EV-R2"
+name = "ENTER-COVERAGE"
+owner_package = "enter-core"
+description = "Scale-invariant linear target coverage kappa_c and null projection rho_c (EG-716)"
+status = "EXPERIMENTAL_VERIFIER_IMPLEMENTED"
+experimental = true
+promotable = false
+executable_estimator = false
+bar_increment = 0
+
+[[programs]]
+research_id = "EV-R3"
+name = "ENTER-RECOVERY"
+owner_package = "enter-core"
+description = "Separation of target functional recovery from full parameter reconstruction (EG-711)"
+status = "EXPERIMENTAL_VERIFIER_IMPLEMENTED"
+experimental = true
+promotable = false
+executable_estimator = false
+bar_increment = 0
+
+[[programs]]
+research_id = "EV-R4"
+name = "ENTER-CONSENSUS"
+owner_package = "enter-genomics"
+description = "L4 competing explanations preserved without forced single winners (EG-713)"
+status = "EXPERIMENTAL_VERIFIER_IMPLEMENTED"
+experimental = true
+promotable = false
+executable_estimator = false
+bar_increment = 0
+
+[[programs]]
+research_id = "EV-R5"
+name = "ENTER-SUPPLY-CERT"
+owner_package = "enter-genomics"
+description = "AnnotationProvenance external vs outcome-fitted supply certification (EG-707)"
+status = "EXPERIMENTAL_VERIFIER_IMPLEMENTED"
+experimental = true
+promotable = false
+executable_estimator = false
+bar_increment = 0
+
+[[programs]]
+research_id = "EV-R6"
+name = "ENTER-SYNERGY"
+owner_package = "enter-genomics"
+description = "Multi-source concordance audit separating distinct digests from method counts"
+status = "EXPERIMENTAL_VERIFIER_IMPLEMENTED"
+experimental = true
+promotable = false
+executable_estimator = false
+bar_increment = 0
+
+[[programs]]
+research_id = "EV-R7"
+name = "ENTER-REDUNDANCY"
+owner_package = "enter-genomics"
+description = "Redundancy ratio detection across duplicated or shared-input records"
+status = "EXPERIMENTAL_VERIFIER_IMPLEMENTED"
+experimental = true
+promotable = false
+executable_estimator = false
+bar_increment = 0
+
+[[programs]]
+research_id = "EV-R8"
+name = "ENTER-PERSIST"
+owner_package = "enter-genomics"
+description = "Sign and magnitude persistence under leave-one-out perturbations"
+status = "EXPERIMENTAL_VERIFIER_IMPLEMENTED"
+experimental = true
+promotable = false
+executable_estimator = false
+bar_increment = 0
+
+[[programs]]
+research_id = "EV-R9"
+name = "ENTER-INFLUENCE"
+owner_package = "enter-genomics"
+description = "Single-record leave-one-out influence diagnostics"
+status = "EXPERIMENTAL_VERIFIER_IMPLEMENTED"
+experimental = true
+promotable = false
+executable_estimator = false
+bar_increment = 0
+
+[[programs]]
+research_id = "EV-R10"
+name = "ENTER-LOSS"
+owner_package = "enter-fmap"
+description = "Information-loss and observation-refinement witness verification"
+status = "EXPERIMENTAL_VERIFIER_IMPLEMENTED"
+experimental = true
+promotable = false
+executable_estimator = false
+bar_increment = 0
+
+[[programs]]
+research_id = "EV-R11"
+name = "ENTER-BOUNDARY"
+owner_package = "enter-core"
+description = "Distinction between structural estimability and constraint-induced boundary uniqueness"
+status = "EXPERIMENTAL_VERIFIER_IMPLEMENTED"
+experimental = true
+promotable = false
+executable_estimator = false
+bar_increment = 0
+
+[[programs]]
+research_id = "EV-R12"
+name = "ENTER-ROBUST-CLAIM"
+owner_package = "enter-genomics"
+description = "Structural multi-criterion claim linting and single-scalar insufficiency check (EG-710)"
+status = "EXPERIMENTAL_VERIFIER_IMPLEMENTED"
+experimental = true
+promotable = false
+executable_estimator = false
+bar_increment = 0

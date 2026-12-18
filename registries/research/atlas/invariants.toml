@@ -1,0 +1,182 @@
+schema_version = "1.0.0"
+initiative = "ENTER-ATLAS"
+
+[[invariants]]
+id = "ATLAS-INV-001"
+statement = "Missing measurements are not observed zeros"
+enforcement_status = "TESTED"
+python_o_safe = true
+
+[[invariants]]
+id = "ATLAS-INV-002"
+statement = "Observed zeros are not automatically missing"
+enforcement_status = "TESTED"
+python_o_safe = true
+
+[[invariants]]
+id = "ATLAS-INV-003"
+statement = "Unassayed features do not establish biological absence"
+enforcement_status = "TESTED"
+python_o_safe = true
+
+[[invariants]]
+id = "ATLAS-INV-004"
+statement = "Estimated observations remain distinct from directly measured observations"
+enforcement_status = "TESTED"
+python_o_safe = true
+
+[[invariants]]
+id = "ATLAS-INV-005"
+statement = "Measurement modalities are not interchangeable"
+enforcement_status = "TESTED"
+python_o_safe = true
+
+[[invariants]]
+id = "ATLAS-INV-006"
+statement = "Cell count does not establish donor count"
+enforcement_status = "TESTED"
+python_o_safe = true
+
+[[invariants]]
+id = "ATLAS-INV-007"
+statement = "Section count does not establish specimen independence"
+enforcement_status = "TESTED"
+python_o_safe = true
+
+[[invariants]]
+id = "ATLAS-INV-008"
+statement = "Spatial proximity does not establish biological interaction"
+enforcement_status = "DOCUMENTED"
+python_o_safe = true
+
+[[invariants]]
+id = "ATLAS-INV-009"
+statement = "An observation spot is not automatically a single cell"
+enforcement_status = "DOCUMENTED"
+python_o_safe = true
+
+[[invariants]]
+id = "ATLAS-INV-010"
+statement = "Smoothing must retain transformation provenance"
+enforcement_status = "TESTED"
+python_o_safe = true
+
+[[invariants]]
+id = "ATLAS-INV-011"
+statement = "Boundary scope must be explicitly declared"
+enforcement_status = "TESTED"
+python_o_safe = true
+
+[[invariants]]
+id = "ATLAS-INV-012"
+statement = "Direct boundary preservation does not establish indirect boundary preservation"
+enforcement_status = "TESTED"
+python_o_safe = true
+
+[[invariants]]
+id = "ATLAS-INV-013"
+statement = "Coordinate availability does not establish registration validity"
+enforcement_status = "TESTED"
+python_o_safe = true
+
+[[invariants]]
+id = "ATLAS-INV-014"
+statement = "Geometric stability does not establish statistical calibration"
+enforcement_status = "DOCUMENTED"
+python_o_safe = true
+
+[[invariants]]
+id = "ATLAS-INV-015"
+statement = "Marginal validity does not establish joint validity"
+enforcement_status = "TESTED"
+python_o_safe = true
+
+[[invariants]]
+id = "ATLAS-INV-016"
+statement = "Combined regional significance is not regional mean-effect uncertainty"
+enforcement_status = "TESTED"
+python_o_safe = true
+
+[[invariants]]
+id = "ATLAS-INV-017"
+statement = "Measured variability is not automatically intrinsic heterogeneity"
+enforcement_status = "TESTED"
+python_o_safe = true
+
+[[invariants]]
+id = "ATLAS-INV-018"
+statement = "Trait-associated cell scores are not clinical risk estimates"
+enforcement_status = "TESTED"
+python_o_safe = true
+
+[[invariants]]
+id = "ATLAS-INV-019"
+statement = "Related traits may remain observationally ambiguous"
+enforcement_status = "TESTED"
+python_o_safe = true
+
+[[invariants]]
+id = "ATLAS-INV-020"
+statement = "Continuous annotation support and mass must remain distinct"
+enforcement_status = "TESTED"
+python_o_safe = true
+
+[[invariants]]
+id = "ATLAS-INV-021"
+statement = "Smoothness does not automatically establish increased power"
+enforcement_status = "DOCUMENTED"
+python_o_safe = true
+
+[[invariants]]
+id = "ATLAS-INV-022"
+statement = "Annotation transformations must declare their scientific target"
+enforcement_status = "TESTED"
+python_o_safe = true
+
+[[invariants]]
+id = "ATLAS-INV-023"
+statement = "Outcome-informed annotation construction must remain visible"
+enforcement_status = "TESTED"
+python_o_safe = true
+
+[[invariants]]
+id = "ATLAS-INV-024"
+statement = "Baseline adjustment does not establish absence of confounding"
+enforcement_status = "TESTED"
+python_o_safe = true
+
+[[invariants]]
+id = "ATLAS-INV-025"
+statement = "Ordinary S-LDSC and covariate-adjusted LDSC remain distinct"
+enforcement_status = "TESTED"
+python_o_safe = true
+
+[[invariants]]
+id = "ATLAS-INV-026"
+statement = "Shared GWAS evidence does not create independent genetic replication"
+enforcement_status = "TESTED"
+python_o_safe = true
+
+[[invariants]]
+id = "ATLAS-INV-027"
+statement = "Mathematical inspiration is not inherited statistical validation"
+enforcement_status = "TESTED"
+python_o_safe = true
+
+[[invariants]]
+id = "ATLAS-INV-028"
+statement = "Unsupported localization precision must remain unavailable"
+enforcement_status = "TESTED"
+python_o_safe = true
+
+[[invariants]]
+id = "ATLAS-INV-029"
+statement = "All experimental results remain non-promotable by default"
+enforcement_status = "TESTED"
+python_o_safe = true
+
+[[invariants]]
+id = "ATLAS-INV-030"
+statement = "Scientific claim scope must not exceed the applicable evidence"
+enforcement_status = "TESTED"
+python_o_safe = true

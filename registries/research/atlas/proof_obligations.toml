@@ -1,0 +1,218 @@
+schema_version = "1.0.0"
+initiative = "ENTER-ATLAS"
+
+[[obligations]]
+id = "AT1-PO-001"
+program = "ATLAS-R1"
+description = "Define the observation space and localization target"
+status = "OPEN"
+
+[[obligations]]
+id = "AT1-PO-002"
+program = "ATLAS-R1"
+description = "Define boundary provenance and uncertainty"
+status = "OPEN"
+
+[[obligations]]
+id = "AT1-PO-003"
+program = "ATLAS-R1"
+description = "Distinguish direct and indirect information mixing"
+status = "OPEN"
+
+[[obligations]]
+id = "AT1-PO-004"
+program = "ATLAS-R1"
+description = "Establish the scope of geometric approximation"
+status = "OPEN"
+
+[[obligations]]
+id = "AT1-PO-005"
+program = "ATLAS-R1"
+description = "Characterize directional sensitivity"
+status = "OPEN"
+
+[[obligations]]
+id = "AT1-PO-006"
+program = "ATLAS-R1"
+description = "State conditions for representation invariance"
+status = "OPEN"
+
+[[obligations]]
+id = "AT1-PO-007"
+program = "ATLAS-R1"
+description = "Define the cross-section comparison target"
+status = "OPEN"
+
+[[obligations]]
+id = "AT1-PO-008"
+program = "ATLAS-R1"
+description = "Account for spatial dependence"
+status = "OPEN"
+
+[[obligations]]
+id = "AT1-PO-009"
+program = "ATLAS-R1"
+description = "Define the regional statistical hypothesis"
+status = "OPEN"
+
+[[obligations]]
+id = "AT1-PO-010"
+program = "ATLAS-R1"
+description = "Establish uncertainty for the declared regional target"
+status = "OPEN"
+
+[[obligations]]
+id = "AT1-PO-011"
+program = "ATLAS-R1"
+description = "Account for data-dependent region formation"
+status = "OPEN"
+
+[[obligations]]
+id = "AT1-PO-012"
+program = "ATLAS-R1"
+description = "Demonstrate counterexamples to unrestricted boundary preservation"
+status = "OPEN"
+
+[[obligations]]
+id = "AT2-PO-001"
+program = "ATLAS-R2"
+description = "Specify the measurement process for each supported modality"
+status = "OPEN"
+
+[[obligations]]
+id = "AT2-PO-002"
+program = "ATLAS-R2"
+description = "Distinguish observed zeros from unavailable values"
+status = "OPEN"
+
+[[obligations]]
+id = "AT2-PO-003"
+program = "ATLAS-R2"
+description = "Characterize the target under incomplete measurement"
+status = "OPEN"
+
+[[obligations]]
+id = "AT2-PO-004"
+program = "ATLAS-R2"
+description = "Specify the meaning of detection probability"
+status = "OPEN"
+
+[[obligations]]
+id = "AT2-PO-005"
+program = "ATLAS-R2"
+description = "Establish conditions under which measurement correction is valid"
+status = "OPEN"
+
+[[obligations]]
+id = "AT2-PO-006"
+program = "ATLAS-R2"
+description = "Define identifiable variance components"
+status = "OPEN"
+
+[[obligations]]
+id = "AT2-PO-007"
+program = "ATLAS-R2"
+description = "Justify control exchangeability assumptions"
+status = "OPEN"
+
+[[obligations]]
+id = "AT2-PO-008"
+program = "ATLAS-R2"
+description = "Separate cell-level and donor-level uncertainty"
+status = "OPEN"
+
+[[obligations]]
+id = "AT2-PO-009"
+program = "ATLAS-R2"
+description = "Define multi-trait comparison targets"
+status = "OPEN"
+
+[[obligations]]
+id = "AT2-PO-010"
+program = "ATLAS-R2"
+description = "Characterize ambiguity from overlapping representations"
+status = "OPEN"
+
+[[obligations]]
+id = "AT2-PO-011"
+program = "ATLAS-R2"
+description = "Define the scope of any claimed classification margin"
+status = "OPEN"
+
+[[obligations]]
+id = "AT2-PO-012"
+program = "ATLAS-R2"
+description = "Establish calibration independently for each modality"
+status = "OPEN"
+
+[[obligations]]
+id = "AT3-PO-001"
+program = "ATLAS-R3"
+description = "Define the continuous annotation target"
+status = "OPEN"
+
+[[obligations]]
+id = "AT3-PO-002"
+program = "ATLAS-R3"
+description = "Establish the transformation regularity"
+status = "OPEN"
+
+[[obligations]]
+id = "AT3-PO-003"
+program = "ATLAS-R3"
+description = "Distinguish input scaling from transformation regularity"
+status = "OPEN"
+
+[[obligations]]
+id = "AT3-PO-004"
+program = "ATLAS-R3"
+description = "Define multi-feature overlap semantics"
+status = "OPEN"
+
+[[obligations]]
+id = "AT3-PO-005"
+program = "ATLAS-R3"
+description = "Separate annotation support from weighted mass"
+status = "OPEN"
+
+[[obligations]]
+id = "AT3-PO-006"
+program = "ATLAS-R3"
+description = "Establish the enrichment interpretation"
+status = "OPEN"
+
+[[obligations]]
+id = "AT3-PO-007"
+program = "ATLAS-R3"
+description = "Define conditional effects relative to baseline annotations"
+status = "OPEN"
+
+[[obligations]]
+id = "AT3-PO-008"
+program = "ATLAS-R3"
+description = "Characterize design non-identification"
+status = "OPEN"
+
+[[obligations]]
+id = "AT3-PO-009"
+program = "ATLAS-R3"
+description = "Account for annotation-selection dependence"
+status = "OPEN"
+
+[[obligations]]
+id = "AT3-PO-010"
+program = "ATLAS-R3"
+description = "Establish uncertainty for the specified continuous estimand"
+status = "OPEN"
+
+[[obligations]]
+id = "AT3-PO-011"
+program = "ATLAS-R3"
+description = "Distinguish ordinary and covariate-adjusted LD models"
+status = "OPEN"
+
+[[obligations]]
+id = "AT3-PO-012"
+program = "ATLAS-R3"
+description = "Independently establish any claimed cutoff correction"
+status = "OPEN"

@@ -1,0 +1,15 @@
+"""Continuous and binary annotation representation families (ENTER-ATLAS PR 7)."""
+from __future__ import annotations
+from enum import StrEnum
+
+
+class AnnotationRepresentationFamily(StrEnum):
+    BINARY_MEMBERSHIP = "BINARY_MEMBERSHIP"
+    CONTINUOUS_NONNEGATIVE = "CONTINUOUS_NONNEGATIVE"
+    CONTINUOUS_SIGNED = "CONTINUOUS_SIGNED"
+    ORDINAL = "ORDINAL"
+    PROBABILISTIC_MEMBERSHIP = "PROBABILISTIC_MEMBERSHIP"
+    DISTANCE_WEIGHTED = "DISTANCE_WEIGHTED"
+    MODEL_DERIVED = "MODEL_DERIVED"
+    COMPOSITE = "COMPOSITE"
+    UNKNOWN = "UNKNOWN"

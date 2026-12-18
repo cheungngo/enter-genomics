@@ -111,6 +111,20 @@
       "readme": "packages/enter-fmap/README.md",
       "target_coordinated_version": "0.1.0",
       "version": "0.1.0"
+    },
+    {
+      "component_type": "experimental_scientific_engine",
+      "display_name": "ENTER-PRS",
+      "distribution_name": "enter-prs",
+      "domain": "Polygenic prediction contracts, directional distributional transfer, and ensemble identifiability",
+      "id": "ENG-PRS",
+      "installed_version": "0.1.0",
+      "legacy_sis": "3.0-target",
+      "namespace": "enter_prs",
+      "path": "packages/enter-prs",
+      "readme": "packages/enter-prs/README.md",
+      "target_coordinated_version": "0.1.0",
+      "version": "0.1.0"
     }
   ],
   "schema_version": "1.0.0"

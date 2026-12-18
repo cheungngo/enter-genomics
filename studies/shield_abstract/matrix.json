@@ -1,0 +1,28 @@
+{
+  "matrix_id": "ABSTRACT-MATRIX-001",
+  "matrix_role": "correlation",
+  "matrix": [
+    [
+      1.0,
+      1.0,
+      0.0
+    ],
+    [
+      1.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "truncation_k": 1,
+  "target_vector": [
+    0.0,
+    0.0,
+    1.0
+  ],
+  "bar_increment": 0
+}

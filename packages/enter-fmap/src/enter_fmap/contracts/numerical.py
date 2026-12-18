@@ -21,7 +21,7 @@ class MatrixPropertyStatus(str, Enum):
 
 @dataclass(frozen=True)
 class NumericalAssessment:
-    """Explicit separation of numerical representation validity from scientific adequacy."""
+    """Explicit separation of numerical representation validity, matrix inertia, and scientific adequacy."""
 
     status: str = "not_assessed"
     representation_status: MatrixPropertyStatus = MatrixPropertyStatus.UNASSESSED
@@ -35,6 +35,10 @@ class NumericalAssessment:
     transformation_witnesses: tuple[str, ...] = ()
     scientific_compatibility_status: str = "unassessed"
     rank: int | None = None
+    positive_rank: int | None = None
+    n_positive: int | None = None
+    n_negative: int | None = None
+    n_zero: int | None = None
     dimension: int | None = None
     min_eigenvalue: float | None = None
     condition_number: float | None = None
@@ -55,6 +59,12 @@ class NumericalAssessment:
                     "Numerical repair cannot establish scientific compatibility (FMAP-INV-022)."
                 )
 
+    @property
+    def inertia(self) -> tuple[int, int, int] | None:
+        if self.n_positive is None or self.n_negative is None or self.n_zero is None:
+            return None
+        return (self.n_positive, self.n_negative, self.n_zero)
+
     def to_dict(self) -> dict[str, Any]:
         return {
             "status": self.status,
@@ -69,6 +79,11 @@ class NumericalAssessment:
             "transformation_witnesses": list(self.transformation_witnesses),
             "scientific_compatibility_status": self.scientific_compatibility_status,
             "rank": self.rank,
+            "positive_rank": self.positive_rank,
+            "inertia": list(self.inertia) if self.inertia is not None else None,
+            "n_positive": self.n_positive,
+            "n_negative": self.n_negative,
+            "n_zero": self.n_zero,
             "dimension": self.dimension,
             "min_eigenvalue": self.min_eigenvalue,
             "condition_number": self.condition_number,
@@ -90,6 +105,10 @@ class NumericalAssessment:
             transformation_witnesses=tuple(data.get("transformation_witnesses", ())),
             scientific_compatibility_status=str(data.get("scientific_compatibility_status", "unassessed")),
             rank=data.get("rank"),
+            positive_rank=data.get("positive_rank"),
+            n_positive=data.get("n_positive"),
+            n_negative=data.get("n_negative"),
+            n_zero=data.get("n_zero"),
             dimension=data.get("dimension"),
             min_eigenvalue=data.get("min_eigenvalue"),
             condition_number=data.get("condition_number"),

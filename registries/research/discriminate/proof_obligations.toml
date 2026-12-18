@@ -1,0 +1,493 @@
+schema_version = "1.0.0"
+initiative = "ENTER-DISCRIMINATE"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-001"
+program = "DISC-R1"
+summary = "Proof obligation 1 for ENTER-SEPARATE (DISC-R1)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-002"
+program = "DISC-R1"
+summary = "Proof obligation 2 for ENTER-SEPARATE (DISC-R1)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-003"
+program = "DISC-R1"
+summary = "Proof obligation 3 for ENTER-SEPARATE (DISC-R1)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-004"
+program = "DISC-R1"
+summary = "Proof obligation 4 for ENTER-SEPARATE (DISC-R1)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-005"
+program = "DISC-R1"
+summary = "Proof obligation 5 for ENTER-SEPARATE (DISC-R1)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-006"
+program = "DISC-R2"
+summary = "Proof obligation 1 for ENTER-SUPPLY (DISC-R2)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-007"
+program = "DISC-R2"
+summary = "Proof obligation 2 for ENTER-SUPPLY (DISC-R2)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-008"
+program = "DISC-R2"
+summary = "Proof obligation 3 for ENTER-SUPPLY (DISC-R2)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-009"
+program = "DISC-R2"
+summary = "Proof obligation 4 for ENTER-SUPPLY (DISC-R2)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-010"
+program = "DISC-R2"
+summary = "Proof obligation 5 for ENTER-SUPPLY (DISC-R2)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-011"
+program = "DISC-R3"
+summary = "Proof obligation 1 for ENTER-ALIAS-COLOC (DISC-R3)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-012"
+program = "DISC-R3"
+summary = "Proof obligation 2 for ENTER-ALIAS-COLOC (DISC-R3)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-013"
+program = "DISC-R3"
+summary = "Proof obligation 3 for ENTER-ALIAS-COLOC (DISC-R3)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-014"
+program = "DISC-R3"
+summary = "Proof obligation 4 for ENTER-ALIAS-COLOC (DISC-R3)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-015"
+program = "DISC-R3"
+summary = "Proof obligation 5 for ENTER-ALIAS-COLOC (DISC-R3)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-016"
+program = "DISC-R4"
+summary = "Proof obligation 1 for ENTER-QUOTIENT-TWAS (DISC-R4)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-017"
+program = "DISC-R4"
+summary = "Proof obligation 2 for ENTER-QUOTIENT-TWAS (DISC-R4)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-018"
+program = "DISC-R4"
+summary = "Proof obligation 3 for ENTER-QUOTIENT-TWAS (DISC-R4)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-019"
+program = "DISC-R4"
+summary = "Proof obligation 4 for ENTER-QUOTIENT-TWAS (DISC-R4)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-020"
+program = "DISC-R4"
+summary = "Proof obligation 5 for ENTER-QUOTIENT-TWAS (DISC-R4)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-021"
+program = "DISC-R5"
+summary = "Proof obligation 1 for ENTER-MARGIN-MR (DISC-R5)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-022"
+program = "DISC-R5"
+summary = "Proof obligation 2 for ENTER-MARGIN-MR (DISC-R5)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-023"
+program = "DISC-R5"
+summary = "Proof obligation 3 for ENTER-MARGIN-MR (DISC-R5)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-024"
+program = "DISC-R5"
+summary = "Proof obligation 4 for ENTER-MARGIN-MR (DISC-R5)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-025"
+program = "DISC-R5"
+summary = "Proof obligation 5 for ENTER-MARGIN-MR (DISC-R5)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-026"
+program = "DISC-R6"
+summary = "Proof obligation 1 for ENTER-DEPEND (DISC-R6)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-027"
+program = "DISC-R6"
+summary = "Proof obligation 2 for ENTER-DEPEND (DISC-R6)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-028"
+program = "DISC-R6"
+summary = "Proof obligation 3 for ENTER-DEPEND (DISC-R6)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-029"
+program = "DISC-R6"
+summary = "Proof obligation 4 for ENTER-DEPEND (DISC-R6)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-030"
+program = "DISC-R6"
+summary = "Proof obligation 5 for ENTER-DEPEND (DISC-R6)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-031"
+program = "DISC-R7"
+summary = "Proof obligation 1 for ENTER-STABLE-LD (DISC-R7)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-032"
+program = "DISC-R7"
+summary = "Proof obligation 2 for ENTER-STABLE-LD (DISC-R7)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-033"
+program = "DISC-R7"
+summary = "Proof obligation 3 for ENTER-STABLE-LD (DISC-R7)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-034"
+program = "DISC-R7"
+summary = "Proof obligation 4 for ENTER-STABLE-LD (DISC-R7)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-035"
+program = "DISC-R7"
+summary = "Proof obligation 5 for ENTER-STABLE-LD (DISC-R7)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-036"
+program = "DISC-R8"
+summary = "Proof obligation 1 for ENTER-CANCEL (DISC-R8)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-037"
+program = "DISC-R8"
+summary = "Proof obligation 2 for ENTER-CANCEL (DISC-R8)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-038"
+program = "DISC-R8"
+summary = "Proof obligation 3 for ENTER-CANCEL (DISC-R8)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-039"
+program = "DISC-R8"
+summary = "Proof obligation 4 for ENTER-CANCEL (DISC-R8)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-040"
+program = "DISC-R8"
+summary = "Proof obligation 5 for ENTER-CANCEL (DISC-R8)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-041"
+program = "DISC-R9"
+summary = "Proof obligation 1 for ENTER-SEQUENTIAL (DISC-R9)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-042"
+program = "DISC-R9"
+summary = "Proof obligation 2 for ENTER-SEQUENTIAL (DISC-R9)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-043"
+program = "DISC-R9"
+summary = "Proof obligation 3 for ENTER-SEQUENTIAL (DISC-R9)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-044"
+program = "DISC-R9"
+summary = "Proof obligation 4 for ENTER-SEQUENTIAL (DISC-R9)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-045"
+program = "DISC-R9"
+summary = "Proof obligation 5 for ENTER-SEQUENTIAL (DISC-R9)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-046"
+program = "DISC-R10"
+summary = "Proof obligation 1 for ENTER-ENCLOSE (DISC-R10)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-047"
+program = "DISC-R10"
+summary = "Proof obligation 2 for ENTER-ENCLOSE (DISC-R10)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-048"
+program = "DISC-R10"
+summary = "Proof obligation 3 for ENTER-ENCLOSE (DISC-R10)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-049"
+program = "DISC-R10"
+summary = "Proof obligation 4 for ENTER-ENCLOSE (DISC-R10)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-050"
+program = "DISC-R10"
+summary = "Proof obligation 5 for ENTER-ENCLOSE (DISC-R10)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-051"
+program = "DISC-R11"
+summary = "Proof obligation 1 for Enter-FibreMinimax (DISC-R11)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-052"
+program = "DISC-R11"
+summary = "Proof obligation 2 for Enter-FibreMinimax (DISC-R11)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-053"
+program = "DISC-R11"
+summary = "Proof obligation 3 for Enter-FibreMinimax (DISC-R11)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-054"
+program = "DISC-R11"
+summary = "Proof obligation 4 for Enter-FibreMinimax (DISC-R11)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-055"
+program = "DISC-R11"
+summary = "Proof obligation 5 for Enter-FibreMinimax (DISC-R11)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-056"
+program = "DISC-R12"
+summary = "Proof obligation 1 for Enter-ReuseBudget (DISC-R12)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-057"
+program = "DISC-R12"
+summary = "Proof obligation 2 for Enter-ReuseBudget (DISC-R12)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-058"
+program = "DISC-R12"
+summary = "Proof obligation 3 for Enter-ReuseBudget (DISC-R12)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-059"
+program = "DISC-R12"
+summary = "Proof obligation 4 for Enter-ReuseBudget (DISC-R12)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-060"
+program = "DISC-R12"
+summary = "Proof obligation 5 for Enter-ReuseBudget (DISC-R12)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-061"
+program = "DISC-R13"
+summary = "Proof obligation 1 for Enter-ChronoDAG (DISC-R13)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-062"
+program = "DISC-R13"
+summary = "Proof obligation 2 for Enter-ChronoDAG (DISC-R13)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-063"
+program = "DISC-R13"
+summary = "Proof obligation 3 for Enter-ChronoDAG (DISC-R13)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-064"
+program = "DISC-R13"
+summary = "Proof obligation 4 for Enter-ChronoDAG (DISC-R13)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-065"
+program = "DISC-R13"
+summary = "Proof obligation 5 for Enter-ChronoDAG (DISC-R13)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-066"
+program = "DISC-R14"
+summary = "Proof obligation 1 for Enter-MultiWidth (DISC-R14)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-067"
+program = "DISC-R14"
+summary = "Proof obligation 2 for Enter-MultiWidth (DISC-R14)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-068"
+program = "DISC-R14"
+summary = "Proof obligation 3 for Enter-MultiWidth (DISC-R14)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-069"
+program = "DISC-R14"
+summary = "Proof obligation 4 for Enter-MultiWidth (DISC-R14)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "DISC-PO-070"
+program = "DISC-R14"
+summary = "Proof obligation 5 for Enter-MultiWidth (DISC-R14)"
+status = "REGISTERED"
+bar_increment = 0

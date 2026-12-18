@@ -1,0 +1,36 @@
+{
+  "target_id": "LOCUS-ABSTRACT-001",
+  "required_checks": [
+    "Q0_artifact",
+    "Q1_variant",
+    "Q2_orientation",
+    "Q3_matrix"
+  ],
+  "records": [
+    {
+      "check_id": "Q0_artifact",
+      "layer": "Q0",
+      "state": "PASS",
+      "witness_id": "wit:q0"
+    },
+    {
+      "check_id": "Q1_variant",
+      "layer": "Q1",
+      "state": "PASS",
+      "witness_id": "wit:q1"
+    },
+    {
+      "check_id": "Q2_orientation",
+      "layer": "Q2",
+      "state": "PASS",
+      "witness_id": "wit:q2"
+    },
+    {
+      "check_id": "Q3_matrix",
+      "layer": "Q3",
+      "state": "PASS",
+      "witness_id": "wit:q3"
+    }
+  ],
+  "bar_increment": 0
+}

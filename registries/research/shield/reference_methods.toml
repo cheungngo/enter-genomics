@@ -1,0 +1,22 @@
+schema_version = "1.0.0"
+initiative = "ENTER-SHIELD"
+
+[[reference_methods]]
+program = "SHIELD-R1"
+methods = ["LAVA", "LAVA-Knock", "HDL-L", "SUPERGNOVA"]
+parity_status = "NOT_VERIFIED"
+
+[[reference_methods]]
+program = "SHIELD-R2"
+methods = ["DOMINO", "GenePlexus", "ModGenePlexus"]
+parity_status = "NOT_VERIFIED"
+
+[[reference_methods]]
+program = "SHIELD-R3"
+methods = ["LDpred2", "XPASS", "PRS-CSx", "CT-SLEB", "PolyPred+", "PROSPER", "X-Wing", "SBayesRC", "mv-SBayesRC (preprint)"]
+parity_status = "NOT_VERIFIED"
+
+[[reference_methods]]
+program = "SHIELD-R4"
+methods = ["DENTIST", "SLALOM"]
+parity_status = "NOT_VERIFIED"

@@ -132,6 +132,42 @@
       "reference_comparison": "NOT_RUN",
       "calibration": "NOT_RUN",
       "claim_ceiling": "COMPUTATIONAL_SYNTHESIS_ONLY"
+    },
+    {
+      "method_id": "cellular.scdrs.matched_control.v1",
+      "engine": "enter-magma",
+      "implementation_kind": "approximation",
+      "availability": "available",
+      "parameter_kind": "single_cell_trait_enrichment_score",
+      "required_input": "gene_scores_and_expression_matrix",
+      "reference_comparison": "NOT_VERIFIED",
+      "calibration": "PARTIAL",
+      "empirical_reproduction": "NOT_RUN",
+      "claim_ceiling": "CELLULAR_ASSOCIATION_ONLY"
+    },
+    {
+      "method_id": "spatial.annotation_ols.v1",
+      "engine": "enter-magma",
+      "implementation_kind": "approximation",
+      "availability": "available",
+      "parameter_kind": "descriptive_spatial_annotation_ols",
+      "required_input": "spot_specificity_and_gwas_chi2",
+      "reference_comparison": "NOT_APPLICABLE",
+      "calibration": "NOT_VERIFIED",
+      "empirical_reproduction": "NOT_RUN",
+      "claim_ceiling": "DESCRIPTIVE_SPATIAL_ASSOCIATION_ONLY"
+    },
+    {
+      "method_id": "spatial.sldsc_bridge.v1",
+      "engine": "enter-magma",
+      "implementation_kind": "native_reimplementation",
+      "availability": "available",
+      "parameter_kind": "spatial_sldsc_enrichment",
+      "required_input": "spot_specificity_ld_matrix_and_gwas_chi2",
+      "reference_comparison": "NOT_VERIFIED",
+      "calibration": "PARTIAL",
+      "empirical_reproduction": "NOT_RUN",
+      "claim_ceiling": "SPATIAL_ASSOCIATION_ONLY"
     }
   ]
 }

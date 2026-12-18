@@ -1,13 +1,27 @@
-"""Linear observation-fibre identifiability and design-geometry diagnostics (ENTER-Observation / RESOLVE-R5)."""
+"""Linear observation-fibre identifiability and design-geometry diagnostics (ENTER-Observation / RESOLVE-R5 / EG-716).
+
+Includes scale-invariant target estimability via the relative null-projection norm
+``rho_c = ||P_{ker A} c||_2 / ||c||_2`` for ``c != 0``, explicit ``ZERO_TARGET`` and
+``NUMERICAL_RANK_UNRESOLVED`` states, and target coverage
+``kappa_c = ||P_{row(A)} c||_2^2 / ||c||_2^2`` satisfying ``kappa_c + rho_c^2 = 1``.
+"""
 
 from __future__ import annotations
 
 from dataclasses import dataclass
+from enum import Enum
 from typing import Any, Sequence
 
 import numpy as np
 
 from enter_core.observation.contracts import NullSpaceWitness
+
+
+class TargetEstimabilityState(str, Enum):
+    TARGET_ESTIMABLE = "TARGET_ESTIMABLE"
+    TARGET_NOT_ESTIMABLE = "TARGET_NOT_ESTIMABLE"
+    ZERO_TARGET = "ZERO_TARGET"
+    NUMERICAL_RANK_UNRESOLVED = "NUMERICAL_RANK_UNRESOLVED"
 
 
 @dataclass(frozen=True)
@@ -18,6 +32,7 @@ class RankAssessment:
     full_column_rank: bool
     tolerance: float
     singular_values: tuple[float, ...]
+    rank_boundary_ambiguous: bool = False
 
     def to_dict(self) -> dict[str, Any]:
         return {
@@ -27,6 +42,7 @@ class RankAssessment:
             "full_column_rank": self.full_column_rank,
             "tolerance": self.tolerance,
             "singular_values": list(self.singular_values),
+            "rank_boundary_ambiguous": self.rank_boundary_ambiguous,
         }
 
 
@@ -65,6 +81,7 @@ def assess_design_geometry(
     *,
     rtol: float = 1e-10,
     collinearity_threshold: float = 1e3,
+    ambiguity_factor: float = 10.0,
 ) -> DesignGeometry:
     """Assess numerical rank, conditioning, and exact null-space basis of a linear design matrix X."""
     X = np.asarray(design_matrix, dtype=float)
@@ -74,9 +91,18 @@ def assess_design_geometry(
         raise ValueError("design_matrix contains non-finite values; preserve missingness explicitly instead.")
 
     _, s, vt = np.linalg.svd(X, full_matrices=True)
-    tol = float(rtol * max(X.shape) * (s[0] if s.size > 0 else 1.0))
+    s_max = float(s[0]) if s.size > 0 else 0.0
+    tol = float(rtol * max(X.shape) * (s_max if s_max > 0.0 else 1.0))
     rank = int(np.sum(s > tol))
     full_col = rank == X.shape[1]
+
+    # Detect singular values sitting right in the tolerance transition band [tol/f, tol*f]
+    if s_max > 0.0 and ambiguity_factor > 1.0:
+        band_low = tol / ambiguity_factor
+        band_high = tol * ambiguity_factor
+        rank_ambiguous = bool(np.any((s > band_low) & (s < band_high)))
+    else:
+        rank_ambiguous = False
 
     if rank == 0 or (s.size < X.shape[1]) or s[X.shape[1] - 1] <= tol:
         cond: float | None = None
@@ -105,6 +131,7 @@ def assess_design_geometry(
             full_column_rank=full_col,
             tolerance=tol,
             singular_values=tuple(float(x) for x in s),
+            rank_boundary_ambiguous=rank_ambiguous,
         ),
         conditioning=ConditioningAssessment(
             condition_number=cond,
@@ -121,8 +148,16 @@ def assess_linear_target_estimability(
     contrast: Sequence[float] | np.ndarray,
     *,
     rtol: float = 1e-10,
+    estimability_tol: float | None = None,
 ) -> dict[str, Any]:
-    """Check whether linear functional g(beta) = c^T beta is invariant on ker(X), i.e. c^T v = 0 for all v in ker(X)."""
+    """Scale-invariant linear target estimability and coverage assessment (ENTER-COVERAGE / EG-716).
+
+    For ``c != 0``, computes the exact relative null-projection norm
+    ``rho_c = ||P_{ker A} c||_2 / ||c||_2`` and target coverage
+    ``kappa_c = ||P_{row(A)} c||_2^2 / ||c||_2^2 = 1 - rho_c^2``.
+    Scaling ``c`` by any nonzero scalar leaves ``rho_c``, ``kappa_c``, and the
+    estimability decision invariant.
+    """
     geom = assess_design_geometry(design_matrix, rtol=rtol)
     c = np.asarray(contrast, dtype=float)
     if c.ndim != 1 or c.shape[0] != geom.rank.n_cols:
@@ -130,21 +165,65 @@ def assess_linear_target_estimability(
     if not np.all(np.isfinite(c)):
         raise ValueError("contrast must contain only finite values.")
 
+    c_norm = float(np.linalg.norm(c))
+    if c_norm == 0.0:
+        return {
+            "estimable": True,
+            "status": "zero_target",
+            "target_estimability_state": TargetEstimabilityState.ZERO_TARGET.value,
+            "relative_null_projection_norm": 0.0,
+            "target_coverage_kappa": None,
+            "full_column_rank": geom.rank.full_column_rank,
+            "numerical_rank": geom.rank.numerical_rank,
+            "n_cols": geom.rank.n_cols,
+            "violating_null_witnesses": [],
+            "causal_identification_established": False,
+        }
+
+    rel_tol = float(estimability_tol if estimability_tol is not None else max(1e-9, rtol * 10.0))
+
+    if geom.null_space_basis:
+        v_null = np.stack([np.asarray(w.null_vector, dtype=float) for w in geom.null_space_basis], axis=0)
+        coords = v_null @ c
+        proj_null = v_null.T @ coords
+        rho_c = float(min(1.0, max(0.0, np.linalg.norm(proj_null) / c_norm)))
+    else:
+        coords = np.zeros(0, dtype=float)
+        rho_c = 0.0
+
+    kappa_c = float(max(0.0, min(1.0, 1.0 - rho_c * rho_c)))
+
     violating: list[dict[str, Any]] = []
-    for w in geom.null_space_basis:
-        v = np.asarray(w.null_vector, dtype=float)
-        ip = float(np.dot(c, v))
-        if abs(ip) > max(1e-9, rtol * float(np.linalg.norm(c) + 1.0)):
+    for idx, w in enumerate(geom.null_space_basis):
+        ip = float(coords[idx])
+        rel_ip = abs(ip) / c_norm
+        if rel_ip > rel_tol:
             violating.append({
                 "witness_id": w.witness_id,
                 "null_vector": list(w.null_vector),
                 "target_inner_product": ip,
+                "relative_inner_product": rel_ip,
             })
 
-    estimable = len(violating) == 0
+    if geom.rank.rank_boundary_ambiguous:
+        state = TargetEstimabilityState.NUMERICAL_RANK_UNRESOLVED
+        estimable = False
+        legacy_status = "numerical_rank_unresolved"
+    elif rho_c <= rel_tol:
+        state = TargetEstimabilityState.TARGET_ESTIMABLE
+        estimable = True
+        legacy_status = "target_estimable"
+    else:
+        state = TargetEstimabilityState.TARGET_NOT_ESTIMABLE
+        estimable = False
+        legacy_status = "target_not_estimable"
+
     return {
         "estimable": estimable,
-        "status": "target_estimable" if estimable else "target_not_estimable",
+        "status": legacy_status,
+        "target_estimability_state": state.value,
+        "relative_null_projection_norm": rho_c,
+        "target_coverage_kappa": kappa_c,
         "full_column_rank": geom.rank.full_column_rank,
         "numerical_rank": geom.rank.numerical_rank,
         "n_cols": geom.rank.n_cols,

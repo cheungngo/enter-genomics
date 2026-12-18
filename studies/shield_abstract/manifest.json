@@ -1,0 +1,17 @@
+{
+  "schema": "ENTER-SHIELD/AbstractStudyManifestV1",
+  "suite_id": "ENTER-SHIELD-ABSTRACT-001",
+  "study_origin": "synthetic_validation",
+  "bar_increment": 0,
+  "governance": {
+    "experimental": true,
+    "promotable": false,
+    "bar_increment": 0
+  },
+  "fixtures": [
+    "matrix.json",
+    "network.json",
+    "transfer.json",
+    "preflight.json"
+  ]
+}

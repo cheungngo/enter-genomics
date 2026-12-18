@@ -1,0 +1,218 @@
+schema_version = "1.0.0"
+initiative = "ENTER-SHIELD"
+
+[[invariants]]
+id = "SHIELD-INV-001"
+statement = "Matrix identity does not establish matrix validity"
+status = "IMPLEMENTED_AND_TESTED"
+bar_increment = 0
+
+[[invariants]]
+id = "SHIELD-INV-002"
+statement = "Matrix repair creates a distinct representation"
+status = "IMPLEMENTED_AND_TESTED"
+bar_increment = 0
+
+[[invariants]]
+id = "SHIELD-INV-003"
+statement = "Singular LD is not automatically invalid LD"
+status = "IMPLEMENTED_AND_TESTED"
+bar_increment = 0
+
+[[invariants]]
+id = "SHIELD-INV-004"
+statement = "Positive definiteness does not establish population compatibility"
+status = "IMPLEMENTED_AND_TESTED"
+bar_increment = 0
+
+[[invariants]]
+id = "SHIELD-INV-005"
+statement = "Signed LD and squared LD are not interchangeable"
+status = "IMPLEMENTED_AND_TESTED"
+bar_increment = 0
+
+[[invariants]]
+id = "SHIELD-INV-006"
+statement = "Signed reorientation must preserve corresponding representation semantics"
+status = "IMPLEMENTED_AND_TESTED"
+bar_increment = 0
+
+[[invariants]]
+id = "SHIELD-INV-007"
+statement = "Rank deficiency must remain visible"
+status = "IMPLEMENTED_AND_TESTED"
+bar_increment = 0
+
+[[invariants]]
+id = "SHIELD-INV-008"
+statement = "Numerical regularization cannot silently create observed information"
+status = "IMPLEMENTED_AND_TESTED"
+bar_increment = 0
+
+[[invariants]]
+id = "SHIELD-INV-009"
+statement = "Retained spectral variance does not guarantee target preservation"
+status = "IMPLEMENTED_AND_TESTED"
+bar_increment = 0
+
+[[invariants]]
+id = "SHIELD-INV-010"
+statement = "Numerical sensitivity is not a statistical confidence interval"
+status = "IMPLEMENTED_AND_TESTED"
+bar_increment = 0
+
+[[invariants]]
+id = "SHIELD-INV-011"
+statement = "Local covariance and local correlation are distinct targets"
+status = "IMPLEMENTED_AND_TESTED"
+bar_increment = 0
+
+[[invariants]]
+id = "SHIELD-INV-012"
+statement = "Weakly identified correlation denominators must remain visible"
+status = "IMPLEMENTED_AND_TESTED"
+bar_increment = 0
+
+[[invariants]]
+id = "SHIELD-INV-013"
+statement = "External dependence does not uniquely identify assortative mating"
+status = "IMPLEMENTED_AND_TESTED"
+bar_increment = 0
+
+[[invariants]]
+id = "SHIELD-INV-014"
+statement = "Local marginal agreement does not establish joint agreement"
+status = "IMPLEMENTED_AND_TESTED"
+bar_increment = 0
+
+[[invariants]]
+id = "SHIELD-INV-015"
+statement = "Statistical discrepancy does not automatically establish a data defect"
+status = "IMPLEMENTED_AND_TESTED"
+bar_increment = 0
+
+[[invariants]]
+id = "SHIELD-INV-016"
+statement = "Boundary location does not automatically establish invalidity"
+status = "IMPLEMENTED_AND_TESTED"
+bar_increment = 0
+
+[[invariants]]
+id = "SHIELD-INV-017"
+statement = "Network centrality does not establish gene association"
+status = "IMPLEMENTED_AND_TESTED"
+bar_increment = 0
+
+[[invariants]]
+id = "SHIELD-INV-018"
+statement = "Module association does not establish individual-gene attribution"
+status = "IMPLEMENTED_AND_TESTED"
+bar_increment = 0
+
+[[invariants]]
+id = "SHIELD-INV-019"
+statement = "Failure in one network is not universal biological absence"
+status = "IMPLEMENTED_AND_TESTED"
+bar_increment = 0
+
+[[invariants]]
+id = "SHIELD-INV-020"
+statement = "Selection history must accompany network evaluation"
+status = "IMPLEMENTED_AND_TESTED"
+bar_increment = 0
+
+[[invariants]]
+id = "SHIELD-INV-021"
+statement = "Fixed-ranking nesting does not establish adaptive ranking invariance"
+status = "IMPLEMENTED_AND_TESTED"
+bar_increment = 0
+
+[[invariants]]
+id = "SHIELD-INV-022"
+statement = "Population labels do not determine biological transferability"
+status = "IMPLEMENTED_AND_TESTED"
+bar_increment = 0
+
+[[invariants]]
+id = "SHIELD-INV-023"
+statement = "Source-to-target transfer is explicitly directional"
+status = "IMPLEMENTED_AND_TESTED"
+bar_increment = 0
+
+[[invariants]]
+id = "SHIELD-INV-024"
+statement = "Marginal frequency agreement does not establish prediction portability"
+status = "IMPLEMENTED_AND_TESTED"
+bar_increment = 0
+
+[[invariants]]
+id = "SHIELD-INV-025"
+statement = "Feature-distribution distance is not automatically prediction-risk distance"
+status = "IMPLEMENTED_AND_TESTED"
+bar_increment = 0
+
+[[invariants]]
+id = "SHIELD-INV-026"
+statement = "Prediction stability and component attribution are distinct"
+status = "IMPLEMENTED_AND_TESTED"
+bar_increment = 0
+
+[[invariants]]
+id = "SHIELD-INV-027"
+statement = "Tuning data cannot silently become independent evaluation data"
+status = "IMPLEMENTED_AND_TESTED"
+bar_increment = 0
+
+[[invariants]]
+id = "SHIELD-INV-028"
+statement = "Prediction weights are not molecular prediction weights"
+status = "IMPLEMENTED_AND_TESTED"
+bar_increment = 0
+
+[[invariants]]
+id = "SHIELD-INV-029"
+statement = "Prediction performance is not clinical validation"
+status = "IMPLEMENTED_AND_TESTED"
+bar_increment = 0
+
+[[invariants]]
+id = "SHIELD-INV-030"
+statement = "Empirical execution cannot dispatch silently to a synthetic runner"
+status = "IMPLEMENTED_AND_TESTED"
+bar_increment = 0
+
+[[invariants]]
+id = "SHIELD-INV-031"
+statement = "Method registration does not establish estimator availability"
+status = "IMPLEMENTED_AND_TESTED"
+bar_increment = 0
+
+[[invariants]]
+id = "SHIELD-INV-032"
+statement = "Experimental evidence cannot bypass ADR-005"
+status = "IMPLEMENTED_AND_TESTED"
+bar_increment = 0
+
+[[invariants]]
+id = "SHIELD-INV-033"
+statement = "Mathematical inspiration does not transfer unproved statistical guarantees"
+status = "IMPLEMENTED_AND_TESTED"
+bar_increment = 0
+
+[[invariants]]
+id = "SHIELD-INV-034"
+statement = "Missing observations are not negative evidence"
+status = "IMPLEMENTED_AND_TESTED"
+bar_increment = 0
+
+[[invariants]]
+id = "SHIELD-INV-035"
+statement = "Multiple computational methods do not establish independent replication"
+status = "IMPLEMENTED_AND_TESTED"
+bar_increment = 0
+
+[[invariants]]
+id = "SHIELD-INV-036"
+statement = "Scientific claims cannot exceed the scope of applicable evidence"
+status = "IMPLEMENTED_AND_TESTED"
+bar_increment = 0

@@ -1,0 +1,245 @@
+schema_version = "1.0.0"
+initiative = "ENTER-SHIELD"
+reconciliation_note = "20 primary Enter Calculus Companion manuscripts plus 2 supplementary governance/fibre inspirations recorded; all target-domain genomics theorems remain OPEN_OBLIGATIONS with numerical_constant_transferred=false."
+
+[[manuscripts]]
+id = "En08-ST-DSS-CERT"
+manuscript_id = "En08-ST-DSS-CERT"
+version = "10"
+role = "primary"
+target_program = "SHIELD-R1"
+proposed_object = "SpectralBracketAssessment"
+inspiration = "Spectral limitations and incomplete brackets"
+source_description_reviewed = true
+source_proof_independently_verified = false
+
+[[manuscripts]]
+id = "Red06-J"
+manuscript_id = "Red06-J"
+version = "1"
+role = "primary"
+target_program = "SHIELD-R5"
+proposed_object = "MatrixInertiaWitness"
+inspiration = "Inertia changes under diagonal modification"
+source_description_reviewed = true
+source_proof_independently_verified = false
+
+[[manuscripts]]
+id = "Enter-Core-Formal-Bridge-0"
+manuscript_id = "Enter-Core-Formal-Bridge-0"
+version = "3.11"
+role = "primary"
+target_program = "SHIELD-R8"
+proposed_object = "FormalTransferRecord"
+inspiration = "Formal and computational maturity separation"
+source_description_reviewed = true
+source_proof_independently_verified = false
+
+[[manuscripts]]
+id = "Process-Converse-A"
+manuscript_id = "Process-Converse-A"
+version = "1"
+role = "primary"
+target_program = "SHIELD-R1"
+proposed_object = "SpectatorDependenceAssessment"
+inspiration = "Correlated auxiliary information exposes hidden differences"
+source_description_reviewed = true
+source_proof_independently_verified = false
+
+[[manuscripts]]
+id = "Oai227-A"
+manuscript_id = "Oai227-A"
+version = "1"
+role = "primary"
+target_program = "SHIELD-R1"
+proposed_object = "DistributionSensitivityAudit"
+inspiration = "Different distributional families may remain distinguishable"
+source_description_reviewed = true
+source_proof_independently_verified = false
+
+[[manuscripts]]
+id = "Oai265-A"
+manuscript_id = "Oai265-A"
+version = "1"
+role = "primary"
+target_program = "SHIELD-R2"
+proposed_object = "NetworkBoundaryAssessment"
+inspiration = "Boundary and growth contributions"
+source_description_reviewed = true
+source_proof_independently_verified = false
+
+[[manuscripts]]
+id = "Oai211-A"
+manuscript_id = "Oai211-A"
+version = "1"
+role = "primary"
+target_program = "SHIELD-R2"
+proposed_object = "RootAttributionAssessment"
+inspiration = "Aggregate concentration versus individual attribution"
+source_description_reviewed = true
+source_proof_independently_verified = false
+
+[[manuscripts]]
+id = "Psy03-A"
+manuscript_id = "Psy03-A"
+version = "1"
+role = "primary"
+target_program = "SHIELD-R2"
+proposed_object = "PruningSensitivityAssessment"
+inspiration = "Ranking and evaluation stability"
+source_description_reviewed = true
+source_proof_independently_verified = false
+
+[[manuscripts]]
+id = "Psy01-A"
+manuscript_id = "Psy01-A"
+version = "1"
+role = "primary"
+target_program = "SHIELD-R2"
+proposed_object = "NestedSelectionWitness"
+inspiration = "Nested selection and margin restrictions"
+source_description_reviewed = true
+source_proof_independently_verified = false
+
+[[manuscripts]]
+id = "Oai280-C"
+manuscript_id = "Oai280-C"
+version = "1"
+role = "primary"
+target_program = "SHIELD-R2"
+proposed_object = "NetworkScopeAssessment"
+inspiration = "Failure within one declared interface"
+source_description_reviewed = true
+source_proof_independently_verified = false
+
+[[manuscripts]]
+id = "V-DST-G"
+manuscript_id = "V-DST-G"
+version = "1"
+role = "primary"
+target_program = "SHIELD-R3"
+proposed_object = "TransferUncertaintyBudget"
+inspiration = "Calibration versus finite-observation uncertainty"
+source_description_reviewed = true
+source_proof_independently_verified = false
+
+[[manuscripts]]
+id = "Big06-B"
+manuscript_id = "Big06-B"
+version = "1"
+role = "primary"
+target_program = "SHIELD-R3"
+proposed_object = "DistributionalRiskAssessment"
+inspiration = "Distributional indistinguishability and decision risk"
+source_description_reviewed = true
+source_proof_independently_verified = false
+
+[[manuscripts]]
+id = "Big03-A"
+manuscript_id = "Big03-A"
+version = "1"
+role = "primary"
+target_program = "SHIELD-R3"
+proposed_object = "RelativeScalingAssessment"
+inspiration = "Relative-error sensitivity"
+source_description_reviewed = true
+source_proof_independently_verified = false
+
+[[manuscripts]]
+id = "Dual-Ledger-Host-Transfer-A"
+manuscript_id = "Dual-Ledger-Host-Transfer-A"
+version = "1"
+role = "primary"
+target_program = "SHIELD-R3"
+proposed_object = "DirectedTransferContract"
+inspiration = "Directed transfer and transformed quantities"
+source_description_reviewed = true
+source_proof_independently_verified = false
+
+[[manuscripts]]
+id = "En10-B"
+manuscript_id = "En10-B"
+version = "1"
+role = "primary"
+target_program = "SHIELD-R3"
+proposed_object = "StackingIdentifiabilityAssessment"
+inspiration = "Overlap and competing components"
+source_description_reviewed = true
+source_proof_independently_verified = false
+
+[[manuscripts]]
+id = "XVI-O1-ST"
+manuscript_id = "XVI-O1-ST"
+version = "1"
+role = "primary"
+target_program = "SHIELD-R4"
+proposed_object = "SignedRepresentationWitness"
+inspiration = "Representation and sign-integrity checks"
+source_description_reviewed = true
+source_proof_independently_verified = false
+
+[[manuscripts]]
+id = "X-A-ST"
+manuscript_id = "X-A-ST"
+version = "1"
+role = "primary"
+target_program = "SHIELD-R4"
+proposed_object = "BoundaryApplicabilityAudit"
+inspiration = "Restricted preflight and boundary counterexamples"
+source_description_reviewed = true
+source_proof_independently_verified = false
+
+[[manuscripts]]
+id = "X-Residual-B"
+manuscript_id = "X-Residual-B"
+version = "1"
+role = "primary"
+target_program = "SHIELD-R4"
+proposed_object = "DefectClassification"
+inspiration = "Mathematical discrepancy versus observed anomaly"
+source_description_reviewed = true
+source_proof_independently_verified = false
+
+[[manuscripts]]
+id = "Series-Red06-Enter-A"
+manuscript_id = "Series-Red06-Enter-A"
+version = "1"
+role = "primary"
+target_program = "SHIELD-R4"
+proposed_object = "MatrixDiscrepancyWitness"
+inspiration = "Robust matrix representation assessment"
+source_description_reviewed = true
+source_proof_independently_verified = false
+
+[[manuscripts]]
+id = "Oai290-A"
+manuscript_id = "Oai290-A"
+version = "1"
+role = "primary"
+target_program = "SHIELD-R4"
+proposed_object = "AssessmentComposition"
+inspiration = "Composition of separately scoped assessments"
+source_description_reviewed = true
+source_proof_independently_verified = false
+
+[[manuscripts]]
+id = "Enter-Formal-Hygiene-A"
+manuscript_id = "Enter-Formal-Hygiene-A"
+version = "1"
+role = "supplementary"
+target_program = "SHIELD-R8"
+proposed_object = "FormalHygienePolicy"
+inspiration = "Governance reference separating recorded statements from verified premises"
+source_description_reviewed = true
+source_proof_independently_verified = false
+
+[[manuscripts]]
+id = "Big-Obs-Fibre-A"
+manuscript_id = "Big-Obs-Fibre-A"
+version = "1"
+role = "supplementary"
+target_program = "SHIELD-R6"
+proposed_object = "ObservationFibreCounterexample"
+inspiration = "Equal marginal distributions do not establish equality of joint laws"
+source_description_reviewed = true
+source_proof_independently_verified = false

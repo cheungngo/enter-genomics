@@ -1,0 +1,38 @@
+---
+document_id: DOC-PKG-PRS
+title: ENTER-PRS
+document_type: package_readme
+component: enter-prs
+component_id: ENG-PRS
+status: active
+---
+
+# ENTER-PRS (`enter-prs` v0.1.0)
+
+ENTER-PRS is the ninth workspace package of [ENTER-Genomics](https://github.com/cheungngo/enter-genomics), established under **ENTER-SHIELD** (`SHIELD-R3: Pullback-XPASS`) targeting compatibility with the ENTER-SIS 3.0 interface architecture.
+
+## Quick Facts
+
+| Property | Value |
+|---|---|
+| Distribution | `enter-prs` |
+| Python namespace | `enter_prs` |
+| Component ID | `ENG-PRS` |
+| Current version | `0.1.0` |
+| Interface target | ENTER-SIS 3.0 compatibility target |
+| Standing invariant | `BAR_INCREMENT = 0` |
+| Scientific status | Experimental, contract-only, non-promotable under ADR-005 |
+| License | MIT |
+
+## Core Contracts and Primitives
+
+- Explicit source-to-target directional transfer (`DirectedTransferContract`), without hard-coded ancestry hierarchies.
+- Strict separation between polygenic prediction weights (`PolygenicWeightSet`) and TWAS molecular prediction weights (`PredictionWeightSet`).
+- Bounded-loss total-variation transfer sensitivity (`bounded_loss_tv_bound`) and feature-vs-joint non-identification safeguards.
+- Ensemble stacking geometry (`assess_stacking_geometry`) distinguishing combined prediction stability from component-weight identifiability.
+- Discovery, tuning, calibration, and evaluation cohort overlap accounting (`CohortOverlapStatus`).
+
+## Scientific Boundaries
+
+- No reference PRS estimator parity (LDpred2, XPASS, PRS-CSx, CT-SLEB, PolyPred+, PROSPER, X-Wing, SBayesRC, mv-SBayesRC) is claimed.
+- Cohort prediction performance is not clinical validation and cannot generate individual medical recommendations.

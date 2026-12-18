@@ -6,11 +6,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 
 
-def test_eight_packages_match_compatibility_toml() -> None:
+def test_nine_packages_match_compatibility_toml() -> None:
     with (ROOT / "compatibility.toml").open("rb") as fh:
         compat = tomllib.load(fh)
     pkgs = json.loads((ROOT / "docs/catalog/packages.json").read_text(encoding="utf-8"))["packages"]
-    assert len(pkgs) == len(compat["components"]) == 8
+    assert len(pkgs) == len(compat["components"]) == 9
     for pkg in pkgs:
         dist = pkg["distribution_name"]
         comp = compat["components"][dist]

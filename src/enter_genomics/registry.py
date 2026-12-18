@@ -1,8 +1,9 @@
-"""Centralized method, claim, assumption, and kernel ownership registry (EG-016 / EG-025)."""
+"""Centralized method, claim, assumption, and kernel ownership registry with semantic validation (EG-016 / SHIELD §3.4)."""
 
 from __future__ import annotations
 
 import json
+import tomllib
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
@@ -70,6 +71,7 @@ def load_method_registry(repo_root: Path | None = None) -> list[dict[str, Any]]:
 
 
 def verify_registries(repo_root: Path | None = None) -> dict[str, Any]:
+    """Verify required registry files exist AND satisfy semantic consistency (SHIELD §3.4)."""
     base = repo_root or find_repo_root()
     reg_dir = base / "registries"
     required = [
@@ -79,4 +81,40 @@ def verify_registries(repo_root: Path | None = None) -> dict[str, Any]:
     ]
     present = [f for f in required if (reg_dir / f).exists()]
     missing = [f for f in required if not (reg_dir / f).exists()]
-    return {"ok": len(missing) == 0, "present": present, "missing": missing}
+    errors: list[str] = []
+
+    if not missing:
+        with (reg_dir / "packages.toml").open("rb") as fh:
+            pkg_data = tomllib.load(fh)
+        known_engines = set(pkg_data.get("components", {}).keys()) | {"enter-genomics"}
+
+        valid_kinds = {k.value for k in ImplementationKind} | {"approximation"}
+        valid_avail = {a.value for a in ImplementationAvailability}
+        methods = load_method_registry(base)
+        seen_ids: set[str] = set()
+        for m in methods:
+            mid = str(m.get("method_id", ""))
+            if not mid:
+                errors.append("Method entry missing method_id.")
+                continue
+            if mid in seen_ids:
+                errors.append(f"Duplicate method_id in methods.json: {mid!r}")
+            seen_ids.add(mid)
+            eng = str(m.get("engine", ""))
+            if eng not in known_engines:
+                errors.append(f"Method {mid!r} references unknown owning package {eng!r}")
+            kind = str(m.get("implementation_kind", ""))
+            if kind not in valid_kinds:
+                errors.append(f"Method {mid!r} has invalid implementation_kind {kind!r}")
+            avail = str(m.get("availability", ""))
+            if avail not in valid_avail:
+                errors.append(f"Method {mid!r} has invalid availability {avail!r}")
+            if kind == ImplementationKind.EXPERIMENTAL_RESEARCH.value and m.get("promotable", False) is True:
+                errors.append(f"Experimental method {mid!r} cannot set promotable=true (ADR-005)")
+
+    return {
+        "ok": len(missing) == 0 and len(errors) == 0,
+        "present": present,
+        "missing": missing,
+        "errors": errors,
+    }

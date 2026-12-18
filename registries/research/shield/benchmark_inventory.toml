@@ -1,0 +1,25 @@
+schema_version = "1.0.0"
+initiative = "ENTER-SHIELD"
+suite_id = "ENTER-SHIELD-ABSTRACT-001"
+study_origin = "synthetic_validation"
+empirical_validation_status = "NOT_EVALUATED"
+
+[[categories]]
+name = "representation_and_matrix"
+fixture_ids = ["SH-B001", "SH-B002", "SH-B003", "SH-B004", "SH-B005", "SH-B006", "SH-B007", "SH-B008", "SH-B009", "SH-B010", "SH-B011", "SH-B012"]
+
+[[categories]]
+name = "spectator_lava"
+fixture_ids = ["SH-B013", "SH-B014", "SH-B015", "SH-B016", "SH-B017", "SH-B018", "SH-B019", "SH-B020", "SH-B021", "SH-B022"]
+
+[[categories]]
+name = "cutcert_plexus"
+fixture_ids = ["SH-B023", "SH-B024", "SH-B025", "SH-B026", "SH-B027", "SH-B028", "SH-B029", "SH-B030", "SH-B031", "SH-B032"]
+
+[[categories]]
+name = "pullback_xpass"
+fixture_ids = ["SH-B033", "SH-B034", "SH-B035", "SH-B036", "SH-B037", "SH-B038", "SH-B039", "SH-B040", "SH-B041", "SH-B042"]
+
+[[categories]]
+name = "governance"
+fixture_ids = ["SH-B043", "SH-B044", "SH-B045", "SH-B046", "SH-B047", "SH-B048", "SH-B049", "SH-B050", "SH-B051", "SH-B052"]

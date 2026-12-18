@@ -1,0 +1,157 @@
+schema_version = "1.0.0"
+initiative = "ENTER-DISCRIMINATE"
+bar_increment = 0
+
+[[programs]]
+research_id = "DISC-R1"
+name = "ENTER-SEPARATE"
+owner_package = "enter-core"
+description = "Subspace separation between signal and nuisance representations"
+status = "EXPERIMENTAL_SOLVER_IMPLEMENTED"
+experimental = true
+promotable = false
+executable_estimator = false
+bar_increment = 0
+
+[[programs]]
+research_id = "DISC-R2"
+name = "ENTER-SUPPLY"
+owner_package = "enter-genomics"
+description = "External vs outcome-fitted annotation and evidence supply certification"
+status = "EXPERIMENTAL_SOLVER_IMPLEMENTED"
+experimental = true
+promotable = false
+executable_estimator = false
+bar_increment = 0
+
+[[programs]]
+research_id = "DISC-R3"
+name = "ENTER-ALIAS-COLOC"
+owner_package = "enter-coloc"
+description = "High-LD variant aliasing ambiguity detection in regional colocalization"
+status = "EXPERIMENTAL_SOLVER_IMPLEMENTED"
+experimental = true
+promotable = false
+executable_estimator = false
+bar_increment = 0
+
+[[programs]]
+research_id = "DISC-R4"
+name = "ENTER-QUOTIENT-TWAS"
+owner_package = "enter-twas"
+description = "Quotient-space target estimability for TWAS prediction weight matrices"
+status = "EXPERIMENTAL_SOLVER_IMPLEMENTED"
+experimental = true
+promotable = false
+executable_estimator = false
+bar_increment = 0
+
+[[programs]]
+research_id = "DISC-R5"
+name = "ENTER-MARGIN-MR"
+owner_package = "enter-mr"
+description = "Bounded-pleiotropy sign-identification margin in Mendelian randomization"
+status = "EXPERIMENTAL_SOLVER_IMPLEMENTED"
+experimental = true
+promotable = false
+executable_estimator = false
+bar_increment = 0
+
+[[programs]]
+research_id = "DISC-R6"
+name = "ENTER-DEPEND"
+owner_package = "enter-genomics"
+description = "Explicit pairwise dataset and reference dependence graph classification"
+status = "EXPERIMENTAL_SOLVER_IMPLEMENTED"
+experimental = true
+promotable = false
+executable_estimator = false
+bar_increment = 0
+
+[[programs]]
+research_id = "DISC-R7"
+name = "ENTER-STABLE-LD"
+owner_package = "enter-fmap"
+description = "Spectral-gap perturbation stability bounds for LD matrices"
+status = "EXPERIMENTAL_SOLVER_IMPLEMENTED"
+experimental = true
+promotable = false
+executable_estimator = false
+bar_increment = 0
+
+[[programs]]
+research_id = "DISC-R8"
+name = "ENTER-CANCEL"
+owner_package = "enter-core"
+description = "Three-width smooth-scaling bias cancellation diagnostics"
+status = "EXPERIMENTAL_SOLVER_IMPLEMENTED"
+experimental = true
+promotable = false
+executable_estimator = false
+bar_increment = 0
+
+[[programs]]
+research_id = "DISC-R9"
+name = "ENTER-SEQUENTIAL"
+owner_package = "enter-genomics"
+description = "Adaptive Gaussian data-fission sequential reuse budget accounting"
+status = "EXPERIMENTAL_SOLVER_IMPLEMENTED"
+experimental = true
+promotable = false
+executable_estimator = false
+bar_increment = 0
+
+[[programs]]
+research_id = "DISC-R10"
+name = "ENTER-ENCLOSE"
+owner_package = "enter-fmap"
+description = "Minimax identified-set enclosure bounds under norm and noise constraints"
+status = "EXPERIMENTAL_SOLVER_IMPLEMENTED"
+experimental = true
+promotable = false
+executable_estimator = false
+bar_increment = 0
+
+[[programs]]
+research_id = "DISC-R11"
+name = "Enter-FibreMinimax"
+owner_package = "enter-core"
+description = "Bounded-fibre point identification and exact scalar minimax equality M = Phi (v1.1)"
+status = "EXPERIMENTAL_SOLVER_IMPLEMENTED"
+experimental = true
+promotable = false
+executable_estimator = false
+bar_increment = 0
+
+[[programs]]
+research_id = "DISC-R12"
+name = "Enter-ReuseBudget"
+owner_package = "enter-genomics"
+description = "Conditionally Gaussian adaptive reuse ledger with terminal allocation handling (v1.1)"
+status = "EXPERIMENTAL_SOLVER_IMPLEMENTED"
+experimental = true
+promotable = false
+executable_estimator = false
+bar_increment = 0
+
+[[programs]]
+research_id = "DISC-R13"
+name = "Enter-ChronoDAG"
+owner_package = "enter-mr"
+description = "Global vs triplewise PSD and linear-correlation-only temporal DAG diagnostics (v1.1)"
+status = "EXPERIMENTAL_SOLVER_IMPLEMENTED"
+experimental = true
+promotable = false
+executable_estimator = false
+bar_increment = 0
+
+[[programs]]
+research_id = "DISC-R14"
+name = "Enter-MultiWidth"
+owner_package = "enter-core"
+description = "MultiWidth-A/B/C cancellation, spectral-gap, and convex-hull distance dual solvers (v1.1)"
+status = "EXPERIMENTAL_SOLVER_IMPLEMENTED"
+experimental = true
+promotable = false
+executable_estimator = false
+bar_increment = 0

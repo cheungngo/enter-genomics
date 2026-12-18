@@ -1,0 +1,152 @@
+schema_version = "1.0.0"
+initiative = "ENTER-ATLAS"
+full_name = "ENTER Annotation, Tissue Localization and Auditable Spatial Statistics"
+interface_architecture = "ENTER-SIS-3.0"
+bar_increment = 0
+
+[[programs]]
+research_id = "ATLAS-R1"
+name = "Boundary-gsMap"
+full_name = "Boundary-Aware Spatial Association and Localization Assessment"
+owner = "ENG-MAGMA"
+supporting_components = ["ENG-LDSC", "ENG-CORE", "ENG-FMAP", "ENTER-GENOMICS"]
+scientific_scope = "Spatial localization, boundary mixing, directional geometry sensitivity, registration limitations, and separated regional uncertainty targets."
+implementation_status = "CONTRACTS_IMPLEMENTED"
+software_test_status = "TESTED_ABSTRACT_FIXTURES"
+mathematical_maturity = "OPEN_OBLIGATIONS"
+reference_parity = "NOT_VERIFIED"
+empirical_validation_status = "NOT_EVALUATED"
+experimental = true
+discoverable = true
+executable_estimator = false
+assessment_contracts_available = true
+promotable = false
+bar_increment = 0
+outstanding_obligations = ["AT1-PO-001", "AT1-PO-002", "AT1-PO-003", "AT1-PO-004", "AT1-PO-005", "AT1-PO-006", "AT1-PO-007", "AT1-PO-008", "AT1-PO-009", "AT1-PO-010", "AT1-PO-011", "AT1-PO-012"]
+limitations = [
+  "Contracts assess boundary mixing and localization limits; no validated GNN equivalence is claimed.",
+  "Direct cross-compartment mixing = 0 does not exclude indirect information transfer.",
+  "Combined regional significance is distinct from regional mean-effect uncertainty."
+]
+
+[[programs]]
+research_id = "ATLAS-R2"
+name = "NonVac-scDRS"
+full_name = "Measurement-Aware Single-Cell Evidence and Heterogeneity Assessment"
+owner = "ENG-MAGMA"
+supporting_components = ["ENG-CORE", "ENG-FMAP", "ENG-CGR"]
+scientific_scope = "Measurement availability (observed zero vs missing), assay-specific semantics, variance-component non-identifiability, trait ambiguity, and donor independence."
+implementation_status = "CONTRACTS_IMPLEMENTED"
+software_test_status = "TESTED_ABSTRACT_FIXTURES"
+mathematical_maturity = "OPEN_OBLIGATIONS"
+reference_parity = "NOT_VERIFIED"
+empirical_validation_status = "NOT_EVALUATED"
+experimental = true
+discoverable = true
+executable_estimator = false
+assessment_contracts_available = true
+promotable = false
+bar_increment = 0
+outstanding_obligations = ["AT2-PO-001", "AT2-PO-002", "AT2-PO-003", "AT2-PO-004", "AT2-PO-005", "AT2-PO-006", "AT2-PO-007", "AT2-PO-008", "AT2-PO-009", "AT2-PO-010", "AT2-PO-011", "AT2-PO-012"]
+limitations = [
+  "Observed zero counts are valid observations and are not automatically converted to missing.",
+  "Observed cellular variance does not uniquely identify intrinsic biological heterogeneity.",
+  "Cell-level association scores are not clinical risk predictions."
+]
+
+[[programs]]
+research_id = "ATLAS-R3"
+name = "Cosine-LDSC"
+full_name = "Continuous Annotation Stability and Conditional Heritability Enrichment Assessment"
+owner = "ENG-LDSC"
+supporting_components = ["ENG-MAGMA", "ENG-CORE", "ENG-FMAP"]
+scientific_scope = "Continuous annotation families, support-vs-mass diagnostics, raised-cosine transformation regularity, cutoff sensitivity, and baseline/cov-LDSC separation."
+implementation_status = "CONTRACTS_IMPLEMENTED"
+software_test_status = "TESTED_ABSTRACT_FIXTURES"
+mathematical_maturity = "OPEN_OBLIGATIONS"
+reference_parity = "NOT_VERIFIED"
+empirical_validation_status = "NOT_EVALUATED"
+experimental = true
+discoverable = true
+executable_estimator = false
+assessment_contracts_available = true
+promotable = false
+bar_increment = 0
+outstanding_obligations = ["AT3-PO-001", "AT3-PO-002", "AT3-PO-003", "AT3-PO-004", "AT3-PO-005", "AT3-PO-006", "AT3-PO-007", "AT3-PO-008", "AT3-PO-009", "AT3-PO-010", "AT3-PO-011", "AT3-PO-012"]
+limitations = [
+  "Annotation smoothness does not automatically establish improved statistical identification or power.",
+  "Ordinary S-LDSC remains distinct from covariate-adjusted cov-LDSC-SEG.",
+  "No spectral contrast constant is imported as a genomic enrichment guarantee."
+]
+
+[[programs]]
+research_id = "ATLAS-R4"
+name = "Spatial-Cert"
+full_name = "Spatial Resolution, Dependence and Localization Assessment (FMAP-R6)"
+owner = "ENG-FMAP"
+fmap_program_id = "FMAP-R6"
+supporting_components = ["ENG-CORE", "ENG-MAGMA", "ENG-LDSC", "ENTER-GENOMICS"]
+scientific_scope = "Representation vs observation vs identification resolution, spatial ambiguity preservation, and claim-level qualification."
+implementation_status = "CONTRACTS_IMPLEMENTED"
+software_test_status = "TESTED_ABSTRACT_FIXTURES"
+mathematical_maturity = "FOUNDATIONS_PROPOSED"
+reference_parity = "NOT_APPLICABLE"
+empirical_validation_status = "NOT_EVALUATED"
+experimental = true
+discoverable = true
+executable_estimator = false
+assessment_contracts_available = true
+promotable = false
+bar_increment = 0
+outstanding_obligations = ["AT1-PO-001", "AT1-PO-008", "AT2-PO-006", "AT3-PO-008"]
+limitations = [
+  "Structural completeness of an evidence bundle does not certify biological conclusions.",
+  "High representation resolution does not imply high observation or identification resolution."
+]
+
+[[programs]]
+research_id = "ATLAS-R5"
+name = "Observation-Atlas"
+full_name = "Shared Observation, Measurement Availability and Geometry Contracts"
+owner = "ENG-CORE"
+supporting_components = ["ENTER-GENOMICS", "ENG-MAGMA", "ENG-LDSC"]
+scientific_scope = "ENTER-SIS 3.0 typed observation availability, measurement descriptors, coordinate frames, resource accounting, and AtlasEvidenceV1."
+implementation_status = "CONTRACTS_IMPLEMENTED"
+software_test_status = "TESTED_ABSTRACT_FIXTURES"
+mathematical_maturity = "FOUNDATIONS_PROPOSED"
+reference_parity = "NOT_APPLICABLE"
+empirical_validation_status = "NOT_EVALUATED"
+experimental = true
+discoverable = true
+executable_estimator = false
+assessment_contracts_available = true
+promotable = false
+bar_increment = 0
+outstanding_obligations = ["AT1-PO-001", "AT2-PO-001", "AT2-PO-002", "AT3-PO-001"]
+limitations = [
+  "Shared infrastructure contracts enforce missingness and provenance semantics without claiming statistical calibration."
+]
+
+[[programs]]
+research_id = "ATLAS-R6"
+name = "Atlas-Context"
+full_name = "Tissue, Cell-Type and Spatial Evidence Adjudication"
+owner = "ENG-CGR"
+supporting_components = ["ENG-CORE", "ENG-FMAP", "ENTER-GENOMICS"]
+scientific_scope = "Context-graph biological evidence adjudication, donor/GWAS/atlas independence accounting, and claim-ceiling enforcement."
+implementation_status = "CONTRACTS_IMPLEMENTED"
+software_test_status = "TESTED_ABSTRACT_FIXTURES"
+mathematical_maturity = "FOUNDATIONS_PROPOSED"
+reference_parity = "NOT_APPLICABLE"
+empirical_validation_status = "NOT_EVALUATED"
+experimental = true
+discoverable = true
+executable_estimator = false
+assessment_contracts_available = true
+promotable = false
+bar_increment = 0
+outstanding_obligations = ["AT1-PO-009", "AT2-PO-008", "AT2-PO-009"]
+limitations = [
+  "Method agreement on one primary GWAS and one atlas does not establish independent replication.",
+  "Anatomical proximity or spatial co-occurrence cannot be promoted to causal mechanism."
+]

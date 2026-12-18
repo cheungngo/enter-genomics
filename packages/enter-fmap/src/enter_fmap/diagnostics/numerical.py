@@ -20,7 +20,7 @@ def assess_matrix_representation(
     original_artifact_identity: str | None = None,
     transformation_witnesses: tuple[str, ...] = (),
 ) -> NumericalAssessment:
-    """Inspect a square matrix without conflating singularity with corruption or repair with compatibility."""
+    """Inspect a square matrix without conflating singularity, inertia, and numerical rank."""
     arr = np.asarray(matrix, dtype=float)
     if arr.ndim != 2 or arr.shape[0] != arr.shape[1] or arr.shape[0] == 0:
         raise InvalidInputError(f"Expected non-empty square 2D matrix, got shape {arr.shape!r}.")
@@ -48,8 +48,13 @@ def assess_matrix_representation(
     eigvals = np.linalg.eigvalsh(sym_arr)
     min_eig = float(eigvals[0])
     max_eig = float(eigvals[-1])
-    rank = int(np.sum(eigvals > rank_tol))
     dim = int(arr.shape[0])
+
+    # Explicit inertia (n_+, n_-, n_0) separated from full numerical rank (n_+ + n_-)
+    n_positive = int(np.sum(eigvals > rank_tol))
+    n_negative = int(np.sum(eigvals < -rank_tol))
+    n_zero = dim - n_positive - n_negative
+    full_rank = n_positive + n_negative
 
     is_psd = is_sym and (min_eig >= psd_tol)
     is_pd = is_sym and (min_eig > rank_tol)
@@ -71,7 +76,12 @@ def assess_matrix_representation(
         overall = "passed_rank_deficient"
     else:
         def_status = MatrixPropertyStatus.FAILED
-        rank_status = MatrixPropertyStatus.FAILED if rank == 0 else MatrixPropertyStatus.RANK_DEFICIENT_VALID
+        if full_rank == 0:
+            rank_status = MatrixPropertyStatus.FAILED
+        elif full_rank == dim:
+            rank_status = MatrixPropertyStatus.PASSED
+        else:
+            rank_status = MatrixPropertyStatus.RANK_DEFICIENT_VALID
         cond = None
         cond_status = MatrixPropertyStatus.FAILED
         rep_status = MatrixPropertyStatus.FAILED
@@ -82,6 +92,11 @@ def assess_matrix_representation(
     ]
     if rep_status is MatrixPropertyStatus.RANK_DEFICIENT_VALID:
         lims.append("Matrix is positive semidefinite and rank-deficient; singularity alone is not corruption.")
+    if n_negative > 0:
+        lims.append(
+            f"Matrix is indefinite with inertia (n_+={n_positive}, n_-={n_negative}, n_0={n_zero}); "
+            f"full numerical rank={full_rank} is distinct from positive inertia n_+={n_positive}."
+        )
     if modified:
         lims.append("Matrix was modified prior to assessment; scientific compatibility remains unassessed.")
 
@@ -97,7 +112,11 @@ def assess_matrix_representation(
         transformed_artifact_identity=digest if modified else None,
         transformation_witnesses=transformation_witnesses,
         scientific_compatibility_status="unassessed",
-        rank=rank,
+        rank=full_rank,
+        positive_rank=n_positive,
+        n_positive=n_positive,
+        n_negative=n_negative,
+        n_zero=n_zero,
         dimension=dim,
         min_eigenvalue=round(min_eig, 12),
         condition_number=None if (cond is None or not np.isfinite(cond)) else round(cond, 6),

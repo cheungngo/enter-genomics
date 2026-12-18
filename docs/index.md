@@ -29,3 +29,5 @@ This index organizes the multi-resolution documentation system for humans and LL
 - **Development:** [Setup](development/setup.md), [Coding Conventions](development/coding-conventions.md), [Debugging](development/debugging.md), [Testing](development/testing.md), [Documentation](development/documentation.md), [Dependency Management](development/dependency-management.md), [Package Maintenance](development/package-maintenance.md), [Release Process](development/release-process.md)
 - **LLM guides:** [LLM Index](llm/README.md), [Project Context](llm/project-context.md), [Task Routing](llm/task-routing.md), [Source of Truth](llm/source-of-truth.md), [Common Mistakes](llm/common-mistakes.md), [Context Packs](llm/context-packs.md), [Evaluation Questions](llm/evaluation-questions.md)
 - **Status & audit:** [Implementation Status](implementation-status.md), [Known Limitations](known-limitations.md), [Glossary](glossary.md), [FAQ](faq.md), [Documentation Policy](documentation-policy.md), [Baseline Audit](audit/documentation-baseline.md)
+
+- [ENTER-SHIELD Research Initiative](research/shield/index.md) (`SHIELD-R1`–`SHIELD-R8`, `enter-prs` v0.1.0, experimental)

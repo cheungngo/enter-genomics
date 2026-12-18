@@ -1,0 +1,5 @@
+schema_version = "1.0.0"
+benchmark_suite = "ENTER-ATLAS-ABSTRACT-001"
+data_origin = "synthetic_validation"
+fixture_count = 40
+categories = ["geometry", "observations", "annotations", "governance"]

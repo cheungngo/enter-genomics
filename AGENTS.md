@@ -146,3 +146,30 @@ Standing rules:
 - Do not interpret study-level heterogeneity as an individual-level causal interaction.
 - Do not promote mathematical manuscript analogies to established target-domain theorems.
 - Preserve ADR-005 quarantine, `BAR_INCREMENT = 0`, and `python -O` scientific guards.
+
+## ENTER-ATLAS
+
+ENTER-ATLAS is a coordinated single-cell, spatial, and continuous-annotation research initiative (`ATLAS-R1` through `ATLAS-R6`).
+
+- Do not treat research registration as executable estimator availability.
+- Preserve original ENTER-MAGMA Stage 5 cellular and spatial method identities; do not describe nearest-neighbor smoothing as an independently validated reproduction of a GNN method.
+- Do not interpret observed zero as automatically missing, and do not replace missing observations with numerical zero.
+- Do not equate spatial spots with individual cells, or cell/section/slide/method counts with biological donor or independent GWAS counts.
+- Keep regional combined significance distinct from regional mean-effect uncertainty, and continuous annotation support distinct from weighted mass.
+- Do not silently equate ordinary S-LDSC with cov-LDSC, or transfer mathematical guarantees from unrelated manuscript domains without independent justification.
+- Preserve `BAR_INCREMENT = 0`, ADR-005 experimental quarantine, and mandatory scientific guards active under `python -O`.
+
+
+## ENTER-SHIELD & ENTER-PRS Standing Rules
+
+- Workspace now includes 9 packages (`packages/enter-prs`, `enter_prs` v0.1.0, experimental and non-promotable under ADR-005).
+- Preserve `SHIELD-INV-001` through `SHIELD-INV-036`: empirical execution must never silently dispatch to synthetic runners, `PolygenicWeightSet` must never be substituted for TWAS `PredictionWeightSet`, and research contracts must never claim executable estimator parity without independent evaluation.
+- Run `enter-genomics shield inspect` and `enter-genomics registry verify` alongside `pytest tests/` and `python -O -m pytest tests/`.
+
+
+## ENTER-DISCRIMINATE, ENTER-EVIDENCE & ENTER-LINEAGE Standing Rules
+
+- Registered initiatives in `registries/research/initiatives.toml` now include `ENTER-DISCRIMINATE` (`DISC-R1`–`DISC-R14`, 44 invariants, 70 obligations) and `ENTER-EVIDENCE` (`EV-R1`–`EV-R12`, 30 invariants, 10 canonical errata `ERR-001..010`).
+- `EG-ALG-05` is permanently `WITHDRAWN`, and `Host-C-*` / Companion Host A/B records are strictly `DOCUMENTARY_ONLY` (`genomic_transfer_allowed = false`).
+- Missing overlap edges in `EvidenceGraph` represent `UNKNOWN_DEPENDENCE`, never `VERIFIED_INDEPENDENT`.
+- Run `enter-genomics discriminate verify`, `enter-genomics registry verify`, `pytest tests/`, and `python -O -m pytest tests/`.

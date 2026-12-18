@@ -1,0 +1,58 @@
+schema_version = "1.0.0"
+initiative = "ENTER-SHIELD"
+
+[[capabilities]]
+research_id = "SHIELD-R1"
+display_name = "Spectator-LAVA"
+discoverable = true
+implementation_status = "CONTRACTS_IMPLEMENTED"
+assessment_contracts_available = true
+executable_estimator = false
+reference_equivalence = "NOT_VERIFIED"
+empirical_validation = "NOT_EVALUATED"
+clinical_validation = "NOT_EVALUATED"
+experimental = true
+promotable = false
+bar_increment = 0
+
+[[capabilities]]
+research_id = "SHIELD-R2"
+display_name = "CutCert-Plexus"
+discoverable = true
+implementation_status = "CONTRACTS_IMPLEMENTED"
+assessment_contracts_available = true
+executable_estimator = false
+reference_equivalence = "NOT_VERIFIED"
+empirical_validation = "NOT_EVALUATED"
+clinical_validation = "NOT_EVALUATED"
+experimental = true
+promotable = false
+bar_increment = 0
+
+[[capabilities]]
+research_id = "SHIELD-R3"
+display_name = "Pullback-XPASS"
+discoverable = true
+implementation_status = "CONTRACTS_IMPLEMENTED"
+assessment_contracts_available = true
+executable_estimator = false
+reference_equivalence = "NOT_VERIFIED"
+empirical_validation = "NOT_EVALUATED"
+clinical_validation = "NOT_EVALUATED"
+experimental = true
+promotable = false
+bar_increment = 0
+
+[[capabilities]]
+research_id = "SHIELD-R4"
+display_name = "EdgeGate-SLALOM"
+discoverable = true
+implementation_status = "CONTRACTS_IMPLEMENTED"
+assessment_contracts_available = true
+executable_estimator = false
+reference_equivalence = "NOT_VERIFIED"
+empirical_validation = "NOT_EVALUATED"
+clinical_validation = "NOT_EVALUATED"
+experimental = true
+promotable = false
+bar_increment = 0

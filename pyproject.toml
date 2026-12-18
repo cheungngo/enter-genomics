@@ -36,6 +36,7 @@ coloc = ["enter-coloc>=3.1.0"]
 mr = ["enter-mr>=1.0.0"]
 cgr = ["cgr-enter>=8.1.0"]
 fmap = ["enter-fmap>=0.1.0"]
+prs = ["enter-prs>=0.1.0"]
 gwas = ["enter-core>=2.1.0", "enter-ldsc>=3.0.0", "enter-magma>=3.0.0"]
 molecular = ["enter-core>=2.1.0", "enter-twas>=3.1.0", "enter-coloc>=3.1.0"]
 causal = ["enter-core>=2.1.0", "enter-mr>=1.0.0"]
@@ -49,6 +50,7 @@ all = [
     "enter-mr>=1.0.0",
     "cgr-enter>=8.1.0",
     "enter-fmap>=0.1.0",
+    "enter-prs>=0.1.0",
 ]
 dev = [
     "pytest>=7.4",
@@ -82,3 +84,4 @@ enter-coloc = { workspace = true }
 enter-mr = { workspace = true }
 cgr-enter = { workspace = true }
 enter-fmap = { workspace = true }
+enter-prs = { workspace = true }

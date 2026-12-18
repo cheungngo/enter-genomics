@@ -8,7 +8,8 @@
     "ENG-COLOC",
     "ENG-MR",
     "ENG-CGR",
-    "ENG-FMAP"
+    "ENG-FMAP",
+    "ENG-PRS"
   ],
   "inventory": {
     "build_metadata": "pyproject.toml",
@@ -18,7 +19,7 @@
     "platform_path": "src/enter_genomics",
     "registry_path": "registries",
     "schemas_path": "schemas",
-    "scientific_engine_count": 8,
+    "scientific_engine_count": 9,
     "tests_path": "tests"
   },
   "repository": {

@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0.0",
+  "initiative": "ENTER-ATLAS",
+  "verification_status": "PROPOSED_UNCHECKED_IN_LEAN",
+  "bar_increment": 0,
+  "statements": [
+    {
+      "id": "AT-FORM-001",
+      "statement": "Missing observations are distinct from observed numerical zero",
+      "lean_checked": false
+    },
+    {
+      "id": "AT-FORM-002",
+      "statement": "Nonnegative stochastic averaging preserves constant records",
+      "lean_checked": false
+    },
+    {
+      "id": "AT-FORM-003",
+      "statement": "Declared cross-compartment averaging mass lies in the unit interval",
+      "lean_checked": false
+    },
+    {
+      "id": "AT-FORM-004",
+      "statement": "A block-preserving operator composition remains block-preserving under compatible partitions",
+      "lean_checked": false
+    },
+    {
+      "id": "AT-FORM-005",
+      "statement": "Arbitrary aggregation need not preserve component attribution",
+      "lean_checked": false
+    },
+    {
+      "id": "AT-FORM-006",
+      "statement": "Repeated observation identities do not create additional independent sources",
+      "lean_checked": false
+    },
+    {
+      "id": "AT-FORM-007",
+      "statement": "Total observed variance does not uniquely determine additive variance components",
+      "lean_checked": false
+    },
+    {
+      "id": "AT-FORM-008",
+      "statement": "Matching means and variances determines scalar second raw moments",
+      "lean_checked": false
+    },
+    {
+      "id": "AT-FORM-009",
+      "statement": "Hard threshold functions are discontinuous at their threshold",
+      "lean_checked": false
+    },
+    {
+      "id": "AT-FORM-010",
+      "statement": "The declared raised-cosine transition is continuous",
+      "lean_checked": false
+    },
+    {
+      "id": "AT-FORM-011",
+      "statement": "The declared normalized raised-cosine transition has a finite Lipschitz bound",
+      "lean_checked": false
+    },
+    {
+      "id": "AT-FORM-012",
+      "statement": "Equal weighted mass does not establish equal support",
+      "lean_checked": false
+    },
+    {
+      "id": "AT-FORM-013",
+      "statement": "Equal support does not establish equal weighted mass",
+      "lean_checked": false
+    },
+    {
+      "id": "AT-FORM-014",
+      "statement": "Marginal equality does not generally establish joint equality",
+      "lean_checked": false
+    },
+    {
+      "id": "AT-FORM-015",
+      "statement": "A non-unique attribution cannot support a uniqueness certificate",
+      "lean_checked": false
+    },
+    {
+      "id": "AT-FORM-016",
+      "statement": "A restricted certificate cannot establish an unrelated stronger claim",
+      "lean_checked": false
+    },
+    {
+      "id": "AT-FORM-017",
+      "statement": "Experimental status prevents automatic scientific promotion",
+      "lean_checked": false
+    }
+  ]
+}

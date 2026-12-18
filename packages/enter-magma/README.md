@@ -87,3 +87,7 @@ enter-magma doctor --probe --json
 ```
 
 See `docs/KNOWN_LIMITATIONS.md`, `docs/RELEASE_CRITERIA.md`, `docs/ADR-001-enter-magma-architecture.md`, and `docs/FORMAL_BRIDGE_MAP.json` for full epistemic and governance details.
+
+
+## ENTER-SHIELD Network & Experimental Namespace
+- `enter_magma.network` (`SHIELD-R7: Network-Cert`) and `enter_magma.network.experimental.cutcert_plexus` (`SHIELD-R2: CutCert-Plexus`, ADR-005 quarantined, `BAR_INCREMENT = 0`).

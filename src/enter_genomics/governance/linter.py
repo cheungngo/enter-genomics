@@ -1,4 +1,4 @@
-"""AST and claims governance linter for ENTER-Genomics (Gate M / EG-024)."""
+"""AST and claims governance linter for ENTER-Genomics (Gate M / EG-024 / EG-710)."""
 
 from __future__ import annotations
 
@@ -38,9 +38,11 @@ def lint_ast_tree(target: Path) -> dict[str, Any]:
 
 
 FORBIDDEN_CLAIM_PATTERNS = (
-    (re.compile(r"proves?\s+causality", re.I), "CAUSAL_OVERCLAIM"),
-    (re.compile(r"clinical\s+efficacy\s+proven", re.I), "CLINICAL_OVERCLAIM"),
-    (re.compile(r"BAR_INCREMENT\s*=\s*[1-9]"), "BAR_INCREMENT_VIOLATION"),
+    (re.compile(r"\bproves?\s+causality\b", re.I), "CAUSAL_OVERCLAIM"),
+    (re.compile(r"\bclinical\s+efficacy\s+proven\b", re.I), "CLINICAL_OVERCLAIM"),
+    (re.compile(r"\bBAR_INCREMENT\s*=\s*[1-9]\b"), "BAR_INCREMENT_VIOLATION"),
+    (re.compile(r"\bmissing\s+values?\s+replaced\s+with\s+0(?:\.0)?\b", re.I), "MISSINGNESS_ZERO_COERCION"),
+    (re.compile(r"\bindependent\s+replication\s+across\s+\d+\s+methods?\b", re.I), "METHOD_COUNT_AS_REPLICATION"),
 )
 
 

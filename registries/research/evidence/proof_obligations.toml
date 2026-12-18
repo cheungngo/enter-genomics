@@ -1,0 +1,87 @@
+schema_version = "1.0.0"
+initiative = "ENTER-EVIDENCE"
+bar_increment = 0
+
+[[obligations]]
+id = "EV-PO-001"
+program = "EV-R1"
+summary = "Integrity verification obligation for ENTER-WITNESS (EV-R1)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "EV-PO-002"
+program = "EV-R2"
+summary = "Integrity verification obligation for ENTER-COVERAGE (EV-R2)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "EV-PO-003"
+program = "EV-R3"
+summary = "Integrity verification obligation for ENTER-RECOVERY (EV-R3)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "EV-PO-004"
+program = "EV-R4"
+summary = "Integrity verification obligation for ENTER-CONSENSUS (EV-R4)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "EV-PO-005"
+program = "EV-R5"
+summary = "Integrity verification obligation for ENTER-SUPPLY-CERT (EV-R5)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "EV-PO-006"
+program = "EV-R6"
+summary = "Integrity verification obligation for ENTER-SYNERGY (EV-R6)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "EV-PO-007"
+program = "EV-R7"
+summary = "Integrity verification obligation for ENTER-REDUNDANCY (EV-R7)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "EV-PO-008"
+program = "EV-R8"
+summary = "Integrity verification obligation for ENTER-PERSIST (EV-R8)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "EV-PO-009"
+program = "EV-R9"
+summary = "Integrity verification obligation for ENTER-INFLUENCE (EV-R9)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "EV-PO-010"
+program = "EV-R10"
+summary = "Integrity verification obligation for ENTER-LOSS (EV-R10)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "EV-PO-011"
+program = "EV-R11"
+summary = "Integrity verification obligation for ENTER-BOUNDARY (EV-R11)"
+status = "REGISTERED"
+bar_increment = 0
+
+[[obligations]]
+id = "EV-PO-012"
+program = "EV-R12"
+summary = "Integrity verification obligation for ENTER-ROBUST-CLAIM (EV-R12)"
+status = "REGISTERED"
+bar_increment = 0

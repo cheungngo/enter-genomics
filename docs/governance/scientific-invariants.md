@@ -42,3 +42,8 @@ Machine-readable catalog: `docs/catalog/invariants.json`.
 - **INV-010 (Execution witnesses):** Every task emits verifiable witness records checked by `verify-ledger`.
 - **INV-011 (Experimental quarantine — `ADR-005`):** Experimental outputs are non-promotable by default.
 - **INV-012 (Optimized Python guards):** No bare `assert` for scientific guards; all guards pass under `python -O`.
+
+
+## ENTER-SHIELD Extension Invariants (`SHIELD-INV-001`–`SHIELD-INV-036`)
+
+Preserving `INV-001` through `INV-012`, ENTER-SHIELD registers 36 additional domain invariants in `registries/research/shield/invariants.toml` covering matrix validity vs identity (`SHIELD-INV-001`–`008`), spectral truncation & local correlation denominators (`SHIELD-INV-009`–`014`), preflight adjudication (`SHIELD-INV-015`–`016`), network attribution (`SHIELD-INV-017`–`021`), directional prediction transfer & PRS-vs-TWAS isolation (`SHIELD-INV-022`–`029`), and empirical execution dispatch integrity (`SHIELD-INV-030`–`036`).

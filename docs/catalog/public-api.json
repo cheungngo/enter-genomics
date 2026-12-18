@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "symbol_count": 905,
+  "symbol_count": 919,
   "symbols": [
     {
       "kind": "constant_or_object",
@@ -8908,7 +8908,7 @@
       "package": "enter-fmap",
       "public_status": "public",
       "qualified_name": "enter_fmap.NumericalAssessment",
-      "signature": "(status: 'str' = 'not_assessed', representation_status: 'MatrixPropertyStatus' = <MatrixPropertyStatus.UNASSESSED: 'unassessed'>, symmetry_status: 'MatrixPropertyStatus' = <MatrixPropertyStatus.UNASSESSED: 'unassessed'>, definiteness_status: 'MatrixPropertyStatus' = <MatrixPropertyStatus.UNASSESSED: 'unassessed'>, rank_status: 'MatrixPropertyStatus' = <MatrixPropertyStatus.UNASSESSED: 'unassessed'>, conditioning_status: 'MatrixPropertyStatus' = <MatrixPropertyStatus.UNASSESSED: 'unassessed'>, modification_status: 'MatrixPropertyStatus' = <MatrixPropertyStatus.UNMODIFIED: 'unmodified'>, original_artifact_identity: 'str | None' = None, transformed_artifact_identity: 'str | None' = None, transformation_witnesses: 'tuple[str, ...]' = (), scientific_compatibility_status: 'str' = 'unassessed', rank: 'int | None' = None, dimension: 'int | None' = None, min_eigenvalue: 'float | None' = None, condition_number: 'float | None' = None, limitations: 'tuple[str, ...]' = ()) -> None",
+      "signature": "(status: 'str' = 'not_assessed', representation_status: 'MatrixPropertyStatus' = <MatrixPropertyStatus.UNASSESSED: 'unassessed'>, symmetry_status: 'MatrixPropertyStatus' = <MatrixPropertyStatus.UNASSESSED: 'unassessed'>, definiteness_status: 'MatrixPropertyStatus' = <MatrixPropertyStatus.UNASSESSED: 'unassessed'>, rank_status: 'MatrixPropertyStatus' = <MatrixPropertyStatus.UNASSESSED: 'unassessed'>, conditioning_status: 'MatrixPropertyStatus' = <MatrixPropertyStatus.UNASSESSED: 'unassessed'>, modification_status: 'MatrixPropertyStatus' = <MatrixPropertyStatus.UNMODIFIED: 'unmodified'>, original_artifact_identity: 'str | None' = None, transformed_artifact_identity: 'str | None' = None, transformation_witnesses: 'tuple[str, ...]' = (), scientific_compatibility_status: 'str' = 'unassessed', rank: 'int | None' = None, positive_rank: 'int | None' = None, n_positive: 'int | None' = None, n_negative: 'int | None' = None, n_zero: 'int | None' = None, dimension: 'int | None' = None, min_eigenvalue: 'float | None' = None, condition_number: 'float | None' = None, limitations: 'tuple[str, ...]' = ()) -> None",
       "source": "packages/enter-fmap/src/enter_fmap/contracts/numerical.py",
       "symbol": "NumericalAssessment"
     },
@@ -9051,6 +9051,146 @@
       "signature": "(cert: 'ClaimCertificate', *, available_evidence_ids: 'Collection[str] | None' = None) -> 'VerificationReport'",
       "source": "packages/enter-fmap/src/enter_fmap/certification/verification.py",
       "symbol": "verify_claim_certificate"
+    },
+    {
+      "kind": "constant_or_object",
+      "namespace": "enter_prs",
+      "package": "enter-prs",
+      "public_status": "public",
+      "qualified_name": "enter_prs.BAR_INCREMENT",
+      "signature": null,
+      "source": null,
+      "symbol": "BAR_INCREMENT"
+    },
+    {
+      "kind": "constant_or_object",
+      "namespace": "enter_prs",
+      "package": "enter-prs",
+      "public_status": "public",
+      "qualified_name": "enter_prs.COMPONENT_ID",
+      "signature": null,
+      "source": null,
+      "symbol": "COMPONENT_ID"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_prs",
+      "package": "enter-prs",
+      "public_status": "public",
+      "qualified_name": "enter_prs.CohortOverlapStatus",
+      "signature": "(value, names=None, *, module=None, qualname=None, type=None, start=1, boundary=None)",
+      "source": "src/enter_genomics/contracts/shield/prediction.py",
+      "symbol": "CohortOverlapStatus"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_prs",
+      "package": "enter-prs",
+      "public_status": "public",
+      "qualified_name": "enter_prs.DirectedTransferContract",
+      "signature": "(source_study_id: 'str', target_study_id: 'str', source_population_definition: 'str', target_population_definition: 'str', phenotype_comparability: 'str', measurement_comparability: 'str', feature_overlap_fraction: 'float', tuning_evaluation_overlap: 'CohortOverlapStatus', conditional_outcome_verified: 'bool' = False, status: 'TransferStatus' = <TransferStatus.CONDITIONAL_RELATIONSHIP_UNVERIFIED: 'CONDITIONAL_RELATIONSHIP_UNVERIFIED'>, bar_increment: 'int' = 0) -> None",
+      "source": "src/enter_genomics/contracts/shield/prediction.py",
+      "symbol": "DirectedTransferContract"
+    },
+    {
+      "kind": "constant_or_object",
+      "namespace": "enter_prs",
+      "package": "enter-prs",
+      "public_status": "public",
+      "qualified_name": "enter_prs.EXPERIMENTAL",
+      "signature": null,
+      "source": null,
+      "symbol": "EXPERIMENTAL"
+    },
+    {
+      "kind": "constant_or_object",
+      "namespace": "enter_prs",
+      "package": "enter-prs",
+      "public_status": "public",
+      "qualified_name": "enter_prs.PROMOTABLE",
+      "signature": null,
+      "source": null,
+      "symbol": "PROMOTABLE"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_prs",
+      "package": "enter-prs",
+      "public_status": "public",
+      "qualified_name": "enter_prs.PolygenicWeightSet",
+      "signature": "(model_id: 'str', trait_id: 'str', universe: 'VariantUniverse', weights: 'tuple[float, ...]', population_scope: 'str', effect_scale: 'str' = 'standardized_beta', bar_increment: 'int' = 0) -> None",
+      "source": "src/enter_genomics/contracts/shield/prediction.py",
+      "symbol": "PolygenicWeightSet"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_prs",
+      "package": "enter-prs",
+      "public_status": "public",
+      "qualified_name": "enter_prs.StackingGeometryAssessment",
+      "signature": "(component_names: 'tuple[str, ...]', condition_number: 'float | None', min_eigenvalue: 'float', prediction_function_status: 'str', component_attribution_status: 'str', bar_increment: 'int' = 0) -> None",
+      "source": "src/enter_genomics/contracts/shield/prediction.py",
+      "symbol": "StackingGeometryAssessment"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_prs",
+      "package": "enter-prs",
+      "public_status": "public",
+      "qualified_name": "enter_prs.TransferStatus",
+      "signature": "(value, names=None, *, module=None, qualname=None, type=None, start=1, boundary=None)",
+      "source": "src/enter_genomics/contracts/shield/prediction.py",
+      "symbol": "TransferStatus"
+    },
+    {
+      "kind": "constant_or_object",
+      "namespace": "enter_prs",
+      "package": "enter-prs",
+      "public_status": "public",
+      "qualified_name": "enter_prs.__version__",
+      "signature": null,
+      "source": null,
+      "symbol": "__version__"
+    },
+    {
+      "kind": "function",
+      "namespace": "enter_prs",
+      "package": "enter-prs",
+      "public_status": "public",
+      "qualified_name": "enter_prs.assess_stacking_geometry",
+      "signature": "(corr_matrix: 'np.ndarray', component_names: 'tuple[str, ...]', *, collinearity_tol: 'float' = 1e-08, high_cond_threshold: 'float' = 30.0) -> 'StackingGeometryAssessment'",
+      "source": "src/enter_genomics/contracts/shield/prediction.py",
+      "symbol": "assess_stacking_geometry"
+    },
+    {
+      "kind": "function",
+      "namespace": "enter_prs",
+      "package": "enter-prs",
+      "public_status": "public",
+      "qualified_name": "enter_prs.bounded_loss_tv_bound",
+      "signature": "(*, loss_upper_bound: 'float | None', joint_tv_distance: 'float') -> 'float'",
+      "source": "src/enter_genomics/contracts/shield/prediction.py",
+      "symbol": "bounded_loss_tv_bound"
+    },
+    {
+      "kind": "function",
+      "namespace": "enter_prs",
+      "package": "enter-prs",
+      "public_status": "public",
+      "qualified_name": "enter_prs.get_capabilities",
+      "signature": "() -> 'dict[str, Any]'",
+      "source": "packages/enter-prs/src/enter_prs/capabilities.py",
+      "symbol": "get_capabilities"
+    },
+    {
+      "kind": "function",
+      "namespace": "enter_prs",
+      "package": "enter-prs",
+      "public_status": "public",
+      "qualified_name": "enter_prs.validate_prs_not_twas_weight",
+      "signature": "(obj: 'Any') -> 'PredictionWeightSet'",
+      "source": "src/enter_genomics/contracts/shield/prediction.py",
+      "symbol": "validate_prs_not_twas_weight"
     }
   ]
 }

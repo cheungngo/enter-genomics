@@ -1,0 +1,27 @@
+{
+  "source_study_id": "AUX_POP_A",
+  "target_study_id": "TGT_POP_B",
+  "source_population": "Declared Auxiliary Study A",
+  "target_population": "Declared Target Study B",
+  "phenotype_comparability": "DECLARED_HARMONIZED",
+  "measurement_comparability": "ASSESSED_WITHIN_SCOPE",
+  "feature_overlap_fraction": 0.92,
+  "tuning_evaluation_overlap": "KNOWN_INDEPENDENT",
+  "conditional_outcome_verified": false,
+  "status": "CONDITIONAL_RELATIONSHIP_UNVERIFIED",
+  "component_names": [
+    "PRS_A",
+    "PRS_B"
+  ],
+  "stacking_correlation": [
+    [
+      1.0,
+      0.99
+    ],
+    [
+      0.99,
+      1.0
+    ]
+  ],
+  "bar_increment": 0
+}

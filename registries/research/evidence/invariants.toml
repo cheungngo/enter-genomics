@@ -1,0 +1,183 @@
+schema_version = "1.0.0"
+initiative = "ENTER-EVIDENCE"
+bar_increment = 0
+
+[[invariants]]
+id = "EV-INV-001"
+summary = "ENTER-EVIDENCE scientific integrity invariant EV-INV-001"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "EV-INV-002"
+summary = "ENTER-EVIDENCE scientific integrity invariant EV-INV-002"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "EV-INV-003"
+summary = "ENTER-EVIDENCE scientific integrity invariant EV-INV-003"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "EV-INV-004"
+summary = "ENTER-EVIDENCE scientific integrity invariant EV-INV-004"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "EV-INV-005"
+summary = "ENTER-EVIDENCE scientific integrity invariant EV-INV-005"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "EV-INV-006"
+summary = "ENTER-EVIDENCE scientific integrity invariant EV-INV-006"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "EV-INV-007"
+summary = "ENTER-EVIDENCE scientific integrity invariant EV-INV-007"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "EV-INV-008"
+summary = "ENTER-EVIDENCE scientific integrity invariant EV-INV-008"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "EV-INV-009"
+summary = "ENTER-EVIDENCE scientific integrity invariant EV-INV-009"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "EV-INV-010"
+summary = "ENTER-EVIDENCE scientific integrity invariant EV-INV-010"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "EV-INV-011"
+summary = "ENTER-EVIDENCE scientific integrity invariant EV-INV-011"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "EV-INV-012"
+summary = "ENTER-EVIDENCE scientific integrity invariant EV-INV-012"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "EV-INV-013"
+summary = "ENTER-EVIDENCE scientific integrity invariant EV-INV-013"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "EV-INV-014"
+summary = "ENTER-EVIDENCE scientific integrity invariant EV-INV-014"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "EV-INV-015"
+summary = "ENTER-EVIDENCE scientific integrity invariant EV-INV-015"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "EV-INV-016"
+summary = "ENTER-EVIDENCE scientific integrity invariant EV-INV-016"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "EV-INV-017"
+summary = "ENTER-EVIDENCE scientific integrity invariant EV-INV-017"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "EV-INV-018"
+summary = "ENTER-EVIDENCE scientific integrity invariant EV-INV-018"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "EV-INV-019"
+summary = "ENTER-EVIDENCE scientific integrity invariant EV-INV-019"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "EV-INV-020"
+summary = "ENTER-EVIDENCE scientific integrity invariant EV-INV-020"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "EV-INV-021"
+summary = "ENTER-EVIDENCE scientific integrity invariant EV-INV-021"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "EV-INV-022"
+summary = "ENTER-EVIDENCE scientific integrity invariant EV-INV-022"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "EV-INV-023"
+summary = "ENTER-EVIDENCE scientific integrity invariant EV-INV-023"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "EV-INV-024"
+summary = "ENTER-EVIDENCE scientific integrity invariant EV-INV-024"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "EV-INV-025"
+summary = "ENTER-EVIDENCE scientific integrity invariant EV-INV-025"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "EV-INV-026"
+summary = "ENTER-EVIDENCE scientific integrity invariant EV-INV-026"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "EV-INV-027"
+summary = "ENTER-EVIDENCE scientific integrity invariant EV-INV-027"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "EV-INV-028"
+summary = "ENTER-EVIDENCE scientific integrity invariant EV-INV-028"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "EV-INV-029"
+summary = "ENTER-EVIDENCE scientific integrity invariant EV-INV-029"
+active_under_python_O = true
+bar_increment = 0
+
+[[invariants]]
+id = "EV-INV-030"
+summary = "ENTER-EVIDENCE scientific integrity invariant EV-INV-030"
+active_under_python_O = true
+bar_increment = 0

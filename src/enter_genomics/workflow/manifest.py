@@ -1,4 +1,4 @@
-"""ENTER-Genomics Study Manifest v1 loader, validator, and frozen plan compiler (EG-017)."""
+"""ENTER-Genomics Study Manifest v1 loader, validator, and task-oriented frozen plan compiler (EG-017 + SHIELD)."""
 
 from __future__ import annotations
 
@@ -9,10 +9,14 @@ from pathlib import Path
 from typing import Any
 
 from enter_genomics.version import ENTER_SIS_VERSION
+from enter_genomics.workflow.dispatch import ExecutionMode, is_empirical_mode
 
 
 class ManifestValidationError(ValueError):
     """Raised when a study manifest fails schema or scientific validation."""
+
+
+VALID_EXECUTION_MODES: frozenset[str] = frozenset(m.value for m in ExecutionMode)
 
 
 @dataclass(frozen=True)
@@ -66,13 +70,33 @@ def validate_manifest(manifest: dict[str, Any]) -> dict[str, Any]:
         errors.append("data.genome_build is required.")
     analysis = manifest.get("analysis")
     if not isinstance(analysis, dict) or not analysis:
-        errors.append("analysis section must enable at least one engine.")
+        errors.append("analysis section must enable at least one engine or task.")
     gov = manifest.get("governance", {})
     if gov.get("experimental_promotion", False) is True:
         errors.append("governance.experimental_promotion=true is prohibited by ADR-005.")
-    # Check empirical dataset paths if mode is empirical (EG-MT-026: no silent synthetic fallback)
-    mode = (study or {}).get("mode", "synthetic_validation")
-    if mode == "empirical":
+
+    mode = str((study or {}).get("mode", ExecutionMode.SYNTHETIC_VALIDATION.value))
+    if mode not in VALID_EXECUTION_MODES:
+        errors.append(f"Unsupported study.mode {mode!r}; expected one of {sorted(VALID_EXECUTION_MODES)}.")
+
+    # Validate explicit task list if provided
+    explicit_tasks = (analysis or {}).get("tasks")
+    if explicit_tasks is not None:
+        if not isinstance(explicit_tasks, list) or not explicit_tasks:
+            errors.append("analysis.tasks must be a non-empty list when provided.")
+        else:
+            seen_ids: set[str] = set()
+            for idx, item in enumerate(explicit_tasks):
+                if not isinstance(item, dict) or not item.get("task_id") or not item.get("engine"):
+                    errors.append(f"analysis.tasks[{idx}] requires 'task_id' and 'engine'.")
+                    continue
+                tid = str(item["task_id"])
+                if tid in seen_ids:
+                    errors.append(f"Duplicate task_id in analysis.tasks: {tid!r}.")
+                seen_ids.add(tid)
+
+    # Check empirical dataset paths if mode is empirical (EG-MT-026 / SHIELD-INV-030)
+    if is_empirical_mode(mode):
         datasets = (data or {}).get("datasets", {})
         for ds_name, ds_cfg in datasets.items():
             if isinstance(ds_cfg, dict) and ds_cfg.get("path"):
@@ -90,24 +114,58 @@ def compile_plan(manifest: dict[str, Any]) -> FrozenExecutionPlan:
     study = manifest["study"]
     data = manifest["data"]
     analysis = manifest["analysis"]
-    engine_order = ["ldsc", "magma", "twas", "coloc", "mr", "cgr"]
-    enabled = tuple(e for e in engine_order if isinstance(analysis.get(e), dict) and analysis[e].get("enabled", False))
+
     tasks: list[dict[str, Any]] = [
-        {"task_id": "input_validation", "engine": "core", "depends_on": []},
+        {"task_id": "input_validation", "engine": "core", "method_id": "core.input.validate", "depends_on": []},
     ]
-    for e in enabled:
-        deps = ["input_validation"]
-        if e == "coloc" and "twas" in enabled:
-            deps.append("twas")
-        if e == "mr":
-            if "ldsc" in enabled:
-                deps.append("ldsc")
-            if "coloc" in enabled:
-                deps.append("coloc")
-        if e == "cgr":
-            deps.extend([x for x in enabled if x != "cgr"])
-        tasks.append({"task_id": e, "engine": e, "depends_on": deps, "config": analysis[e]})
-    tasks.append({"task_id": "governance_and_companion", "engine": "enter-genomics", "depends_on": [t["task_id"] for t in tasks]})
+
+    explicit_tasks = analysis.get("tasks")
+    if isinstance(explicit_tasks, list) and explicit_tasks:
+        seen_engines: list[str] = []
+        for t in explicit_tasks:
+            eng = str(t["engine"])
+            if eng not in seen_engines:
+                seen_engines.append(eng)
+            deps = list(t.get("depends_on", ["input_validation"]))
+            if "input_validation" not in deps:
+                deps = ["input_validation", *deps]
+            tasks.append({
+                "task_id": str(t["task_id"]),
+                "engine": eng,
+                "method_id": str(t.get("method_id", f"{eng}.{t['task_id']}")),
+                "research_program_id": t.get("research_program_id"),
+                "depends_on": deps,
+                "config": dict(t.get("config", {})),
+            })
+        enabled = tuple(seen_engines)
+    else:
+        engine_order = ["ldsc", "magma", "twas", "coloc", "mr", "prs", "cgr"]
+        enabled = tuple(e for e in engine_order if isinstance(analysis.get(e), dict) and analysis[e].get("enabled", False))
+        for e in enabled:
+            deps = ["input_validation"]
+            if e == "coloc" and "twas" in enabled:
+                deps.append("twas")
+            if e == "mr":
+                if "ldsc" in enabled:
+                    deps.append("ldsc")
+                if "coloc" in enabled:
+                    deps.append("coloc")
+            if e == "cgr":
+                deps.extend([x for x in enabled if x != "cgr"])
+            tasks.append({
+                "task_id": e,
+                "engine": e,
+                "method_id": f"{e}.default",
+                "depends_on": deps,
+                "config": analysis[e],
+            })
+
+    tasks.append({
+        "task_id": "governance_and_companion",
+        "engine": "enter-genomics",
+        "method_id": "governance.finalize",
+        "depends_on": [t["task_id"] for t in tasks],
+    })
 
     normalized = {
         "schema_version": "1.0",
@@ -128,7 +186,7 @@ def compile_plan(manifest: dict[str, Any]) -> FrozenExecutionPlan:
     return FrozenExecutionPlan(
         study_id=str(study["id"]),
         title=str(study.get("title", study["id"])),
-        mode=str(study.get("mode", "synthetic_validation")),
+        mode=str(study.get("mode", ExecutionMode.SYNTHETIC_VALIDATION.value)),
         seed=int(study.get("seed", 2026)),
         genome_build=str(data["genome_build"]),
         enabled_engines=enabled,

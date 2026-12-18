@@ -1,0 +1,199 @@
+schema_version = "1.0.0"
+initiative = "ENTER-SHIELD"
+full_name = "ENTER Statistical Harmonization, Identification, Evidence, LD and Distributional Transfer"
+interface_architecture = "ENTER-SIS-3.0"
+bar_increment = 0
+
+[[programs]]
+research_id = "SHIELD-R1"
+name = "Spectator-LAVA"
+full_name = "Spectral and External-Dependence-Aware Local Genetic Architecture Assessment"
+owner = "ENG-LDSC"
+supporting_components = ["ENG-CORE", "ENG-FMAP", "ENTER-GENOMICS"]
+scientific_scope = "Local covariance and correlation interpretation, spectral information loss, reference sensitivity, and external dependence."
+implementation_status = "CONTRACTS_IMPLEMENTED"
+software_test_status = "TESTED_ABSTRACT_FIXTURES"
+mathematical_maturity = "OPEN_OBLIGATIONS"
+reference_parity = "NOT_VERIFIED"
+empirical_validation_status = "NOT_EVALUATED"
+experimental = true
+discoverable = true
+executable_estimator = false
+assessment_contracts_available = true
+promotable = false
+bar_increment = 0
+outstanding_obligations = ["S1-PO-001", "S1-PO-002", "S1-PO-003", "S1-PO-004", "S1-PO-005", "S1-PO-006", "S1-PO-007", "S1-PO-008", "S1-PO-009", "S1-PO-010", "S1-PO-011", "S1-PO-012"]
+limitations = [
+  "No spectral ceiling is inherited from another domain.",
+  "No cross-trait assortative mating diagnosis is established.",
+  "No reference-method parity has been demonstrated.",
+  "No independently calibrated local estimator is claimed."
+]
+
+[[programs]]
+research_id = "SHIELD-R2"
+name = "CutCert-Plexus"
+full_name = "Boundary-Aware Active-Module and Gene-Ranking Assessment"
+owner = "ENG-MAGMA"
+supporting_components = ["ENG-CORE", "ENG-FMAP", "ENG-CGR"]
+scientific_scope = "Network-module coherence, boundary-charge assessment, fixed vs adaptive ranking nesting, and hub-vs-gene attribution separation."
+implementation_status = "CONTRACTS_IMPLEMENTED"
+software_test_status = "TESTED_ABSTRACT_FIXTURES"
+mathematical_maturity = "OPEN_OBLIGATIONS"
+reference_parity = "NOT_VERIFIED"
+empirical_validation_status = "NOT_EVALUATED"
+experimental = true
+discoverable = true
+executable_estimator = false
+assessment_contracts_available = true
+promotable = false
+bar_increment = 0
+outstanding_obligations = ["S2-PO-001", "S2-PO-002", "S2-PO-003", "S2-PO-004", "S2-PO-005", "S2-PO-006", "S2-PO-007", "S2-PO-008", "S2-PO-009", "S2-PO-010", "S2-PO-011", "S2-PO-012"]
+limitations = [
+  "Module enrichment does not establish individual-gene association.",
+  "Fixed-ranking nesting does not establish adaptive ranking invariance.",
+  "Failure in one network is not universal biological absence."
+]
+
+[[programs]]
+research_id = "SHIELD-R3"
+name = "Pullback-XPASS"
+full_name = "Directional Distributional Transfer, Uncertainty and Ensemble Identifiability Assessment"
+owner = "ENG-PRS"
+supporting_components = ["ENG-CORE", "ENG-FMAP", "ENTER-GENOMICS"]
+scientific_scope = "Explicit source-to-target transfer direction, feature vs joint distributional comparability, uncertainty budgets, and ensemble component identifiability."
+implementation_status = "CONTRACTS_IMPLEMENTED"
+software_test_status = "TESTED_ABSTRACT_FIXTURES"
+mathematical_maturity = "OPEN_OBLIGATIONS"
+reference_parity = "NOT_VERIFIED"
+empirical_validation_status = "NOT_EVALUATED"
+experimental = true
+discoverable = true
+executable_estimator = false
+assessment_contracts_available = true
+promotable = false
+bar_increment = 0
+outstanding_obligations = ["S3-PO-001", "S3-PO-002", "S3-PO-003", "S3-PO-004", "S3-PO-005", "S3-PO-006", "S3-PO-007", "S3-PO-008", "S3-PO-009", "S3-PO-010", "S3-PO-011", "S3-PO-012"]
+limitations = [
+  "Feature-distribution similarity does not guarantee conditional outcome transfer.",
+  "Unrelated hyperbolic-tangent risk constants are not PRS borrowing weights.",
+  "Cohort prediction performance is not clinical validation."
+]
+
+[[programs]]
+research_id = "SHIELD-R4"
+name = "EdgeGate-SLALOM"
+full_name = "Boundary-Aware LD and Summary-Statistic Compatibility Assessment"
+owner = "ENG-CORE"
+supporting_components = ["ENTER-GENOMICS", "ENG-LDSC", "ENG-MAGMA", "ENG-COLOC", "ENG-TWAS", "ENG-MR", "ENG-FMAP"]
+scientific_scope = "Seven-layer preflight assessment of variant identity, signed orientation, matrix integrity, reference scope, boundary applicability, and three-state adjudication."
+implementation_status = "CONTRACTS_IMPLEMENTED"
+software_test_status = "TESTED_ABSTRACT_FIXTURES"
+mathematical_maturity = "OPEN_OBLIGATIONS"
+reference_parity = "NOT_VERIFIED"
+empirical_validation_status = "NOT_EVALUATED"
+experimental = true
+discoverable = true
+executable_estimator = false
+assessment_contracts_available = true
+promotable = false
+bar_increment = 0
+outstanding_obligations = ["S4-PO-001", "S4-PO-002", "S4-PO-003", "S4-PO-004", "S4-PO-005", "S4-PO-006", "S4-PO-007", "S4-PO-008", "S4-PO-009", "S4-PO-010", "S4-PO-011", "S4-PO-012"]
+limitations = [
+  "Statistical discrepancy alone is not a verified orientation or data defect.",
+  "Boundary location does not automatically establish invalidity.",
+  "No independent DENTIST or SLALOM equivalence is claimed without external comparison."
+]
+
+[[programs]]
+research_id = "SHIELD-R5"
+name = "Spectral-Cert"
+full_name = "Shared Matrix Conditioning, Inertia and Perturbation Assessment"
+owner = "ENG-CORE"
+supporting_components = ["ENTER-GENOMICS", "ENG-LDSC", "ENG-PRS"]
+scientific_scope = "Separation of matrix identity from numerical validity, inertia/rank witnesses, raw-vs-derived transformation provenance, and spectral perturbation bounds."
+implementation_status = "CONTRACTS_IMPLEMENTED"
+software_test_status = "TESTED_ABSTRACT_FIXTURES"
+mathematical_maturity = "OPEN_OBLIGATIONS"
+reference_parity = "NOT_VERIFIED"
+empirical_validation_status = "NOT_EVALUATED"
+experimental = true
+discoverable = true
+executable_estimator = false
+assessment_contracts_available = true
+promotable = false
+bar_increment = 0
+outstanding_obligations = ["S1-PO-005", "S1-PO-006", "S4-PO-006"]
+limitations = [
+  "Singular positive semidefinite LD is not automatically invalid.",
+  "Regularization creates a distinct derived matrix and cannot fabricate observed information."
+]
+
+[[programs]]
+research_id = "SHIELD-R6"
+name = "Transfer-Cert"
+full_name = "Distributional Comparability and Observation-Fibre Transfer Identification"
+owner = "ENG-FMAP"
+supporting_components = ["ENG-CORE", "ENG-LDSC", "ENG-MAGMA", "ENG-PRS"]
+scientific_scope = "Unified observation-fibre assessment of spectral loss, external dependence, network attribution ambiguity, and distributional transfer non-identification."
+implementation_status = "CONTRACTS_IMPLEMENTED"
+software_test_status = "TESTED_ABSTRACT_FIXTURES"
+mathematical_maturity = "OPEN_OBLIGATIONS"
+reference_parity = "NOT_VERIFIED"
+empirical_validation_status = "NOT_EVALUATED"
+experimental = true
+discoverable = true
+executable_estimator = false
+assessment_contracts_available = true
+promotable = false
+bar_increment = 0
+outstanding_obligations = ["S1-PO-003", "S2-PO-010", "S3-PO-005", "S4-PO-010"]
+limitations = [
+  "Structural certificate completeness does not establish empirical scientific validity."
+]
+
+[[programs]]
+research_id = "SHIELD-R7"
+name = "Network-Cert"
+full_name = "Network Representation, Provenance and Attribution Assessment"
+owner = "ENG-MAGMA"
+supporting_components = ["ENG-CORE", "ENG-FMAP", "ENG-CGR"]
+scientific_scope = "Canonical network definitions, edge semantics, coverage accounting, and selection-history separation."
+implementation_status = "CONTRACTS_IMPLEMENTED"
+software_test_status = "TESTED_ABSTRACT_FIXTURES"
+mathematical_maturity = "OPEN_OBLIGATIONS"
+reference_parity = "NOT_VERIFIED"
+empirical_validation_status = "NOT_EVALUATED"
+experimental = true
+discoverable = true
+executable_estimator = false
+assessment_contracts_available = true
+promotable = false
+bar_increment = 0
+outstanding_obligations = ["S2-PO-001", "S2-PO-002", "S2-PO-008"]
+limitations = [
+  "Missing network coverage is not negative biological evidence."
+]
+
+[[programs]]
+research_id = "SHIELD-R8"
+name = "SHIELD-Governance"
+full_name = "Cross-Engine Evidence Restrictions, Execution Dispatch and Reproducibility"
+owner = "ENTER-GENOMICS"
+supporting_components = ["ENG-CORE", "ENG-LDSC", "ENG-MAGMA", "ENG-PRS", "ENG-FMAP", "ENG-CGR"]
+scientific_scope = "Empirical vs synthetic dispatch integrity, task-oriented workflow witnesses, seven-ledger integration, and ADR-005 experimental quarantine."
+implementation_status = "CONTRACTS_IMPLEMENTED"
+software_test_status = "TESTED_ABSTRACT_FIXTURES"
+mathematical_maturity = "OPEN_OBLIGATIONS"
+reference_parity = "NOT_VERIFIED"
+empirical_validation_status = "NOT_EVALUATED"
+experimental = true
+discoverable = true
+executable_estimator = false
+assessment_contracts_available = true
+promotable = false
+bar_increment = 0
+outstanding_obligations = ["S4-PO-011", "S4-PO-012"]
+limitations = [
+  "Multiple computational methods on overlapping GWAS data do not increment independent replication."
+]

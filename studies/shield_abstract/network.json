@@ -1,0 +1,40 @@
+{
+  "module_id": "MOD-ABSTRACT-A",
+  "network_id": "NET-ABSTRACT-001",
+  "module_nodes": [
+    "G1",
+    "G2",
+    "HUB1"
+  ],
+  "edges": [
+    [
+      "G1",
+      "G2",
+      90.0
+    ],
+    [
+      "G1",
+      "EXT1",
+      20.0
+    ]
+  ],
+  "rankings_by_step": [
+    [
+      "G1",
+      "G2",
+      "HUB1"
+    ],
+    [
+      "G1",
+      "G2"
+    ]
+  ],
+  "is_frozen_ranking": true,
+  "hub_gene": {
+    "gene_id": "HUB1",
+    "in_enriched_module": true,
+    "is_network_hub": true,
+    "individual_gene_p": null
+  },
+  "bar_increment": 0
+}

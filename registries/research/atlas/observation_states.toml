@@ -1,0 +1,11 @@
+schema_version = "1.0.0"
+states = [
+  "OBSERVED_ZERO",
+  "OBSERVED_POSITIVE",
+  "NOT_ASSAYED",
+  "NO_COVERAGE",
+  "FILTERED",
+  "FAILED_MEASUREMENT",
+  "MODEL_DERIVED",
+  "UNKNOWN",
+]

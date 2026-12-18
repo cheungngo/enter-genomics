@@ -1,0 +1,48 @@
+schema_version = "1.0.0"
+interface_architecture = "ENTER-SIS-3.0"
+bar_increment = 0
+
+[[initiatives]]
+initiative_id = "ENTER-RESOLVE"
+full_name = "ENTER Resolution, Observational Equivalence and Partial Identification"
+registry_path = "registries/research/programs.toml"
+status = "CONTRACTS_IMPLEMENTED"
+experimental = true
+promotable = false
+bar_increment = 0
+
+[[initiatives]]
+initiative_id = "ENTER-ATLAS"
+full_name = "ENTER Annotation, Tissue Localization and Auditable Spatial Statistics"
+registry_path = "registries/research/atlas/programs.toml"
+status = "CONTRACTS_IMPLEMENTED"
+experimental = true
+promotable = false
+bar_increment = 0
+
+[[initiatives]]
+initiative_id = "ENTER-SHIELD"
+full_name = "ENTER Statistical Harmonization, Identification, Evidence, LD and Distributional Transfer"
+registry_path = "registries/research/shield/programs.toml"
+status = "CONTRACTS_IMPLEMENTED"
+experimental = true
+promotable = false
+bar_increment = 0
+
+[[initiatives]]
+initiative_id = "ENTER-DISCRIMINATE"
+full_name = "ENTER Quantitative Statistical Identification, Evidence Supply and Robust Inference"
+registry_path = "registries/research/discriminate/programs.toml"
+status = "CONTRACTS_AND_SOLVERS_IMPLEMENTED"
+experimental = true
+promotable = false
+bar_increment = 0
+
+[[initiatives]]
+initiative_id = "ENTER-EVIDENCE"
+full_name = "ENTER Evidence Integrity, Implication Witnesses, Verification and Manuscript Lineage"
+registry_path = "registries/research/evidence/programs.toml"
+status = "CONTRACTS_AND_VERIFIERS_IMPLEMENTED"
+experimental = true
+promotable = false
+bar_increment = 0

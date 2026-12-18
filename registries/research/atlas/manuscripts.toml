@@ -1,0 +1,201 @@
+schema_version = "1.0.0"
+initiative = "ENTER-ATLAS"
+reconciliation_note = "15 distinct supplied Enter Calculus Companion identifiers (Psy01-A counted once) plus 3 supplementary inspirations (Big-Obs-Fibre-A, Big-Rad-Current-A, Psy03-D). Registry-size figures are not hardcoded as independently verified."
+
+[[manuscripts]]
+manuscript_id = "X-Conv-Repair-A"
+target_program = "ATLAS-R1"
+proposed_object = "SmoothingDiscrepancyWitness"
+mathematical_inspiration = "Persistent convolution discrepancy"
+original_domain = "Declared mathematical convolution model"
+supplementary = false
+source_description_reviewed = true
+source_proof_independently_verified = false
+bar_increment = 0
+
+[[manuscripts]]
+manuscript_id = "XIX-E"
+target_program = "ATLAS-R1"
+proposed_object = "OperatorIdentity"
+mathematical_inspiration = "Multiplication versus convolution"
+original_domain = "Operator algebra / harmonic analysis"
+supplementary = false
+source_description_reviewed = true
+source_proof_independently_verified = false
+bar_increment = 0
+
+[[manuscripts]]
+manuscript_id = "VIII-ST"
+target_program = "ATLAS-R1"
+proposed_object = "SpatialBoundaryDescriptor"
+mathematical_inspiration = "Guarded geometry"
+original_domain = "Guarded geometric spaces"
+supplementary = false
+source_description_reviewed = true
+source_proof_independently_verified = false
+bar_increment = 0
+
+[[manuscripts]]
+manuscript_id = "En05-A"
+target_program = "ATLAS-R1"
+proposed_object = "DirectionalGeometryAudit"
+mathematical_inspiration = "Finite-stencil anisotropy"
+original_domain = "Discrete lattice stencil geometry"
+supplementary = false
+source_description_reviewed = true
+source_proof_independently_verified = false
+bar_increment = 0
+
+[[manuscripts]]
+manuscript_id = "En06-B"
+target_program = "ATLAS-R1"
+proposed_object = "GraphApproximationWitness"
+mathematical_inspiration = "Midpoint graph approximation"
+original_domain = "Midpoint causal-network graph approximation"
+supplementary = false
+source_description_reviewed = true
+source_proof_independently_verified = false
+bar_increment = 0
+
+[[manuscripts]]
+manuscript_id = "En06-A"
+target_program = "ATLAS-R1"
+proposed_object = "SectionComparisonAssessment"
+mathematical_inspiration = "Representation under different spatial decompositions"
+original_domain = "Spatial decomposition equivalence"
+supplementary = false
+source_description_reviewed = true
+source_proof_independently_verified = false
+bar_increment = 0
+
+[[manuscripts]]
+manuscript_id = "En08-B"
+target_program = "ATLAS-R1"
+proposed_object = "AccumulationAssessment"
+mathematical_inspiration = "Accumulated approximation errors"
+original_domain = "Iterative approximation error bounds"
+supplementary = false
+source_description_reviewed = true
+source_proof_independently_verified = false
+bar_increment = 0
+
+[[manuscripts]]
+manuscript_id = "Psy02-B"
+target_program = "ATLAS-R1"
+proposed_object = "DependenceDescriptor"
+mathematical_inspiration = "Filtering versus observed concentration"
+original_domain = "Filtered concentration model"
+supplementary = false
+source_description_reviewed = true
+source_proof_independently_verified = false
+bar_increment = 0
+
+[[manuscripts]]
+manuscript_id = "En02-E"
+target_program = "ATLAS-R2"
+proposed_object = "MeasurementCoverageAudit"
+mathematical_inspiration = "Explicitly flagged discarded observations"
+original_domain = "Selected-packet Gaussian state occupation"
+supplementary = false
+source_description_reviewed = true
+source_proof_independently_verified = false
+bar_increment = 0
+
+[[manuscripts]]
+manuscript_id = "X-Spec-A"
+target_program = "ATLAS-R2"
+proposed_object = "ObservationAvailability"
+mathematical_inspiration = "Missing records are not numerical zeros"
+original_domain = "Typed spectral missingness algebra"
+supplementary = false
+source_description_reviewed = true
+source_proof_independently_verified = false
+bar_increment = 0
+
+[[manuscripts]]
+manuscript_id = "Em06-B"
+target_program = "ATLAS-R2"
+proposed_object = "VarianceComponentAssessment"
+mathematical_inspiration = "Intrinsic versus measured variability"
+original_domain = "Additive-noise concentration model"
+supplementary = false
+source_description_reviewed = true
+source_proof_independently_verified = false
+bar_increment = 0
+
+[[manuscripts]]
+manuscript_id = "Psy01-A"
+target_program = "ATLAS-R2"
+proposed_object = "TraitContrastAssessment"
+mathematical_inspiration = "Ambiguous cues and discontinuous decisions"
+original_domain = "Task-gated neural cue obstruction"
+supplementary = false
+source_description_reviewed = true
+source_proof_independently_verified = false
+bar_increment = 0
+
+[[manuscripts]]
+manuscript_id = "P1-Spec-A"
+target_program = "ATLAS-R3"
+proposed_object = "ContinuousWindowDefinition"
+mathematical_inspiration = "Smooth raised-cosine representation"
+original_domain = "Raised-cosine spectral window construction"
+supplementary = false
+source_description_reviewed = true
+source_proof_independently_verified = false
+bar_increment = 0
+
+[[manuscripts]]
+manuscript_id = "I-B-VP-5-Ex1"
+target_program = "ATLAS-R3"
+proposed_object = "CutoffSensitivityWitness"
+mathematical_inspiration = "Sensitivity to cutoff conventions"
+original_domain = "Cutoff convention sensitivity example"
+supplementary = false
+source_description_reviewed = true
+source_proof_independently_verified = false
+bar_increment = 0
+
+[[manuscripts]]
+manuscript_id = "Dual-Ledger-Vac-Quarantine-A"
+target_program = "ATLAS-R3"
+proposed_object = "BaselineAssumptionAudit"
+mathematical_inspiration = "Scope of removable nuisance components"
+original_domain = "Restricted shift-removal model"
+supplementary = false
+source_description_reviewed = true
+source_proof_independently_verified = false
+bar_increment = 0
+
+[[manuscripts]]
+manuscript_id = "Big-Obs-Fibre-A"
+target_program = "ATLAS-R4"
+proposed_object = "JointObservationAssessment"
+mathematical_inspiration = "Marginal versus joint observation determination"
+original_domain = "Observation fibre marginal vs joint law"
+supplementary = true
+source_description_reviewed = true
+source_proof_independently_verified = false
+bar_increment = 0
+
+[[manuscripts]]
+manuscript_id = "Big-Rad-Current-A"
+target_program = "ATLAS-R4"
+proposed_object = "CalibrationScopeAssessment"
+mathematical_inspiration = "Calibration scope separation"
+original_domain = "Representation vs target calibration"
+supplementary = true
+source_description_reviewed = true
+source_proof_independently_verified = false
+bar_increment = 0
+
+[[manuscripts]]
+manuscript_id = "Psy03-D"
+target_program = "ATLAS-R6"
+proposed_object = "AtlasIndependenceAssessment"
+mathematical_inspiration = "Duplicate observation non-independence"
+original_domain = "Duplicate evidence representation"
+supplementary = true
+source_description_reviewed = true
+source_proof_independently_verified = false
+bar_increment = 0

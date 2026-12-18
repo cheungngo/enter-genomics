@@ -40,8 +40,11 @@ This reference is generated directly from `enter_genomics.cli.main.build_parser(
 | `CLI-REPLAY` | `enter-genomics replay` | `bundle_dir, --out` | `src/enter_genomics/cli/main.py` |
 | `CLI-BENCHMARK` | `enter-genomics benchmark` | `--profile` | `src/enter_genomics/cli/main.py` |
 | `CLI-RESEARCH` | `enter-genomics research` | `action, research_id, --all` | `src/enter_genomics/cli/main.py` |
+| `CLI-ATLAS` | `enter-genomics atlas` | `action, target, --mode, --offline` | `src/enter_genomics/cli/main.py` |
+| `CLI-SHIELD` | `enter-genomics shield` | `action, target, --mode, --offline` | `src/enter_genomics/cli/main.py` |
 | `CLI-RESOLVE` | `enter-genomics resolve` | `action, target, --mode, --offline` | `src/enter_genomics/cli/main.py` |
 | `CLI-EVIDENCE` | `enter-genomics evidence` | `action, evidence_file` | `src/enter_genomics/cli/main.py` |
+| `CLI-DISCRIMINATE` | `enter-genomics discriminate` | `action` | `src/enter_genomics/cli/main.py` |
 
 ## CLI-VERSION — `enter-genomics version`
 
@@ -197,6 +200,32 @@ Takes no command-specific arguments or options.
 | `research_id` | `(positional)` | `False` | `None` | `—` |
 | `verify_all` | `--all` | `False` | `False` | `—` |
 
+## CLI-ATLAS — `enter-genomics atlas`
+
+- **Command ID:** `CLI-ATLAS`
+- **Syntax:** `enter-genomics atlas`
+- **Source:** `src/enter_genomics/cli/main.py`
+
+| Parameter | Option flags | Required | Default | Choices |
+|---|---|---|---|---|
+| `action` | `(positional)` | `True` | `None` | `inspect, validate, audit-observations, audit-geometry, audit-boundaries, audit-registration, audit-coverage, audit-dependence, audit-annotations, audit-independence, compare, verify, report` |
+| `target` | `(positional)` | `False` | `None` | `—` |
+| `mode` | `--mode` | `False` | `grounded` | `grounded, plain` |
+| `offline` | `--offline` | `False` | `False` | `—` |
+
+## CLI-SHIELD — `enter-genomics shield`
+
+- **Command ID:** `CLI-SHIELD`
+- **Syntax:** `enter-genomics shield`
+- **Source:** `src/enter_genomics/cli/main.py`
+
+| Parameter | Option flags | Required | Default | Choices |
+|---|---|---|---|---|
+| `action` | `(positional)` | `True` | `None` | `inspect, validate, audit-representation, audit-matrix, audit-orientation, audit-boundaries, audit-reference, audit-dependence, audit-network, audit-transfer, audit-independence, compare, verify, report` |
+| `target` | `(positional)` | `False` | `None` | `—` |
+| `mode` | `--mode` | `False` | `grounded` | `grounded, plain` |
+| `offline` | `--offline` | `False` | `False` | `—` |
+
 ## CLI-RESOLVE — `enter-genomics resolve`
 
 - **Command ID:** `CLI-RESOLVE`
@@ -220,3 +249,13 @@ Takes no command-specific arguments or options.
 |---|---|---|---|---|
 | `action` | `(positional)` | `True` | `None` | `inspect-resolution, inspect-equivalence, inspect-missingness, inspect-identification` |
 | `evidence_file` | `(positional)` | `True` | `None` | `—` |
+
+## CLI-DISCRIMINATE — `enter-genomics discriminate`
+
+- **Command ID:** `CLI-DISCRIMINATE`
+- **Syntax:** `enter-genomics discriminate`
+- **Source:** `src/enter_genomics/cli/main.py`
+
+| Parameter | Option flags | Required | Default | Choices |
+|---|---|---|---|---|
+| `action` | `(positional)` | `True` | `None` | `inspect, verify, errata` |
