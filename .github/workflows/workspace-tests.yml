@@ -1,0 +1,35 @@
+name: Workspace Tests and Guards
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  workspace-and-guards:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install numpy scipy pytest pyyaml
+      - name: Run platform tests (standard)
+        env:
+          PYTHONPATH: src:packages/enter-core/src:packages/enter-ldsc:packages/enter-magma/src:packages/enter-twas:packages/enter-coloc/src:packages/enter-mr/src:packages/cgr-enter:packages/enter-fmap/src:packages/enter-prs/src
+        run: python -m pytest -v tests/
+      - name: Run platform tests (python -O optimized guard check, EG-MT-023 / MT-N29)
+        env:
+          PYTHONPATH: src:packages/enter-core/src:packages/enter-ldsc:packages/enter-magma/src:packages/enter-twas:packages/enter-coloc/src:packages/enter-mr/src:packages/cgr-enter:packages/enter-fmap/src:packages/enter-prs/src
+        run: python -O -m pytest -q tests/
+      - name: Run workspace-wide test discovery inventory (EG-907)
+        run: python tools/testing/run_workspace_tests.py
+      - name: Verify documentation drift (EG-908)
+        run: python tools/documentation/check_documentation_drift.py

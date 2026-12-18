@@ -1,5 +1,18 @@
-"""ENTER-SIS 3.0 shared scientific contracts."""
+"""ENTER-SIS 3.0 (+ 3.1 additive) shared scientific contracts."""
 
+from enter_genomics.contracts.annotation_supply import (
+    AnnotationOrigin,
+    AnnotationSupplyCertificate,
+    CircularityStatus,
+)
+from enter_genomics.contracts.evidence_decision import (
+    DigestScope,
+    EvidenceAxisDecision,
+    EvidenceDirection,
+    ObservationStatus,
+    TypedArtifactDigest,
+    ValidationStatus,
+)
 from enter_genomics.contracts.exchanges import (
     DomainEvidenceEnvelope,
     ExchangeContractError,
@@ -10,6 +23,15 @@ from enter_genomics.contracts.exchanges import (
     SignalSharingEvidence,
     validate_dense_coloc_universe,
     validate_mr_molecular_input,
+)
+from enter_genomics.contracts.execution import (
+    EngineExecutionRequest,
+    ResourceAbstentionCode,
+    ResourcePolicy,
+)
+from enter_genomics.contracts.identification_conditions import (
+    ConditionStatus,
+    MROpenConditionsChecklist,
 )
 from enter_genomics.contracts.missingness import (
     Lifted,
@@ -29,6 +51,13 @@ from enter_genomics.contracts.results import (
     ValidationState,
     freeze_value,
 )
+from enter_genomics.contracts.uncertainty import (
+    ExtendedObservationState,
+    FibreAbstentionReason,
+    FinalDecision,
+    ReportingStatusLabel,
+    SimultaneousUncertaintyRecord,
+)
 from enter_genomics.contracts.variants import (
     CanonicalVariant,
     MatrixCertificate,
@@ -41,14 +70,26 @@ from enter_genomics.contracts.variants import (
 )
 
 __all__ = [
+    "AnnotationOrigin",
+    "AnnotationSupplyCertificate",
     "CanonicalVariant",
+    "CircularityStatus",
+    "ConditionStatus",
+    "DigestScope",
     "DomainEvidenceEnvelope",
+    "EngineExecutionRequest",
+    "EvidenceAxisDecision",
+    "EvidenceDirection",
     "ExchangeContractError",
+    "ExtendedObservationState",
+    "FibreAbstentionReason",
+    "FinalDecision",
     "IdentificationState",
     "ImplementationAvailability",
     "ImplementationKind",
     "InstrumentSet",
     "Lifted",
+    "MROpenConditionsChecklist",
     "MarginalQTLStatistics",
     "MatrixCertificate",
     "MatrixCertificateError",
@@ -57,13 +98,20 @@ __all__ = [
     "MissingWitness",
     "MissingnessViolationError",
     "ObservationState",
+    "ObservationStatus",
     "PredictionWeightSet",
+    "ReportingStatusLabel",
+    "ResourceAbstentionCode",
+    "ResourcePolicy",
     "SampleOverlapEvidence",
     "ScientificResultV3",
     "SignalSharingEvidence",
+    "SimultaneousUncertaintyRecord",
+    "TypedArtifactDigest",
     "Uncertainty",
     "UncertaintyKind",
     "ValidationState",
+    "ValidationStatus",
     "VariantUniverse",
     "adapt_engine_missing",
     "freeze_value",

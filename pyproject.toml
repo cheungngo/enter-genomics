@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "enter-genomics"
-version = "0.1.0"
+version = "0.2.0"
 description = "Unified, identification-aware computational genomics platform for GWAS architecture, gene and pathway association, TWAS, fine-mapping, colocalization, Mendelian randomization, multi-omic evidence integration and reproducible scientific auditing."
 readme = "README.md"
 license = "MIT"

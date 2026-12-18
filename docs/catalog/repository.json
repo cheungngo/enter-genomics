@@ -24,7 +24,7 @@
   },
   "repository": {
     "cli_executable": "enter-genomics",
-    "documented_version": "0.1.0",
+    "documented_version": "0.2.0",
     "interface_architecture": "ENTER-SIS-3.0",
     "license": "MIT",
     "name": "enter-genomics",

@@ -1,5 +1,25 @@
 # Changelog
 
+## [0.2.0] - 2026-12-18 — Platform Integrity (EG-901–912), Phase A/B Contracts (EG-801–824) & Revision 1 Algorithms (EG-ALG-09B–21)
+### P0 Platform Integrity & Evidence-Accounting Repairs (`EG-901`–`EG-912`)
+- **Observation vs Support (`EG-901`)**: Added `ObservationStatus`, `EvidenceDirection`, `ValidationStatus`, and `EvidenceAxisDecision` in `src/enter_genomics/contracts/evidence_decision.py`; updated `_axis_state_for_engine()` and `a3_genetic_association` in `workflow/engine.py` so observed null, inconclusive, or invalid results never become `SUPPORTED_WITHIN_MODEL`.
+- **Deduplication vs Verified Independence (`EG-902`, `EG-909`, `EG-910`)**: Upgraded `EvidenceGraph.count_independent_primary_datasets()` in `src/enter_genomics/evidence/graph.py` to report separate counts (`declared_dataset_count`, `distinct_content_count`, `known_overlap_cluster_count`, `verified_replication_count`, `replication_status`, and `EG-ALG-10B` certified clique capacity `[L, U]`), computed `invariant_holds` dynamically, added `allow_overwrite=False` duplicate-ID rejection (`EG-909`), and added `verify_referential_integrity()` (`EG-910`).
+- **Lossless Multi-Result Aggregation & Typed Digests (`EG-903`, `EG-904`)**: Preserved all task results per engine under `engines/<eng>/results.json` (while retaining legacy `result.json`), separated `file_content_digest` from `configuration_digest` via `TypedArtifactDigest` and `DigestScope`, and prevented configuration hashes from substituting for file-content identity.
+- **Exhaustive Claim Ceilings & Experimental Inheritance (`EG-905`, `EG-912`)**: Added `src/enter_genomics/evidence/claim_policy.py` with exhaustive `EXHAUSTIVE_IDENTIFICATION_CEILINGS` (rejecting unknown states rather than falling back to `MODEL_CONDITIONAL`) and end-to-end `experimental=True` ceiling enforcement.
+- **Empirical Execution Contracts & Method Identity (`EG-906`, `EG-911`, `EG-817`)**: Added `EngineExecutionRequest` and `ResourcePolicy` in `src/enter_genomics/contracts/execution.py`; upgraded `workflow/dispatch.py` to pass versioned requests and raise `MethodIdentityMismatchError` on silent method substitution.
+- **Workspace-Wide Test Inventory & CI (`EG-907`)**: Added `tools/testing/run_workspace_tests.py`, `enter-genomics workspace {inspect,test}`, and `.github/workflows/workspace-tests.yml` (Python 3.11/3.12 + `python -O` + documentation drift).
+
+### Phase A/B Identification & Governance Contracts (`EG-801`–`EG-806`, `EG-821`, `EG-824`, `ALG-R4`)
+- **Competing-Explanation Consensus Engine (`EG-801`)**: Implemented `CompetingExplanation`, `ConsensusDecision`, and order-invariant `adjudicate_competing_explanations()` in `src/enter_genomics/evidence/competing_explanations.py` integrated with `EG-ALG-09B`.
+- **MR Open-Conditions Checklist (`EG-802`)**: Added `MROpenConditionsChecklist` and `ConditionStatus` in `src/enter_genomics/contracts/identification_conditions.py`.
+- **Annotation Supply-vs-Selection Certificate (`EG-803`)**: Added `AnnotationSupplyCertificate` and `AnnotationOrigin` in `src/enter_genomics/contracts/annotation_supply.py`.
+- **Extended Observation, Abstention & L7 Simultaneous Uncertainty (`EG-804`, `EG-805`, `EG-806`, `ALG-R4-06`)**: Added `ExtendedObservationState`, `FibreAbstentionReason`, `FinalDecision`, `ReportingStatusLabel`, and `SimultaneousUncertaintyRecord` in `src/enter_genomics/contracts/uncertainty.py`.
+- **Formal Verification Quarantine & Production Method Guard (`EG-821`, `EG-824`, `ALG-R4-04`)**: Added `FormalVerificationStatus`, `FormalArtifactRecord`, `compute_effective_verification_tiers`, and `PRODUCTION_METHOD_ALLOWLIST` in `src/enter_genomics/governance/formal_guard.py`, plus `enter-genomics formal status`.
+
+### Fourteen Quarantined New Algorithmic Results (`EG-ALG-09B`–`EG-ALG-21`, ADR-005)
+- Added `src/enter_genomics/algorithms/` implementing all 14 Revision 1 computational extensions (`ENTER-RCONSENSUS`, `ENTER-REPCAP`, `ENTER-REFBREAK`, `ENTER-TRES`, `ENTER-NRES`, `ENTER-ASSUMPTION-GAP`, `ENTER-MINCONFLICT`, `ENTER-MINREFINE`, `ENTER-CLAIM-MEET`, `ENTER-EXCLUSION-CERT`, `ENTER-DEPENDENCE-LP`, `ENTER-JOINTSET`, `ENTER-METRIC-RESOLVE`, `ENTER-URC`), all quarantined under ADR-005 (`experimental=True`, `BAR_INCREMENT=0`), exposed via `enter-genomics algorithms {list,status}`, and verified against every worked synthetic example in `tests/algorithms/test_new_algorithmic_results_r1.py`.
+- Added machine-readable upgrade lifecycle registry `registries/upgrades/upgrade_registry.toml`, new documentation pages (`docs/research/algorithms/index.md`, `docs/architecture/integrity-and-resolution.md`), and regenerated all `docs/catalog/` metadata and `llms*.txt` artifacts.
+
 ## Unreleased — ENTER-DISCRIMINATE, ENTER-EVIDENCE, ENTER-VERIFY & ENTER-LINEAGE Upgrade (2026-12-17)
 ### Platform Correctness & Governance (P0)
 - **Exact Set-Membership Gates & Profile-Aware Gate P (`src/enter_genomics/governance/membership.py`, `gates.py`)**: Separated `MIGRATION_PACKAGES` (7 original migrated packages), `WORKSPACE_PACKAGES` (9 declared workspace packages from `compatibility.toml`), and `LEGACY_NAMESPACES`; replaced integer count checks (`== 7`) with exact set-membership equality via `ComponentGateInventory`; strengthened Gate P to require `status == PASSED`, `executed == True`, and `evidence_verified == True`, rejecting unwitnessed `NOT_APPLICABLE`.
@@ -13,24 +33,20 @@
 - Fixed word-boundary regex escapes in `src/enter_genomics/governance/linter.py`.
 
 ### ENTER-DISCRIMINATE (`DISC-R1`–`DISC-R14`) & `Enter-Genomics-Algos-A` v1.1
-- Added `src/enter_genomics/discriminate/algos_a.py` implementing corrected v1.1 solvers: `fibre_minimax_assessment` (`Enter-FibreMinimax`: boundary singleton uniqueness + exact equality $\mathcal{M} = \Phi$ + `row_space_noise_scale`), `ReuseBudgetLedger` (`Enter-ReuseBudget`: `CONDITIONALLY_GAUSSIAN` + safe terminal allocation), `assess_chrono_dag` (`Enter-ChronoDAG`: global vs triplewise PSD & linear-correlation-only semantics), and `multiwidth_cancellation` / `multiwidth_spectral_gap` / `multiwidth_convex_hull_dual` (`Enter-MultiWidth` A/B/C).
+- Added `src/enter_genomics/discriminate/algos_a.py` implementing corrected v1.1 solvers: `fibre_minimax_assessment` (`Enter-FibreMinimax`), `ReuseBudgetLedger` (`Enter-ReuseBudget`), `assess_chrono_dag` (`Enter-ChronoDAG`), and `multiwidth_cancellation` / `multiwidth_spectral_gap` / `multiwidth_convex_hull_dual` (`Enter-MultiWidth` A/B/C).
 - Added `src/enter_genomics/discriminate/diagnostics.py` covering `DISC-R1` through `DISC-R10` and `enter-genomics discriminate {inspect,verify,errata}` CLI subcommands.
 
 ### ENTER-EVIDENCE (`EV-R1`–`EV-R12`), ENTER-VERIFY & ENTER-LINEAGE
-- Added `src/enter_genomics/contracts/evidence_integrity.py`, `src/enter_genomics/evidence/integrity.py`, `src/enter_genomics/governance/errata.py` (`ERR-001..010`, `EG-ALG-05` permanent withdrawal, `Host-C-*` documentary-only rule, structural single-scalar insufficiency check), and `tools/research/manuscript_identity.py`.
+- Added `src/enter_genomics/contracts/evidence_integrity.py`, `src/enter_genomics/evidence/integrity.py`, `src/enter_genomics/governance/errata.py` (`ERR-001..010`, `EG-ALG-05` permanent withdrawal, `Host-C-*` documentary-only rule), and `tools/research/manuscript_identity.py`.
 - Upgraded offline Scientific Companion (`src/enter_genomics/companion/companion.py`) with automatic `EG-718` proposal banners, unknown-dependence counts, and abstention reporting.
-- Registered `registries/research/{discriminate,evidence,lineage}/` and added `docs/research/{discriminate,evidence}/index.md` plus full test suites under `tests/{governance,evidence,discriminate}/`.
 
 ## Unreleased — ENTER-SHIELD Initiative Integration (2026-12-17)
 - Added explicit empirical vs synthetic execution dispatch (`src/enter_genomics/workflow/dispatch.py`), task-oriented multi-method workflow plans, separated dataset configuration vs content digests, and semantic registry validation.
 - Added 9th experimental workspace package `packages/enter-prs` (`enter-prs` v0.1.0, `ENG-PRS`) for `SHIELD-R3` (Pullback-XPASS).
-- Implemented ENTER-SHIELD contracts (`src/enter_genomics/contracts/shield/`), experimental namespaces across `enter-core` (`edgegate`, `spectral_cert`), `enter-ldsc` (`spectator_lava`), `enter-magma` (`network`, `cutcert_plexus`), and `enter-fmap` (`transfer.py`).
-- Registered `registries/research/initiatives.toml` and `registries/research/shield/*.toml` (8 programs, 22 manuscripts, 48 obligations, 36 invariants), `formal/enter-resolution/verification/shield-statements.json` (20 candidate statements), `studies/shield_abstract/`, and `enter-genomics shield` CLI commands.
+- Implemented ENTER-SHIELD contracts (`src/enter_genomics/contracts/shield/`), experimental namespaces across `enter-core`, `enter-ldsc`, `enter-magma`, and `enter-fmap`, and `enter-genomics shield` CLI commands.
 
 ## [0.1.0] - 2026-12-17
 ### Added
 - Consolidated all seven ENTER repositories (`enter-core 2.1.0`, `enter-ldsc 3.0.0`, `enter-magma 3.0.0`, `enter-twas 3.1.0`, `enter-coloc 3.1.0`, `enter-mr 1.0.0`, `cgr-enter 8.1.0`) into the `enter-genomics` Option-C/Option-B hybrid monorepo.
 - Generated Phase 0 immutable migration baselines and SHA-256 source manifests in `migration/baseline/`.
-- Implemented ENTER-SIS 3.0 core contracts (`Lifted`/`MissingWitness`, `ScientificResultV3`, `CanonicalVariant`, `VariantUniverse`, `MatrixCertificate`, typed cross-engine exchanges).
-- Implemented unified Study Manifest v1, DAG workflow executor, deterministic named RNG streams, content-addressed cache keys, and EG-030 reproducibility bundles with SHA-256 checksums and numerical replay.
-- Implemented seven coordinated ledgers (L1–L7), 12 independent evidence axes, 14-category contradiction engine, evidence-backed Platform Gates A–P, ADR-005 experimental quarantine, offline 24-section Scientific Companion, unified `enter-genomics` CLI, and 30 platform metamorphic tests (`EG-MT-001`–`EG-MT-030`).
+- Implemented ENTER-SIS 3.0 core contracts, unified Study Manifest v1, DAG workflow executor, deterministic named RNG streams, EG-030 reproducibility bundles, seven coordinated ledgers (L1–L7), 12 independent evidence axes, 14-category contradiction engine, Platform Gates A–P, ADR-005 quarantine, offline 24-section Scientific Companion, unified `enter-genomics` CLI, and 30 platform metamorphic tests (`EG-MT-001`–`EG-MT-030`).

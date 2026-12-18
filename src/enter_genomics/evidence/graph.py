@@ -1,8 +1,10 @@
-"""Integrated scientific evidence dependency graph (EG-020 / DISC-R6 / ENTER-DEPEND).
+"""Integrated scientific evidence dependency graph (EG-020 / DISC-R6 / ENTER-DEPEND / EG-902 / EG-909 / EG-910).
 
-Permanent replication invariant: N_analysis_methods != N_independent_datasets.
-Missing overlap edges represent ``UNKNOWN_DEPENDENCE``, never ``VERIFIED_INDEPENDENT``
-unless an explicit independence witness edge is recorded.
+Permanent replication invariants:
+- N_analysis_methods != N_independent_datasets
+- Distinct files != independent cohorts
+- Missing overlap edges represent ``UNKNOWN_DEPENDENCE``, never ``VERIFIED_INDEPENDENT``
+  unless an explicit independence witness edge is recorded.
 """
 
 from __future__ import annotations
@@ -10,6 +12,8 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 from enum import Enum
 from typing import Any
+
+from enter_genomics.algorithms.consensus_and_capacity import certified_independence_capacity
 
 
 class DependenceStatus(str, Enum):
@@ -113,7 +117,11 @@ class EvidenceGraph:
         *,
         content_digest: str | None = None,
         metadata: dict[str, Any] | None = None,
+        allow_overwrite: bool = True,
     ) -> EvidenceNode:
+        """Add an evidence node; set allow_overwrite=False to enforce EG-909 duplicate-ID rejection."""
+        if not allow_overwrite and node_id in self.nodes:
+            raise ValueError(f"Duplicate scientific node identifier rejected (EG-909): {node_id!r}")
         node = EvidenceNode(
             node_id=node_id,
             node_type=node_type,
@@ -128,6 +136,34 @@ class EvidenceGraph:
         edge = EvidenceEdge(source_id=source_id, target_id=target_id, edge_type=edge_type, detail=detail)
         self.edges.append(edge)
         return edge
+
+    def verify_referential_integrity(self) -> dict[str, Any]:
+        """EG-910: Verify all edges reference existing nodes and flag contradictory independence declarations."""
+        missing_endpoints: list[dict[str, str]] = []
+        for e in self.edges:
+            if e.source_id not in self.nodes or e.target_id not in self.nodes:
+                missing_endpoints.append({
+                    "source_id": e.source_id,
+                    "target_id": e.target_id,
+                    "edge_type": e.edge_type.value,
+                })
+
+        contradictory_pairs: list[tuple[str, str]] = []
+        pair_edge_map: dict[tuple[str, str], set[EvidenceEdgeType]] = {}
+        for e in self.edges:
+            key = (min(e.source_id, e.target_id), max(e.source_id, e.target_id))
+            pair_edge_map.setdefault(key, set()).add(e.edge_type)
+        for pair, etypes in pair_edge_map.items():
+            if EvidenceEdgeType.VERIFIED_INDEPENDENT in etypes and (
+                EvidenceEdgeType.SHARES_PARTICIPANTS in etypes or EvidenceEdgeType.PARTIAL_OVERLAP in etypes
+            ):
+                contradictory_pairs.append(pair)
+
+        return {
+            "ok": len(missing_endpoints) == 0 and len(contradictory_pairs) == 0,
+            "missing_endpoints": missing_endpoints,
+            "contradictory_independence_pairs": [list(p) for p in contradictory_pairs],
+        }
 
     def pair_dependence_status(self, node_a: str, node_b: str) -> DependenceStatus:
         """Classify dependence between two dataset/evidence nodes.
@@ -177,7 +213,7 @@ class EvidenceGraph:
         return pairs
 
     def count_independent_primary_datasets(self) -> dict[str, Any]:
-        """Deduplicate datasets by content_digest and SHARES_PARTICIPANTS edges (EG-MT-007 / EG-MT-008)."""
+        """Separate dataset deduplication from positively verified independence (EG-902 / EG-ALG-10B)."""
         datasets = [n for n in self.nodes.values() if n.node_type == EvidenceNodeType.DATASET]
         parent = {d.node_id: d.node_id for d in datasets}
 
@@ -193,12 +229,17 @@ class EvidenceGraph:
                 parent[rb] = ra
 
         by_digest: dict[str, str] = {}
+        distinct_verified_digests: set[str] = set()
+        unhashed_nodes = 0
         for d in datasets:
             if d.content_digest:
+                distinct_verified_digests.add(d.content_digest)
                 if d.content_digest in by_digest:
                     union(by_digest[d.content_digest], d.node_id)
                 else:
                     by_digest[d.content_digest] = d.node_id
+            else:
+                unhashed_nodes += 1
 
         for e in self.edges:
             if e.edge_type in {EvidenceEdgeType.SHARES_PARTICIPANTS, EvidenceEdgeType.PARTIAL_OVERLAP}:
@@ -212,20 +253,50 @@ class EvidenceGraph:
 
         dep_pairs = self.assess_dependence_matrix()
         status_counts: dict[str, int] = {}
+        repcap_pairs: dict[tuple[str, str], str] = {}
         for p in dep_pairs:
-            status_counts[p["status"]] = status_counts.get(p["status"], 0) + 1
+            st = p["status"]
+            status_counts[st] = status_counts.get(st, 0) + 1
+            if st == DependenceStatus.VERIFIED_INDEPENDENT.value:
+                repcap_pairs[(p["node_a"], p["node_b"])] = "VERIFIED_INDEPENDENT"
+            elif st in {DependenceStatus.UNKNOWN_DEPENDENCE.value, DependenceStatus.SHARED_REFERENCE.value}:
+                repcap_pairs[(p["node_a"], p["node_b"])] = "UNKNOWN"
+            else:
+                repcap_pairs[(p["node_a"], p["node_b"])] = "DEPENDENT"
+
+        cap = certified_independence_capacity([d.node_id for d in datasets], repcap_pairs)
+        verified_indep_pairs = status_counts.get(DependenceStatus.VERIFIED_INDEPENDENT.value, 0)
+        # Positive witness required for verified replication (EG-902): clique size >= 2 in G_V
+        verified_rep_count = cap["lower_bound"] if cap["lower_bound"] >= 2 else 0
+        rep_status = "VERIFIED_WITHIN_SCOPE" if verified_rep_count >= 2 else "NOT_ESTABLISHED"
+
+        integrity = self.verify_referential_integrity()
+        distinct_content_count = len(distinct_verified_digests) + unhashed_nodes
+        invariant_holds = bool(
+            integrity["ok"]
+            and verified_rep_count <= len(clusters)
+            and cap["lower_bound"] <= cap["upper_bound"]
+        )
 
         method_nodes = [n for n in self.nodes.values() if n.node_type == EvidenceNodeType.METHOD]
         return {
+            "declared_dataset_count": len(datasets),
             "total_dataset_nodes": len(datasets),
-            "independent_primary_datasets": len(clusters),
-            "verified_independent_pairs": status_counts.get(DependenceStatus.VERIFIED_INDEPENDENT.value, 0),
+            "distinct_content_count": distinct_content_count,
+            "known_overlap_cluster_count": len(clusters),
+            "independent_primary_datasets": len(clusters),  # Legacy field preserved for backward compatibility
+            "verified_independent_pairs": verified_indep_pairs,
             "unknown_dependence_pairs": status_counts.get(DependenceStatus.UNKNOWN_DEPENDENCE.value, 0),
             "known_overlap_pairs": status_counts.get(DependenceStatus.KNOWN_OVERLAP.value, 0),
+            "verified_replication_count": verified_rep_count,
+            "replication_status": rep_status,
+            "certified_capacity_lower": cap["lower_bound"],
+            "certified_capacity_upper": cap["upper_bound"],
             "dependence_status_summary": status_counts,
             "total_analysis_methods": len(method_nodes),
             "clusters": list(clusters.values()),
-            "invariant_holds": True,
+            "referential_integrity_ok": integrity["ok"],
+            "invariant_holds": invariant_holds,
         }
 
     def count_independent_donors(self) -> int:
@@ -245,4 +316,5 @@ class EvidenceGraph:
             "edges": [e.to_dict() for e in self.edges],
             "dependence_pairs": self.assess_dependence_matrix(),
             "independence_summary": self.count_independent_primary_datasets(),
+            "referential_integrity": self.verify_referential_integrity(),
         }

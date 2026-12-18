@@ -1,8 +1,8 @@
 {
-  "document_count": 99,
+  "document_count": 101,
   "documents": [
     {
-      "bytes": 36638,
+      "bytes": 41829,
       "component": null,
       "document_id": null,
       "document_type": null,
@@ -29,7 +29,7 @@
       "title": null
     },
     {
-      "bytes": 5622,
+      "bytes": 9224,
       "component": null,
       "document_id": null,
       "document_type": null,
@@ -90,6 +90,15 @@
       "path": "docs/architecture/execution-lifecycle.md",
       "status": "active",
       "title": "Execution Lifecycle"
+    },
+    {
+      "bytes": 4586,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-ARCH-INT-001",
+      "document_type": "architecture",
+      "path": "docs/architecture/integrity-and-resolution.md",
+      "status": "active",
+      "title": "Platform Integrity, Identification Contracts, and Upgrade Governance (v0.2.0)"
     },
     {
       "bytes": 916,
@@ -461,7 +470,7 @@
       "title": "Seven-Ledger Governance Specification"
     },
     {
-      "bytes": 3893,
+      "bytes": 5677,
       "component": "ENTER-Genomics",
       "document_id": "DOC-STATUS-001",
       "document_type": "status",
@@ -623,7 +632,7 @@
       "title": null
     },
     {
-      "bytes": 9851,
+      "bytes": 10295,
       "component": "ENTER-Genomics",
       "document_id": "REF-CLI-001",
       "document_type": "technical_reference",
@@ -765,6 +774,15 @@
       "path": "docs/reproducibility/verification.md",
       "status": "active",
       "title": "Bundle Verification"
+    },
+    {
+      "bytes": 3818,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-RES-ALGO-001",
+      "document_type": "research",
+      "path": "docs/research/algorithms/index.md",
+      "status": "active",
+      "title": "New Algorithmic Results (Revision 1 \u2014 EG-ALG-09B through EG-ALG-21)"
     },
     {
       "bytes": 1672,

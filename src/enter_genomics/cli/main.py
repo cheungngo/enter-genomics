@@ -35,6 +35,7 @@ def build_parser() -> argparse.ArgumentParser:
 
     doc = sub.add_parser("doctor", help="Inspect installed engines and registry integrity.")
     doc.add_argument("--json", action="store_true", dest="as_json")
+    doc.add_argument("--full", action="store_true", help="Include workspace test inventory and algorithm catalog.")
 
     sub.add_parser("capabilities", help="Show discovered engine capabilities.")
 
@@ -128,6 +129,18 @@ def build_parser() -> argparse.ArgumentParser:
     # ENTER-DISCRIMINATE quantitative identification commands
     disc_cmd = sub.add_parser("discriminate", help="Inspect and verify ENTER-DISCRIMINATE programs, solvers, and errata.")
     disc_cmd.add_argument("action", choices=["inspect", "verify", "errata"])
+
+    # Quarantined New Algorithmic Results (Revision 1: EG-ALG-09B..EG-ALG-21)
+    alg_cmd = sub.add_parser("algorithms", help="Inspect quarantined ADR-005 New Algorithmic Results (EG-ALG-09B..EG-ALG-21).")
+    alg_cmd.add_argument("action", choices=["list", "status"])
+
+    # Workspace-wide inspection & test inventory (EG-907)
+    ws_cmd = sub.add_parser("workspace", help="Inspect or execute workspace-wide test inventory across all 9 packages (EG-907).")
+    ws_cmd.add_argument("action", choices=["inspect", "test"])
+
+    # Formal verification quarantine status (EG-821)
+    fm_cmd = sub.add_parser("formal", help="Inspect formal verification quarantine status (EG-821).")
+    fm_cmd.add_argument("action", choices=["status"])
 
     return p
 
@@ -413,6 +426,45 @@ def main(argv: list[str] | None = None) -> int:
             return 0 if res["ok"] else 1
         progs = [p for p in load_research_programs() if str(p.get("research_id", "")).startswith(("DISC-", "EV-"))]
         _print_json({"programs": progs, "errata_count": len(list_canonical_errata())})
+        return 0
+
+    if args.command == "algorithms":
+        from enter_genomics.algorithms import ALGORITHM_CATALOG
+        _print_json({
+            "count": len(ALGORITHM_CATALOG),
+            "adr_005_quarantined": True,
+            "bar_increment": BAR_INCREMENT,
+            "algorithms": list(ALGORITHM_CATALOG),
+        })
+        return 0
+
+    if args.command == "workspace":
+        import importlib.util
+        spec = importlib.util.spec_from_file_location(
+            "run_workspace_tests",
+            find_repo_root() / "tools" / "testing" / "run_workspace_tests.py",
+        )
+        assert spec and spec.loader
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        rep = mod.run_workspace_inventory(find_repo_root(), execute=(args.action == "test"))
+        _print_json(rep)
+        if args.action == "test" and any(r["status"] == "FAILED" for r in rep["execution_results"]):
+            return 1
+        return 0
+
+    if args.command == "formal":
+        from enter_genomics.governance.formal_guard import FormalVerificationStatus
+        formal_dir = find_repo_root() / "formal"
+        lean_files = sorted(f.relative_to(find_repo_root()).as_posix() for f in formal_dir.rglob("*.lean")) if formal_dir.is_dir() else []
+        json_files = sorted(f.relative_to(find_repo_root()).as_posix() for f in formal_dir.rglob("*.json")) if formal_dir.is_dir() else []
+        _print_json({
+            "formal_verification_status": FormalVerificationStatus.SOURCE_PRESENT.value if lean_files else FormalVerificationStatus.SPECIFICATION_ONLY.value,
+            "proof_replayed": False,
+            "lean_sources": lean_files,
+            "statement_registries": json_files,
+            "bar_increment": BAR_INCREMENT,
+        })
         return 0
 
     return 0

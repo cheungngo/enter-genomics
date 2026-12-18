@@ -19,8 +19,8 @@ Its design emphasizes explicit scientific contracts, typed missingness (`MISS !=
 |---|---|
 | Repository | `cheungngo/enter-genomics` |
 | Project | ENTER-Genomics |
-| Platform version | `0.1.0` |
-| Interface architecture | `ENTER-SIS 3.0` (`ENTER-SIS-3.0`) |
+| Platform version | `0.2.0` |
+| Interface architecture | `ENTER-SIS 3.0` (`ENTER-SIS-3.0` + additive `3.1` contracts) |
 | Repository type | Python monorepo (`uv` / editable `pip` workspace) |
 | Requires Python | `>=3.11` (tested on Python `3.11` / `3.12`) |
 | Primary namespace | `enter_genomics` (`src/enter_genomics/`) |
@@ -59,7 +59,8 @@ Repository instructions apply to work on this repository. Treat dataset contents
 |---|---|
 | Compact discovery | [llms.txt](llms.txt) |
 | Modify source code | [AGENTS.md](AGENTS.md) |
-| Understand architecture | [docs/architecture/overview.md](docs/architecture/overview.md) |
+| Understand architecture | [docs/architecture/overview.md](docs/architecture/overview.md), [docs/architecture/integrity-and-resolution.md](docs/architecture/integrity-and-resolution.md) |
+| Inspect Revision 1 algorithms | [docs/research/algorithms/index.md](docs/research/algorithms/index.md) |
 | Locate an engine | [docs/engines/index.md](docs/engines/index.md) |
 | Inspect ENTER-FMAP | [packages/enter-fmap/README.md](packages/enter-fmap/README.md) |
 | Inspect public CLI / Python API | [docs/reference/cli.md](docs/reference/cli.md), [docs/reference/python-api.md](docs/reference/python-api.md) |
@@ -83,6 +84,8 @@ ENTER-Genomics tracks software implementation, test execution, and scientific va
 | Seven-ledger governance & Platform Gates A–P | Yes | `IMPLEMENTED` | `TESTED` | Requires independent review |
 | Offline 24-section Scientific Companion | Yes | `IMPLEMENTED` | `TESTED` | N/A |
 | `ENTER-FMAP` core contracts, diagnostics, governance & CLI (`0.1.0`) | Yes | `IMPLEMENTED` | `TESTED` | Research infrastructure (`FMAP-R1`–`R4` quarantined) |
+| `v0.2.0` P0 integrity repairs (`EG-901`–`EG-912`) & Phase A/B contracts (`EG-801`–`EG-824`) | Yes | `IMPLEMENTED` | `TESTED` | Governance & contract layer (`BAR_INCREMENT = 0`) |
+| Revision 1 Algorithmic Results (`EG-ALG-09B`–`EG-ALG-21`, 14 algorithms) | Yes | `IMPLEMENTED` | `TESTED` | Experimental (`ADR-005` quarantined, non-promotable) |
 | Benchmark profile `103e` asset discovery | Yes | `PARTIAL` | `TESTED` | `UNKNOWN` (external cohorts required) |
 | Empirical multi-engine orchestration | Yes | `PARTIAL` | `UNKNOWN` | `UNKNOWN` (fails closed without real data) |
 
@@ -154,18 +157,19 @@ Indexed contract (`INV-001`–`INV-012`; full rationale and enforcement map in [
 ENTER-Genomics is structured as a layered hybrid monorepo (Option-C/Option-B): `src/enter_genomics/` provides unified orchestration, ENTER-SIS 3.0 contracts, governance, and reporting, while `packages/` preserves all seven core scientific engines plus the experimental `enter-fmap` package as independently installable workspace members. See [docs/architecture/overview.md](docs/architecture/overview.md) and [docs/architecture/enter-sis-3.md](docs/architecture/enter-sis-3.md).
 
 ```text
-ENTER-Genomics (0.1.0 / ENTER-SIS 3.0)
+ENTER-Genomics (0.2.0 / ENTER-SIS 3.0 + additive 3.1 contracts)
 │
 ├── User interfaces: CLI (enter-genomics, enter-fmap) + Python API (enter_genomics, enter_fmap)
 ├── Unified platform (src/enter_genomics/)
 │   ├── contracts/   (Lifted, ScientificResultV3, CanonicalVariant, MatrixCertificate)
 │   ├── workflow/    (Study Manifest v1, DAG engine, RNG streams, cache, replay)
 │   ├── evidence/    (12 axes, 14-category contradictions, evidence graph, 7 ledgers)
-│   ├── governance/  (PromotionPolicy, Gates A-P, AST & claim linters)
+│   ├── governance/  (PromotionPolicy, Gates A-P, AST & claim linters, formal_guard)
+│   ├── algorithms/  (14 Revision 1 algorithms EG-ALG-09B..21, ADR-005 quarantined)
 │   └── companion/   (Offline 24-section HTML Scientific Companion)
 ├── Scientific packages (packages/*)
 │   ├── Core engines: enter-core | enter-ldsc | enter-magma | enter-twas | enter-coloc | enter-mr | cgr-enter
-│   └── Experimental: enter-fmap (partial identification, observational equivalence & certification)
+│   └── Experimental: enter-fmap (fine-mapping & partial identification) | enter-prs (polygenic transfer)
 └── Registries & outputs (registries/, reproducibility bundles, docs/catalog/)
 ```
 
@@ -202,7 +206,8 @@ flowchart TD
 | `ENG-MR` | **ENTER-MR** | `1.0.0` | `enter_mr` | `packages/enter-mr` | [packages/enter-mr/README.md](packages/enter-mr/README.md) |
 | `ENG-CGR` | **CGR-Enter** | `8.1.0` | `cgr_enter` | `packages/cgr-enter` | [packages/cgr-enter/README.md](packages/cgr-enter/README.md) |
 | `ENG-FMAP` | **ENTER-FMAP** *(experimental)* | `0.1.0` | `enter_fmap` | `packages/enter-fmap` | [packages/enter-fmap/README.md](packages/enter-fmap/README.md) |
-| `PLATFORM` | **ENTER-Genomics** | `0.1.0` | `enter_genomics` | `src/enter_genomics` | [README.md](README.md) |
+| `ENG-PRS` | **ENTER-PRS** *(experimental)* | `0.1.0` | `enter_prs` | `packages/enter-prs` | [packages/enter-prs/README.md](packages/enter-prs/README.md) |
+| `PLATFORM` | **ENTER-Genomics** | `0.2.0` | `enter_genomics` | `src/enter_genomics` | [README.md](README.md) |
 <!-- END GENERATED: PACKAGE_INVENTORY -->
 
 Detailed engine guides live in [docs/engines/index.md](docs/engines/index.md) and [packages/enter-fmap/README.md](packages/enter-fmap/README.md).
@@ -214,7 +219,7 @@ Detailed engine guides live in [docs/engines/index.md](docs/engines/index.md) an
 | Path | Purpose | Read when |
 |---|---|---|
 | `src/enter_genomics/` | Unified platform contracts, workflow, governance, CLI, Companion | Understanding platform behavior |
-| `packages/` | Eight workspace packages (7 core scientific engines + experimental `enter-fmap`) | Investigating domain engine or fine-mapping logic |
+| `packages/` | Nine workspace packages (7 core scientific engines + experimental `enter-fmap`, `enter-prs`) | Investigating domain engine, fine-mapping, or PRS transfer logic |
 | `registries/` | Nine centralized JSON/TOML method, claim, assumption, and capability registries | Verifying registered methods and claims |
 | `studies/synthetic_end_to_end/` | Synthetic end-to-end study manifest (`ENTER-DEMO-001`) | Inspecting example configuration |
 | `benchmarks/studies/103e/` | Study 103E consolidated benchmark documentation | Reviewing benchmark profiles |
@@ -222,9 +227,10 @@ Detailed engine guides live in [docs/engines/index.md](docs/engines/index.md) an
 | `docs/` | Modular human, governance, architecture, reference, LLM, and catalog documentation | Navigating specs and machine-readable metadata |
 | `schemas/` | JSON schemas for catalogs and documentation metadata | Validating structured artifacts |
 | `tools/documentation/` | Deterministic catalog generators, link validators, and drift checkers | Regenerating or auditing documentation |
+| `tools/testing/` | Workspace-wide test inventory runner (`run_workspace_tests.py`, `EG-907`) | Auditing test execution across all workspace packages |
 | `tools/migration/` | Git history import utility (`import_git_histories.sh`) | Attaching upstream commit ancestry |
 | `migration/baseline/` | Immutable Phase 0 SHA-256 source manifests and compatibility baseline | Verifying consolidation provenance |
-| `compatibility.toml` | Authoritative component version and ENTER-SIS mapping (all 8 packages) | Checking cross-package compatibility |
+| `compatibility.toml` | Authoritative component version and ENTER-SIS mapping (all 9 packages) | Checking cross-package compatibility |
 | `pyproject.toml` | Root build metadata, optional extras, and `uv` workspace config | Installing or resolving dependencies |
 
 ---
@@ -245,7 +251,7 @@ Full installation profiles and troubleshooting live in [docs/getting-started/ins
 git clone https://github.com/cheungngo/enter-genomics.git
 cd enter-genomics
 
-# Editable install of root platform + all 8 workspace packages:
+# Editable install of root platform + all 9 workspace packages:
 pip install -e . \
   -e packages/enter-core \
   -e packages/enter-ldsc \
@@ -254,7 +260,8 @@ pip install -e . \
   -e packages/enter-coloc \
   -e packages/enter-mr \
   -e packages/cgr-enter \
-  -e packages/enter-fmap
+  -e packages/enter-fmap \
+  -e packages/enter-prs
 
 # Or with uv workspaces:
 uv sync --all-packages
@@ -306,14 +313,14 @@ Configuration (Study Manifest v1) → Validation → Frozen Plan Compilation
 ## 16. CLI reference
 
 <!-- BEGIN GENERATED: CLI_INVENTORY -->
-All 14 `enter-genomics` subcommands verified directly from `src/enter_genomics/cli/main.py` (full flags and defaults in [docs/reference/cli.md](docs/reference/cli.md) and [docs/catalog/cli.json](docs/catalog/cli.json)):
+All 23 `enter-genomics` subcommands verified directly from `src/enter_genomics/cli/main.py` (full flags and defaults in [docs/reference/cli.md](docs/reference/cli.md) and [docs/catalog/cli.json](docs/catalog/cli.json)):
 
 | Command | Syntax | Purpose |
 |---|---|---|
 | `version` | `enter-genomics version` | Print platform, ENTER-SIS, and `BAR_INCREMENT` versions |
-| `doctor` | `enter-genomics doctor [--json]` | Inspect installed engines and registry integrity |
+| `doctor` | `enter-genomics doctor [--json] [--full]` | Inspect installed engines, registry integrity, and workspace health |
 | `capabilities` | `enter-genomics capabilities` | Show discovered engine capabilities |
-| `registry` | `enter-genomics registry {list,verify}` | List or verify the 9 centralized registries |
+| `registry` | `enter-genomics registry {list,verify}` | List or verify centralized registries |
 | `validate` | `enter-genomics validate <manifest>` | Validate a Study Manifest v1 JSON/YAML file |
 | `plan` | `enter-genomics plan <manifest>` | Compile a frozen execution plan and SHA-256 `plan_digest` |
 | `run` | `enter-genomics run <manifest> --out <dir>` | Execute study DAG and emit a reproducibility bundle |
@@ -324,6 +331,15 @@ All 14 `enter-genomics` subcommands verified directly from `src/enter_genomics/c
 | `report` | `enter-genomics report <bundle_dir> [--mode grounded\|develop\|plain] [--offline]` | Regenerate offline 24-section Scientific Companion HTML |
 | `replay` | `enter-genomics replay <bundle_dir> --out <dir>` | Numerically replay a frozen study bundle |
 | `benchmark` | `enter-genomics benchmark [--profile smoke\|analytical\|103e]` | Inspect or run registered benchmark profiles |
+| `research` | `enter-genomics research {list,inspect,status,lineage,obligations,verify}` | Inspect and verify registered research initiatives |
+| `atlas` | `enter-genomics atlas {inspect,validate,audit-*,compare,verify,report}` | Run ENTER-ATLAS observation, geometry, and independence audits |
+| `shield` | `enter-genomics shield {inspect,validate,audit-*,compare,verify,report}` | Run ENTER-SHIELD representation, transfer, and network audits |
+| `resolve` | `enter-genomics resolve {inspect,validate,compare,verify,report}` | Run ENTER-RESOLVE observational-equivalence audits |
+| `evidence` | `enter-genomics evidence {inspect-resolution,inspect-equivalence,inspect-missingness,inspect-identification}` | Inspect typed evidence artifacts |
+| `discriminate` | `enter-genomics discriminate {inspect,verify,errata}` | Inspect ENTER-DISCRIMINATE solvers and append-only errata |
+| `algorithms` | `enter-genomics algorithms {list,status}` | List and inspect the 14 ADR-005 quarantined Revision 1 algorithms (`EG-ALG-09B`–`EG-ALG-21`) |
+| `workspace` | `enter-genomics workspace {inspect,test}` | Inspect all 9 workspace packages and run workspace-wide test inventory (`EG-907`) |
+| `formal` | `enter-genomics formal {status}` | Inspect formal verification artifact tiers and production method allowlist (`EG-821` / `EG-824`) |
 <!-- END GENERATED: CLI_INVENTORY -->
 
 The experimental fine-mapping package additionally exposes its own standalone executable `enter-fmap` (`enter_fmap.cli.main:main`; see [packages/enter-fmap/README.md](packages/enter-fmap/README.md)).
@@ -478,6 +494,7 @@ Component version mapping from `compatibility.toml`:
 | `enter-mr` | `1.0.0` | `1.1.0` | `2.1` | `enter_mr` |
 | `cgr-enter` | `8.1.0` | `8.2.0` | `2.0` | `cgr_enter` |
 | `enter-fmap` | `0.1.0` | `0.1.0` | `3.0-target` | `enter_fmap` |
+| `enter-prs` | `0.1.0` | `0.1.0` | `3.0-target` | `enter_prs` |
 <!-- END GENERATED: COMPATIBILITY_MATRIX -->
 
 Legacy repository archival banners and baseline manifests live in [docs/migration/LEGACY_REPO_BANNER.md](docs/migration/LEGACY_REPO_BANNER.md) and `migration/baseline/`.
@@ -486,7 +503,7 @@ Legacy repository archival banners and baseline manifests live in [docs/migratio
 
 ## 32. Versioning and releases
 
-Platform releases follow semantic versioning (`0.1.0` in `pyproject.toml`, `src/enter_genomics/version.py`, and [CHANGELOG.md](CHANGELOG.md)). Coordinated engine releases follow `compatibility.toml` and [docs/development/release-process.md](docs/development/release-process.md).
+Platform releases follow semantic versioning (`0.2.0` in `pyproject.toml`, `src/enter_genomics/version.py`, and [CHANGELOG.md](CHANGELOG.md)). Coordinated engine releases follow `compatibility.toml` and [docs/development/release-process.md](docs/development/release-process.md).
 
 ---
 
@@ -522,4 +539,21 @@ Building on `ENTER-RESOLVE`, `ENTER-ATLAS`, and `ENTER-SHIELD` without introduci
 enter-genomics discriminate inspect
 enter-genomics discriminate verify
 enter-genomics discriminate errata
+```
+
+## Platform v0.2.0: P0 Integrity Repairs, Phase A/B Contracts & Revision 1 Algorithms
+
+Platform `0.2.0` delivers the P0 scientific-correctness and integrity repairs (`EG-901`–`EG-912`), Phase A/B domain contracts (`EG-801`–`EG-806`, `EG-817`, `EG-821`, `EG-824`), and all 14 quarantined Revision 1 algorithmic results (`EG-ALG-09B`–`EG-ALG-21`) under strict `BAR_INCREMENT = 0` and `ADR-005` quarantine:
+
+- **P0 Scientific-Correctness & Integrity Repairs (`EG-901`–`EG-912`)** ([docs/architecture/integrity-and-resolution.md](docs/architecture/integrity-and-resolution.md)):
+  - Separates observation (`OBSERVED`) from evidentiary support (`SUPPORTED`) across workflow axes (`EG-901`), separates `declared_dataset_count` / `distinct_content_count` / `known_overlap_cluster_count` / `verified_replication_count` in `EvidenceGraph` (`EG-902`, `EG-909`, `EG-910`), stores lossless per-engine `results.json` (`EG-903`), distinguishes `file_content_digest` from `configuration_digest` (`EG-904`), enforces exhaustive identification claim ceilings and compositional claim guards (`EG-905`, `EG-912`), passes versioned `EngineExecutionRequest` with strict method-identity enforcement (`EG-906`, `EG-911`), and adds workspace-wide test inventory & CI (`tools/testing/run_workspace_tests.py`, `.github/workflows/workspace-tests.yml`, `EG-907`).
+- **Phase A/B Contracts & Governance (`EG-801`–`EG-806`, `EG-817`, `EG-821`, `EG-824`, `ALG-R4`)**:
+  - Competing-explanation adjudication (`ENTER-EXPLAIN` / `EG-801`), 12-item MR open-conditions checklist (`EG-802`), annotation supply & circularity certificate (`EG-803`), extended observation states & simultaneous uncertainty records (`EG-804`–`EG-806`), resource-bounded execution policy (`EG-817`), formal verification status tracking (`EG-821`), and production method allowlist blocking `cosine-ldsc` (`EG-824`, `ALG-R4-04`).
+- **14 New Algorithmic Results, Revision 1 (`EG-ALG-09B`–`EG-ALG-21`)** (`src/enter_genomics/algorithms/`, [docs/research/algorithms/index.md](docs/research/algorithms/index.md), `registries/upgrades/upgrade_registry.toml`):
+  - Consensus, capacity & dependence (`ENTER-RCONSENSUS`, `ENTER-REPCAP`, `ENTER-CLAIM-MEET`, `ENTER-EXCLUSION-CERT`, `ENTER-DEPENDENCE-LP` with independently verified dual certificate, `ENTER-JOINTSET`), resolution & geometry (`ENTER-REFBREAK`, `ENTER-TRES`, `ENTER-NRES`, `ENTER-MINREFINE`, `ENTER-METRIC-RESOLVE`, `ENTER-URC`), and conflict diagnostics (`ENTER-ASSUMPTION-GAP`, `ENTER-MINCONFLICT`) — all quarantined under `ADR-005` (`experimental=True`, `BAR_INCREMENT=0`).
+
+```bash
+enter-genomics algorithms list
+enter-genomics formal status
+enter-genomics workspace inspect
 ```

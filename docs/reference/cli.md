@@ -26,7 +26,7 @@ This reference is generated directly from `enter_genomics.cli.main.build_parser(
 | Command ID | Command | Arguments / Options | Source |
 |---|---|---|---|
 | `CLI-VERSION` | `enter-genomics version` | `(none)` | `src/enter_genomics/cli/main.py` |
-| `CLI-DOCTOR` | `enter-genomics doctor` | `--json` | `src/enter_genomics/cli/main.py` |
+| `CLI-DOCTOR` | `enter-genomics doctor` | `--json, --full` | `src/enter_genomics/cli/main.py` |
 | `CLI-CAPABILITIES` | `enter-genomics capabilities` | `(none)` | `src/enter_genomics/cli/main.py` |
 | `CLI-REGISTRY` | `enter-genomics registry` | `action` | `src/enter_genomics/cli/main.py` |
 | `CLI-VALIDATE` | `enter-genomics validate` | `manifest` | `src/enter_genomics/cli/main.py` |
@@ -45,6 +45,9 @@ This reference is generated directly from `enter_genomics.cli.main.build_parser(
 | `CLI-RESOLVE` | `enter-genomics resolve` | `action, target, --mode, --offline` | `src/enter_genomics/cli/main.py` |
 | `CLI-EVIDENCE` | `enter-genomics evidence` | `action, evidence_file` | `src/enter_genomics/cli/main.py` |
 | `CLI-DISCRIMINATE` | `enter-genomics discriminate` | `action` | `src/enter_genomics/cli/main.py` |
+| `CLI-ALGORITHMS` | `enter-genomics algorithms` | `action` | `src/enter_genomics/cli/main.py` |
+| `CLI-WORKSPACE` | `enter-genomics workspace` | `action` | `src/enter_genomics/cli/main.py` |
+| `CLI-FORMAL` | `enter-genomics formal` | `action` | `src/enter_genomics/cli/main.py` |
 
 ## CLI-VERSION — `enter-genomics version`
 
@@ -63,6 +66,7 @@ Takes no command-specific arguments or options.
 | Parameter | Option flags | Required | Default | Choices |
 |---|---|---|---|---|
 | `as_json` | `--json` | `False` | `False` | `—` |
+| `full` | `--full` | `False` | `False` | `—` |
 
 ## CLI-CAPABILITIES — `enter-genomics capabilities`
 
@@ -259,3 +263,33 @@ Takes no command-specific arguments or options.
 | Parameter | Option flags | Required | Default | Choices |
 |---|---|---|---|---|
 | `action` | `(positional)` | `True` | `None` | `inspect, verify, errata` |
+
+## CLI-ALGORITHMS — `enter-genomics algorithms`
+
+- **Command ID:** `CLI-ALGORITHMS`
+- **Syntax:** `enter-genomics algorithms`
+- **Source:** `src/enter_genomics/cli/main.py`
+
+| Parameter | Option flags | Required | Default | Choices |
+|---|---|---|---|---|
+| `action` | `(positional)` | `True` | `None` | `list, status` |
+
+## CLI-WORKSPACE — `enter-genomics workspace`
+
+- **Command ID:** `CLI-WORKSPACE`
+- **Syntax:** `enter-genomics workspace`
+- **Source:** `src/enter_genomics/cli/main.py`
+
+| Parameter | Option flags | Required | Default | Choices |
+|---|---|---|---|---|
+| `action` | `(positional)` | `True` | `None` | `inspect, test` |
+
+## CLI-FORMAL — `enter-genomics formal`
+
+- **Command ID:** `CLI-FORMAL`
+- **Syntax:** `enter-genomics formal`
+- **Source:** `src/enter_genomics/cli/main.py`
+
+| Parameter | Option flags | Required | Default | Choices |
+|---|---|---|---|---|
+| `action` | `(positional)` | `True` | `None` | `status` |

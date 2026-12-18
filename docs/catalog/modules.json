@@ -11,6 +11,26 @@
       "path": "src/enter_genomics/__main__.py"
     },
     {
+      "module": "enter_genomics.algorithms",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/algorithms/__init__.py"
+    },
+    {
+      "module": "enter_genomics.algorithms.conflicts",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/algorithms/conflicts.py"
+    },
+    {
+      "module": "enter_genomics.algorithms.consensus_and_capacity",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/algorithms/consensus_and_capacity.py"
+    },
+    {
+      "module": "enter_genomics.algorithms.resolution_and_geometry",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/algorithms/resolution_and_geometry.py"
+    },
+    {
       "module": "enter_genomics.api",
       "package": "enter-genomics",
       "path": "src/enter_genomics/api/__init__.py"
@@ -71,6 +91,11 @@
       "path": "src/enter_genomics/contracts/__init__.py"
     },
     {
+      "module": "enter_genomics.contracts.annotation_supply",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/contracts/annotation_supply.py"
+    },
+    {
       "module": "enter_genomics.contracts.atlas",
       "package": "enter-genomics",
       "path": "src/enter_genomics/contracts/atlas/__init__.py"
@@ -106,6 +131,11 @@
       "path": "src/enter_genomics/contracts/atlas/resolution.py"
     },
     {
+      "module": "enter_genomics.contracts.evidence_decision",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/contracts/evidence_decision.py"
+    },
+    {
       "module": "enter_genomics.contracts.evidence_integrity",
       "package": "enter-genomics",
       "path": "src/enter_genomics/contracts/evidence_integrity.py"
@@ -114,6 +144,16 @@
       "module": "enter_genomics.contracts.exchanges",
       "package": "enter-genomics",
       "path": "src/enter_genomics/contracts/exchanges.py"
+    },
+    {
+      "module": "enter_genomics.contracts.execution",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/contracts/execution.py"
+    },
+    {
+      "module": "enter_genomics.contracts.identification_conditions",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/contracts/identification_conditions.py"
     },
     {
       "module": "enter_genomics.contracts.missingness",
@@ -166,6 +206,11 @@
       "path": "src/enter_genomics/contracts/shield/transformations.py"
     },
     {
+      "module": "enter_genomics.contracts.uncertainty",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/contracts/uncertainty.py"
+    },
+    {
       "module": "enter_genomics.contracts.variants",
       "package": "enter-genomics",
       "path": "src/enter_genomics/contracts/variants.py"
@@ -194,6 +239,16 @@
       "module": "enter_genomics.evidence.axes",
       "package": "enter-genomics",
       "path": "src/enter_genomics/evidence/axes.py"
+    },
+    {
+      "module": "enter_genomics.evidence.claim_policy",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/evidence/claim_policy.py"
+    },
+    {
+      "module": "enter_genomics.evidence.competing_explanations",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/evidence/competing_explanations.py"
     },
     {
       "module": "enter_genomics.evidence.contradictions",
@@ -249,6 +304,11 @@
       "module": "enter_genomics.governance.errata",
       "package": "enter-genomics",
       "path": "src/enter_genomics/governance/errata.py"
+    },
+    {
+      "module": "enter_genomics.governance.formal_guard",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/governance/formal_guard.py"
     },
     {
       "module": "enter_genomics.governance.gates",

@@ -1,0 +1,236 @@
+# Machine-readable ENTER-Genomics upgrade lifecycle registry (Section 21 Definition of Done).
+# Validated TOML registry tracking EG-801..824, EG-901..960, and EG-ALG-09B..21.
+
+[metadata]
+schema = "ENTER-SIS-3.1/UpgradeRegistry"
+platform_version = "0.2.0"
+bar_increment = 0
+adr_005_quarantine = "RETAINED"
+
+[[upgrade]]
+id = "EG-901"
+title = "Separate observation from evidential support"
+status = "IMPLEMENTED"
+priority = "P0"
+contracts_complete = true
+implementation_complete = true
+consumer_integration_complete = true
+negative_tests_complete = true
+metamorphic_tests_complete = true
+scientific_validation = "NOT_APPLICABLE_GOVERNANCE"
+experimental = false
+promotable = true
+bar_increment = 0
+
+[[upgrade]]
+id = "EG-902"
+title = "Separate dataset deduplication from verified independence"
+status = "IMPLEMENTED"
+priority = "P0"
+contracts_complete = true
+implementation_complete = true
+consumer_integration_complete = true
+negative_tests_complete = true
+metamorphic_tests_complete = true
+scientific_validation = "NOT_APPLICABLE_GOVERNANCE"
+experimental = false
+promotable = true
+bar_increment = 0
+
+[[upgrade]]
+id = "EG-903"
+title = "Lossless multi-result engine aggregation"
+status = "IMPLEMENTED"
+priority = "P0"
+contracts_complete = true
+implementation_complete = true
+consumer_integration_complete = true
+negative_tests_complete = true
+metamorphic_tests_complete = true
+scientific_validation = "NOT_APPLICABLE_EXECUTION"
+experimental = false
+promotable = true
+bar_increment = 0
+
+[[upgrade]]
+id = "EG-904"
+title = "Typed configuration and file-content digests"
+status = "IMPLEMENTED"
+priority = "P0"
+contracts_complete = true
+implementation_complete = true
+consumer_integration_complete = true
+negative_tests_complete = true
+metamorphic_tests_complete = true
+scientific_validation = "NOT_APPLICABLE_PROVENANCE"
+experimental = false
+promotable = true
+bar_increment = 0
+
+[[upgrade]]
+id = "EG-905"
+title = "Exhaustive claim-ceiling mapping"
+status = "IMPLEMENTED"
+priority = "P0"
+contracts_complete = true
+implementation_complete = true
+consumer_integration_complete = true
+negative_tests_complete = true
+metamorphic_tests_complete = true
+scientific_validation = "NOT_APPLICABLE_GOVERNANCE"
+experimental = false
+promotable = true
+bar_increment = 0
+
+[[upgrade]]
+id = "EG-906"
+title = "Explicit empirical backend request contracts"
+status = "IMPLEMENTED"
+priority = "P0"
+contracts_complete = true
+implementation_complete = true
+consumer_integration_complete = true
+negative_tests_complete = true
+metamorphic_tests_complete = true
+scientific_validation = "NOT_APPLICABLE_EXECUTION"
+experimental = false
+promotable = true
+bar_increment = 0
+
+[[upgrade]]
+id = "EG-907"
+title = "Full workspace test discovery across all 9 packages"
+status = "IMPLEMENTED"
+priority = "P0"
+contracts_complete = true
+implementation_complete = true
+consumer_integration_complete = true
+negative_tests_complete = true
+metamorphic_tests_complete = true
+scientific_validation = "NOT_APPLICABLE_TESTING"
+experimental = false
+promotable = true
+bar_increment = 0
+
+[[upgrade]]
+id = "EG-908"
+title = "Single-source generated documentation inventory"
+status = "IMPLEMENTED"
+priority = "P0"
+contracts_complete = true
+implementation_complete = true
+consumer_integration_complete = true
+negative_tests_complete = true
+metamorphic_tests_complete = true
+scientific_validation = "NOT_APPLICABLE_DOCUMENTATION"
+experimental = false
+promotable = true
+bar_increment = 0
+
+[[upgrade]]
+id = "EG-801"
+title = "Competing-explanation consensus engine (ENTER-EXPLAIN)"
+status = "IMPLEMENTED"
+priority = "P0"
+predecessors = ["EG-713", "EG-ALG-08"]
+contracts_complete = true
+implementation_complete = true
+consumer_integration_complete = true
+negative_tests_complete = true
+metamorphic_tests_complete = true
+scientific_validation = "NOT_EVALUATED"
+experimental = true
+promotable = false
+bar_increment = 0
+
+[[upgrade]]
+id = "EG-802"
+title = "MR open-conditions identification checklist"
+status = "IMPLEMENTED"
+priority = "P0"
+predecessors = ["EG-703", "EG-ALG-01"]
+contracts_complete = true
+implementation_complete = true
+consumer_integration_complete = true
+negative_tests_complete = true
+metamorphic_tests_complete = true
+scientific_validation = "NOT_APPLICABLE_GOVERNANCE"
+experimental = false
+promotable = true
+bar_increment = 0
+
+[[upgrade]]
+id = "EG-803"
+title = "Annotation supply-versus-selection certificate"
+status = "IMPLEMENTED"
+priority = "P0"
+predecessors = ["EG-707", "EG-ALG-03"]
+contracts_complete = true
+implementation_complete = true
+consumer_integration_complete = true
+negative_tests_complete = true
+metamorphic_tests_complete = true
+scientific_validation = "NOT_APPLICABLE_PROVENANCE"
+experimental = false
+promotable = true
+bar_increment = 0
+
+[[upgrade]]
+id = "EG-804"
+title = "Extended observation-state semantics preventing zero substitution"
+status = "IMPLEMENTED"
+priority = "P0"
+contracts_complete = true
+implementation_complete = true
+consumer_integration_complete = true
+negative_tests_complete = true
+metamorphic_tests_complete = true
+scientific_validation = "NOT_APPLICABLE_CONTRACTS"
+experimental = false
+promotable = true
+bar_increment = 0
+
+[[upgrade]]
+id = "EG-821"
+title = "Formal verification quarantine and ALG-R4-04 dependency tiers"
+status = "IMPLEMENTED"
+priority = "P0"
+contracts_complete = true
+implementation_complete = true
+consumer_integration_complete = true
+negative_tests_complete = true
+metamorphic_tests_complete = true
+scientific_validation = "NOT_APPLICABLE_GOVERNANCE"
+experimental = false
+promotable = true
+bar_increment = 0
+
+[[upgrade]]
+id = "EG-824"
+title = "Research-note production promotion guard"
+status = "IMPLEMENTED"
+priority = "P0"
+contracts_complete = true
+implementation_complete = true
+consumer_integration_complete = true
+negative_tests_complete = true
+metamorphic_tests_complete = true
+scientific_validation = "NOT_APPLICABLE_GOVERNANCE"
+experimental = false
+promotable = true
+bar_increment = 0
+
+[[upgrade]]
+id = "EG-ALG-09B..21"
+title = "Fourteen New Algorithmic Results (Revision 1) — ADR-005 Quarantined"
+status = "TESTED"
+priority = "P2"
+contracts_complete = true
+implementation_complete = true
+consumer_integration_complete = true
+negative_tests_complete = true
+metamorphic_tests_complete = true
+scientific_validation = "NOT_EVALUATED"
+experimental = true
+promotable = false
+bar_increment = 0

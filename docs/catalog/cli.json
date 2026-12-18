@@ -19,6 +19,16 @@
             "--json"
           ],
           "required": false
+        },
+        {
+          "choices": null,
+          "default": false,
+          "dest": "full",
+          "help": "Include workspace test inventory and algorithm catalog.",
+          "option_strings": [
+            "--full"
+          ],
+          "required": false
         }
       ],
       "command_id": "CLI-DOCTOR",
@@ -568,6 +578,65 @@
       "name": "discriminate",
       "source": "src/enter_genomics/cli/main.py",
       "syntax": "enter-genomics discriminate"
+    },
+    {
+      "arguments": [
+        {
+          "choices": [
+            "list",
+            "status"
+          ],
+          "default": null,
+          "dest": "action",
+          "help": "",
+          "option_strings": [],
+          "required": true
+        }
+      ],
+      "command_id": "CLI-ALGORITHMS",
+      "description": "",
+      "name": "algorithms",
+      "source": "src/enter_genomics/cli/main.py",
+      "syntax": "enter-genomics algorithms"
+    },
+    {
+      "arguments": [
+        {
+          "choices": [
+            "inspect",
+            "test"
+          ],
+          "default": null,
+          "dest": "action",
+          "help": "",
+          "option_strings": [],
+          "required": true
+        }
+      ],
+      "command_id": "CLI-WORKSPACE",
+      "description": "",
+      "name": "workspace",
+      "source": "src/enter_genomics/cli/main.py",
+      "syntax": "enter-genomics workspace"
+    },
+    {
+      "arguments": [
+        {
+          "choices": [
+            "status"
+          ],
+          "default": null,
+          "dest": "action",
+          "help": "",
+          "option_strings": [],
+          "required": true
+        }
+      ],
+      "command_id": "CLI-FORMAL",
+      "description": "",
+      "name": "formal",
+      "source": "src/enter_genomics/cli/main.py",
+      "syntax": "enter-genomics formal"
     }
   ],
   "executable": "enter-genomics",

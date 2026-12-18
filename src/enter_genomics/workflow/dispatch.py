@@ -1,10 +1,12 @@
-"""Explicit execution-mode dispatch preventing silent empirical-to-synthetic fallback (SHIELD-INV-030)."""
+"""Explicit execution-mode dispatch preventing silent empirical-to-synthetic fallback (SHIELD-INV-030, EG-906, EG-911)."""
 
 from __future__ import annotations
 
+import inspect
 from enum import Enum
 from typing import Any
 
+from enter_genomics.contracts.execution import EngineExecutionRequest
 from enter_genomics.integration import run_synthetic_engine_step
 
 
@@ -33,6 +35,10 @@ class EmpiricalDispatchRefusedError(RuntimeError):
     """Raised when an empirical task lacks an empirical backend and refuses synthetic fallback."""
 
 
+class MethodIdentityMismatchError(RuntimeError):
+    """Raised when an empirical backend returns a different method_id than requested (EG-911)."""
+
+
 def is_empirical_mode(mode: str) -> bool:
     return str(mode).strip().lower() in EMPIRICAL_MODES
 
@@ -49,13 +55,12 @@ def dispatch_engine_task(
     study_id: str,
     rng: Any,
     empirical_runners: dict[str, Any] | None = None,
+    execution_request: EngineExecutionRequest | None = None,
 ) -> tuple[Any, str]:
-    """Dispatch a workflow task strictly according to execution mode.
+    """Dispatch a workflow task strictly according to execution mode (EG-906 / EG-911).
 
-    Returns ``(result, backend_kind)`` where ``backend_kind`` is either
-    ``"empirical_backend"`` or ``"synthetic_validation_adapter"``.
-    Raises ``EmpiricalDispatchRefusedError`` whenever an empirical mode is
-    requested without an explicit registered empirical runner.
+    Supports both versioned ``runner(request=..., rng=...)`` backends and legacy
+    ``runner(engine=..., task_id=..., study_id=..., rng=...)`` callables.
     """
     norm_mode = str(mode).strip().lower()
     if norm_mode in EMPIRICAL_MODES:
@@ -67,7 +72,21 @@ def dispatch_engine_task(
                 "but no empirical backend runner is registered; silent dispatch to the "
                 "synthetic validation adapter is prohibited (SHIELD-INV-030)."
             )
-        return runner(engine=engine, task_id=task_id, study_id=study_id, rng=rng), "empirical_backend"
+        sig = inspect.signature(runner)
+        if "request" in sig.parameters and execution_request is not None:
+            result = runner(request=execution_request, rng=rng)
+        else:
+            result = runner(engine=engine, task_id=task_id, study_id=study_id, rng=rng)
+
+        # EG-911: Verify returned method_id matches requested method_id when explicitly specified
+        if execution_request is not None and execution_request.method_id and hasattr(result, "method_id"):
+            returned_mid = str(getattr(result, "method_id", ""))
+            if returned_mid and returned_mid != execution_request.method_id:
+                raise MethodIdentityMismatchError(
+                    f"Task {task_id!r} requested method_id={execution_request.method_id!r}, "
+                    f"but empirical backend returned {returned_mid!r} (EG-911)."
+                )
+        return result, "empirical_backend"
 
     if norm_mode in SYNTHETIC_ALLOWED_MODES:
         return run_synthetic_engine_step(engine, study_id, rng), "synthetic_validation_adapter"

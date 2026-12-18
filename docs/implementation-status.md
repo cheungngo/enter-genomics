@@ -5,7 +5,7 @@ document_type: status
 component: ENTER-Genomics
 scope: repository
 status: active
-documentation_version: "1.1"
+documentation_version: "1.2"
 source_revision: null
 keywords:
   - status
@@ -15,16 +15,18 @@ keywords:
 related_documents:
   - docs/catalog/capabilities.json
   - docs/known-limitations.md
+  - docs/research/algorithms/index.md
+  - docs/architecture/integrity-and-resolution.md
 ---
 # Implementation Status
 
-Software implementation, automated testing, and scientific validation are tracked independently. Machine-readable equivalent: `docs/catalog/capabilities.json`.
+Software implementation, automated testing, and scientific validation are tracked independently. Machine-readable equivalents: `docs/catalog/capabilities.json` and `registries/upgrades/upgrade_registry.toml`.
 
 ## Status definitions
 
 `PLANNED`, `STUB`, `PARTIAL`, `IMPLEMENTED`, `TESTED`, `EXPERIMENTAL`, `DEPRECATED`, `UNAVAILABLE`, `UNKNOWN`.
 
-## Platform capability matrix
+## Platform capability matrix (`v0.2.0`)
 
 | ID | Capability | Implementation | Test status | Scientific validation |
 |---|---|---|---|---|
@@ -36,7 +38,17 @@ Software implementation, automated testing, and scientific validation are tracke
 | `CAP-PLATFORM-006` | Offline 24-section Scientific Companion (`grounded`/`develop`/`plain` + `EG-718` banner) | `IMPLEMENTED` | `TESTED` | N/A |
 | `CAP-PLATFORM-007` | Study 103E benchmark asset discovery (`benchmarks/studies/103e/`) | `PARTIAL` | `TESTED` | `UNKNOWN` |
 | `CAP-PLATFORM-008` | Empirical multi-engine orchestration on external cohorts | `PARTIAL` | `UNKNOWN` | `UNKNOWN` (fails closed without real data) |
-| `CAP-PLATFORM-009` | Typed computational abstention (`ENTER-ABSTAIN` / `EG-704`) & per-result claim ceilings | `IMPLEMENTED` | `TESTED` | N/A (execution integrity) |
+| `CAP-PLATFORM-009` | Typed computational abstention (`ENTER-ABSTAIN` / `EG-704`) & exhaustive per-result claim ceilings (`EG-905`) | `IMPLEMENTED` | `TESTED` | N/A (execution integrity) |
+| `CAP-PLATFORM-010` | P0 integrity repairs (`EG-901`–`EG-912`): observation != support, separated independence accounting, lossless engine results, typed digests, versioned empirical requests, workspace test inventory | `IMPLEMENTED` | `TESTED` | N/A (governance & execution integrity) |
+| `CAP-PLATFORM-011` | Phase A/B identification & quarantine contracts (`EG-801`–`EG-806`, `EG-821`, `EG-824`): competing explanations, MR checklist, annotation supply certificate, L7 simultaneous uncertainty, formal guard | `IMPLEMENTED` | `TESTED` | `NOT_EVALUATED` (empirical validation pending) |
+
+## New Algorithmic Results (Revision 1: `EG-ALG-09B`–`EG-ALG-21`, ADR-005 Quarantined)
+
+| Capability | Implementation status | Test status | Scientific validation |
+|---|---|---|---|
+| `EG-ALG-09B` (`ENTER-RCONSENSUS`), `EG-ALG-10B` (`ENTER-REPCAP`), `EG-ALG-16B` (`ENTER-CLAIM-MEET`), `EG-ALG-17` (`ENTER-EXCLUSION-CERT`), `EG-ALG-18` (`ENTER-DEPENDENCE-LP`), `EG-ALG-19` (`ENTER-JOINTSET`) | `EXPERIMENTAL` | `TESTED` (worked synthetic examples) | `NOT_EVALUATED` (ADR-005 quarantined, `BAR_INCREMENT = 0`) |
+| `EG-ALG-11B` (`ENTER-REFBREAK`), `EG-ALG-12B` (`ENTER-TRES`), `EG-ALG-12C` (`ENTER-NRES`), `EG-ALG-15B` (`ENTER-MINREFINE`), `EG-ALG-20` (`ENTER-METRIC-RESOLVE`), `EG-ALG-21` (`ENTER-URC`) | `EXPERIMENTAL` | `TESTED` (worked synthetic examples) | `NOT_EVALUATED` (ADR-005 quarantined, `BAR_INCREMENT = 0`) |
+| `EG-ALG-13B` (`ENTER-ASSUMPTION-GAP`) & `EG-ALG-14B` (`ENTER-MINCONFLICT`) | `EXPERIMENTAL` | `TESTED` (worked synthetic examples) | `NOT_EVALUATED` (ADR-005 quarantined, `BAR_INCREMENT = 0`) |
 
 ## ENTER-SHIELD Research Infrastructure (`SHIELD-R1`–`SHIELD-R8` & `enter-prs` v0.1.0)
 
