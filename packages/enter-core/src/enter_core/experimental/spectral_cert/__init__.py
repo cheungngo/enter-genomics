@@ -15,7 +15,7 @@ from enter_genomics.contracts.shield.matrices import (
 RESEARCH_ID = "SHIELD-R5"
 EXPERIMENTAL = True
 PROMOTABLE = False
-BAR_INCREMENT = 0
+from enter_core.types import BAR_INCREMENT
 
 __all__ = [
     "BAR_INCREMENT",

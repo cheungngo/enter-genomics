@@ -11,7 +11,7 @@ from enter_genomics.contracts.shield.local_architecture import (
 RESEARCH_ID = "SHIELD-R1"
 EXPERIMENTAL = True
 PROMOTABLE = False
-BAR_INCREMENT = 0
+from enter_ldsc.types import BAR_INCREMENT
 
 __all__ = [
     "BAR_INCREMENT",

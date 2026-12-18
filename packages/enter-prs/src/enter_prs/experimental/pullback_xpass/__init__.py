@@ -14,7 +14,7 @@ from enter_genomics.contracts.shield.prediction import (
 RESEARCH_ID = "SHIELD-R3"
 EXPERIMENTAL = True
 PROMOTABLE = False
-BAR_INCREMENT = 0
+from enter_prs.version import BAR_INCREMENT
 
 __all__ = [
     "BAR_INCREMENT",

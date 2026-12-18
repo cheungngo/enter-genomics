@@ -14,7 +14,7 @@ from enter_genomics.contracts.shield.network import (
 RESEARCH_ID = "SHIELD-R2"
 EXPERIMENTAL = True
 PROMOTABLE = False
-BAR_INCREMENT = 0
+from enter_magma._compat import BAR_INCREMENT
 
 __all__ = [
     "BAR_INCREMENT",
