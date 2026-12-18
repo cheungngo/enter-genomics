@@ -20,7 +20,7 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          python -m pip install numpy scipy pytest pyyaml
+          python -m pip install numpy scipy pandas pytest pyyaml packaging jsonschema
       - name: Run platform tests (standard)
         env:
           PYTHONPATH: src:packages/enter-core/src:packages/enter-ldsc:packages/enter-magma/src:packages/enter-twas:packages/enter-coloc/src:packages/enter-mr/src:packages/cgr-enter:packages/enter-fmap/src:packages/enter-prs/src
@@ -30,6 +30,10 @@ jobs:
           PYTHONPATH: src:packages/enter-core/src:packages/enter-ldsc:packages/enter-magma/src:packages/enter-twas:packages/enter-coloc/src:packages/enter-mr/src:packages/cgr-enter:packages/enter-fmap/src:packages/enter-prs/src
         run: python -O -m pytest -q tests/
       - name: Run workspace-wide test discovery inventory (EG-907)
+        env:
+          PYTHONPATH: src:packages/enter-core/src:packages/enter-ldsc:packages/enter-magma/src:packages/enter-twas:packages/enter-coloc/src:packages/enter-mr/src:packages/cgr-enter:packages/enter-fmap/src:packages/enter-prs/src
         run: python tools/testing/run_workspace_tests.py
       - name: Verify documentation drift (EG-908)
+        env:
+          PYTHONPATH: src:packages/enter-core/src:packages/enter-ldsc:packages/enter-magma/src:packages/enter-twas:packages/enter-coloc/src:packages/enter-mr/src:packages/cgr-enter:packages/enter-fmap/src:packages/enter-prs/src
         run: python tools/documentation/check_documentation_drift.py

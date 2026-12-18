@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        package: [enter-core, enter-ldsc, enter-magma, enter-twas, enter-coloc, enter-mr, enter-fmap, cgr-enter]
+        package: [enter-core, enter-ldsc, enter-magma, enter-twas, enter-coloc, enter-mr, enter-fmap, enter-prs, cgr-enter]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

@@ -55,6 +55,9 @@ all = [
 dev = [
     "pytest>=7.4",
     "pyyaml>=6.0",
+    "pandas>=1.5",
+    "packaging>=23.0",
+    "jsonschema>=4.0",
 ]
 
 [project.scripts]
