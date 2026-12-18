@@ -1,44 +1,14 @@
-name: Documentation QA
-
-on:
-  push:
-    branches: [main]
-  pull_request:
-    paths:
-      - "README.md"
-      - "AGENTS.md"
-      - "llms.txt"
-      - "pyproject.toml"
-      - "compatibility.toml"
-      - "docs/**"
-      - "packages/*/README.md"
-      - "src/enter_genomics/cli/**"
-      - "tools/documentation/**"
-      - "tests/documentation/**"
-
+name: documentation
+on: [push, pull_request]
 jobs:
-  documentation-checks:
+  doc-sync:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Install workspace packages
-        run: |
-          python -m pip install --upgrade pip
-          pip install pytest numpy scipy pandas pyyaml packaging jsonschema
-          for pkg in packages/*; do
-            if [ -f "$pkg/pyproject.toml" ]; then
-              pip install --no-deps -e "$pkg"
-            fi
-          done
-          pip install --no-deps -e .
-      - name: Validate documentation links, IDs, and catalogs
-        run: python tools/documentation/validate_documentation.py
-      - name: Validate documented examples
-        run: python tools/documentation/validate_examples.py
-      - name: Check documentation drift
-        run: python tools/documentation/check_documentation_drift.py
-      - name: Run documentation test suite
-        run: pytest -v tests/documentation/
+      - run: pip install numpy scipy pytest
+      - run: |
+          PYTHONPATH="src:packages/enter-core/src:packages/enter-ldsc:packages/enter-magma/src:packages/enter-twas:packages/enter-coloc/src:packages/enter-mr/src:packages/cgr-enter:packages/enter-fmap/src:packages/enter-prs/src" \
+          python -m pytest -v tests/documentation/

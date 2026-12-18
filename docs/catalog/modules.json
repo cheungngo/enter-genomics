@@ -151,14 +151,29 @@
       "path": "src/enter_genomics/contracts/execution.py"
     },
     {
+      "module": "enter_genomics.contracts.guards",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/contracts/guards.py"
+    },
+    {
       "module": "enter_genomics.contracts.identification_conditions",
       "package": "enter-genomics",
       "path": "src/enter_genomics/contracts/identification_conditions.py"
     },
     {
+      "module": "enter_genomics.contracts.lineage",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/contracts/lineage.py"
+    },
+    {
       "module": "enter_genomics.contracts.missingness",
       "package": "enter-genomics",
       "path": "src/enter_genomics/contracts/missingness.py"
+    },
+    {
+      "module": "enter_genomics.contracts.molecular",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/contracts/molecular.py"
     },
     {
       "module": "enter_genomics.contracts.resolution",
@@ -211,9 +226,54 @@
       "path": "src/enter_genomics/contracts/uncertainty.py"
     },
     {
+      "module": "enter_genomics.contracts.validation_witness",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/contracts/validation_witness.py"
+    },
+    {
       "module": "enter_genomics.contracts.variants",
       "package": "enter-genomics",
       "path": "src/enter_genomics/contracts/variants.py"
+    },
+    {
+      "module": "enter_genomics.data",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/data/__init__.py"
+    },
+    {
+      "module": "enter_genomics.data.cache",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/data/cache.py"
+    },
+    {
+      "module": "enter_genomics.data.integrity",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/data/integrity.py"
+    },
+    {
+      "module": "enter_genomics.data.registry",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/data/registry.py"
+    },
+    {
+      "module": "enter_genomics.design",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/design/__init__.py"
+    },
+    {
+      "module": "enter_genomics.design.longitudinal",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/design/longitudinal.py"
+    },
+    {
+      "module": "enter_genomics.diagnostics",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/diagnostics/__init__.py"
+    },
+    {
+      "module": "enter_genomics.diagnostics.kernels",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/diagnostics/kernels.py"
     },
     {
       "module": "enter_genomics.discriminate",
@@ -296,6 +356,31 @@
       "path": "src/enter_genomics/experimental/meta_analysis/margin_mega/__init__.py"
     },
     {
+      "module": "enter_genomics.extensions",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/extensions/__init__.py"
+    },
+    {
+      "module": "enter_genomics.extensions.cellular_spatial",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/extensions/cellular_spatial.py"
+    },
+    {
+      "module": "enter_genomics.extensions.epigenomics",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/extensions/epigenomics.py"
+    },
+    {
+      "module": "enter_genomics.extensions.pharmacovigilance",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/extensions/pharmacovigilance.py"
+    },
+    {
+      "module": "enter_genomics.extensions.transcriptomics",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/extensions/transcriptomics.py"
+    },
+    {
       "module": "enter_genomics.governance",
       "package": "enter-genomics",
       "path": "src/enter_genomics/governance/__init__.py"
@@ -314,6 +399,11 @@
       "module": "enter_genomics.governance.gates",
       "package": "enter-genomics",
       "path": "src/enter_genomics/governance/gates.py"
+    },
+    {
+      "module": "enter_genomics.governance.hypothesis_policy",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/governance/hypothesis_policy.py"
     },
     {
       "module": "enter_genomics.governance.linter",
@@ -369,6 +459,11 @@
       "module": "enter_genomics.validation",
       "package": "enter-genomics",
       "path": "src/enter_genomics/validation/__init__.py"
+    },
+    {
+      "module": "enter_genomics.validation.predictive",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/validation/predictive.py"
     },
     {
       "module": "enter_genomics.validation.study_103e",

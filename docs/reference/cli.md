@@ -26,7 +26,7 @@ This reference is generated directly from `enter_genomics.cli.main.build_parser(
 | Command ID | Command | Arguments / Options | Source |
 |---|---|---|---|
 | `CLI-VERSION` | `enter-genomics version` | `(none)` | `src/enter_genomics/cli/main.py` |
-| `CLI-DOCTOR` | `enter-genomics doctor` | `--json, --full` | `src/enter_genomics/cli/main.py` |
+| `CLI-DOCTOR` | `enter-genomics doctor` | `--json, --full, --strict` | `src/enter_genomics/cli/main.py` |
 | `CLI-CAPABILITIES` | `enter-genomics capabilities` | `(none)` | `src/enter_genomics/cli/main.py` |
 | `CLI-REGISTRY` | `enter-genomics registry` | `action` | `src/enter_genomics/cli/main.py` |
 | `CLI-VALIDATE` | `enter-genomics validate` | `manifest` | `src/enter_genomics/cli/main.py` |
@@ -38,7 +38,8 @@ This reference is generated directly from `enter_genomics.cli.main.build_parser(
 | `CLI-LINT_CLAIMS` | `enter-genomics lint-claims` | `manuscript` | `src/enter_genomics/cli/main.py` |
 | `CLI-REPORT` | `enter-genomics report` | `bundle_dir, --mode, --offline` | `src/enter_genomics/cli/main.py` |
 | `CLI-REPLAY` | `enter-genomics replay` | `bundle_dir, --out` | `src/enter_genomics/cli/main.py` |
-| `CLI-BENCHMARK` | `enter-genomics benchmark` | `--profile` | `src/enter_genomics/cli/main.py` |
+| `CLI-DATA` | `enter-genomics data` | `action, manifest` | `src/enter_genomics/cli/main.py` |
+| `CLI-BENCHMARK` | `enter-genomics benchmark` | `--profile, --studies, --mode` | `src/enter_genomics/cli/main.py` |
 | `CLI-RESEARCH` | `enter-genomics research` | `action, research_id, --all` | `src/enter_genomics/cli/main.py` |
 | `CLI-ATLAS` | `enter-genomics atlas` | `action, target, --mode, --offline` | `src/enter_genomics/cli/main.py` |
 | `CLI-SHIELD` | `enter-genomics shield` | `action, target, --mode, --offline` | `src/enter_genomics/cli/main.py` |
@@ -67,6 +68,7 @@ Takes no command-specific arguments or options.
 |---|---|---|---|---|
 | `as_json` | `--json` | `False` | `False` | `—` |
 | `full` | `--full` | `False` | `False` | `—` |
+| `strict` | `--strict` | `False` | `False` | `—` |
 
 ## CLI-CAPABILITIES — `enter-genomics capabilities`
 
@@ -182,6 +184,17 @@ Takes no command-specific arguments or options.
 | `bundle_dir` | `(positional)` | `True` | `None` | `—` |
 | `out` | `--out` | `True` | `None` | `—` |
 
+## CLI-DATA — `enter-genomics data`
+
+- **Command ID:** `CLI-DATA`
+- **Syntax:** `enter-genomics data`
+- **Source:** `src/enter_genomics/cli/main.py`
+
+| Parameter | Option flags | Required | Default | Choices |
+|---|---|---|---|---|
+| `action` | `(positional)` | `True` | `None` | `verify` |
+| `manifest` | `(positional)` | `True` | `None` | `—` |
+
 ## CLI-BENCHMARK — `enter-genomics benchmark`
 
 - **Command ID:** `CLI-BENCHMARK`
@@ -191,6 +204,8 @@ Takes no command-specific arguments or options.
 | Parameter | Option flags | Required | Default | Choices |
 |---|---|---|---|---|
 | `profile` | `--profile` | `False` | `smoke` | `smoke, analytical, 103e` |
+| `studies` | `--studies` | `False` | `A,B,C,D,E,F,G` | `—` |
+| `mode` | `--mode` | `False` | `harmonized` | `historical, harmonized, upgraded` |
 
 ## CLI-RESEARCH — `enter-genomics research`
 

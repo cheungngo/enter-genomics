@@ -24,8 +24,8 @@
   },
   "repository": {
     "cli_executable": "enter-genomics",
-    "documented_version": "0.2.0",
-    "interface_architecture": "ENTER-SIS-3.0",
+    "documented_version": "0.3.0",
+    "interface_architecture": "ENTER-SIS-3.1",
     "license": "MIT",
     "name": "enter-genomics",
     "owner": "cheungngo",

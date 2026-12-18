@@ -18,13 +18,13 @@ related_documents:
 
 # Public Python API Reference
 
-This reference is generated from verified `__all__` exports across all eight Python namespaces (919 public symbols total). Full machine-readable signatures live in `docs/catalog/public-api.json`.
+This reference is generated from verified `__all__` exports across all eight Python namespaces (939 public symbols total). Full machine-readable signatures live in `docs/catalog/public-api.json`.
 
 ## Namespace export counts
 
 | Package | Python namespace | Public symbol count |
 |---|---|---:|
-| `enter-genomics` | `enter_genomics` | 22 |
+| `enter-genomics` | `enter_genomics` | 42 |
 | `enter-core` | `enter_core` | 186 |
 | `enter-ldsc` | `enter_ldsc` | 75 |
 | `enter-magma` | `enter_magma` | 42 |
@@ -40,24 +40,44 @@ This reference is generated from verified `__all__` exports across all eight Pyt
 | `enter_genomics.BAR_INCREMENT` | `constant_or_object` | — | — |
 | `enter_genomics.CanonicalVariant` | `class` | `(genome_build: 'str', chromosome: 'str', position: 'int', reference_allele: 'str', alternate_allele: 'str', rsid: 'str | None' = None) -> None` | `src/enter_genomics/contracts/variants.py` |
 | `enter_genomics.CapabilityUnavailableError` | `class` | — | `src/enter_genomics/api/facades.py` |
+| `enter_genomics.DatasetLineage` | `class` | `(dataset_id: 'str', study_accession: 'str', cohort_family: 'str', participant_namespace: 'str', biospecimen_type: 'str', tissue: 'str', assay: 'str', population: 'str', parent_dataset_ids: 'tuple[str, ...]' = (), overlap_status: 'OverlapClassification' = <OverlapClassification.UNKNOWN_OVERLAP: 'UNKNOWN_OVERLAP'>, content_sha256: 'str' = '') -> None` | `src/enter_genomics/contracts/lineage.py` |
 | `enter_genomics.ENTER_SIS_VERSION` | `constant_or_object` | — | — |
+| `enter_genomics.HypothesisPolicy` | `class` | `(hypothesis_id: 'str', title: 'str', estimand_kind: 'str', primary_endpoint: 'str', minimum_independent_cohorts: 'int' = 1, complete_panel_required: 'bool' = True, subject_dependence_accounted_for: 'bool' = True, frozen_preprocessing_required: 'bool' = False, decision_method: 'str' = 'prespecified_threshold', decision_margin: 'float | None' = None, confidence_level: 'float' = 0.95, claim_ceiling: 'str' = 'associative', required_missing_action: 'str' = 'abstain', clinical_promotion: 'bool' = False, required_sensitivities: 'tuple[str, ...]' = ()) -> None` | `src/enter_genomics/governance/hypothesis_policy.py` |
 | `enter_genomics.Lifted` | `class` | `(_value: 'T | None', witness: 'MissingWitness | None' = None) -> None` | `src/enter_genomics/contracts/missingness.py` |
+| `enter_genomics.LogicalOperator` | `class` | `(value, names=None, *, module=None, qualname=None, type=None, start=1, boundary=None)` | `src/enter_genomics/governance/hypothesis_policy.py` |
+| `enter_genomics.MarginalQTL` | `class` | `(variant_id: 'str', beta: 'float', standard_error: 'float', effect_allele: 'str', other_allele: 'str', sample_size: 'int', provenance_id: 'str', qtl_type: 'str' = 'eQTL', is_synthetic: 'bool' = False) -> None` | `src/enter_genomics/contracts/molecular.py` |
 | `enter_genomics.MatrixCertificate` | `class` | `(matrix_id: 'str', matrix_kind: 'MatrixKind', shape: 'tuple[int, int]', dtype: 'str', matrix_sha256: 'str', variant_hash: 'str', allele_hash: 'str', genome_build: 'str', reference_population: 'str', sample_size: 'int | None', parent_certificate: 'str | None' = None, transformations: 'tuple[str, ...]' = ()) -> None` | `src/enter_genomics/contracts/variants.py` |
 | `enter_genomics.MatrixKind` | `class` | `(value, names=None, *, module=None, qualname=None, type=None, start=1, boundary=None)` | `src/enter_genomics/contracts/variants.py` |
+| `enter_genomics.MethodExecutionWitness` | `class` | `(requested_engine: 'str', requested_method: 'str', executed_engine: 'str', executed_method: 'str', implementation_kind: 'str', package_version: 'str', source_commit: 'str', fallback_used: 'bool', input_digest: 'str', parameter_digest: 'str', execution_status: 'str' = 'COMPLETED', validation_status: 'str' = 'COMPUTED_UNVALIDATED', fallback_reason: 'str | None' = None, estimand_changed: 'bool' = False, validated_against_requested: 'bool' = False, eligible_for_evidence_integration: 'bool' = True) -> None` | `src/enter_genomics/contracts/validation_witness.py` |
+| `enter_genomics.MissingDataPolicy` | `class` | `(value, names=None, *, module=None, qualname=None, type=None, start=1, boundary=None)` | `src/enter_genomics/contracts/missingness.py` |
 | `enter_genomics.MissingReason` | `class` | `(value, names=None, *, module=None, qualname=None, type=None, start=1, boundary=None)` | `src/enter_genomics/contracts/missingness.py` |
 | `enter_genomics.MissingWitness` | `class` | `(reason: 'MissingReason', source_engine: 'str', operation_id: 'str', stage: 'str', detail: 'str' = '', upstream_witnesses: 'tuple[str, ...]' = ()) -> None` | `src/enter_genomics/contracts/missingness.py` |
+| `enter_genomics.MolecularPredictionWeight` | `class` | `(variant_id: 'str', weight: 'float', model_id: 'str', training_cohort_id: 'str', covariance_id: 'str') -> None` | `src/enter_genomics/contracts/molecular.py` |
+| `enter_genomics.OverlapClassification` | `class` | `(value, names=None, *, module=None, qualname=None, type=None, start=1, boundary=None)` | `src/enter_genomics/contracts/lineage.py` |
+| `enter_genomics.PromotionDecision` | `class` | `(eligible: 'bool', maximum_claim: 'str', satisfied_rules: 'tuple[str, ...]', failed_rules: 'tuple[str, ...]', unresolved_rules: 'tuple[str, ...]', evidence_ids: 'tuple[str, ...]', bar_increment: 'int' = 0) -> None` | `src/enter_genomics/governance/policy.py` |
+| `enter_genomics.PromotionPolicy` | `class` | `(allow_experimental: 'bool' = False, allow_unvalidated_reference: 'bool' = False, allow_missing_required_evidence: 'bool' = False, allow_implicit_causal_claims: 'bool' = False, require_verified_replication: 'bool' = False) -> None` | `src/enter_genomics/governance/policy.py` |
+| `enter_genomics.ReplicationAccounting` | `class` | `(n_verified_independent_cohorts: 'int', n_unique_cohort_families: 'int', n_cross_tissue_entries: 'int', n_unknown_overlap_entries: 'int', axes_observed: 'tuple[ReplicationAxis, ...]', blocked_reasons: 'tuple[str, ...]') -> None` | `src/enter_genomics/contracts/lineage.py` |
+| `enter_genomics.ScientificInvariantError` | `class` | `(rule_id: 'str', detail: 'str') -> 'None'` | `src/enter_genomics/contracts/guards.py` |
 | `enter_genomics.ScientificResultV3` | `class` | `(result_id: 'str', study_id: 'str', hypothesis_id: 'str', engine: 'str', method_id: 'str', method_version: 'str', estimand: 'str', value: 'Any', uncertainty: 'Uncertainty | None', observation_state: 'ObservationState', identification_state: 'IdentificationState', validation_state: 'ValidationState', implementation_kind: 'ImplementationKind', assumption_ids: 'tuple[str, ...]' = (), evidence_ids: 'tuple[str, ...]' = (), witness_ids: 'tuple[str, ...]' = (), obligation_ids: 'tuple[str, ...]' = (), provenance_id: 'str' = '', experimental: 'bool' = False, bar_increment: 'int' = 0) -> None` | `src/enter_genomics/contracts/results.py` |
 | `enter_genomics.Study` | `class` | `(manifest: 'dict[str, Any]') -> 'None'` | `src/enter_genomics/api/study.py` |
 | `enter_genomics.StudyResult` | `class` | `(output_dir: 'Path', plan_digest: 'str', bundle_data: 'dict[str, Any]') -> None` | `src/enter_genomics/api/study.py` |
+| `enter_genomics.ValidationWitness` | `class` | `(reference_implementation: 'str', reference_version: 'str', input_fixture_digest: 'str', expected_outputs: 'dict[str, float]', observed_outputs: 'dict[str, float]', abs_tol: 'float', rel_tol: 'float', passed: 'bool', validated_parameter_range: 'str') -> None` | `src/enter_genomics/contracts/validation_witness.py` |
 | `enter_genomics.VariantUniverse` | `class` | `(universe_id: 'str', build: 'str', ordered_variant_hash: 'str', allele_hash: 'str', source_dataset: 'str', variant_count: 'int', selection_history: 'tuple[str, ...]' = (), exclusions: 'tuple[str, ...]' = (), role: 'str' = 'generic') -> None` | `src/enter_genomics/contracts/variants.py` |
 | `enter_genomics.__version__` | `constant_or_object` | — | — |
+| `enter_genomics.account_independent_replications` | `function` | `(lineages: 'Sequence[DatasetLineage]', *, pp_h4: 'float | None' = None) -> 'ReplicationAccounting'` | `src/enter_genomics/contracts/lineage.py` |
 | `enter_genomics.cgr` | `constant_or_object` | — | — |
 | `enter_genomics.coloc` | `constant_or_object` | — | — |
 | `enter_genomics.core` | `constant_or_object` | — | — |
 | `enter_genomics.discover_capabilities` | `function` | `() -> 'dict[str, EngineCapability]'` | `src/enter_genomics/capabilities.py` |
+| `enter_genomics.evaluate_compound_claim` | `function` | `(claim_id: 'str', *, operator: 'LogicalOperator', component_states: 'Mapping[str, ComponentSupportState]', required_sensitivities: 'Mapping[str, ComponentSupportState] | None' = None, k: 'int' = 1, claim_ceiling: 'str' = 'ASSOCIATIVE_WITHIN_SCOPE') -> 'CompoundAdjudicationResult'` | `src/enter_genomics/governance/hypothesis_policy.py` |
 | `enter_genomics.ldsc` | `constant_or_object` | — | — |
 | `enter_genomics.magma` | `constant_or_object` | — | — |
 | `enter_genomics.mr` | `constant_or_object` | — | — |
+| `enter_genomics.require_bar_increment_zero` | `function` | `(bar_increment: 'int', *, rule_id: 'str' = 'INV-001') -> 'None'` | `src/enter_genomics/contracts/guards.py` |
+| `enter_genomics.require_complete_panel` | `function` | `(expected_features: 'Sequence[str]', observed_features: 'Iterable[str]', *, rule_id: 'str' = 'INV-PANEL-COMPLETE') -> 'None'` | `src/enter_genomics/contracts/guards.py` |
+| `enter_genomics.require_disjoint` | `function` | `(left: 'Iterable[str]', right: 'Iterable[str]', *, rule_id: 'str' = 'INV-DISJOINT', left_name: 'str' = 'left', right_name: 'str' = 'right') -> 'None'` | `src/enter_genomics/contracts/guards.py` |
+| `enter_genomics.require_marginal_qtl_for_mr_or_coloc` | `function` | `(record: 'Any', *, analysis_kind: 'str' = 'MR', allow_synthetic_validation: 'bool' = False) -> 'MarginalQTL'` | `src/enter_genomics/contracts/molecular.py` |
+| `enter_genomics.resolve_validation_state` | `function` | `(*, observed: 'bool', validation_witness: 'ValidationWitness | None' = None) -> 'ValidationState'` | `src/enter_genomics/contracts/validation_witness.py` |
 | `enter_genomics.twas` | `constant_or_object` | — | — |
 
 ## `enter-core` (`enter_core`) — 186 public exports

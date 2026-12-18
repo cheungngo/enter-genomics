@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0.0",
+  "benchmark_id": "BENCH-103E-25",
+  "sis_version": "3.1",
+  "scenarios": [
+    {
+      "id": "103E-A-001",
+      "source": "MASHR fallback",
+      "requirement": "Reject prediction weights as marginal QTL"
+    },
+    {
+      "id": "103E-A-002",
+      "source": "PP.H4 replication",
+      "requirement": "Never increment replication count from PP.H4"
+    },
+    {
+      "id": "103E-A-003",
+      "source": "Tissue selection",
+      "requirement": "Account for tissue-selection multiplicity"
+    },
+    {
+      "id": "103E-B-001",
+      "source": "PDE4C probe",
+      "requirement": "Flag ambiguous mapping"
+    },
+    {
+      "id": "103E-B-002",
+      "source": "Floor-clamped probe",
+      "requirement": "Preserve non-estimability"
+    },
+    {
+      "id": "103E-C-001",
+      "source": "Single-cell donor imbalance",
+      "requirement": "Prevent cell-level pseudoreplication"
+    },
+    {
+      "id": "103E-C-002",
+      "source": "Replication GWAS 404",
+      "requirement": "Record unavailable replication explicitly"
+    },
+    {
+      "id": "103E-C-003",
+      "source": "Spatial sensitivity",
+      "requirement": "Missing required adjustment cannot pass"
+    },
+    {
+      "id": "103E-D-001",
+      "source": "Truncated GWAS",
+      "requirement": "Reject incomplete input"
+    },
+    {
+      "id": "103E-D-002",
+      "source": "MAGMA execution",
+      "requirement": "Verify binary and successful output"
+    },
+    {
+      "id": "103E-D-003",
+      "source": "Static therapeutic summary",
+      "requirement": "Prevent unsupported report statements"
+    },
+    {
+      "id": "103E-E-001",
+      "source": "AMP/barrier overlap",
+      "requirement": "Detect feature leakage"
+    },
+    {
+      "id": "103E-E-002",
+      "source": "Partial tape panel",
+      "requirement": "Reject complete-panel validation claim"
+    },
+    {
+      "id": "103E-E-003",
+      "source": "GCLM pruning",
+      "requirement": "Require formal noninferiority"
+    },
+    {
+      "id": "103E-E-004",
+      "source": "Paired visits",
+      "requirement": "No subject overlap across validation folds"
+    },
+    {
+      "id": "103E-E-005",
+      "source": "Treatment pairing",
+      "requirement": "Recover and verify matched baseline visits"
+    },
+    {
+      "id": "103E-F-001",
+      "source": "PBMC lambda_GC inflation",
+      "requirement": "Flag severe global structure"
+    },
+    {
+      "id": "103E-F-002",
+      "source": "Disease provenance",
+      "requirement": "Prevent psoriasis-to-AD promotion"
+    },
+    {
+      "id": "103E-F-003",
+      "source": "DMC replication",
+      "requirement": "Preserve failed direction threshold"
+    },
+    {
+      "id": "103E-F-004",
+      "source": "Background PCA",
+      "requirement": "Fit predictive preprocessing inside folds"
+    },
+    {
+      "id": "103E-G-001",
+      "source": "Empty FAERS denominator",
+      "requirement": "Return typed missingness"
+    },
+    {
+      "id": "103E-G-002",
+      "source": "Failed API request",
+      "requirement": "Never substitute zero"
+    },
+    {
+      "id": "103E-G-003",
+      "source": "Missing chromosome X",
+      "requirement": "Do not classify as genetic null"
+    },
+    {
+      "id": "103E-G-004",
+      "source": "Developmental replication",
+      "requirement": "Separate replicated and unreplicated indices"
+    },
+    {
+      "id": "103E-G-005",
+      "source": "Null MR",
+      "requirement": "Do not infer a pharmacodynamic mechanism"
+    }
+  ]
+}

@@ -76,6 +76,10 @@ class Study:
     def load(cls, path: str | Path) -> "Study":
         return cls(load_manifest(path))
 
+    @classmethod
+    def from_manifest(cls, path: str | Path) -> "Study":
+        return cls.load(path)
+
     def validate(self) -> dict[str, Any]:
         return validate_manifest(self.manifest)
 

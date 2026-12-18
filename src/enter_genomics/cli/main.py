@@ -36,6 +36,7 @@ def build_parser() -> argparse.ArgumentParser:
     doc = sub.add_parser("doctor", help="Inspect installed engines and registry integrity.")
     doc.add_argument("--json", action="store_true", dest="as_json")
     doc.add_argument("--full", action="store_true", help="Include workspace test inventory and algorithm catalog.")
+    doc.add_argument("--strict", action="store_true", help="Fail non-zero if any required engine or registry check fails.")
 
     sub.add_parser("capabilities", help="Show discovered engine capabilities.")
 
@@ -75,8 +76,14 @@ def build_parser() -> argparse.ArgumentParser:
     rpl.add_argument("bundle_dir")
     rpl.add_argument("--out", required=True)
 
+    data_cmd = sub.add_parser("data", help="Verify empirical datasets, manifests, and cache integrity.")
+    data_cmd.add_argument("action", choices=["verify"])
+    data_cmd.add_argument("manifest")
+
     bm = sub.add_parser("benchmark", help="Inspect or run registered benchmark profiles.")
     bm.add_argument("--profile", choices=["smoke", "analytical", "103e"], default="smoke")
+    bm.add_argument("--studies", default="A,B,C,D,E,F,G", help="Comma-separated Study 103E sub-studies.")
+    bm.add_argument("--mode", choices=["historical", "harmonized", "upgraded"], default="harmonized")
 
     # ENTER-RESOLVE research commands
     res_cmd = sub.add_parser("research", help="Inspect and verify ENTER-RESOLVE research programs, manuscript lineage, and proof obligations.")
@@ -251,6 +258,12 @@ def main(argv: list[str] | None = None) -> int:
         res = replay_bundle(args.bundle_dir, args.out)
         _print_json(res)
         return 0 if res["ok"] else 1
+
+    if args.command == "data":
+        study = Study.from_manifest(args.manifest)
+        val = study.validate()
+        _print_json({"action": args.action, "manifest": str(args.manifest), "valid": val["valid"], "errors": val["errors"]})
+        return 0 if val["valid"] else 1
 
     if args.command == "benchmark":
         if args.profile == "103e":
@@ -444,7 +457,8 @@ def main(argv: list[str] | None = None) -> int:
             "run_workspace_tests",
             find_repo_root() / "tools" / "testing" / "run_workspace_tests.py",
         )
-        assert spec and spec.loader
+        if spec is None or spec.loader is None:
+            raise RuntimeError("Unable to load run_workspace_tests.py")
         mod = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(mod)
         rep = mod.run_workspace_inventory(find_repo_root(), execute=(args.action == "test"))

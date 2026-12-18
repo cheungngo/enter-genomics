@@ -97,10 +97,10 @@ def _infer_evidence_direction(payload: dict[str, Any]) -> EvidenceDirection:
             return EvidenceDirection.INCONCLUSIVE
         if val.get("contradicts") is True:
             return EvidenceDirection.CONTRADICTS
-        # For coloc: pp_h4 must exceed 0.5 to claim support; otherwise inconclusive
-        if "pp_h4" in val:
-            return EvidenceDirection.SUPPORTS if float(val["pp_h4"]) >= 0.5 else EvidenceDirection.INCONCLUSIVE
-    return EvidenceDirection.SUPPORTS
+        # Support requires an explicit hypothesis policy threshold or explicit direction (PLAN-007).
+        if "pp_h4" in val and "policy_pp_h4_threshold" in val:
+            return EvidenceDirection.SUPPORTS if float(val["pp_h4"]) >= float(val["policy_pp_h4_threshold"]) else EvidenceDirection.INCONCLUSIVE
+    return EvidenceDirection.INCONCLUSIVE
 
 
 def _infer_validation_status(payload: dict[str, Any]) -> ValidationStatus:

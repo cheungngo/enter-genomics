@@ -29,6 +29,16 @@
             "--full"
           ],
           "required": false
+        },
+        {
+          "choices": null,
+          "default": false,
+          "dest": "strict",
+          "help": "Fail non-zero if any required engine or registry check fails.",
+          "option_strings": [
+            "--strict"
+          ],
+          "required": false
         }
       ],
       "command_id": "CLI-DOCTOR",
@@ -288,6 +298,33 @@
       "arguments": [
         {
           "choices": [
+            "verify"
+          ],
+          "default": null,
+          "dest": "action",
+          "help": "",
+          "option_strings": [],
+          "required": true
+        },
+        {
+          "choices": null,
+          "default": null,
+          "dest": "manifest",
+          "help": "",
+          "option_strings": [],
+          "required": true
+        }
+      ],
+      "command_id": "CLI-DATA",
+      "description": "",
+      "name": "data",
+      "source": "src/enter_genomics/cli/main.py",
+      "syntax": "enter-genomics data"
+    },
+    {
+      "arguments": [
+        {
+          "choices": [
             "smoke",
             "analytical",
             "103e"
@@ -297,6 +334,30 @@
           "help": "",
           "option_strings": [
             "--profile"
+          ],
+          "required": false
+        },
+        {
+          "choices": null,
+          "default": "A,B,C,D,E,F,G",
+          "dest": "studies",
+          "help": "Comma-separated Study 103E sub-studies.",
+          "option_strings": [
+            "--studies"
+          ],
+          "required": false
+        },
+        {
+          "choices": [
+            "historical",
+            "harmonized",
+            "upgraded"
+          ],
+          "default": "harmonized",
+          "dest": "mode",
+          "help": "",
+          "option_strings": [
+            "--mode"
           ],
           "required": false
         }

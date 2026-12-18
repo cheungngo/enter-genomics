@@ -19,3 +19,7 @@ ENTER-SIS 3.0 (`ENTER_SIS_VERSION = "3.0"`) defines six canonical contract layer
 - **SIS-302 / SIS-303 (`variants.py`):** `CanonicalVariant`, `VariantUniverse`, `MatrixKind`, `MatrixCertificate`.
 - **SIS-306 / SIS-307 (`results.py`):** Immutable `ScientificResultV3` with recursive freezing (`freeze_value`), `Uncertainty`, `ObservationState`, `IdentificationState`, `ValidationState`, `ImplementationKind`, and `ImplementationAvailability`.
 - **SIS-308 (`exchanges.py`):** Typed cross-engine exchange records.
+
+## ENTER-SIS 3.1 Evolution (v0.3.0)
+
+- Introduces incompatible `MarginalQTL` vs `MolecularPredictionWeight` types, `ValidationWitness`, `MethodExecutionWitness`, `HypothesisPolicy`, `ENTER-Data`, centralized statistical kernels, longitudinal design contracts, and `ADR-005`-quarantined multimodal extensions under `enter_genomics.extensions`.

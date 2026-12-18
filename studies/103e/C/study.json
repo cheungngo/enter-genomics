@@ -1,0 +1,26 @@
+{
+  "schema_version": "enter-genomics.study.v1",
+  "study": {
+    "id": "103EvC_v6",
+    "title": "Single-cell persistence, sparse spatial niches, and GWAS enrichment",
+    "mode": "empirical_benchmark_manifest",
+    "benchmark_modes": [
+      "historical",
+      "harmonized",
+      "upgraded"
+    ],
+    "sis_version": "3.1",
+    "bar_increment": 0
+  },
+  "engines": [
+    "enter-ldsc",
+    "enter-core",
+    "cgr-enter"
+  ],
+  "governance": {
+    "missing_data_policy": "STRICT",
+    "require_execution_witnesses": true,
+    "require_validation_witnesses_for_reference_compared": true,
+    "clinical_promotion": false
+  }
+}

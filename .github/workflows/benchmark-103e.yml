@@ -1,0 +1,17 @@
+name: benchmark-103e
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  benchmark-25:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install numpy scipy pytest
+      - run: |
+          PYTHONPATH="src:packages/enter-core/src:packages/enter-ldsc:packages/enter-magma/src:packages/enter-twas:packages/enter-coloc/src:packages/enter-mr/src:packages/cgr-enter:packages/enter-fmap/src:packages/enter-prs/src" \
+          python -m pytest -v tests/benchmarks/test_103e_25_scenarios.py

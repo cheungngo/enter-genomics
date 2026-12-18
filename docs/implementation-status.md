@@ -26,7 +26,7 @@ Software implementation, automated testing, and scientific validation are tracke
 
 `PLANNED`, `STUB`, `PARTIAL`, `IMPLEMENTED`, `TESTED`, `EXPERIMENTAL`, `DEPRECATED`, `UNAVAILABLE`, `UNKNOWN`.
 
-## Platform capability matrix (`v0.2.0`)
+## Platform capability matrix (`v0.3.0`)
 
 | ID | Capability | Implementation | Test status | Scientific validation |
 |---|---|---|---|---|
@@ -68,3 +68,15 @@ Software implementation, automated testing, and scientific validation are tracke
 | `Enter-Genomics-Algos-A` v1.1 solvers (`DISC-R11`–`DISC-R14`) & `DISC-R1`–`DISC-R10` diagnostics | `EXPERIMENTAL` | `TESTED` | `NOT_EVALUATED` (quarantined, `BAR_INCREMENT = 0`) |
 | `ENTER-EVIDENCE` contracts & diagnostics (`EV-R1`–`EV-R12`), `ERR-001..010` errata & `ENTER-CLAIM-LINT` | `IMPLEMENTED` | `TESTED` | `NOT_EVALUATED` (quarantined, `BAR_INCREMENT = 0`) |
 | `ENTER-LINEAGE` manuscript identity, `EG-ALG-05` withdrawal & `Host-C-*` documentary-only guard | `IMPLEMENTED` | `TESTED` | N/A (governance integrity) |
+
+## ENTER-SIS 3.1 Integrity, Data & Multimodal Extensions (`v0.3.0`)
+
+| ID | Capability | Implementation | Test status | Scientific validation |
+|---|---|---|---|---|
+| `CAP-SIS31-001` | Incompatible `MarginalQTL` vs `MolecularPredictionWeight` guards | `IMPLEMENTED` | `TESTED` | Enforced under `python -O` |
+| `CAP-SIS31-002` | `DatasetLineage`, `OverlapClassification` & replication accounting | `IMPLEMENTED` | `TESTED` | Enforced (`PP.H4` cannot increment) |
+| `CAP-SIS31-003` | `ValidationWitness`, `MethodExecutionWitness` & `PromotionDecision` | `IMPLEMENTED` | `TESTED` | Enforced (`REFERENCE_COMPARED` gated) |
+| `CAP-SIS31-004` | `ENTER-Data` registry, content-addressed cache & GWAS integrity | `IMPLEMENTED` | `TESTED` | Structural & EOF verified |
+| `CAP-SIS31-005` | Centralized kernels, longitudinal design & predictive validation | `IMPLEMENTED` | `TESTED` | Analytical & regression tested |
+| `CAP-SIS31-006` | Experimental multimodal extensions (`extensions/*`) | `EXPERIMENTAL` | `TESTED` | `ADR-005` quarantined |
+| `CAP-SIS31-007` | Study 103E A–G manifests & 25-scenario regression benchmark | `IMPLEMENTED` | `TESTED` | 25/25 scenarios verified |

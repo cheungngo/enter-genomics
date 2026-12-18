@@ -2,7 +2,7 @@
   "document_count": 101,
   "documents": [
     {
-      "bytes": 41829,
+      "bytes": 45228,
       "component": null,
       "document_id": null,
       "document_type": null,
@@ -29,7 +29,7 @@
       "title": null
     },
     {
-      "bytes": 9224,
+      "bytes": 12751,
       "component": null,
       "document_id": null,
       "document_type": null,
@@ -74,7 +74,7 @@
       "title": "Dependency Graph"
     },
     {
-      "bytes": 983,
+      "bytes": 1327,
       "component": "ENTER-Genomics",
       "document_id": "ARCH-SIS3-001",
       "document_type": "architecture",
@@ -371,7 +371,7 @@
       "title": "ENTER-ATLAS Scientific Invariants"
     },
     {
-      "bytes": 627,
+      "bytes": 1109,
       "component": "ENTER-Genomics",
       "document_id": "GOV-CLAIMS-001",
       "document_type": "governance",
@@ -380,7 +380,7 @@
       "title": "Claims Policy"
     },
     {
-      "bytes": 652,
+      "bytes": 1048,
       "component": "ENTER-Genomics",
       "document_id": "GOV-INDEP-001",
       "document_type": "governance",
@@ -416,7 +416,7 @@
       "title": "Scientific Interpretation Boundaries"
     },
     {
-      "bytes": 1036,
+      "bytes": 1369,
       "component": "ENTER-Core",
       "document_id": "GOV-MISSINGNESS-001",
       "document_type": "scientific_contract",
@@ -470,7 +470,7 @@
       "title": "Seven-Ledger Governance Specification"
     },
     {
-      "bytes": 5677,
+      "bytes": 6850,
       "component": "ENTER-Genomics",
       "document_id": "DOC-STATUS-001",
       "document_type": "status",
@@ -632,7 +632,7 @@
       "title": null
     },
     {
-      "bytes": 10295,
+      "bytes": 11581,
       "component": "ENTER-Genomics",
       "document_id": "REF-CLI-001",
       "document_type": "technical_reference",

@@ -34,6 +34,34 @@ class MissingReason(str, Enum):
     NUMERICAL_FAILURE = "numerical_failure"
     NOT_IDENTIFIED = "not_identified"
     INVALID_COVARIANCE = "invalid_covariance"
+    GENE_NOT_MEASURED = "gene_not_measured"
+    GENE_ANNOTATION_UNRESOLVED = "gene_annotation_unresolved"
+    PROBE_AMBIGUOUS = "probe_ambiguous"
+    BELOW_DETECTION_LIMIT = "below_detection_limit"
+    OBSERVED_ZERO = "observed_zero"
+    STRUCTURAL_ZERO = "structural_zero"
+    ZERO_LIBRARY_SIZE = "zero_library_size"
+    ZERO_DENOMINATOR = "zero_denominator"
+    INSUFFICIENT_VARIANTS = "insufficient_variants"
+    NO_VALID_INSTRUMENTS = "no_valid_instruments"
+    CHR_X_NOT_COVERED = "chr_x_not_covered"
+    COHORT_UNAVAILABLE = "cohort_unavailable"
+    DOWNLOAD_FAILED = "download_failed"
+    TRUNCATED_INPUT = "truncated_input"
+    INVALID_SCHEMA = "invalid_schema"
+    MODEL_NONCONVERGENCE = "model_nonconvergence"
+    INSUFFICIENT_DONORS = "insufficient_donors"
+    INSUFFICIENT_STATISTICAL_POWER = "insufficient_statistical_power"
+    REFERENCE_PANEL_MISSING = "reference_panel_missing"
+
+
+class MissingDataPolicy(str, Enum):
+    STRICT = "STRICT"
+    COMPLETE_CASE = "COMPLETE_CASE"
+    TRAIN_FOLD_IMPUTATION = "TRAIN_FOLD_IMPUTATION"
+    PARTIAL_PANEL = "PARTIAL_PANEL"
+    STRUCTURAL_ZERO = "STRUCTURAL_ZERO"
+    SENSITIVITY_ONLY = "SENSITIVITY_ONLY"
 
 
 @dataclass(frozen=True)

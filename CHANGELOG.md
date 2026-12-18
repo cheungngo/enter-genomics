@@ -1,5 +1,22 @@
 # Changelog
 
+## [0.3.0] - 2026-12-18 — ENTER-SIS 3.1 Scientific Integrity, ENTER-Data, Multimodal Extensions & 103E 25-Scenario Benchmark
+### Priority 0 Scientific Integrity & Governance (`PLAN-001`–`PLAN-011`)
+- **Incompatible Molecular Types (`contracts/molecular.py`)**: Separated `MarginalQTL` from `MolecularPredictionWeight`; `require_marginal_qtl_for_mr_or_coloc()` blocks MASHR weights and fabricated standard errors from MR and colocalization under both normal Python and `python -O`.
+- **Permanent Runtime Guards (`contracts/guards.py`)**: Added `ScientificInvariantError`, `require_disjoint`, `require_bar_increment_zero`, `require_finite_observed`, and `require_complete_panel` with zero `assert` dependence.
+- **Extended Missingness & Contradictions (`contracts/missingness.py`, `evidence/contradictions.py`)**: Added 19 study-derived `MissingReason` codes, `MissingDataPolicy`, and 16 study-derived `ContradictionCategory` values.
+- **Lineage & Independent Replication (`contracts/lineage.py`)**: Added `DatasetLineage`, `OverlapClassification`, and `account_independent_replications()` ensuring high `PP.H4` and `UNKNOWN_OVERLAP` never inflate independent replication counts.
+- **Validation & Execution Witnesses (`contracts/validation_witness.py`)**: Enforced `ValidationWitness` tolerance verification before `ValidationState.REFERENCE_COMPARED`, and `MethodExecutionWitness` fallback transparency (`PLAN-009` / `PLAN-010`).
+- **Fail-Closed Direction & Explainable Promotion (`workflow/engine.py`, `governance/policy.py`, `governance/hypothesis_policy.py`)**: Changed `_infer_evidence_direction()` fallthrough default from `SUPPORTS` to `INCONCLUSIVE`, added `PromotionDecision` + `evaluate_promotion()`, and added declarative `HypothesisPolicy` + `evaluate_compound_claim()`.
+- **Claim Linter (`governance/linter.py`)**: Added all 10 restricted reporting phrases with recommended conservative alternatives.
+
+### Empirical Data, Kernels, Design, Validation & Experimental Extensions (`PLAN-012`–`PLAN-035`)
+- **ENTER-Data (`src/enter_genomics/data/`)**: Added `DatasetDescriptor`, `RunOutcome`, content-addressed SHA-256 cache keys (`compute_cache_key`), gzip EOF verification, GWAS autosomal/chrX certificates, and honest project User-Agent.
+- **Centralized Kernels & Certificates (`src/enter_genomics/diagnostics/kernels.py`)**: Added numerically stable `acat_combine`, true covariance-aware `correlated_stouffer_z`, registered `partial_correlation` methods, MR `InstrumentSelectionPolicy` / `InstrumentStrengthReport`, `DenseLocusCertificate`, `MethodIdentityKind`, and `MagmaBinaryDescriptor`.
+- **Longitudinal Design & Predictive Validation (`design/longitudinal.py`, `validation/predictive.py`)**: Added `StudyDesignKind`, `paired_difference_ancova`, `separate_within_vs_between_arm`, `SubjectAwareEvaluationReport`, formal one-sided `noninferiority_test`, `roc_auc_with_degeneracy_flags`, and `audit_feature_leakage`.
+- **Internal Experimental Multimodal Extensions (`src/enter_genomics/extensions/`)**: Added `transcriptomics`, `cellular_spatial` (donor pseudobulk + `O(kN)` sparse CSR graphs + 3-sensitivity spatial gate), `epigenomics`, and `pharmacovigilance`.
+- **Study 103E Benchmark, CLI & CI**: Added 7 manifests (`studies/103e/{A..G}/study.json`), 25-scenario catalogue (`benchmarks/studies/103e/regression_catalogue.json`), `tests/benchmarks/test_103e_25_scenarios.py`, `Study.from_manifest`, `enter-genomics data verify`, `enter-genomics doctor --strict`, and tiered `.github/workflows/` CI files.
+
 ## [0.2.0] - 2026-12-18 — Platform Integrity (EG-901–912), Phase A/B Contracts (EG-801–824) & Revision 1 Algorithms (EG-ALG-09B–21)
 ### P0 Platform Integrity & Evidence-Accounting Repairs (`EG-901`–`EG-912`)
 - **Observation vs Support (`EG-901`)**: Added `ObservationStatus`, `EvidenceDirection`, `ValidationStatus`, and `EvidenceAxisDecision` in `src/enter_genomics/contracts/evidence_decision.py`; updated `_axis_state_for_engine()` and `a3_genetic_association` in `workflow/engine.py` so observed null, inconclusive, or invalid results never become `SUPPORTED_WITHIN_MODEL`.

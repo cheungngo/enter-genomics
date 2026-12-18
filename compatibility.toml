@@ -1,7 +1,7 @@
 [platform]
 name = "enter-genomics"
-version = "0.2.0"
-scientific_interface_target = "ENTER-SIS-3.0"
+version = "0.3.0"
+scientific_interface_target = "ENTER-SIS-3.1"
 requires_python = ">=3.11"
 bar_increment = 0
 
