@@ -13,7 +13,50 @@ from enum import Enum
 from typing import Any, Callable, Optional, Sequence, Tuple
 
 import numpy as np
-from packaging.version import InvalidVersion, Version
+try:
+    from packaging.version import InvalidVersion, Version
+except ImportError:  # pragma: no cover - stdlib fallback when packaging is absent
+    import re as _re
+
+    class InvalidVersion(ValueError):
+        pass
+
+    class Version:
+        _PAT = _re.compile(r"^v?(\d+)(?:\.(\d+))?(?:\.(\d+))?(?:([a-zA-Z]+)(\d+))?$")
+
+        def __init__(self, version: str) -> None:
+            m = self._PAT.match(str(version).strip())
+            if not m:
+                raise InvalidVersion(f"Invalid version: {version!r}")
+            self._raw = str(version).strip()
+            minor = int(m.group(2)) if m.group(2) is not None else 0
+            patch = int(m.group(3)) if m.group(3) is not None else 0
+            pre_tag = m.group(4) if m.group(4) is not None else ""
+            pre_num = int(m.group(5)) if m.group(5) is not None else 0
+            self.release = (int(m.group(1)), minor, patch)
+            self.is_prerelease = m.group(4) is not None
+            self._pre = (pre_tag, pre_num)
+
+        def _key(self):
+            return (self.release, 0 if self.is_prerelease else 1, self._pre)
+
+        def __lt__(self, other: object) -> bool:
+            return isinstance(other, Version) and self._key() < other._key()
+
+        def __le__(self, other: object) -> bool:
+            return isinstance(other, Version) and self._key() <= other._key()
+
+        def __gt__(self, other: object) -> bool:
+            return isinstance(other, Version) and self._key() > other._key()
+
+        def __ge__(self, other: object) -> bool:
+            return isinstance(other, Version) and self._key() >= other._key()
+
+        def __eq__(self, other: object) -> bool:
+            return isinstance(other, Version) and self._key() == other._key()
+
+        def __str__(self) -> str:
+            return self._raw
 
 from cgr_enter._version import (
     ALLOW_ENTER_CORE_PRERELEASE,

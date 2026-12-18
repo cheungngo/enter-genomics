@@ -6,13 +6,18 @@ import json
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
-import yaml
+try:
+    import yaml
+except ImportError:  # pragma: no cover - optional runtime guard
+    yaml = None  # type: ignore[assignment]
 
 from cgr_enter.governance import AuditFailure, GovernanceLedger, sha256_file
 from cgr_enter.live_checks import run_live_checks
 
 
 def load_cache_config(config_path: Path) -> Tuple[Dict[str, Any], str]:
+    if yaml is None:
+        raise ImportError("PyYAML is required for YAML cache config loading; install with 'pip install pyyaml'.")
     cfg = yaml.safe_load(config_path.read_text(encoding="utf-8"))
     if not isinstance(cfg, dict):
         raise AuditFailure(f"Invalid YAML config at {config_path}: expected mapping.")

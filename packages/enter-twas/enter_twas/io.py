@@ -18,7 +18,16 @@ from pathlib import Path
 from typing import Any, Dict, List, Optional, Sequence, Tuple
 
 import numpy as np
-import pandas as pd
+try:
+    import pandas as pd
+except ImportError:  # pragma: no cover - optional runtime guard
+    pd = None  # type: ignore[assignment]
+
+
+def _require_pandas():
+    if pd is None:
+        raise ImportError("pandas is required for tabular summary-statistics I/O; install with 'pip install pandas'.")
+    return pd
 from scipy.stats import norm
 
 from .types import MissingReason, MissingSentinel, SentinelArray, is_missing

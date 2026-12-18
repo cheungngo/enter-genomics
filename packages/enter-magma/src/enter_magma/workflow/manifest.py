@@ -9,8 +9,15 @@ from enum import Enum
 from pathlib import Path
 from typing import Any, Mapping
 
-import jsonschema
-import yaml
+try:
+    import jsonschema
+except ImportError:  # pragma: no cover - optional runtime guard
+    jsonschema = None  # type: ignore[assignment]
+
+try:
+    import yaml
+except ImportError:  # pragma: no cover - optional runtime guard
+    yaml = None  # type: ignore[assignment]
 
 
 class StudyMode(str, Enum):
