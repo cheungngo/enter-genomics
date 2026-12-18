@@ -182,6 +182,7 @@ def compile_plan(manifest: dict[str, Any]) -> FrozenExecutionPlan:
         }),
         "reporting": manifest.get("reporting", {"companion": True, "offline": True, "modes": ["grounded", "develop", "plain"]}),
     }
+    normalized = json.loads(json.dumps(normalized, sort_keys=True))
     digest = hashlib.sha256(json.dumps({"manifest": normalized, "tasks": tasks}, sort_keys=True).encode("utf-8")).hexdigest()
     return FrozenExecutionPlan(
         study_id=str(study["id"]),

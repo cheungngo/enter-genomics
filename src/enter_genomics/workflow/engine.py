@@ -167,7 +167,7 @@ def run_study_plan(
     datasets = plan.normalized_manifest.get("data", {}).get("datasets", {})
     registered_dataset_ids: list[str] = []
     dataset_content_digests: dict[str, str | None] = {}
-    for ds_name, ds_cfg in datasets.items():
+    for ds_name, ds_cfg in sorted(datasets.items()):
         ds_id = str(ds_cfg.get("dataset_id", ds_name)) if isinstance(ds_cfg, dict) else str(ds_name)
         registered_dataset_ids.append(ds_id)
         config_digest = hashlib.sha256(json.dumps(ds_cfg, sort_keys=True).encode("utf-8")).hexdigest()
