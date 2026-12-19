@@ -2,13 +2,41 @@
 
 ## 1. Project summary
 
-ENTER-Genomics is a unified Python computational genomics research platform organized around nine workspace packages—seven core scientific engines plus the experimental **ENTER-FMAP** fine-mapping/identification engine and **ENTER-PRS** polygenic prediction transfer engine—and the **ENTER-SIS 3.1** interface architecture.
+ENTER-Genomics is a unified Python computational genomics research platform organized around nine workspace packages—seven core scientific engines plus the experimental **ENTER-FMAP** fine-mapping/identification engine and **ENTER-PRS** polygenic prediction transfer engine—and the **ENTER-SIS 4.0** interface architecture.
 
 The repository consolidates **ENTER-Core**, **ENTER-LDSC**, **ENTER-MAGMA**, **ENTER-TWAS**, **ENTER-COLOC**, **ENTER-MR**, **CGR-Enter**, **ENTER-FMAP**, and **ENTER-PRS** within a shared orchestration, contract, provenance, and seven-ledger scientific governance layer under the root namespace `enter_genomics` and CLI executable `enter-genomics` (with standalone CLI `enter-fmap` for `packages/enter-fmap`).
 
 Its design emphasizes explicit scientific contracts, typed missingness (`MISS != 0.0`), traceable provenance, deterministic execution witnesses, evidence independence (`N_analysis_methods != N_independent_datasets`), and conservative scientific interpretation. Computational execution, statistical estimation, scientific identification, empirical confirmation, and clinical evidence are treated as distinct concepts.
 
 > **Important interpretation notice:** The presence of a package, CLI command, benchmark profile, or documented capability does not independently establish full empirical implementation or scientific validation. Always check [docs/implementation-status.md](docs/implementation-status.md) and [docs/known-limitations.md](docs/known-limitations.md).
+
+---
+
+## Scientific validation
+
+ENTER-Genomics is the target of ENTER-VALIDATE, a separate, falsification-first scientific validation programme using publicly accessible genomic resources, independent reference calculations, preregistered acceptance criteria, and explicit scientific governance challenges.
+
+- Validation repository: [ENTER-VALIDATE](https://github.com/cheungngo/enter-validate) (pinned `2.0.0` @ `4d9f5b2ef2`)
+- [Scientific validation overview](docs/validation/index.md)
+- [Current validation status](docs/validation/validation-status.md)
+- [Engine-specific evidence](docs/validation/engines/index.md)
+- [Preregistered validation studies](docs/validation/studies/index.md)
+- [Validation limitations](docs/validation/validation-limitations.md)
+- [Reproducibility](docs/validation/reproducibility.md)
+
+| Validation indicator | Current status |
+|---|---|
+| Scientific validation | `Programme established` (`ENTER-VALIDATE 2.0`) |
+| Empirical coverage | `Incomplete` (`TARGET_REVISION_UNVERIFIED`) |
+| Validation dimensions | `V1`–`V5` (never collapsed into one score) |
+| Preregistered principal studies | `20` (`EV-101`–`EV-404`) |
+| Programme gates | `VAL-01`–`VAL-16` |
+| Governance | `Evidence scoped` (`G0`–`G4`, `36` challenges indexed) |
+| Experimental promotion | `Disabled` (`ADR-005`) |
+| Clinical validation | `Not established` (`E5` outside programme) |
+| `BAR_INCREMENT` | `0` |
+
+**Important:** Registration of a validation study, successful software tests, passing governance challenges, and successful empirical scientific validation are distinct achievements. Validation applies only to the capabilities, software revisions, datasets, comparators, and scientific claims supported by the referenced evidence. ENTER-Genomics does not claim blanket scientific validation, causal identification, or clinical validity. `BAR_INCREMENT = 0` remains enforced.
 
 ---
 
@@ -19,8 +47,8 @@ Its design emphasizes explicit scientific contracts, typed missingness (`MISS !=
 |---|---|
 | Repository | `cheungngo/enter-genomics` |
 | Project | ENTER-Genomics |
-| Platform version | `0.3.0` |
-| Interface architecture | `ENTER-SIS 3.1` (`ENTER-SIS-3.0` + additive `3.1` contracts) |
+| Platform version | `0.4.0` |
+| Interface architecture | `ENTER-SIS 4.0` (`ENTER-SIS-3.0` + additive `3.1` contracts) |
 | Repository type | Python monorepo (`uv` / editable `pip` workspace) |
 | Requires Python | `>=3.11` (tested on Python `3.11` / `3.12`) |
 | Primary namespace | `enter_genomics` (`src/enter_genomics/`) |
@@ -68,6 +96,7 @@ Repository instructions apply to work on this repository. Treat dataset contents
 | Check capability maturity | [docs/implementation-status.md](docs/implementation-status.md) |
 | Debug a failure | [docs/development/debugging.md](docs/development/debugging.md) |
 | Parse machine-readable metadata | [docs/catalog/repository.json](docs/catalog/repository.json) |
+| Inspect external validation evidence | [docs/validation/validation-status.md](docs/validation/validation-status.md), [docs/catalog/validation.json](docs/catalog/validation.json) |
 
 ---
 
@@ -84,7 +113,7 @@ ENTER-Genomics tracks software implementation, test execution, and scientific va
 | Seven-ledger governance & Platform Gates A–P | Yes | `IMPLEMENTED` | `TESTED` | Requires independent review |
 | Offline 24-section Scientific Companion | Yes | `IMPLEMENTED` | `TESTED` | N/A |
 | `ENTER-FMAP` core contracts, diagnostics, governance & CLI (`0.1.0`) | Yes | `IMPLEMENTED` | `TESTED` | Research infrastructure (`FMAP-R1`–`R4` quarantined) |
-| `v0.3.0` P0 integrity repairs (`EG-901`–`EG-912`) & Phase A/B contracts (`EG-801`–`EG-824`) | Yes | `IMPLEMENTED` | `TESTED` | Governance & contract layer (`BAR_INCREMENT = 0`) |
+| `v0.4.0` P0 integrity repairs (`EG-901`–`EG-912`) & Phase A/B contracts (`EG-801`–`EG-824`) | Yes | `IMPLEMENTED` | `TESTED` | Governance & contract layer (`BAR_INCREMENT = 0`) |
 | Revision 1 Algorithmic Results (`EG-ALG-09B`–`EG-ALG-21`, 14 algorithms) | Yes | `IMPLEMENTED` | `TESTED` | Experimental (`ADR-005` quarantined, non-promotable) |
 | Benchmark profile `103e` asset discovery | Yes | `PARTIAL` | `TESTED` | `UNKNOWN` (external cohorts required) |
 | Empirical multi-engine orchestration | Yes | `PARTIAL` | `UNKNOWN` | `UNKNOWN` (fails closed without real data) |
@@ -104,7 +133,7 @@ ENTER-Genomics tracks software implementation, test execution, and scientific va
 | Biological-context evidence governance | `CGR-Enter` | Multi-omic integration, perturbation/spatial geometry, adjudication |
 | Fine-mapping & partial identification (experimental) | `ENTER-FMAP` | Typed fine-mapping evidence, observational equivalence, matrix diagnostics, claim certification (`FMAP-R1`–`R4` quarantined) |
 | Polygenic prediction & transfer (experimental) | `ENTER-PRS` (`enter_prs` `0.1.0`) | Directional transfer contracts, bounded-loss TV sensitivity, ensemble identifiability (`SHIELD-R3` quarantined) |
-| Unified orchestration & governance | `ENTER-Genomics` | Workflow engine, ENTER-SIS 3.1 contracts, seven ledgers, offline Companion |
+| Unified orchestration & governance | `ENTER-Genomics` | Workflow engine, ENTER-SIS 4.0 contracts, seven ledgers, offline Companion |
 
 ### What ENTER-Genomics does not establish automatically
 
@@ -154,10 +183,10 @@ Indexed contract (`INV-001`–`INV-012`; full rationale and enforcement map in [
 
 ## 8. Architecture overview
 
-ENTER-Genomics is structured as a layered hybrid monorepo (Option-C/Option-B): `src/enter_genomics/` provides unified orchestration, ENTER-SIS 3.1 contracts, governance, and reporting, while `packages/` preserves all seven core scientific engines plus the experimental `enter-fmap` package as independently installable workspace members. See [docs/architecture/overview.md](docs/architecture/overview.md) and [docs/architecture/enter-sis-3.md](docs/architecture/enter-sis-3.md).
+ENTER-Genomics is structured as a layered hybrid monorepo (Option-C/Option-B): `src/enter_genomics/` provides unified orchestration, ENTER-SIS 4.0 contracts, governance, and reporting, while `packages/` preserves all seven core scientific engines plus the experimental `enter-fmap` package as independently installable workspace members. See [docs/architecture/overview.md](docs/architecture/overview.md) and [docs/architecture/enter-sis-3.md](docs/architecture/enter-sis-3.md).
 
 ```text
-ENTER-Genomics (0.2.0 / ENTER-SIS 3.1 + additive 3.1 contracts)
+ENTER-Genomics (0.2.0 / ENTER-SIS 4.0 + additive 3.1 contracts)
 │
 ├── User interfaces: CLI (enter-genomics, enter-fmap) + Python API (enter_genomics, enter_fmap)
 ├── Unified platform (src/enter_genomics/)
@@ -207,7 +236,7 @@ flowchart TD
 | `ENG-CGR` | **CGR-Enter** | `8.1.0` | `cgr_enter` | `packages/cgr-enter` | [packages/cgr-enter/README.md](packages/cgr-enter/README.md) |
 | `ENG-FMAP` | **ENTER-FMAP** *(experimental)* | `0.1.0` | `enter_fmap` | `packages/enter-fmap` | [packages/enter-fmap/README.md](packages/enter-fmap/README.md) |
 | `ENG-PRS` | **ENTER-PRS** *(experimental)* | `0.1.0` | `enter_prs` | `packages/enter-prs` | [packages/enter-prs/README.md](packages/enter-prs/README.md) |
-| `PLATFORM` | **ENTER-Genomics** | `0.3.0` | `enter_genomics` | `src/enter_genomics` | [README.md](README.md) |
+| `PLATFORM` | **ENTER-Genomics** | `0.4.0` | `enter_genomics` | `src/enter_genomics` | [README.md](README.md) |
 <!-- END GENERATED: PACKAGE_INVENTORY -->
 
 Detailed engine guides live in [docs/engines/index.md](docs/engines/index.md) and [packages/enter-fmap/README.md](packages/enter-fmap/README.md).
@@ -352,7 +381,7 @@ Root namespace `enter_genomics` exports 22 verified public symbols (full symbol 
 
 - **Study & capability entry points:** `Study`, `StudyResult`, `discover_capabilities`, `CapabilityUnavailableError`.
 - **Lazy core engine facades:** `core`, `ldsc`, `magma`, `twas`, `coloc`, `mr`, `cgr`.
-- **ENTER-SIS 3.1 contracts:** `Lifted`, `MissingReason`, `MissingWitness`, `ScientificResultV3`, `CanonicalVariant`, `VariantUniverse`, `MatrixCertificate`, `MatrixKind`.
+- **ENTER-SIS 4.0 contracts:** `Lifted`, `MissingReason`, `MissingWitness`, `ScientificResultV3`, `CanonicalVariant`, `VariantUniverse`, `MatrixCertificate`, `MatrixKind`.
 - **Version & invariants:** `__version__`, `ENTER_SIS_VERSION`, `BAR_INCREMENT`.
 
 `ENTER-FMAP` is imported directly via its own namespace (`import enter_fmap`) and provides optional `enter-core` / `enter-genomics` integration adapters under `enter_fmap.adapters`.
@@ -367,7 +396,7 @@ Study manifests follow Study Manifest v1 (`schema_version: "1.0"`, parsed in `sr
 
 ## 19. Input and output contracts
 
-Core ENTER-SIS 3.1 data contracts live in `src/enter_genomics/contracts/`:
+Core ENTER-SIS 4.0 data contracts live in `src/enter_genomics/contracts/`:
 
 - **Typed missingness (`SIS-301`):** `Lifted[T]`, `MissingReason` (16 typed reasons), and `MissingWitness` (`missingness.py`).
 - **Variant & LD integrity (`SIS-302` / `SIS-303`):** `CanonicalVariant`, `VariantUniverse`, `MatrixCertificate`, `MatrixKind` (`variants.py`).
@@ -439,7 +468,7 @@ See [docs/development/testing.md](docs/development/testing.md).
 
 ## 25. Benchmarks
 
-`benchmarks/studies/103e/README.md` documents the Study 103E consolidated benchmark across Mode A (historical reproduction), Mode B (ENTER-SIS 3.1 harmonized reproduction), and Mode C (registered upgrades). Inspect registered profiles via `enter-genomics benchmark --profile 103e`. Asset discovery does not imply completed empirical benchmarking on external cohorts.
+`benchmarks/studies/103e/README.md` documents the Study 103E consolidated benchmark across Mode A (historical reproduction), Mode B (ENTER-SIS 4.0 harmonized reproduction), and Mode C (registered upgrades). Inspect registered profiles via `enter-genomics benchmark --profile 103e`. Asset discovery does not imply completed empirical benchmarking on external cohorts.
 
 ---
 
@@ -475,7 +504,7 @@ Follow [CONTRIBUTING.md](CONTRIBUTING.md), [AGENTS.md](AGENTS.md), and [docs/dev
 
 ## 30. Glossary
 
-Core terms (`ENTER-SIS 3.1`, `LDSC`, `MAGMA`, `TWAS`, `COLOC`, `MR`, `CGR-Enter`, `ENTER-FMAP`, `MISS`, `BAR_INCREMENT`, `ADR`, `QTL`, `GWAS`) are defined in [docs/glossary.md](docs/glossary.md) and [docs/catalog/glossary.json](docs/catalog/glossary.json).
+Core terms (`ENTER-SIS 4.0`, `LDSC`, `MAGMA`, `TWAS`, `COLOC`, `MR`, `CGR-Enter`, `ENTER-FMAP`, `MISS`, `BAR_INCREMENT`, `ADR`, `QTL`, `GWAS`) are defined in [docs/glossary.md](docs/glossary.md) and [docs/catalog/glossary.json](docs/catalog/glossary.json).
 
 ---
 
@@ -495,6 +524,8 @@ Component version mapping from `compatibility.toml`:
 | `cgr-enter` | `8.1.0` | `8.2.0` | `2.0` | `cgr_enter` |
 | `enter-fmap` | `0.1.0` | `0.1.0` | `3.0-target` | `enter_fmap` |
 | `enter-prs` | `0.1.0` | `0.1.0` | `3.0-target` | `enter_prs` |
+| `enter-cell` | `enter_cell` | `0.1.0` | `packages/enter-cell` | Donor-aware single-cell & pseudobulk inference (genuine CR2, gene-universe certificates) |
+| `enter-spatial` | `enter_spatial` | `0.1.0` | `packages/enter-spatial` | Spatial coverage certificates, layer-restricted nulls, and neuropathology bridges |
 <!-- END GENERATED: COMPATIBILITY_MATRIX -->
 
 Legacy repository archival banners and baseline manifests live in [docs/migration/LEGACY_REPO_BANNER.md](docs/migration/LEGACY_REPO_BANNER.md) and `migration/baseline/`.
@@ -503,7 +534,7 @@ Legacy repository archival banners and baseline manifests live in [docs/migratio
 
 ## 32. Versioning and releases
 
-Platform releases follow semantic versioning (`0.3.0` in `pyproject.toml`, `src/enter_genomics/version.py`, and [CHANGELOG.md](CHANGELOG.md)). Coordinated engine releases follow `compatibility.toml` and [docs/development/release-process.md](docs/development/release-process.md).
+Platform releases follow semantic versioning (`0.4.0` in `pyproject.toml`, `src/enter_genomics/version.py`, and [CHANGELOG.md](CHANGELOG.md)). Coordinated engine releases follow `compatibility.toml` and [docs/development/release-process.md](docs/development/release-process.md).
 
 ---
 
@@ -515,7 +546,7 @@ Licensed under the MIT License ([LICENSE](LICENSE); third-party notices in [THIR
 
 ## ENTER-SHIELD Research Initiative (`SHIELD-R1`–`SHIELD-R8`)
 
-ENTER-SHIELD extends **ENTER-RESOLVE** and **ENTER-ATLAS** under **ENTER-SIS 3.1** (`BAR_INCREMENT = 0`, ADR-005 quarantined, non-promotable) with:
+ENTER-SHIELD extends **ENTER-RESOLVE** and **ENTER-ATLAS** under **ENTER-SIS 4.0** (`BAR_INCREMENT = 0`, ADR-005 quarantined, non-promotable) with:
 
 - **Execution dispatch integrity (`SHIELD-INV-030`):** `src/enter_genomics/workflow/dispatch.py` refuses empirical-to-synthetic fallback and supports task-oriented multi-method plans per engine.
 - **Ninth workspace package (`packages/enter-prs`, `enter_prs` `0.1.0`, `ENG-PRS`):** experimental polygenic prediction contracts (`PolygenicWeightSet`, `DirectedTransferContract`, `StackingGeometryAssessment`) explicitly isolated from TWAS `PredictionWeightSet`.
@@ -541,9 +572,9 @@ enter-genomics discriminate verify
 enter-genomics discriminate errata
 ```
 
-## Platform v0.3.0: P0 Integrity Repairs, Phase A/B Contracts & Revision 1 Algorithms
+## Platform v0.4.0: P0 Integrity Repairs, Phase A/B Contracts & Revision 1 Algorithms
 
-Platform `0.3.0` delivers the P0 scientific-correctness and integrity repairs (`EG-901`–`EG-912`), Phase A/B domain contracts (`EG-801`–`EG-806`, `EG-817`, `EG-821`, `EG-824`), and all 14 quarantined Revision 1 algorithmic results (`EG-ALG-09B`–`EG-ALG-21`) under strict `BAR_INCREMENT = 0` and `ADR-005` quarantine:
+Platform `0.4.0` delivers the P0 scientific-correctness and integrity repairs (`EG-901`–`EG-912`), Phase A/B domain contracts (`EG-801`–`EG-806`, `EG-817`, `EG-821`, `EG-824`), and all 14 quarantined Revision 1 algorithmic results (`EG-ALG-09B`–`EG-ALG-21`) under strict `BAR_INCREMENT = 0` and `ADR-005` quarantine:
 
 - **P0 Scientific-Correctness & Integrity Repairs (`EG-901`–`EG-912`)** ([docs/architecture/integrity-and-resolution.md](docs/architecture/integrity-and-resolution.md)):
   - Separates observation (`OBSERVED`) from evidentiary support (`SUPPORTED`) across workflow axes (`EG-901`), separates `declared_dataset_count` / `distinct_content_count` / `known_overlap_cluster_count` / `verified_replication_count` in `EvidenceGraph` (`EG-902`, `EG-909`, `EG-910`), stores lossless per-engine `results.json` (`EG-903`), distinguishes `file_content_digest` from `configuration_digest` (`EG-904`), enforces exhaustive identification claim ceilings and compositional claim guards (`EG-905`, `EG-912`), passes versioned `EngineExecutionRequest` with strict method-identity enforcement (`EG-906`, `EG-911`), and adds workspace-wide test inventory & CI (`tools/testing/run_workspace_tests.py`, `.github/workflows/workspace-tests.yml`, `EG-907`).
@@ -559,9 +590,9 @@ enter-genomics workspace inspect
 ```
 
 
-## 14. ENTER-SIS 3.1 Scientific Integrity & Multimodal Upgrades (v0.3.0)
+## 14. ENTER-SIS 4.0 Scientific Integrity & Multimodal Upgrades (v0.4.0)
 
-Version `0.3.0` upgrades ENTER-Genomics to **ENTER-SIS 3.1** based on the Study 103E A–G integration audit, adding executable scientific integrity guards, unified empirical data infrastructure, and internal experimental multimodal extensions (quarantined under `ADR-005` until independently stabilized):
+Version `0.4.0` upgrades ENTER-Genomics to **ENTER-SIS 4.0** based on the Study 103E A–G integration audit, adding executable scientific integrity guards, unified empirical data infrastructure, and internal experimental multimodal extensions (quarantined under `ADR-005` until independently stabilized):
 
 - **Incompatible Molecular Types (`contracts/molecular.py`)**: `MarginalQTL` vs `MolecularPredictionWeight` reject MASHR/PrediXcan prediction weights and fabricated standard errors (`|beta/se| == 4.0`) from MR and colocalization at runtime (active under `python -O`).
 - **Permanent Runtime Guards (`contracts/guards.py`)**: `ScientificInvariantError`, `require_disjoint`, `require_complete_panel`, `require_bar_increment_zero`, and `require_finite_observed` replace bare `assert` checks.
@@ -571,3 +602,15 @@ Version `0.3.0` upgrades ENTER-Genomics to **ENTER-SIS 3.1** based on the Study 
 - **Centralized Statistical Kernels & Design (`diagnostics/kernels.py`, `design/longitudinal.py`, `validation/predictive.py`)**: Numerically stable ACAT, true covariance-aware Correlated Stouffer, distinct partial-correlation identities, MR `InstrumentSelectionPolicy` / `InstrumentStrengthReport`, colocalization `DenseLocusCertificate`, `paired_difference_ancova`, `separate_within_vs_between_arm`, formal one-sided `noninferiority_test`, degenerate ROC-AUC flags, and `audit_feature_leakage`.
 - **Internal Experimental Multimodal Extensions (`src/enter_genomics/extensions/`)**: `transcriptomics` (probe ambiguity, floor-clamping, scale guards, conditioning-checked NNLS without uniform `1/n_ct` fallback), `cellular_spatial` (donor pseudobulk, `O(kN)` sparse CSR spatial graphs, mandatory 3-sensitivity spatial gate), `epigenomics` (`BiologicalScope` cross-disease cap, EWAS `lambda_GC` inflation audit, 1-based CpG vs 0-based half-open BED overlap), and `pharmacovigilance` (`PharmacovigilanceCount` without failed-API zero coercion, snapshot window checks, developmental hypothesis separation, null-MR mechanism guard).
 - **Study 103E A–G Reference Benchmark**: Seven registered manifests (`studies/103e/{A..G}/study.json`), the 25-scenario catalogue (`benchmarks/studies/103e/regression_catalogue.json`), and automated regression suite (`tests/benchmarks/test_103e_25_scenarios.py`) verified under both standard Python and `python -O`.
+
+## ENTER-SIS 4.0 Upgrade Highlights (`0.4.0`)
+
+Version `0.4.0` elevates ENTER-Genomics from nine consolidated engines to **eleven workspace engines** (`enter-cell` `0.1.0` and `enter-spatial` `0.1.0` added) and implements the ENTER-SIS 4.0 empirical integration, identifiability, resolution, and claim-compilation architecture (`BAR_INCREMENT = 0`):
+
+- **Execution Truth & Gate Verification**: `MethodExecutionCertificate` (`enter_genomics.contracts.method_execution`) separates package availability from execution and reference parity; `verify_gate_evidence_artifact()` verifies SHA-256 checksums, commits, and executed flags; `SevenLedgerSuite` derives canonical L1–L7 statuses strictly from checks with zero hardcoded `PASS`.
+- **Evidence Independence & Estimand Compatibility**: `EvidenceIndependenceGraph` explicitly models composite GWAS derivations (`mvAge`) and shared-control biobank clusters (BioBank Japan); `PhenotypeCompatibilityContract` and `AlleleFrequencyRecord` enforce estimand-unit compatibility and `MAF != EAF`.
+- **TWAS Reconciliation, Molecular Resolution & MR Identification**: `enter_twas.reconciliation` replaces invalid single-SNP cis-ceilings with Cauchy–Schwarz bounds $|Z_{\text{TWAS}}| \le \sqrt{z^\top R^{-1} z}$; `algorithms.molecular_resolution` audits SVD condition numbers $\kappa(B_X)$ for competing locus genes (`CCDC71L` vs `PRKAR2B`); `enter_mr.identification` makes `RESIDUAL_MECHANISM_NOT_IDENTIFIED` first-class alongside LD-aware Anderson–Rubin tests and a six-level Drug-Target Proxy Ontology.
+- **Donor-Aware Single-Cell (`enter_cell` `0.1.0`) & Spatial (`enter_spatial` `0.1.0`)**: Genuine Bell–McCaffrey `CR2` separated from `CR1S`, paired donor contrasts, `GeneUniverseCertificate`, `SpatialCoverageCertificate` (`FEATURE_NOT_IN_PANEL` vs `TRUE_ZERO_EXPRESSION`), layer-restricted spatial null permutations with $P_{\min} = 1/(B+1)$, and neuropathology–CPS circularity auditing.
+- **Formal Claim Compiler, Scientific Companion 2.0 & Study 083 Benchmarks**: C0–C8 `compile_claim()` blocks unsupported clinical/causal escalation; `ScientificCompanionV2` provides hard study filtering, typed connections, and formal problem registers; `studies/083_longevity/` establishes the official declarative benchmark family (`083DvA`–`083DvD`).
+
+See [ENTER-SIS 4.0 Architecture](docs/architecture/enter-sis-4.md), [ENTER-CELL Guide](docs/engines/enter-cell.md), and [ENTER-SPATIAL Guide](docs/engines/enter-spatial.md).

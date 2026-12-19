@@ -1,7 +1,57 @@
 {
   "schema_version": "1.0.0",
-  "symbol_count": 939,
+  "symbol_count": 1019,
   "symbols": [
+    {
+      "kind": "class",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.AcquisitionFailureCode",
+      "signature": "(value, names=None, *, module=None, qualname=None, type=None, start=1, boundary=None)",
+      "source": "src/enter_genomics/data/acquisition.py",
+      "symbol": "AcquisitionFailureCode"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.AcquisitionRecord",
+      "signature": "(dataset_id: 'str', accession: 'str', state: 'AcquisitionState', failure_code: 'AcquisitionFailureCode | None' = None, failure_detail: 'str' = '', cache_key: 'str | None' = None, verified_files: 'tuple[str, ...]' = (), bar_increment: 'int' = 0) -> None",
+      "source": "src/enter_genomics/data/acquisition.py",
+      "symbol": "AcquisitionRecord"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.AcquisitionState",
+      "signature": "(value, names=None, *, module=None, qualname=None, type=None, start=1, boundary=None)",
+      "source": "src/enter_genomics/data/acquisition.py",
+      "symbol": "AcquisitionState"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.AlleleFrequencyRecord",
+      "signature": "(effect_allele: 'str', other_allele: 'str', effect_allele_frequency: 'Lifted[float]', minor_allele_frequency: 'Lifted[float]', minor_allele_identity: 'str | None' = None, frequency_population: 'str' = 'UNKNOWN') -> None",
+      "source": "src/enter_genomics/contracts/phenotypes.py",
+      "symbol": "AlleleFrequencyRecord"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.AncestryTransferCertificate",
+      "signature": "(exposure: 'str', exposure_population: 'str', outcome_population: 'str', ld_population: 'str', qtl_transfer_verified: 'bool', phenotype_equivalence: 'bool', transfer_status: 'str', replication_status: 'str', bar_increment: 'int' = 0) -> None",
+      "source": "src/enter_genomics/atlas/observation_certificate.py",
+      "symbol": "AncestryTransferCertificate"
+    },
     {
       "kind": "constant_or_object",
       "namespace": "enter_genomics",
@@ -11,6 +61,36 @@
       "signature": null,
       "source": null,
       "symbol": "BAR_INCREMENT"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.BiologicalAxis",
+      "signature": "(value, names=None, *, module=None, qualname=None, type=None, start=1, boundary=None)",
+      "source": "src/enter_genomics/contracts/handoff.py",
+      "symbol": "BiologicalAxis"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.CandidateFollowUpAction",
+      "signature": "(action_id: 'str', question: 'str', proposed_analysis: 'str', required_datasets: 'tuple[str, ...]', uncertainty_before: 'float', expected_uncertainty_after: 'float', estimated_cost: 'float', adds_independent_information: 'bool' = True) -> None",
+      "source": "src/enter_genomics/discriminate/planner.py",
+      "symbol": "CandidateFollowUpAction"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.CanonicalOrderedVariant",
+      "signature": "(rsid: 'str', chrom: 'int', pos: 'int', effect_allele: 'str', other_allele: 'str') -> None",
+      "source": "src/enter_genomics/algorithms/cross_ancestry.py",
+      "symbol": "CanonicalOrderedVariant"
     },
     {
       "kind": "class",
@@ -37,10 +117,110 @@
       "namespace": "enter_genomics",
       "package": "enter-genomics",
       "public_status": "public",
+      "qualified_name": "enter_genomics.ClaimCompilationResult",
+      "signature": "(claim_text: 'str', requested_level: 'ClaimLevel', status: 'ClaimStatus', supported: 'tuple[str, ...]', unresolved: 'tuple[str, ...]', permitted_statement: 'str', prohibited_statement: 'str', blocking_reasons: 'tuple[str, ...]', bar_increment: 'int' = 0) -> None",
+      "source": "src/enter_genomics/governance/claim_compiler.py",
+      "symbol": "ClaimCompilationResult"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.ClaimLevel",
+      "signature": "(value, names=None, *, module=None, qualname=None, type=None, start=1, boundary=None)",
+      "source": "src/enter_genomics/governance/claim_compiler.py",
+      "symbol": "ClaimLevel"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.ClaimStatus",
+      "signature": "(value, names=None, *, module=None, qualname=None, type=None, start=1, boundary=None)",
+      "source": "src/enter_genomics/governance/claim_compiler.py",
+      "symbol": "ClaimStatus"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.ConnectionEdge",
+      "signature": "(source: 'str', target: 'str', kind: 'ConnectionEdgeKind', study_id: 'str', label: 'str' = '') -> None",
+      "source": "src/enter_genomics/companion/companion_v2.py",
+      "symbol": "ConnectionEdge"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.ConnectionEdgeKind",
+      "signature": "(value, names=None, *, module=None, qualname=None, type=None, start=1, boundary=None)",
+      "source": "src/enter_genomics/companion/companion_v2.py",
+      "symbol": "ConnectionEdgeKind"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.ConvergenceStatus",
+      "signature": "(value, names=None, *, module=None, qualname=None, type=None, start=1, boundary=None)",
+      "source": "src/enter_genomics/contracts/method_execution.py",
+      "symbol": "ConvergenceStatus"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.CrossStudyHandoff",
+      "signature": "(source_study: 'str', target_study: 'str', entity: 'str', axis: 'BiologicalAxis', evidence_type: 'str', independent_donors: 'int | None', result: 'dict[str, Any]', status: 'str', permitted_use: 'tuple[str, ...]', prohibited_use: 'tuple[str, ...]', bar_increment: 'int' = 0) -> None",
+      "source": "src/enter_genomics/contracts/handoff.py",
+      "symbol": "CrossStudyHandoff"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
       "qualified_name": "enter_genomics.DatasetLineage",
       "signature": "(dataset_id: 'str', study_accession: 'str', cohort_family: 'str', participant_namespace: 'str', biospecimen_type: 'str', tissue: 'str', assay: 'str', population: 'str', parent_dataset_ids: 'tuple[str, ...]' = (), overlap_status: 'OverlapClassification' = <OverlapClassification.UNKNOWN_OVERLAP: 'UNKNOWN_OVERLAP'>, content_sha256: 'str' = '') -> None",
       "source": "src/enter_genomics/contracts/lineage.py",
       "symbol": "DatasetLineage"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.DatasetNode",
+      "signature": "(dataset_id: 'str', ancestry: 'str', biobank_source: 'str', phenotype: 'str', is_composite: 'bool' = False) -> None",
+      "source": "src/enter_genomics/evidence/independence.py",
+      "symbol": "DatasetNode"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.DependenceEdge",
+      "signature": "(source_id: 'str', target_id: 'str', relation: 'DependenceRelation', rationale: 'str' = '') -> None",
+      "source": "src/enter_genomics/evidence/independence.py",
+      "symbol": "DependenceEdge"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.DependenceRelation",
+      "signature": "(value, names=None, *, module=None, qualname=None, type=None, start=1, boundary=None)",
+      "source": "src/enter_genomics/evidence/independence.py",
+      "symbol": "DependenceRelation"
     },
     {
       "kind": "constant_or_object",
@@ -57,10 +237,60 @@
       "namespace": "enter_genomics",
       "package": "enter-genomics",
       "public_status": "public",
+      "qualified_name": "enter_genomics.EvidenceIndependenceGraph",
+      "signature": "(nodes: 'dict[str, DatasetNode]' = <factory>, edges: 'list[DependenceEdge]' = <factory>) -> None",
+      "source": "src/enter_genomics/evidence/independence.py",
+      "symbol": "EvidenceIndependenceGraph"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.GateArtifactVerification",
+      "signature": "(gate_id: 'str', verified: 'bool', resolved_status: 'GateStatus', reasons: 'tuple[str, ...]', bar_increment: 'int' = 0) -> None",
+      "source": "src/enter_genomics/governance/artifact_audit.py",
+      "symbol": "GateArtifactVerification"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.GroundedEvidenceRecord",
+      "signature": "(record_id: 'str', study_id: 'str', entity: 'str', summary: 'str', method_id: 'str', artifact_ref: 'str', claim_ceiling: 'str', plain_summary: 'str') -> None",
+      "source": "src/enter_genomics/companion/companion_v2.py",
+      "symbol": "GroundedEvidenceRecord"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
       "qualified_name": "enter_genomics.HypothesisPolicy",
       "signature": "(hypothesis_id: 'str', title: 'str', estimand_kind: 'str', primary_endpoint: 'str', minimum_independent_cohorts: 'int' = 1, complete_panel_required: 'bool' = True, subject_dependence_accounted_for: 'bool' = True, frozen_preprocessing_required: 'bool' = False, decision_method: 'str' = 'prespecified_threshold', decision_margin: 'float | None' = None, confidence_level: 'float' = 0.95, claim_ceiling: 'str' = 'associative', required_missing_action: 'str' = 'abstain', clinical_promotion: 'bool' = False, required_sensitivities: 'tuple[str, ...]' = ()) -> None",
       "source": "src/enter_genomics/governance/hypothesis_policy.py",
       "symbol": "HypothesisPolicy"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.ImplementationKind",
+      "signature": "(value, names=None, *, module=None, qualname=None, type=None, start=1, boundary=None)",
+      "source": "src/enter_genomics/contracts/method_execution.py",
+      "symbol": "ImplementationKind"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.LedgerStatus",
+      "signature": "(value, names=None, *, module=None, qualname=None, type=None, start=1, boundary=None)",
+      "source": "src/enter_genomics/evidence/ledgers.py",
+      "symbol": "LedgerStatus"
     },
     {
       "kind": "class",
@@ -117,6 +347,16 @@
       "namespace": "enter_genomics",
       "package": "enter-genomics",
       "public_status": "public",
+      "qualified_name": "enter_genomics.MethodExecutionCertificate",
+      "signature": "(requested_method: 'str', executed_method: 'str', implementation_kind: 'ImplementationKind', implementation_version: 'str', reference_method: 'str', reference_parity: 'ReferenceParityStatus', fallback_used: 'bool', fallback_reason: 'str | None', input_digest: 'str', parameter_digest: 'str', code_digest: 'str', convergence_status: 'ConvergenceStatus', claim_ceiling: 'str', bar_increment: 'int' = 0) -> None",
+      "source": "src/enter_genomics/contracts/method_execution.py",
+      "symbol": "MethodExecutionCertificate"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
       "qualified_name": "enter_genomics.MethodExecutionWitness",
       "signature": "(requested_engine: 'str', requested_method: 'str', executed_engine: 'str', executed_method: 'str', implementation_kind: 'str', package_version: 'str', source_commit: 'str', fallback_used: 'bool', input_digest: 'str', parameter_digest: 'str', execution_status: 'str' = 'COMPLETED', validation_status: 'str' = 'COMPUTED_UNVALIDATED', fallback_reason: 'str | None' = None, estimand_changed: 'bool' = False, validated_against_requested: 'bool' = False, eligible_for_evidence_integration: 'bool' = True) -> None",
       "source": "src/enter_genomics/contracts/validation_witness.py",
@@ -157,6 +397,16 @@
       "namespace": "enter_genomics",
       "package": "enter-genomics",
       "public_status": "public",
+      "qualified_name": "enter_genomics.MolecularDistinguishabilityAudit",
+      "signature": "(numerical_rank: 'int', effective_rank: 'float', singular_values: 'tuple[float, ...]', condition_number: 'float', resolution_state: 'MolecularResolutionState', warning: 'str | None', bar_increment: 'int' = 0) -> None",
+      "source": "src/enter_genomics/algorithms/molecular_resolution.py",
+      "symbol": "MolecularDistinguishabilityAudit"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
       "qualified_name": "enter_genomics.MolecularPredictionWeight",
       "signature": "(variant_id: 'str', weight: 'float', model_id: 'str', training_cohort_id: 'str', covariance_id: 'str') -> None",
       "source": "src/enter_genomics/contracts/molecular.py",
@@ -167,10 +417,60 @@
       "namespace": "enter_genomics",
       "package": "enter-genomics",
       "public_status": "public",
+      "qualified_name": "enter_genomics.MolecularResolutionSet",
+      "signature": "(locus: 'str', candidates: 'tuple[str, ...]', shared_signal_supported: 'bool', unique_gene_identified: 'bool', causal_variant_identified: 'bool', resolution_state: 'MolecularResolutionState', competing_models: 'tuple[str, ...]', unresolved_obligations: 'tuple[str, ...]', bar_increment: 'int' = 0) -> None",
+      "source": "src/enter_genomics/algorithms/molecular_resolution.py",
+      "symbol": "MolecularResolutionSet"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.MolecularResolutionState",
+      "signature": "(value, names=None, *, module=None, qualname=None, type=None, start=1, boundary=None)",
+      "source": "src/enter_genomics/algorithms/molecular_resolution.py",
+      "symbol": "MolecularResolutionState"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.ObservationCertificate",
+      "signature": "(latent_target: 'str', observed_entity: 'str', measurement_platform: 'str', observation_unit: 'str', independence_unit: 'str', sampling_design: 'TemporalDesignKind', spatial_coverage: 'float | None' = None, functional_activity_measured: 'bool' = False, longitudinal_change_measured: 'bool' = False, interpretation_limit: 'str' = 'TRANSCRIPT_ASSOCIATION', bar_increment: 'int' = 0) -> None",
+      "source": "src/enter_genomics/atlas/observation_certificate.py",
+      "symbol": "ObservationCertificate"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
       "qualified_name": "enter_genomics.OverlapClassification",
       "signature": "(value, names=None, *, module=None, qualname=None, type=None, start=1, boundary=None)",
       "source": "src/enter_genomics/contracts/lineage.py",
       "symbol": "OverlapClassification"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.PhenotypeCompatibility",
+      "signature": "(value, names=None, *, module=None, qualname=None, type=None, start=1, boundary=None)",
+      "source": "src/enter_genomics/contracts/phenotypes.py",
+      "symbol": "PhenotypeCompatibility"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.PhenotypeCompatibilityContract",
+      "signature": "(phenotype_a: 'str', unit_a: 'str', phenotype_b: 'str', unit_b: 'str', compatibility: 'PhenotypeCompatibility', rationale: 'str', bar_increment: 'int' = 0) -> None",
+      "source": "src/enter_genomics/contracts/phenotypes.py",
+      "symbol": "PhenotypeCompatibilityContract"
     },
     {
       "kind": "class",
@@ -197,10 +497,40 @@
       "namespace": "enter_genomics",
       "package": "enter-genomics",
       "public_status": "public",
+      "qualified_name": "enter_genomics.ReferenceParityStatus",
+      "signature": "(value, names=None, *, module=None, qualname=None, type=None, start=1, boundary=None)",
+      "source": "src/enter_genomics/contracts/method_execution.py",
+      "symbol": "ReferenceParityStatus"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
       "qualified_name": "enter_genomics.ReplicationAccounting",
       "signature": "(n_verified_independent_cohorts: 'int', n_unique_cohort_families: 'int', n_cross_tissue_entries: 'int', n_unknown_overlap_entries: 'int', axes_observed: 'tuple[ReplicationAxis, ...]', blocked_reasons: 'tuple[str, ...]') -> None",
       "source": "src/enter_genomics/contracts/lineage.py",
       "symbol": "ReplicationAccounting"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.RepresentationSensitivityClass",
+      "signature": "(value, names=None, *, module=None, qualname=None, type=None, start=1, boundary=None)",
+      "source": "src/enter_genomics/atlas/observation_certificate.py",
+      "symbol": "RepresentationSensitivityClass"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.ScientificCompanionV2",
+      "signature": "(records: 'list[GroundedEvidenceRecord]' = <factory>, edges: 'list[ConnectionEdge]' = <factory>, problems: 'list[ScientificProblem]' = <factory>, conjectures: 'list[dict[str, Any]]' = <factory>, formulas: 'dict[str, dict[str, Any]]' = <factory>) -> None",
+      "source": "src/enter_genomics/companion/companion_v2.py",
+      "symbol": "ScientificCompanionV2"
     },
     {
       "kind": "class",
@@ -217,10 +547,30 @@
       "namespace": "enter_genomics",
       "package": "enter-genomics",
       "public_status": "public",
+      "qualified_name": "enter_genomics.ScientificProblem",
+      "signature": "(problem_id: 'str', question: 'str', status: 'str', open_obligations: 'tuple[str, ...]', related_studies: 'tuple[str, ...]') -> None",
+      "source": "src/enter_genomics/companion/companion_v2.py",
+      "symbol": "ScientificProblem"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
       "qualified_name": "enter_genomics.ScientificResultV3",
       "signature": "(result_id: 'str', study_id: 'str', hypothesis_id: 'str', engine: 'str', method_id: 'str', method_version: 'str', estimand: 'str', value: 'Any', uncertainty: 'Uncertainty | None', observation_state: 'ObservationState', identification_state: 'IdentificationState', validation_state: 'ValidationState', implementation_kind: 'ImplementationKind', assumption_ids: 'tuple[str, ...]' = (), evidence_ids: 'tuple[str, ...]' = (), witness_ids: 'tuple[str, ...]' = (), obligation_ids: 'tuple[str, ...]' = (), provenance_id: 'str' = '', experimental: 'bool' = False, bar_increment: 'int' = 0) -> None",
       "source": "src/enter_genomics/contracts/results.py",
       "symbol": "ScientificResultV3"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.SevenLedgerSuite",
+      "signature": "(data: 'list[dict[str, Any]]' = <factory>, execution: 'list[dict[str, Any]]' = <factory>, statistical: 'list[dict[str, Any]]' = <factory>, identification: 'list[dict[str, Any]]' = <factory>, independence: 'list[dict[str, Any]]' = <factory>, validation: 'list[dict[str, Any]]' = <factory>, claims: 'list[dict[str, Any]]' = <factory>, subledgers: 'dict[str, list[dict[str, Any]]]' = <factory>) -> None",
+      "source": "src/enter_genomics/evidence/ledgers.py",
+      "symbol": "SevenLedgerSuite"
     },
     {
       "kind": "class",
@@ -241,6 +591,16 @@
       "signature": "(output_dir: 'Path', plan_digest: 'str', bundle_data: 'dict[str, Any]') -> None",
       "source": "src/enter_genomics/api/study.py",
       "symbol": "StudyResult"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.TemporalDesignKind",
+      "signature": "(value, names=None, *, module=None, qualname=None, type=None, start=1, boundary=None)",
+      "source": "src/enter_genomics/atlas/observation_certificate.py",
+      "symbol": "TemporalDesignKind"
     },
     {
       "kind": "class",
@@ -283,6 +643,46 @@
       "symbol": "account_independent_replications"
     },
     {
+      "kind": "function",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.align_signed_ld_matrix",
+      "signature": "(R: 'np.ndarray', orientation_signs: 'Sequence[int]') -> 'np.ndarray'",
+      "source": "src/enter_genomics/algorithms/cross_ancestry.py",
+      "symbol": "align_signed_ld_matrix"
+    },
+    {
+      "kind": "function",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.audit_handoff_payload",
+      "signature": "(payload: 'Mapping[str, Any]') -> 'None'",
+      "source": "src/enter_genomics/governance/claim_compiler.py",
+      "symbol": "audit_handoff_payload"
+    },
+    {
+      "kind": "function",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.audit_molecular_distinguishability",
+      "signature": "(B_x: 'np.ndarray', *, condition_threshold: 'float' = 15.0) -> 'MolecularDistinguishabilityAudit'",
+      "source": "src/enter_genomics/algorithms/molecular_resolution.py",
+      "symbol": "audit_molecular_distinguishability"
+    },
+    {
+      "kind": "function",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.build_study_083_companion",
+      "signature": "() -> 'ScientificCompanionV2'",
+      "source": "src/enter_genomics/companion/companion_v2.py",
+      "symbol": "build_study_083_companion"
+    },
+    {
       "kind": "constant_or_object",
       "namespace": "enter_genomics",
       "package": "enter-genomics",
@@ -303,6 +703,26 @@
       "symbol": "coloc"
     },
     {
+      "kind": "function",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.compile_claim",
+      "signature": "(*, claim_text: 'str', requested_level: 'ClaimLevel', supported_evidence: 'Sequence[str]', unresolved_obligations: 'Sequence[str]', permitted_statement: 'str', prohibited_statement: 'str', computational_only: 'bool' = True, independent_replication_confirmed: 'bool' = False, unique_mediator_resolved: 'bool' = False) -> 'ClaimCompilationResult'",
+      "source": "src/enter_genomics/governance/claim_compiler.py",
+      "symbol": "compile_claim"
+    },
+    {
+      "kind": "function",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.compute_content_cache_key",
+      "signature": "(*, source_digest: 'str', dataset_release: 'str', schema_version: 'str', genome_build: 'str', parameters: 'Mapping[str, Any]', software_version: 'str') -> 'str'",
+      "source": "src/enter_genomics/data/acquisition.py",
+      "symbol": "compute_content_cache_key"
+    },
+    {
       "kind": "constant_or_object",
       "namespace": "enter_genomics",
       "package": "enter-genomics",
@@ -311,6 +731,36 @@
       "signature": null,
       "source": null,
       "symbol": "core"
+    },
+    {
+      "kind": "function",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.correlated_composite_stouffer",
+      "signature": "(z_scores: 'Sequence[float]', weights: 'Sequence[float]', sigma_z: 'np.ndarray') -> 'Lifted[float]'",
+      "source": "src/enter_genomics/algorithms/cross_ancestry.py",
+      "symbol": "correlated_composite_stouffer"
+    },
+    {
+      "kind": "function",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.detect_html_masquerade",
+      "signature": "(raw_bytes: 'bytes') -> 'bool'",
+      "source": "src/enter_genomics/data/acquisition.py",
+      "symbol": "detect_html_masquerade"
+    },
+    {
+      "kind": "function",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.deterministic_shared_variants",
+      "signature": "(eur_variants: 'Sequence[CanonicalOrderedVariant]', eas_variants: 'Sequence[CanonicalOrderedVariant]', *, max_variants: 'int | None' = None) -> 'tuple[list[CanonicalOrderedVariant], str]'",
+      "source": "src/enter_genomics/algorithms/cross_ancestry.py",
+      "symbol": "deterministic_shared_variants"
     },
     {
       "kind": "function",
@@ -331,6 +781,46 @@
       "signature": "(claim_id: 'str', *, operator: 'LogicalOperator', component_states: 'Mapping[str, ComponentSupportState]', required_sensitivities: 'Mapping[str, ComponentSupportState] | None' = None, k: 'int' = 1, claim_ceiling: 'str' = 'ASSOCIATIVE_WITHIN_SCOPE') -> 'CompoundAdjudicationResult'",
       "source": "src/enter_genomics/governance/hypothesis_policy.py",
       "symbol": "evaluate_compound_claim"
+    },
+    {
+      "kind": "function",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.evaluate_ledger_status",
+      "signature": "(*, prerequisites_verified: 'bool', checks_executed: 'bool', violations: 'Sequence[str]' = ()) -> 'LedgerStatus'",
+      "source": "src/enter_genomics/evidence/ledgers.py",
+      "symbol": "evaluate_ledger_status"
+    },
+    {
+      "kind": "function",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.evidence_saturation_audit",
+      "signature": "(ambiguity_before: 'float', ambiguity_after: 'float', *, added_evidence_id: 'str') -> 'dict[str, Any]'",
+      "source": "src/enter_genomics/discriminate/planner.py",
+      "symbol": "evidence_saturation_audit"
+    },
+    {
+      "kind": "function",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.information_loss_audit",
+      "signature": "(stage_counts: 'Mapping[str, int]') -> 'dict[str, Any]'",
+      "source": "src/enter_genomics/discriminate/planner.py",
+      "symbol": "information_loss_audit"
+    },
+    {
+      "kind": "function",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.issue_execution_certificate",
+      "signature": "(*, requested_method: 'str', executed_method: 'str', implementation_kind: 'ImplementationKind', implementation_version: 'str', reference_method: 'str', inputs: 'Mapping[str, Any]', parameters: 'Mapping[str, Any]', code_identity: 'str', reference_parity: 'ReferenceParityStatus' = <ReferenceParityStatus.NOT_EVALUATED: 'NOT_EVALUATED'>, fallback_used: 'bool' = False, fallback_reason: 'str | None' = None, convergence_status: 'ConvergenceStatus' = <ConvergenceStatus.UNKNOWN: 'UNKNOWN'>, claim_ceiling: 'str | None' = None) -> 'MethodExecutionCertificate'",
+      "source": "src/enter_genomics/contracts/method_execution.py",
+      "symbol": "issue_execution_certificate"
     },
     {
       "kind": "constant_or_object",
@@ -367,10 +857,30 @@
       "namespace": "enter_genomics",
       "package": "enter-genomics",
       "public_status": "public",
+      "qualified_name": "enter_genomics.rank_next_evidence_actions",
+      "signature": "(actions: 'Sequence[CandidateFollowUpAction]') -> 'dict[str, Any]'",
+      "source": "src/enter_genomics/discriminate/planner.py",
+      "symbol": "rank_next_evidence_actions"
+    },
+    {
+      "kind": "function",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
       "qualified_name": "enter_genomics.require_bar_increment_zero",
       "signature": "(bar_increment: 'int', *, rule_id: 'str' = 'INV-001') -> 'None'",
       "source": "src/enter_genomics/contracts/guards.py",
       "symbol": "require_bar_increment_zero"
+    },
+    {
+      "kind": "function",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.require_comparable_for_meta_analysis",
+      "signature": "(contract: 'PhenotypeCompatibilityContract') -> 'None'",
+      "source": "src/enter_genomics/contracts/phenotypes.py",
+      "symbol": "require_comparable_for_meta_analysis"
     },
     {
       "kind": "function",
@@ -407,10 +917,50 @@
       "namespace": "enter_genomics",
       "package": "enter-genomics",
       "public_status": "public",
+      "qualified_name": "enter_genomics.require_truthful_method_identity",
+      "signature": "(cert: 'MethodExecutionCertificate', *, claimed_backend_label: 'str') -> 'None'",
+      "source": "src/enter_genomics/contracts/method_execution.py",
+      "symbol": "require_truthful_method_identity"
+    },
+    {
+      "kind": "function",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.resolve_competing_coloc_candidates",
+      "signature": "(*, locus: 'str', candidate_pp_h4: 'Mapping[str, float]', lead_eqtl_variants: 'Mapping[str, str]', B_x: 'np.ndarray | None' = None, pp_threshold: 'float' = 0.8) -> 'MolecularResolutionSet'",
+      "source": "src/enter_genomics/algorithms/molecular_resolution.py",
+      "symbol": "resolve_competing_coloc_candidates"
+    },
+    {
+      "kind": "function",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.resolve_geo_supplementary_files",
+      "signature": "(accession: 'str') -> 'dict[str, Any]'",
+      "source": "src/enter_genomics/data/acquisition.py",
+      "symbol": "resolve_geo_supplementary_files"
+    },
+    {
+      "kind": "function",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
       "qualified_name": "enter_genomics.resolve_validation_state",
       "signature": "(*, observed: 'bool', validation_witness: 'ValidationWitness | None' = None) -> 'ValidationState'",
       "source": "src/enter_genomics/contracts/validation_witness.py",
       "symbol": "resolve_validation_state"
+    },
+    {
+      "kind": "function",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.shared_single_signal_marginal_abf",
+      "signature": "(log_bf_eur: 'Sequence[float]', log_bf_eas: 'Sequence[float]') -> 'dict[str, Any]'",
+      "source": "src/enter_genomics/algorithms/cross_ancestry.py",
+      "symbol": "shared_single_signal_marginal_abf"
     },
     {
       "kind": "constant_or_object",
@@ -421,6 +971,26 @@
       "signature": null,
       "source": null,
       "symbol": "twas"
+    },
+    {
+      "kind": "function",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.verify_downloaded_artifact",
+      "signature": "(*, dataset_id: 'str', accession: 'str', raw_bytes: 'bytes', expected_sha256: 'str | None' = None, expected_build: 'str | None' = None, observed_build: 'str | None' = None, expected_columns: 'Sequence[str]' = (), observed_columns: 'Sequence[str]' = (), dataset_release: 'str' = '1.0', schema_version: 'str' = '4.0', software_version: 'str' = '0.4.0') -> 'AcquisitionRecord'",
+      "source": "src/enter_genomics/data/acquisition.py",
+      "symbol": "verify_downloaded_artifact"
+    },
+    {
+      "kind": "function",
+      "namespace": "enter_genomics",
+      "package": "enter-genomics",
+      "public_status": "public",
+      "qualified_name": "enter_genomics.verify_gate_evidence_artifact",
+      "signature": "(artifact: 'Mapping[str, Any]', *, artifact_file: 'Path | None' = None, expected_commit: 'str | None' = None) -> 'GateArtifactVerification'",
+      "source": "src/enter_genomics/governance/artifact_audit.py",
+      "symbol": "verify_gate_evidence_artifact"
     },
     {
       "kind": "class",
@@ -9391,6 +9961,236 @@
       "signature": "(obj: 'Any') -> 'PredictionWeightSet'",
       "source": "src/enter_genomics/contracts/shield/prediction.py",
       "symbol": "validate_prs_not_twas_weight"
+    },
+    {
+      "kind": "constant_or_object",
+      "namespace": "enter_cell",
+      "package": "enter-cell",
+      "public_status": "public",
+      "qualified_name": "enter_cell.BAR_INCREMENT",
+      "signature": null,
+      "source": null,
+      "symbol": "BAR_INCREMENT"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_cell",
+      "package": "enter-cell",
+      "public_status": "public",
+      "qualified_name": "enter_cell.CellScoringMethod",
+      "signature": "(value, names=None, *, module=None, qualname=None, type=None, start=1, boundary=None)",
+      "source": "packages/enter-cell/src/enter_cell/scoring.py",
+      "symbol": "CellScoringMethod"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_cell",
+      "package": "enter-cell",
+      "public_status": "public",
+      "qualified_name": "enter_cell.ClusterVarianceKind",
+      "signature": "(value, names=None, *, module=None, qualname=None, type=None, start=1, boundary=None)",
+      "source": "packages/enter-cell/src/enter_cell/inference.py",
+      "symbol": "ClusterVarianceKind"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_cell",
+      "package": "enter-cell",
+      "public_status": "public",
+      "qualified_name": "enter_cell.ClusteredOLSResult",
+      "signature": "(beta: 'tuple[float, ...]', se: 'tuple[float, ...]', t_stat: 'tuple[float, ...]', p_value: 'tuple[float, ...]', vcov: 'tuple[tuple[float, ...], ...]', variance_kind: 'ClusterVarianceKind', n_observations: 'int', n_independent_donors: 'int', df: 'float', bar_increment: 'int' = 0) -> None",
+      "source": "packages/enter-cell/src/enter_cell/inference.py",
+      "symbol": "ClusteredOLSResult"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_cell",
+      "package": "enter-cell",
+      "public_status": "public",
+      "qualified_name": "enter_cell.GeneUniverseCertificate",
+      "signature": "(panel_name: 'str', scoring_method: 'CellScoringMethod', n_gwas_genes: 'int', n_assayed_genes: 'int', n_matched_genes: 'int', n_retained_genes: 'int', weighted_coverage: 'float', background_universe_size: 'int', coverage_adequate: 'bool', min_weighted_coverage: 'float', bar_increment: 'int' = 0) -> None",
+      "source": "packages/enter-cell/src/enter_cell/scoring.py",
+      "symbol": "GeneUniverseCertificate"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_cell",
+      "package": "enter-cell",
+      "public_status": "public",
+      "qualified_name": "enter_cell.PairedDonorContrastResult",
+      "signature": "(group_a: 'str', group_b: 'str', n_paired_donors: 'int', mean_delta: 'float', se_delta: 'float', t_stat: 'float', p_value: 'float', bar_increment: 'int' = 0) -> None",
+      "source": "packages/enter-cell/src/enter_cell/inference.py",
+      "symbol": "PairedDonorContrastResult"
+    },
+    {
+      "kind": "constant_or_object",
+      "namespace": "enter_cell",
+      "package": "enter-cell",
+      "public_status": "public",
+      "qualified_name": "enter_cell.__version__",
+      "signature": null,
+      "source": null,
+      "symbol": "__version__"
+    },
+    {
+      "kind": "function",
+      "namespace": "enter_cell",
+      "package": "enter-cell",
+      "public_status": "public",
+      "qualified_name": "enter_cell.compute_gene_universe_certificate",
+      "signature": "(*, panel_name: 'str', scoring_method: 'CellScoringMethod', target_gene_weights: 'Mapping[str, float]', assayed_genes: 'Sequence[str]', retained_genes: 'Sequence[str] | None' = None, min_weighted_coverage: 'float' = 0.5) -> 'GeneUniverseCertificate'",
+      "source": "packages/enter-cell/src/enter_cell/scoring.py",
+      "symbol": "compute_gene_universe_certificate"
+    },
+    {
+      "kind": "function",
+      "namespace": "enter_cell",
+      "package": "enter-cell",
+      "public_status": "public",
+      "qualified_name": "enter_cell.donor_clustered_ols",
+      "signature": "(X: 'np.ndarray', y: 'np.ndarray', donor_ids: 'Sequence[Any]', *, variance_kind: 'ClusterVarianceKind' = <ClusterVarianceKind.CR2: 'CR2'>) -> 'ClusteredOLSResult'",
+      "source": "packages/enter-cell/src/enter_cell/inference.py",
+      "symbol": "donor_clustered_ols"
+    },
+    {
+      "kind": "function",
+      "namespace": "enter_cell",
+      "package": "enter-cell",
+      "public_status": "public",
+      "qualified_name": "enter_cell.leave_one_locus_out_genes",
+      "signature": "(gene_coords: 'Mapping[str, tuple[str, int, int]]', *, chrom: 'str', window_start: 'int', window_end: 'int') -> 'tuple[list[str], list[str]]'",
+      "source": "packages/enter-cell/src/enter_cell/scoring.py",
+      "symbol": "leave_one_locus_out_genes"
+    },
+    {
+      "kind": "function",
+      "namespace": "enter_cell",
+      "package": "enter-cell",
+      "public_status": "public",
+      "qualified_name": "enter_cell.paired_donor_contrast",
+      "signature": "(scores_a: 'Mapping[str, float]', scores_b: 'Mapping[str, float]', *, group_a: 'str' = 'group_a', group_b: 'str' = 'group_b') -> 'PairedDonorContrastResult'",
+      "source": "packages/enter-cell/src/enter_cell/inference.py",
+      "symbol": "paired_donor_contrast"
+    },
+    {
+      "kind": "constant_or_object",
+      "namespace": "enter_spatial",
+      "package": "enter-spatial",
+      "public_status": "public",
+      "qualified_name": "enter_spatial.BAR_INCREMENT",
+      "signature": null,
+      "source": null,
+      "symbol": "BAR_INCREMENT"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_spatial",
+      "package": "enter-spatial",
+      "public_status": "public",
+      "qualified_name": "enter_spatial.NeuropathologyBridgeResult",
+      "signature": "(n_expression_donors: 'int', n_pathology_donors: 'int', n_matched_donors: 'int', matched_donor_ids: 'tuple[str, ...]', pathology_contributed_to_cps: 'bool', independent_pathology_validation: 'bool', status: 'str', bar_increment: 'int' = 0) -> None",
+      "source": "packages/enter-spatial/src/enter_spatial/coverage.py",
+      "symbol": "NeuropathologyBridgeResult"
+    },
+    {
+      "kind": "constant_or_object",
+      "namespace": "enter_spatial",
+      "package": "enter-spatial",
+      "public_status": "public",
+      "qualified_name": "enter_spatial.PERMUTATION_BUDGETS",
+      "signature": null,
+      "source": null,
+      "symbol": "PERMUTATION_BUDGETS"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_spatial",
+      "package": "enter-spatial",
+      "public_status": "public",
+      "qualified_name": "enter_spatial.SpatialAbsenceReason",
+      "signature": "(value, names=None, *, module=None, qualname=None, type=None, start=1, boundary=None)",
+      "source": "packages/enter-spatial/src/enter_spatial/coverage.py",
+      "symbol": "SpatialAbsenceReason"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_spatial",
+      "package": "enter-spatial",
+      "public_status": "public",
+      "qualified_name": "enter_spatial.SpatialCoverageCertificate",
+      "signature": "(platform: 'str', raw_cells: 'int', retained_cells: 'int', n_donors: 'int', n_sections: 'int', retained_layers: 'tuple[str, ...]', missing_layers: 'tuple[str, ...]', feature_statuses: 'Mapping[str, str]', bar_increment: 'int' = 0) -> None",
+      "source": "packages/enter-spatial/src/enter_spatial/coverage.py",
+      "symbol": "SpatialCoverageCertificate"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_spatial",
+      "package": "enter-spatial",
+      "public_status": "public",
+      "qualified_name": "enter_spatial.SpatialNullKind",
+      "signature": "(value, names=None, *, module=None, qualname=None, type=None, start=1, boundary=None)",
+      "source": "packages/enter-spatial/src/enter_spatial/nulls.py",
+      "symbol": "SpatialNullKind"
+    },
+    {
+      "kind": "class",
+      "namespace": "enter_spatial",
+      "package": "enter-spatial",
+      "public_status": "public",
+      "qualified_name": "enter_spatial.SpatialNullResult",
+      "signature": "(null_kind: 'SpatialNullKind', observed_stat: 'float', n_permutations: 'int', p_value: 'float', p_min_resolution: 'float', bar_increment: 'int' = 0) -> None",
+      "source": "packages/enter-spatial/src/enter_spatial/nulls.py",
+      "symbol": "SpatialNullResult"
+    },
+    {
+      "kind": "constant_or_object",
+      "namespace": "enter_spatial",
+      "package": "enter-spatial",
+      "public_status": "public",
+      "qualified_name": "enter_spatial.__version__",
+      "signature": null,
+      "source": null,
+      "symbol": "__version__"
+    },
+    {
+      "kind": "function",
+      "namespace": "enter_spatial",
+      "package": "enter-spatial",
+      "public_status": "public",
+      "qualified_name": "enter_spatial.audit_neuropathology_bridge",
+      "signature": "(expression_donor_ids: 'Sequence[str]', pathology_donor_ids: 'Sequence[str]', *, pathology_contributed_to_cps: 'bool' = False) -> 'NeuropathologyBridgeResult'",
+      "source": "packages/enter-spatial/src/enter_spatial/coverage.py",
+      "symbol": "audit_neuropathology_bridge"
+    },
+    {
+      "kind": "function",
+      "namespace": "enter_spatial",
+      "package": "enter-spatial",
+      "public_status": "public",
+      "qualified_name": "enter_spatial.classify_spatial_feature_status",
+      "signature": "(feature_name: 'str', *, assay_available: 'bool', panel_features: 'Sequence[str]', observed_nonzero_count: 'int | None' = None) -> 'SpatialAbsenceReason'",
+      "source": "packages/enter-spatial/src/enter_spatial/coverage.py",
+      "symbol": "classify_spatial_feature_status"
+    },
+    {
+      "kind": "function",
+      "namespace": "enter_spatial",
+      "package": "enter-spatial",
+      "public_status": "public",
+      "qualified_name": "enter_spatial.layer_restricted_permutation_test",
+      "signature": "(values_a: 'Sequence[float]', values_b: 'Sequence[float]', layer_labels: 'Sequence[str]', *, n_permutations: 'int' = 999, seed: 'int' = 20261218) -> 'SpatialNullResult'",
+      "source": "packages/enter-spatial/src/enter_spatial/nulls.py",
+      "symbol": "layer_restricted_permutation_test"
+    },
+    {
+      "kind": "function",
+      "namespace": "enter_spatial",
+      "package": "enter-spatial",
+      "public_status": "public",
+      "qualified_name": "enter_spatial.minimum_empirical_p",
+      "signature": "(n_permutations: 'int') -> 'float'",
+      "source": "packages/enter-spatial/src/enter_spatial/nulls.py",
+      "symbol": "minimum_empirical_p"
     }
   ]
 }

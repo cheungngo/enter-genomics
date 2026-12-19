@@ -31,3 +31,7 @@ This index organizes the multi-resolution documentation system for humans and LL
 - **Status & audit:** [Implementation Status](implementation-status.md), [Known Limitations](known-limitations.md), [Glossary](glossary.md), [FAQ](faq.md), [Documentation Policy](documentation-policy.md), [Baseline Audit](audit/documentation-baseline.md)
 
 - [ENTER-SHIELD Research Initiative](research/shield/index.md) (`SHIELD-R1`–`SHIELD-R8`, `enter-prs` v0.1.0, experimental)
+
+## Scientific validation (`ENTER-VALIDATE`)
+
+- **Validation hub:** [Overview](validation/index.md), [Executive Summary](validation/executive-summary.md), [Validation Status Dashboard](validation/validation-status.md), [Validation Dimensions (V1–V5)](validation/validation-dimensions.md), [Validation Gates (VAL-01–VAL-16)](validation/validation-gates.md), [Studies Catalogue (EV-101–EV-404)](validation/studies/index.md), [Engine Cards](validation/engines/index.md), [Historical Pilot](validation/reports/historical-pilot.md), [Negative Findings](validation/reports/negative-findings.md), [Reproducibility](validation/reproducibility.md), [Publication Policy](validation/publication-policy.md).

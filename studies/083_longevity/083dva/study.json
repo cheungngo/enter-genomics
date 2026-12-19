@@ -1,0 +1,16 @@
+{
+  "study_id": "083DvA",
+  "axis": "AXIS_VASCULAR_7Q22",
+  "mode": "empirical_benchmark_manifest",
+  "engines": [
+    "enter-twas",
+    "enter-coloc",
+    "enter-fmap"
+  ],
+  "open_obligations": [
+    "CCDC71L_vs_PRKAR2B",
+    "NMNAT2_predictor_identity"
+  ],
+  "claim_ceiling": "PRIORITIZED_MOLECULAR_CANDIDATE",
+  "bar_increment": 0
+}

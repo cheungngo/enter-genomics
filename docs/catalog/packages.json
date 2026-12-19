@@ -125,6 +125,34 @@
       "readme": "packages/enter-prs/README.md",
       "target_coordinated_version": "0.1.0",
       "version": "0.1.0"
+    },
+    {
+      "component_type": "scientific_engine",
+      "display_name": "ENTER-CELL",
+      "distribution_name": "enter-cell",
+      "domain": "Donor-aware single-cell and pseudobulk genomics with genuine CR2 inference and gene-universe certificates",
+      "id": "ENG-CELL",
+      "installed_version": "0.1.0",
+      "legacy_sis": "4.0-target",
+      "namespace": "enter_cell",
+      "path": "packages/enter-cell",
+      "readme": "packages/enter-cell/README.md",
+      "target_coordinated_version": "0.1.0",
+      "version": "0.1.0"
+    },
+    {
+      "component_type": "scientific_engine",
+      "display_name": "ENTER-SPATIAL",
+      "distribution_name": "enter-spatial",
+      "domain": "Spatial transcriptomics coverage certificates, competing spatial null models, and neuropathology bridges",
+      "id": "ENG-SPATIAL",
+      "installed_version": "0.1.0",
+      "legacy_sis": "4.0-target",
+      "namespace": "enter_spatial",
+      "path": "packages/enter-spatial",
+      "readme": "packages/enter-spatial/README.md",
+      "target_coordinated_version": "0.1.0",
+      "version": "0.1.0"
     }
   ],
   "schema_version": "1.0.0"

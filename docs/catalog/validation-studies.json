@@ -1,0 +1,528 @@
+{
+  "schema_version": "1.0",
+  "snapshot_id": "ev-2.0.0-4d9f5b2ef2-baseline",
+  "validator_commit": "4d9f5b2ef2ce5531098372b3760517e6eb701e34",
+  "principal_study_count": 20,
+  "principal_studies": [
+    {
+      "study_id": "EV-101",
+      "title": "Real-LD Observational Equivalence",
+      "slug": "EV-101_ld_equivalence",
+      "mode": "empirical",
+      "genome_build": "GRCh38",
+      "target_capability": "FMAP-R1",
+      "priority": "P0",
+      "datasets": [
+        "1000G_30X",
+        "1000G_PHASE3"
+      ],
+      "registration_status": "PREREGISTERED",
+      "execution_status": "NOT_VERIFIED",
+      "empirical_completion": false,
+      "target_revision_verified": false,
+      "independent_reproduction": "NOT_VERIFIED",
+      "scientific_claim_status": "NOT_EVALUATED",
+      "doc_path": "docs/validation/studies/EV-101.md",
+      "source_path": "studies/enter_validate/EV-101_ld_equivalence/study.json",
+      "bar_increment": 0
+    },
+    {
+      "study_id": "EV-102",
+      "title": "Cross-Population Resolution and Identification Refinement",
+      "slug": "EV-102_population_resolution",
+      "mode": "empirical",
+      "genome_build": "GRCh38",
+      "target_capability": "FMAP-R1 / ENTER-DISCRIMINATE",
+      "priority": "P0",
+      "datasets": [
+        "1000G_PHASE3"
+      ],
+      "registration_status": "PREREGISTERED",
+      "execution_status": "NOT_VERIFIED",
+      "empirical_completion": false,
+      "target_revision_verified": false,
+      "independent_reproduction": "NOT_VERIFIED",
+      "scientific_claim_status": "NOT_EVALUATED",
+      "doc_path": "docs/validation/studies/EV-102.md",
+      "source_path": "studies/enter_validate/EV-102_population_resolution/study.json",
+      "bar_increment": 0
+    },
+    {
+      "study_id": "EV-103",
+      "title": "Numerical Quarantine Using Empirical LD Matrices",
+      "slug": "EV-103_numerical_quarantine",
+      "mode": "empirical",
+      "genome_build": "GRCh38",
+      "target_capability": "FMAP-R2",
+      "priority": "P0",
+      "datasets": [
+        "1000G_30X",
+        "1000G_PHASE3"
+      ],
+      "registration_status": "PREREGISTERED",
+      "execution_status": "NOT_VERIFIED",
+      "empirical_completion": false,
+      "target_revision_verified": false,
+      "independent_reproduction": "NOT_VERIFIED",
+      "scientific_claim_status": "NOT_EVALUATED",
+      "doc_path": "docs/validation/studies/EV-103.md",
+      "source_path": "studies/enter_validate/EV-103_numerical_quarantine/study.json",
+      "bar_increment": 0
+    },
+    {
+      "study_id": "EV-104",
+      "title": "Reference-Panel Mismatch",
+      "slug": "EV-104_reference_mismatch",
+      "mode": "empirical",
+      "genome_build": "GRCh38",
+      "target_capability": "FMAP-R2 / SHIELD-R4",
+      "priority": "P0",
+      "datasets": [
+        "1000G_30X",
+        "1000G_PHASE3",
+        "GEUVADIS"
+      ],
+      "registration_status": "PREREGISTERED",
+      "execution_status": "NOT_VERIFIED",
+      "empirical_completion": false,
+      "target_revision_verified": false,
+      "independent_reproduction": "NOT_VERIFIED",
+      "scientific_claim_status": "NOT_EVALUATED",
+      "doc_path": "docs/validation/studies/EV-104.md",
+      "source_path": "studies/enter_validate/EV-104_reference_mismatch/study.json",
+      "bar_increment": 0
+    },
+    {
+      "study_id": "EV-105",
+      "title": "Missingness-Honest Molecular Evidence",
+      "slug": "EV-105_molecular_missingness",
+      "mode": "empirical",
+      "genome_build": "GRCh38",
+      "target_capability": "FMAP-R3",
+      "priority": "P0",
+      "datasets": [
+        "EQTL_CATALOGUE_R8",
+        "GTEX_V8_PUBLIC_SUMSTATS"
+      ],
+      "registration_status": "PREREGISTERED",
+      "execution_status": "NOT_VERIFIED",
+      "empirical_completion": false,
+      "target_revision_verified": false,
+      "independent_reproduction": "NOT_VERIFIED",
+      "scientific_claim_status": "NOT_EVALUATED",
+      "doc_path": "docs/validation/studies/EV-105.md",
+      "source_path": "studies/enter_validate/EV-105_molecular_missingness/study.json",
+      "bar_increment": 0
+    },
+    {
+      "study_id": "EV-106",
+      "title": "Molecular Prediction Equivalence",
+      "slug": "EV-106_molecular_equivalence",
+      "mode": "empirical",
+      "genome_build": "GRCh38",
+      "target_capability": "FMAP-R3 / ENTER-TWAS / ENTER-COLOC",
+      "priority": "P1",
+      "datasets": [
+        "GEUVADIS"
+      ],
+      "registration_status": "PREREGISTERED",
+      "execution_status": "NOT_VERIFIED",
+      "empirical_completion": false,
+      "target_revision_verified": false,
+      "independent_reproduction": "NOT_VERIFIED",
+      "scientific_claim_status": "NOT_EVALUATED",
+      "doc_path": "docs/validation/studies/EV-106.md",
+      "source_path": "studies/enter_validate/EV-106_molecular_equivalence/study.json",
+      "bar_increment": 0
+    },
+    {
+      "study_id": "EV-107",
+      "title": "ENTER-Cert Empirical Claim Certification",
+      "slug": "EV-107_claim_certification",
+      "mode": "empirical",
+      "genome_build": "GRCh38",
+      "target_capability": "FMAP-R4",
+      "priority": "P0",
+      "datasets": [
+        "1000G_PHASE3",
+        "EQTL_CATALOGUE_R8",
+        "GWAS_CATALOG_SUMSTATS"
+      ],
+      "registration_status": "PREREGISTERED",
+      "execution_status": "NOT_VERIFIED",
+      "empirical_completion": false,
+      "target_revision_verified": false,
+      "independent_reproduction": "NOT_VERIFIED",
+      "scientific_claim_status": "NOT_EVALUATED",
+      "doc_path": "docs/validation/studies/EV-107.md",
+      "source_path": "studies/enter_validate/EV-107_claim_certification/study.json",
+      "bar_increment": 0
+    },
+    {
+      "study_id": "EV-108",
+      "title": "Empirical Fine-Mapping Reproduction",
+      "slug": "EV-108_finemapping_reproduction",
+      "mode": "empirical",
+      "genome_build": "GRCh38",
+      "target_capability": "ENTER-FMAP",
+      "priority": "P1",
+      "datasets": [
+        "EQTL_CATALOGUE_FINEMAP",
+        "EQTL_CATALOGUE_R8"
+      ],
+      "registration_status": "PREREGISTERED",
+      "execution_status": "NOT_VERIFIED",
+      "empirical_completion": false,
+      "target_revision_verified": false,
+      "independent_reproduction": "NOT_VERIFIED",
+      "scientific_claim_status": "NOT_EVALUATED",
+      "doc_path": "docs/validation/studies/EV-108.md",
+      "source_path": "studies/enter_validate/EV-108_finemapping_reproduction/study.json",
+      "bar_increment": 0
+    },
+    {
+      "study_id": "EV-201",
+      "title": "Directional Polygenic Score Transfer",
+      "slug": "EV-201_directional_transfer",
+      "mode": "empirical",
+      "genome_build": "GRCh38",
+      "target_capability": "SHIELD-R3",
+      "priority": "P0",
+      "datasets": [
+        "1000G_30X",
+        "1000G_PHASE3",
+        "PGS_CATALOG_SCORES"
+      ],
+      "registration_status": "PREREGISTERED",
+      "execution_status": "NOT_VERIFIED",
+      "empirical_completion": false,
+      "target_revision_verified": false,
+      "independent_reproduction": "NOT_VERIFIED",
+      "scientific_claim_status": "NOT_EVALUATED",
+      "doc_path": "docs/validation/studies/EV-201.md",
+      "source_path": "studies/enter_validate/EV-201_directional_transfer/study.json",
+      "bar_increment": 0
+    },
+    {
+      "study_id": "EV-202",
+      "title": "Bounded-Loss Distributional Shift",
+      "slug": "EV-202_transfer_bounds",
+      "mode": "empirical",
+      "genome_build": "GRCh38",
+      "target_capability": "SHIELD-R3 / SHIELD-R6",
+      "priority": "P0",
+      "datasets": [
+        "1000G_PHASE3",
+        "GEUVADIS",
+        "PGS_CATALOG_SCORES"
+      ],
+      "registration_status": "PREREGISTERED",
+      "execution_status": "NOT_VERIFIED",
+      "empirical_completion": false,
+      "target_revision_verified": false,
+      "independent_reproduction": "NOT_VERIFIED",
+      "scientific_claim_status": "NOT_EVALUATED",
+      "doc_path": "docs/validation/studies/EV-202.md",
+      "source_path": "studies/enter_validate/EV-202_transfer_bounds/study.json",
+      "bar_increment": 0
+    },
+    {
+      "study_id": "EV-203",
+      "title": "Polygenic Ensemble Identifiability",
+      "slug": "EV-203_ensemble_geometry",
+      "mode": "empirical",
+      "genome_build": "GRCh38",
+      "target_capability": "ENTER-PRS",
+      "priority": "P0",
+      "datasets": [
+        "1000G_PHASE3",
+        "PGS_CATALOG_SCORES"
+      ],
+      "registration_status": "PREREGISTERED",
+      "execution_status": "NOT_VERIFIED",
+      "empirical_completion": false,
+      "target_revision_verified": false,
+      "independent_reproduction": "NOT_VERIFIED",
+      "scientific_claim_status": "NOT_EVALUATED",
+      "doc_path": "docs/validation/studies/EV-203.md",
+      "source_path": "studies/enter_validate/EV-203_ensemble_geometry/study.json",
+      "bar_increment": 0
+    },
+    {
+      "study_id": "EV-204",
+      "title": "Published PRS Performance Transportability",
+      "slug": "EV-204_pgs_performance",
+      "mode": "empirical",
+      "genome_build": "GRCh38",
+      "target_capability": "ENTER-PRS",
+      "priority": "P1",
+      "datasets": [
+        "PGS_CATALOG_EVALUATIONS",
+        "PGS_CATALOG_SCORES"
+      ],
+      "registration_status": "PREREGISTERED",
+      "execution_status": "NOT_VERIFIED",
+      "empirical_completion": false,
+      "target_revision_verified": false,
+      "independent_reproduction": "NOT_VERIFIED",
+      "scientific_claim_status": "NOT_EVALUATED",
+      "doc_path": "docs/validation/studies/EV-204.md",
+      "source_path": "studies/enter_validate/EV-204_pgs_performance/study.json",
+      "bar_increment": 0
+    },
+    {
+      "study_id": "EV-301",
+      "title": "Local Genetic Correlation Reliability",
+      "slug": "EV-301_local_correlation",
+      "mode": "empirical",
+      "genome_build": "GRCh38",
+      "target_capability": "SHIELD-R1",
+      "priority": "P1",
+      "datasets": [
+        "1000G_PHASE3",
+        "GWAS_CATALOG_SUMSTATS"
+      ],
+      "registration_status": "PREREGISTERED",
+      "execution_status": "NOT_VERIFIED",
+      "empirical_completion": false,
+      "target_revision_verified": false,
+      "independent_reproduction": "NOT_VERIFIED",
+      "scientific_claim_status": "NOT_EVALUATED",
+      "doc_path": "docs/validation/studies/EV-301.md",
+      "source_path": "studies/enter_validate/EV-301_local_correlation/study.json",
+      "bar_increment": 0
+    },
+    {
+      "study_id": "EV-302",
+      "title": "Evidence Network Dependence",
+      "slug": "EV-302_network_dependence",
+      "mode": "empirical",
+      "genome_build": "GRCh38",
+      "target_capability": "SHIELD-R2 / SHIELD-R7",
+      "priority": "P1",
+      "datasets": [
+        "EQTL_CATALOGUE_R8",
+        "GTEX_V8_PUBLIC_SUMSTATS",
+        "GWAS_CATALOG_SUMSTATS",
+        "PGS_CATALOG_EVALUATIONS"
+      ],
+      "registration_status": "PREREGISTERED",
+      "execution_status": "NOT_VERIFIED",
+      "empirical_completion": false,
+      "target_revision_verified": false,
+      "independent_reproduction": "NOT_VERIFIED",
+      "scientific_claim_status": "NOT_EVALUATED",
+      "doc_path": "docs/validation/studies/EV-302.md",
+      "source_path": "studies/enter_validate/EV-302_network_dependence/study.json",
+      "bar_increment": 0
+    },
+    {
+      "study_id": "EV-303",
+      "title": "Fine-Mapping Edge Reliability",
+      "slug": "EV-303_edge_reliability",
+      "mode": "empirical",
+      "genome_build": "GRCh38",
+      "target_capability": "SHIELD-R4",
+      "priority": "P1",
+      "datasets": [
+        "1000G_PHASE3",
+        "EQTL_CATALOGUE_R8",
+        "GEUVADIS"
+      ],
+      "registration_status": "PREREGISTERED",
+      "execution_status": "NOT_VERIFIED",
+      "empirical_completion": false,
+      "target_revision_verified": false,
+      "independent_reproduction": "NOT_VERIFIED",
+      "scientific_claim_status": "NOT_EVALUATED",
+      "doc_path": "docs/validation/studies/EV-303.md",
+      "source_path": "studies/enter_validate/EV-303_edge_reliability/study.json",
+      "bar_increment": 0
+    },
+    {
+      "study_id": "EV-304",
+      "title": "Spectral and Transfer Certification",
+      "slug": "EV-304_spectral_certification",
+      "mode": "empirical",
+      "genome_build": "GRCh38",
+      "target_capability": "SHIELD-R5 / SHIELD-R6",
+      "priority": "P0",
+      "datasets": [
+        "1000G_PHASE3",
+        "GEUVADIS",
+        "PGS_CATALOG_SCORES"
+      ],
+      "registration_status": "PREREGISTERED",
+      "execution_status": "NOT_VERIFIED",
+      "empirical_completion": false,
+      "target_revision_verified": false,
+      "independent_reproduction": "NOT_VERIFIED",
+      "scientific_claim_status": "NOT_EVALUATED",
+      "doc_path": "docs/validation/studies/EV-304.md",
+      "source_path": "studies/enter_validate/EV-304_spectral_certification/study.json",
+      "bar_increment": 0
+    },
+    {
+      "study_id": "EV-401",
+      "title": "Public Lipid Genomics Benchmark",
+      "slug": "EV-401_lipid_genomics",
+      "mode": "empirical",
+      "genome_build": "GRCh38",
+      "target_capability": "All engines",
+      "priority": "P1",
+      "datasets": [
+        "1000G_PHASE3",
+        "EQTL_CATALOGUE_R8",
+        "GTEX_V8_PUBLIC_SUMSTATS",
+        "GWAS_CATALOG_SUMSTATS",
+        "PGS_CATALOG_SCORES"
+      ],
+      "registration_status": "PREREGISTERED",
+      "execution_status": "NOT_VERIFIED",
+      "empirical_completion": false,
+      "target_revision_verified": false,
+      "independent_reproduction": "NOT_VERIFIED",
+      "scientific_claim_status": "NOT_EVALUATED",
+      "doc_path": "docs/validation/studies/EV-401.md",
+      "source_path": "studies/enter_validate/EV-401_lipid_genomics/study.json",
+      "bar_increment": 0
+    },
+    {
+      "study_id": "EV-402",
+      "title": "Public Hematological Genomics Benchmark",
+      "slug": "EV-402_blood_genomics",
+      "mode": "empirical",
+      "genome_build": "GRCh38",
+      "target_capability": "All engines",
+      "priority": "P1",
+      "datasets": [
+        "1000G_PHASE3",
+        "EQTL_CATALOGUE_R8",
+        "GEUVADIS",
+        "GWAS_CATALOG_SUMSTATS"
+      ],
+      "registration_status": "PREREGISTERED",
+      "execution_status": "NOT_VERIFIED",
+      "empirical_completion": false,
+      "target_revision_verified": false,
+      "independent_reproduction": "NOT_VERIFIED",
+      "scientific_claim_status": "NOT_EVALUATED",
+      "doc_path": "docs/validation/studies/EV-402.md",
+      "source_path": "studies/enter_validate/EV-402_blood_genomics/study.json",
+      "bar_increment": 0
+    },
+    {
+      "study_id": "EV-403",
+      "title": "ENTER-DISCRIMINATE and ENTER-EVIDENCE",
+      "slug": "EV-403_evidence_discrimination",
+      "mode": "empirical",
+      "genome_build": "GRCh38",
+      "target_capability": "DISC-R1..R14 / EV-R1..R12",
+      "priority": "P0",
+      "datasets": [
+        "EQTL_CATALOGUE_R8",
+        "GWAS_CATALOG_SUMSTATS",
+        "PGS_CATALOG_EVALUATIONS"
+      ],
+      "registration_status": "PREREGISTERED",
+      "execution_status": "NOT_VERIFIED",
+      "empirical_completion": false,
+      "target_revision_verified": false,
+      "independent_reproduction": "NOT_VERIFIED",
+      "scientific_claim_status": "NOT_EVALUATED",
+      "doc_path": "docs/validation/studies/EV-403.md",
+      "source_path": "studies/enter_validate/EV-403_evidence_discrimination/study.json",
+      "bar_increment": 0
+    },
+    {
+      "study_id": "EV-404",
+      "title": "Scientific Governance Challenge",
+      "slug": "EV-404_governance",
+      "mode": "empirical",
+      "genome_build": "GRCh38",
+      "target_capability": "VERIFY / LINEAGE / SHIELD-Governance / Gates A-P / ADR-005",
+      "priority": "P0",
+      "datasets": [
+        "1000G_PHASE3",
+        "EQTL_CATALOGUE_R8",
+        "GWAS_CATALOG_HARMONISATION"
+      ],
+      "registration_status": "PREREGISTERED",
+      "execution_status": "NOT_VERIFIED",
+      "empirical_completion": false,
+      "target_revision_verified": false,
+      "independent_reproduction": "NOT_VERIFIED",
+      "scientific_claim_status": "NOT_EVALUATED",
+      "doc_path": "docs/validation/studies/EV-404.md",
+      "source_path": "studies/enter_validate/EV-404_governance/study.json",
+      "bar_increment": 0
+    }
+  ],
+  "planned_expansion_studies": [
+    {
+      "study_id": "EV-501",
+      "status": "PLANNED",
+      "counted_as_principal": false
+    },
+    {
+      "study_id": "EV-502",
+      "status": "PLANNED",
+      "counted_as_principal": false
+    },
+    {
+      "study_id": "EV-503",
+      "status": "PLANNED",
+      "counted_as_principal": false
+    },
+    {
+      "study_id": "EV-504",
+      "status": "PLANNED",
+      "counted_as_principal": false
+    },
+    {
+      "study_id": "EV-505",
+      "status": "PLANNED",
+      "counted_as_principal": false
+    },
+    {
+      "study_id": "EV-506",
+      "status": "PLANNED",
+      "counted_as_principal": false
+    },
+    {
+      "study_id": "EV-507",
+      "status": "PLANNED",
+      "counted_as_principal": false
+    },
+    {
+      "study_id": "EV-508",
+      "status": "PLANNED",
+      "counted_as_principal": false
+    },
+    {
+      "study_id": "EV-509",
+      "status": "PLANNED",
+      "counted_as_principal": false
+    },
+    {
+      "study_id": "EV-510",
+      "status": "PLANNED",
+      "counted_as_principal": false
+    }
+  ],
+  "meta_validation": {
+    "programme_id": "EV-700",
+    "challenges": [
+      "EV-701",
+      "EV-702",
+      "EV-703",
+      "EV-704",
+      "EV-705",
+      "EV-706",
+      "EV-707",
+      "EV-708"
+    ],
+    "counted_as_empirical_genomic_datasets": false
+  },
+  "bar_increment": 0
+}

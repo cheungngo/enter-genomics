@@ -25,3 +25,8 @@ Machine-readable equivalent: `docs/catalog/limitations.json`.
 - **LIM-004 — YAML manifests require PyYAML:** JSON manifests use Python standard-library `json`; `.yaml`/`.yml` manifests require installing `pyyaml` (`pip install -e ".[dev]"`).
 - **LIM-005 — Lazy facades require installed domain packages:** Accessing `enter_genomics.ldsc` (or other facades) without installing the engine raises `CapabilityUnavailableError`.
 - **LIM-006 — Legacy engines target ENTER-SIS 2.0/2.1:** Platform orchestration bridges engines to ENTER-SIS 3.0 until coordinated minor releases listed in `compatibility.toml` complete.
+
+## External scientific validation gaps (`ENTER-VALIDATE`)
+
+- Version-bound empirical validation against `enter-genomics 0.4.0` is not yet complete (`TARGET_REVISION_UNVERIFIED`); see [Validation Limitations](validation/validation-limitations.md), [Negative Findings](validation/reports/negative-findings.md), and [Unresolved Obligations](validation/reports/unresolved-obligations.md).
+- `enter-cell` and `enter-spatial` (`0.1.0`) do not yet have registered study coverage in `enter-validate/registries/validation/engine_coverage.toml` (`NF-004`).

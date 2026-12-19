@@ -26,6 +26,16 @@
       "path": "src/enter_genomics/algorithms/consensus_and_capacity.py"
     },
     {
+      "module": "enter_genomics.algorithms.cross_ancestry",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/algorithms/cross_ancestry.py"
+    },
+    {
+      "module": "enter_genomics.algorithms.molecular_resolution",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/algorithms/molecular_resolution.py"
+    },
+    {
       "module": "enter_genomics.algorithms.resolution_and_geometry",
       "package": "enter-genomics",
       "path": "src/enter_genomics/algorithms/resolution_and_geometry.py"
@@ -56,6 +66,11 @@
       "path": "src/enter_genomics/atlas/audits.py"
     },
     {
+      "module": "enter_genomics.atlas.observation_certificate",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/atlas/observation_certificate.py"
+    },
+    {
       "module": "enter_genomics.atlas.reporting",
       "package": "enter-genomics",
       "path": "src/enter_genomics/atlas/reporting.py"
@@ -84,6 +99,11 @@
       "module": "enter_genomics.companion.companion",
       "package": "enter-genomics",
       "path": "src/enter_genomics/companion/companion.py"
+    },
+    {
+      "module": "enter_genomics.companion.companion_v2",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/companion/companion_v2.py"
     },
     {
       "module": "enter_genomics.contracts",
@@ -156,6 +176,11 @@
       "path": "src/enter_genomics/contracts/guards.py"
     },
     {
+      "module": "enter_genomics.contracts.handoff",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/contracts/handoff.py"
+    },
+    {
       "module": "enter_genomics.contracts.identification_conditions",
       "package": "enter-genomics",
       "path": "src/enter_genomics/contracts/identification_conditions.py"
@@ -166,6 +191,11 @@
       "path": "src/enter_genomics/contracts/lineage.py"
     },
     {
+      "module": "enter_genomics.contracts.method_execution",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/contracts/method_execution.py"
+    },
+    {
       "module": "enter_genomics.contracts.missingness",
       "package": "enter-genomics",
       "path": "src/enter_genomics/contracts/missingness.py"
@@ -174,6 +204,11 @@
       "module": "enter_genomics.contracts.molecular",
       "package": "enter-genomics",
       "path": "src/enter_genomics/contracts/molecular.py"
+    },
+    {
+      "module": "enter_genomics.contracts.phenotypes",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/contracts/phenotypes.py"
     },
     {
       "module": "enter_genomics.contracts.resolution",
@@ -241,6 +276,11 @@
       "path": "src/enter_genomics/data/__init__.py"
     },
     {
+      "module": "enter_genomics.data.acquisition",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/data/acquisition.py"
+    },
+    {
       "module": "enter_genomics.data.cache",
       "package": "enter-genomics",
       "path": "src/enter_genomics/data/cache.py"
@@ -291,6 +331,11 @@
       "path": "src/enter_genomics/discriminate/diagnostics.py"
     },
     {
+      "module": "enter_genomics.discriminate.planner",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/discriminate/planner.py"
+    },
+    {
       "module": "enter_genomics.evidence",
       "package": "enter-genomics",
       "path": "src/enter_genomics/evidence/__init__.py"
@@ -319,6 +364,11 @@
       "module": "enter_genomics.evidence.graph",
       "package": "enter-genomics",
       "path": "src/enter_genomics/evidence/graph.py"
+    },
+    {
+      "module": "enter_genomics.evidence.independence",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/evidence/independence.py"
     },
     {
       "module": "enter_genomics.evidence.integrity",
@@ -384,6 +434,16 @@
       "module": "enter_genomics.governance",
       "package": "enter-genomics",
       "path": "src/enter_genomics/governance/__init__.py"
+    },
+    {
+      "module": "enter_genomics.governance.artifact_audit",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/governance/artifact_audit.py"
+    },
+    {
+      "module": "enter_genomics.governance.claim_compiler",
+      "package": "enter-genomics",
+      "path": "src/enter_genomics/governance/claim_compiler.py"
     },
     {
       "module": "enter_genomics.governance.errata",

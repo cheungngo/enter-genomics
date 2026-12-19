@@ -91,3 +91,7 @@ See `docs/KNOWN_LIMITATIONS.md`, `docs/RELEASE_CRITERIA.md`, `docs/ADR-001-enter
 
 ## ENTER-SHIELD Network & Experimental Namespace
 - `enter_magma.network` (`SHIELD-R7: Network-Cert`) and `enter_magma.network.experimental.cutcert_plexus` (`SHIELD-R2: CutCert-Plexus`, ADR-005 quarantined, `BAR_INCREMENT = 0`).
+
+## External scientific validation
+
+External validation obligations and non-collapsed `V1`–`V5` status for `enter-magma` are documented in [`docs/validation/engines/enter-magma.md`](../../docs/validation/engines/enter-magma.md) and the root [Scientific Validation Status Dashboard](../../docs/validation/validation-status.md). Registered study coverage is not a blanket pass (`BAR_INCREMENT = 0`).

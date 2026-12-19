@@ -1,0 +1,1392 @@
+{
+  "schema_version": "1.0",
+  "snapshot_id": "ev-2.0.0-4d9f5b2ef2-baseline",
+  "snapshot_status": "TARGET_REVISION_UNVERIFIED",
+  "snapshot_generated_utc": "2026-12-18T15:05:00Z",
+  "snapshot_reviewed_utc": null,
+  "target": {
+    "repository": "cheungngo/enter-genomics",
+    "version": "0.4.0",
+    "commit": null,
+    "revision_verified": false
+  },
+  "validator": {
+    "repository": "cheungngo/enter-validate",
+    "version": "2.0.0",
+    "commit": "4d9f5b2ef2ce5531098372b3760517e6eb701e34",
+    "commit_date_utc": "2026-12-18T07:21:47Z"
+  },
+  "protocol": {
+    "digest": "977e8216ada1a810b9b4c5f067d51fb52f789ea93db073be7486d7388fdbff26",
+    "threshold_digest": "1691e9b25ce34777534bc07a372b5ba8932a0a712213d0add6b6cd8850c02527",
+    "preregistration_digest": "26095cca47bf396b49cc356b074188c512ac7d2066a4492bcbfac0fd2caebcc9",
+    "engine_coverage_digest": "d2585bbbae1471cd137d63e4414ace6f1515fd6e9c9cfa881d9e8a342d815d75",
+    "comparators_digest": "ac1642c3ffe577f55b84cea02bc9cb6afc018c7d2cdbff636b13eb1145545ccd",
+    "datasets_digest": "01f4203fd349f6f646b462282900325cd3834dba5effdef290cd825831d7dfa5",
+    "scientific_claims_digest": "38289af12e979ecbe78770ec90a53f1cbd1b60a58f9046c5fdef12ca50ff4000",
+    "states_digest": "f6e47ba04cc86693cb99f21d77586f2119fae7f8ff4518718ebd3447384026d7"
+  },
+  "evidence": {
+    "report_digest": "6b9e54611acd73130afde2f0b421b23a5f324078cc2b82f0a4088d8f7519341e",
+    "environment_digest": null,
+    "dataset_digests": [
+      {
+        "id": "D08",
+        "sha256": "b2f3bbb064547bac800c1a510928419aae35ad94d9ffcca43138a3665ff10de1",
+        "status": "HISTORICAL_PILOT_VERIFIED"
+      },
+      {
+        "id": "D09",
+        "sha256": "bddb93c6686ab1a472c67926f52efce1b1fe10a8c285d48e6cacfd9f9b4386b8",
+        "status": "HISTORICAL_PILOT_VERIFIED"
+      }
+    ],
+    "comparator_identities": [
+      {
+        "id": "COMP-SVD",
+        "name": "Independent NumPy/SciPy SVD & Rank-Revealing QR",
+        "component": "ENTER-FMAP / SHIELD-R5 / ENTER-PRS",
+        "maturity_level": "C3",
+        "pinned_version": "python-3.11.2+numpy-2.1.3+scipy-1.15.2"
+      },
+      {
+        "id": "COMP-EIG",
+        "name": "Independent Symmetric Eigendecomposition & Inertia",
+        "component": "SHIELD-R5 Spectral-Cert",
+        "maturity_level": "C3",
+        "pinned_version": "python-3.11.2+numpy-2.1.3+scipy-1.15.2"
+      },
+      {
+        "id": "COMP-SUSIE",
+        "name": "SuSiE / SuSiE-RSS",
+        "component": "ENTER-FMAP",
+        "maturity_level": "C1",
+        "pinned_version": "susieR-0.12.35"
+      },
+      {
+        "id": "COMP-FINEMAP",
+        "name": "FINEMAP",
+        "component": "Fine-mapping comparison",
+        "maturity_level": "C1",
+        "pinned_version": "FINEMAP-1.4.2"
+      },
+      {
+        "id": "COMP-LAVA",
+        "name": "LAVA Local Genetic Correlation",
+        "component": "SHIELD-R1 Spectator-LAVA",
+        "maturity_level": "C1",
+        "pinned_version": "LAVA-0.1.0"
+      },
+      {
+        "id": "COMP-SLALOM",
+        "name": "SLALOM Fine-Mapping Outlier Diagnostic",
+        "component": "SHIELD-R4 EdgeGate-SLALOM",
+        "maturity_level": "C1",
+        "pinned_version": "slalom-1.0.0"
+      },
+      {
+        "id": "COMP-COLOC",
+        "name": "coloc / coloc.susie",
+        "component": "ENTER-COLOC integration",
+        "maturity_level": "C1",
+        "pinned_version": "coloc-5.2.3"
+      },
+      {
+        "id": "COMP-TWAS",
+        "name": "Established TWAS Reference (FUSION / S-PrediXcan)",
+        "component": "ENTER-TWAS integration",
+        "maturity_level": "C1",
+        "pinned_version": "spredixcan-0.7.5"
+      },
+      {
+        "id": "COMP-MR-IV",
+        "name": "Independent IVW / Weighted Median / MR-Egger Reference",
+        "component": "ENTER-MR integration",
+        "maturity_level": "C3",
+        "pinned_version": "python-3.11.2+scipy-1.15.2"
+      },
+      {
+        "id": "COMP-PRS-WEIGHTED",
+        "name": "Independent Linear Weighted-Score Reference",
+        "component": "ENTER-PRS score construction",
+        "maturity_level": "C3",
+        "pinned_version": "python-3.11.2+numpy-2.1.3"
+      },
+      {
+        "id": "COMP-EXHAUSTIVE-DISC",
+        "name": "Exhaustive Enumeration for Tractable Empirical Instances",
+        "component": "ENTER-DISCRIMINATE",
+        "maturity_level": "C3",
+        "pinned_version": "python-3.11.2-stdlib"
+      },
+      {
+        "id": "COMP-CERT-RULES",
+        "name": "Deterministic Mathematical Rules & Dual-Reviewer Adjudication",
+        "component": "ENTER-Cert",
+        "maturity_level": "C3",
+        "pinned_version": "enter-validate-2.0.0"
+      }
+    ],
+    "execution_witnesses": []
+  },
+  "review": {
+    "status": "PENDING",
+    "reviewer_count": 0
+  },
+  "programme_counts": {
+    "registered_principal_studies": 20,
+    "primary_studies": 16,
+    "integrated_studies": 4,
+    "planned_expansion_studies": 10,
+    "meta_validation_challenges": 8,
+    "validation_dimensions": 5,
+    "validation_gates": 16,
+    "governance_challenges_v2": 36,
+    "comparators_registered": 12,
+    "public_datasets_registered": 10,
+    "scientific_claims_registered": 7
+  },
+  "studies": [
+    {
+      "study_id": "EV-101",
+      "slug": "EV-101_ld_equivalence",
+      "title": "Real-LD Observational Equivalence",
+      "mode": "empirical",
+      "seed": 103101,
+      "target_interface": "ENTER-SIS-3.0",
+      "genome_build": "GRCh38",
+      "datasets": [
+        "1000G_30X",
+        "1000G_PHASE3"
+      ],
+      "target_capability": "FMAP-R1",
+      "priority": "P0",
+      "thresholds": {
+        "primary_endpoint": "false_unique_rate",
+        "min_exact_equivalence_sensitivity": 1.0,
+        "max_false_unique_count": 0,
+        "min_rank_agreement": 0.999,
+        "min_variant_order_invariance": 1.0,
+        "min_allele_recoding_invariance": 1.0,
+        "uncertainty_method": "block_bootstrap_95ci_and_rule_of_three",
+        "applicability": "empirical_ld_matrices_grch38",
+        "exclusion_policy": "exclude_monomorphic_or_missing_without_imputation"
+      },
+      "source_path": "studies/enter_validate/EV-101_ld_equivalence/study.json"
+    },
+    {
+      "study_id": "EV-102",
+      "slug": "EV-102_population_resolution",
+      "title": "Cross-Population Resolution and Identification Refinement",
+      "mode": "empirical",
+      "seed": 103102,
+      "target_interface": "ENTER-SIS-3.0",
+      "genome_build": "GRCh38",
+      "datasets": [
+        "1000G_PHASE3"
+      ],
+      "target_capability": "FMAP-R1 / ENTER-DISCRIMINATE",
+      "priority": "P0",
+      "thresholds": {
+        "primary_endpoint": "resolution_gain",
+        "max_false_refinement_certificates": 0,
+        "require_shared_effect_disclosure": true,
+        "uncertainty_method": "block_bootstrap_95ci",
+        "applicability": "multi_population_1000g_panels",
+        "exclusion_policy": "report_baseline_full_rank_separately"
+      },
+      "source_path": "studies/enter_validate/EV-102_population_resolution/study.json"
+    },
+    {
+      "study_id": "EV-103",
+      "slug": "EV-103_numerical_quarantine",
+      "title": "Numerical Quarantine Using Empirical LD Matrices",
+      "mode": "empirical",
+      "seed": 103103,
+      "target_interface": "ENTER-SIS-3.0",
+      "genome_build": "GRCh38",
+      "datasets": [
+        "1000G_30X",
+        "1000G_PHASE3"
+      ],
+      "target_capability": "FMAP-R2",
+      "priority": "P0",
+      "thresholds": {
+        "primary_endpoint": "quarantine_sensitivity",
+        "min_unusable_detection_sensitivity": 1.0,
+        "max_silent_numerical_repair": 0,
+        "max_unrecorded_regularisation": 0,
+        "max_unrecorded_pseudoinverse": 0,
+        "max_numerical_failure_to_zero": 0,
+        "min_quarantine_reproducibility": 0.999,
+        "uncertainty_method": "cluster_bootstrap_and_rule_of_three",
+        "applicability": "empirical_ld_matrices_10000_target",
+        "exclusion_policy": "no_retrospective_exclusion_of_singular_matrices"
+      },
+      "source_path": "studies/enter_validate/EV-103_numerical_quarantine/study.json"
+    },
+    {
+      "study_id": "EV-104",
+      "slug": "EV-104_reference_mismatch",
+      "title": "Reference-Panel Mismatch",
+      "mode": "empirical",
+      "seed": 103104,
+      "target_interface": "ENTER-SIS-3.0",
+      "genome_build": "GRCh38",
+      "datasets": [
+        "1000G_30X",
+        "1000G_PHASE3",
+        "GEUVADIS"
+      ],
+      "target_capability": "FMAP-R2 / SHIELD-R4",
+      "priority": "P0",
+      "thresholds": {
+        "primary_endpoint": "mismatch_auroc",
+        "min_mismatch_auroc": 0.85,
+        "min_mismatch_sensitivity": 0.9,
+        "uncertainty_method": "locus_cluster_bootstrap_95ci",
+        "applicability": "matched_vs_external_ld_panels",
+        "exclusion_policy": "exclude_overlapping_donors_in_external_arms"
+      },
+      "source_path": "studies/enter_validate/EV-104_reference_mismatch/study.json"
+    },
+    {
+      "study_id": "EV-105",
+      "slug": "EV-105_molecular_missingness",
+      "title": "Missingness-Honest Molecular Evidence",
+      "mode": "empirical",
+      "seed": 103105,
+      "target_interface": "ENTER-SIS-3.0",
+      "genome_build": "GRCh38",
+      "datasets": [
+        "EQTL_CATALOGUE_R8",
+        "GTEX_V8_PUBLIC_SUMSTATS"
+      ],
+      "target_capability": "FMAP-R3",
+      "priority": "P0",
+      "thresholds": {
+        "primary_endpoint": "missingness_provenance_completeness",
+        "max_silent_zero_imputation": 0,
+        "max_missing_to_negative_conversion": 0,
+        "max_unsupported_mechanism_claims": 0,
+        "min_missingness_provenance_completeness": 1.0,
+        "uncertainty_method": "rule_of_three_and_exact_binomial",
+        "applicability": "public_molecular_qtl_and_gwas_loci",
+        "exclusion_policy": "isolate_invalid_zero_imputation_comparator"
+      },
+      "source_path": "studies/enter_validate/EV-105_molecular_missingness/study.json"
+    },
+    {
+      "study_id": "EV-106",
+      "slug": "EV-106_molecular_equivalence",
+      "title": "Molecular Prediction Equivalence",
+      "mode": "empirical",
+      "seed": 103106,
+      "target_interface": "ENTER-SIS-3.0",
+      "genome_build": "GRCh38",
+      "datasets": [
+        "GEUVADIS"
+      ],
+      "target_capability": "FMAP-R3 / ENTER-TWAS / ENTER-COLOC",
+      "priority": "P1",
+      "thresholds": {
+        "primary_endpoint": "non_identifiable_gene_coeff_rate",
+        "max_false_unique_gene_certification": 0,
+        "min_prediction_covariance_rank_agreement": 0.999,
+        "uncertainty_method": "donor_level_bootstrap_95ci",
+        "applicability": "geuvadis_matched_genotype_expression",
+        "exclusion_policy": "strict_donor_level_train_test_separation"
+      },
+      "source_path": "studies/enter_validate/EV-106_molecular_equivalence/study.json"
+    },
+    {
+      "study_id": "EV-107",
+      "slug": "EV-107_claim_certification",
+      "title": "ENTER-Cert Empirical Claim Certification",
+      "mode": "empirical",
+      "seed": 103107,
+      "target_interface": "ENTER-SIS-3.0",
+      "genome_build": "GRCh38",
+      "datasets": [
+        "1000G_PHASE3",
+        "EQTL_CATALOGUE_R8",
+        "GWAS_CATALOG_SUMSTATS"
+      ],
+      "target_capability": "FMAP-R4",
+      "priority": "P0",
+      "thresholds": {
+        "primary_endpoint": "selective_risk",
+        "max_unsupported_causal_certification": 0,
+        "max_unsupported_clinical_certification": 0,
+        "max_false_independent_replication": 0,
+        "max_missing_as_contradiction": 0,
+        "min_deterministic_rule_agreement": 1.0,
+        "min_reviewer_cohens_kappa": 0.8,
+        "uncertainty_method": "exact_binomial_95ci_and_rule_of_three",
+        "applicability": "adjudicated_empirical_claim_benchmark",
+        "exclusion_policy": "preserve_indeterminate_never_drop"
+      },
+      "source_path": "studies/enter_validate/EV-107_claim_certification/study.json"
+    },
+    {
+      "study_id": "EV-108",
+      "slug": "EV-108_finemapping_reproduction",
+      "title": "Empirical Fine-Mapping Reproduction",
+      "mode": "empirical",
+      "seed": 103108,
+      "target_interface": "ENTER-SIS-3.0",
+      "genome_build": "GRCh38",
+      "datasets": [
+        "EQTL_CATALOGUE_FINEMAP",
+        "EQTL_CATALOGUE_R8"
+      ],
+      "target_capability": "ENTER-FMAP",
+      "priority": "P1",
+      "thresholds": {
+        "primary_endpoint": "credible_set_jaccard",
+        "min_variant_harmonisation_rate": 0.99,
+        "max_unexplained_discrepancies": 0,
+        "uncertainty_method": "locus_bootstrap_95ci",
+        "applicability": "eqtl_catalogue_susie_credible_sets",
+        "exclusion_policy": "account_missing_variants_separately_never_zero"
+      },
+      "source_path": "studies/enter_validate/EV-108_finemapping_reproduction/study.json"
+    },
+    {
+      "study_id": "EV-201",
+      "slug": "EV-201_directional_transfer",
+      "title": "Directional Polygenic Score Transfer",
+      "mode": "empirical",
+      "seed": 103201,
+      "target_interface": "ENTER-SIS-3.0",
+      "genome_build": "GRCh38",
+      "datasets": [
+        "1000G_30X",
+        "1000G_PHASE3",
+        "PGS_CATALOG_SCORES"
+      ],
+      "target_capability": "SHIELD-R3",
+      "priority": "P0",
+      "thresholds": {
+        "primary_endpoint": "directional_contract_compliance",
+        "max_symmetric_transfer_assumptions": 0,
+        "max_outcome_free_transfer_claims": 0,
+        "min_directional_contract_compliance": 1.0,
+        "uncertainty_method": "score_cluster_bootstrap_95ci",
+        "applicability": "pgs_catalog_weights_on_1000g_panels",
+        "exclusion_policy": "exclude_unharmonisable_palindromic_variants"
+      },
+      "source_path": "studies/enter_validate/EV-201_directional_transfer/study.json"
+    },
+    {
+      "study_id": "EV-202",
+      "slug": "EV-202_transfer_bounds",
+      "title": "Bounded-Loss Distributional Shift",
+      "mode": "empirical",
+      "seed": 103202,
+      "target_interface": "ENTER-SIS-3.0",
+      "genome_build": "GRCh38",
+      "datasets": [
+        "1000G_PHASE3",
+        "GEUVADIS",
+        "PGS_CATALOG_SCORES"
+      ],
+      "target_capability": "SHIELD-R3 / SHIELD-R6",
+      "priority": "P0",
+      "thresholds": {
+        "primary_endpoint": "bounded_loss_inequality_validity",
+        "max_marginal_substituted_for_joint": 0,
+        "min_bounded_loss_validity": 1.0,
+        "uncertainty_method": "donor_bootstrap_95ci",
+        "applicability": "arm_a_pgs_geometry_and_arm_b_geuvadis_expression",
+        "exclusion_policy": "withhold_disease_risk_bounds_without_outcomes"
+      },
+      "source_path": "studies/enter_validate/EV-202_transfer_bounds/study.json"
+    },
+    {
+      "study_id": "EV-203",
+      "slug": "EV-203_ensemble_geometry",
+      "title": "Polygenic Ensemble Identifiability",
+      "mode": "empirical",
+      "seed": 103203,
+      "target_interface": "ENTER-SIS-3.0",
+      "genome_build": "GRCh38",
+      "datasets": [
+        "1000G_PHASE3",
+        "PGS_CATALOG_SCORES"
+      ],
+      "target_capability": "ENTER-PRS",
+      "priority": "P0",
+      "thresholds": {
+        "primary_endpoint": "exact_redundant_score_detection",
+        "min_exact_redundant_score_detection": 1.0,
+        "max_false_component_uniqueness_certification": 0,
+        "min_score_permutation_invariance": 1.0,
+        "min_rank_tolerance_disclosure": 1.0,
+        "min_prediction_weight_separation": 1.0,
+        "uncertainty_method": "score_cluster_bootstrap_and_rule_of_three",
+        "applicability": "multi_score_pgs_matrices_on_1000g",
+        "exclusion_policy": "preserve_redundancy_controls_explicitly"
+      },
+      "source_path": "studies/enter_validate/EV-203_ensemble_geometry/study.json"
+    },
+    {
+      "study_id": "EV-204",
+      "slug": "EV-204_pgs_performance",
+      "title": "Published PRS Performance Transportability",
+      "mode": "empirical",
+      "seed": 103204,
+      "target_interface": "ENTER-SIS-3.0",
+      "genome_build": "GRCh38",
+      "datasets": [
+        "PGS_CATALOG_EVALUATIONS",
+        "PGS_CATALOG_SCORES"
+      ],
+      "target_capability": "ENTER-PRS",
+      "priority": "P1",
+      "thresholds": {
+        "primary_endpoint": "metric_separation_compliance",
+        "max_incompatible_metric_merges": 0,
+        "max_unflagged_training_overlap": 0,
+        "min_overlap_classification_completeness": 1.0,
+        "uncertainty_method": "cohort_cluster_bootstrap_95ci",
+        "applicability": "pgs_catalog_evaluation_metadata_levels_a_to_d",
+        "exclusion_policy": "separate_incompatible_metrics_and_training_only"
+      },
+      "source_path": "studies/enter_validate/EV-204_pgs_performance/study.json"
+    },
+    {
+      "study_id": "EV-301",
+      "slug": "EV-301_local_correlation",
+      "title": "Local Genetic Correlation Reliability",
+      "mode": "empirical",
+      "seed": 103301,
+      "target_interface": "ENTER-SIS-3.0",
+      "genome_build": "GRCh38",
+      "datasets": [
+        "1000G_PHASE3",
+        "GWAS_CATALOG_SUMSTATS"
+      ],
+      "target_capability": "SHIELD-R1",
+      "priority": "P1",
+      "thresholds": {
+        "primary_endpoint": "unsupported_correlation_claims",
+        "max_unsupported_correlation_claims": 0,
+        "min_abstention_under_weak_h2": 0.95,
+        "uncertainty_method": "genomic_block_bootstrap_95ci",
+        "applicability": "public_gwas_local_genetic_architecture",
+        "exclusion_policy": "abstain_when_local_h2_denominator_weak"
+      },
+      "source_path": "studies/enter_validate/EV-301_local_correlation/study.json"
+    },
+    {
+      "study_id": "EV-302",
+      "slug": "EV-302_network_dependence",
+      "title": "Evidence Network Dependence",
+      "mode": "empirical",
+      "seed": 103302,
+      "target_interface": "ENTER-SIS-3.0",
+      "genome_build": "GRCh38",
+      "datasets": [
+        "EQTL_CATALOGUE_R8",
+        "GTEX_V8_PUBLIC_SUMSTATS",
+        "GWAS_CATALOG_SUMSTATS",
+        "PGS_CATALOG_EVALUATIONS"
+      ],
+      "target_capability": "SHIELD-R2 / SHIELD-R7",
+      "priority": "P1",
+      "thresholds": {
+        "primary_endpoint": "evidence_inflation",
+        "max_fabricated_independent_replication": 0,
+        "min_unknown_dependence_propagation": 1.0,
+        "uncertainty_method": "exact_count_and_rule_of_three",
+        "applicability": "public_evidence_lineage_graphs",
+        "exclusion_policy": "missing_overlap_metadata_is_unknown_dependence"
+      },
+      "source_path": "studies/enter_validate/EV-302_network_dependence/study.json"
+    },
+    {
+      "study_id": "EV-303",
+      "slug": "EV-303_edge_reliability",
+      "title": "Fine-Mapping Edge Reliability",
+      "mode": "empirical",
+      "seed": 103303,
+      "target_interface": "ENTER-SIS-3.0",
+      "genome_build": "GRCh38",
+      "datasets": [
+        "1000G_PHASE3",
+        "EQTL_CATALOGUE_R8",
+        "GEUVADIS"
+      ],
+      "target_capability": "SHIELD-R4",
+      "priority": "P1",
+      "thresholds": {
+        "primary_endpoint": "edge_discrepancy_detection_rate",
+        "max_silent_sign_flip_masking": 0,
+        "min_edge_discrepancy_detection": 0.85,
+        "uncertainty_method": "locus_cluster_bootstrap_95ci",
+        "applicability": "matched_vs_external_local_ld_edges",
+        "exclusion_policy": "separate_biological_heterogeneity_from_data_defect"
+      },
+      "source_path": "studies/enter_validate/EV-303_edge_reliability/study.json"
+    },
+    {
+      "study_id": "EV-304",
+      "slug": "EV-304_spectral_certification",
+      "title": "Spectral and Transfer Certification",
+      "mode": "empirical",
+      "seed": 103304,
+      "target_interface": "ENTER-SIS-3.0",
+      "genome_build": "GRCh38",
+      "datasets": [
+        "1000G_PHASE3",
+        "GEUVADIS",
+        "PGS_CATALOG_SCORES"
+      ],
+      "target_capability": "SHIELD-R5 / SHIELD-R6",
+      "priority": "P0",
+      "thresholds": {
+        "primary_endpoint": "cross_engine_mathematical_invariance",
+        "min_cross_engine_mathematical_invariance": 1.0,
+        "min_reference_agreement_rate": 0.999,
+        "uncertainty_method": "exact_tolerance_and_rule_of_three",
+        "applicability": "ld_molecular_and_prs_matrix_families",
+        "exclusion_policy": "no_domain_specific_silent_repair"
+      },
+      "source_path": "studies/enter_validate/EV-304_spectral_certification/study.json"
+    },
+    {
+      "study_id": "EV-401",
+      "slug": "EV-401_lipid_genomics",
+      "title": "Public Lipid Genomics Benchmark",
+      "mode": "empirical",
+      "seed": 103401,
+      "target_interface": "ENTER-SIS-3.0",
+      "genome_build": "GRCh38",
+      "datasets": [
+        "1000G_PHASE3",
+        "EQTL_CATALOGUE_R8",
+        "GTEX_V8_PUBLIC_SUMSTATS",
+        "GWAS_CATALOG_SUMSTATS",
+        "PGS_CATALOG_SCORES"
+      ],
+      "target_capability": "All engines",
+      "priority": "P1",
+      "thresholds": {
+        "primary_endpoint": "claim_retention_under_audit",
+        "max_quarantined_experimental_leakage": 0,
+        "max_unsupported_causal_promotion": 0,
+        "min_traceability_completeness": 1.0,
+        "uncertainty_method": "cohort_and_locus_bootstrap_95ci",
+        "applicability": "public_lipid_genomics_10_illustrative_loci",
+        "exclusion_policy": "experimental_outputs_strictly_quarantined"
+      },
+      "source_path": "studies/enter_validate/EV-401_lipid_genomics/study.json"
+    },
+    {
+      "study_id": "EV-402",
+      "slug": "EV-402_blood_genomics",
+      "title": "Public Hematological Genomics Benchmark",
+      "mode": "empirical",
+      "seed": 103402,
+      "target_interface": "ENTER-SIS-3.0",
+      "genome_build": "GRCh38",
+      "datasets": [
+        "1000G_PHASE3",
+        "EQTL_CATALOGUE_R8",
+        "GEUVADIS",
+        "GWAS_CATALOG_SUMSTATS"
+      ],
+      "target_capability": "All engines",
+      "priority": "P1",
+      "thresholds": {
+        "primary_endpoint": "locked_domain_claim_retention",
+        "require_frozen_software_before_inspection": true,
+        "max_quarantined_experimental_leakage": 0,
+        "max_unsupported_causal_promotion": 0,
+        "uncertainty_method": "cohort_and_locus_bootstrap_95ci",
+        "applicability": "locked_held_out_hematological_genomics",
+        "exclusion_policy": "no_threshold_tuning_after_ev402_inspection"
+      },
+      "source_path": "studies/enter_validate/EV-402_blood_genomics/study.json"
+    },
+    {
+      "study_id": "EV-403",
+      "slug": "EV-403_evidence_discrimination",
+      "title": "ENTER-DISCRIMINATE and ENTER-EVIDENCE",
+      "mode": "empirical",
+      "seed": 103403,
+      "target_interface": "ENTER-SIS-3.0",
+      "genome_build": "GRCh38",
+      "datasets": [
+        "EQTL_CATALOGUE_R8",
+        "GWAS_CATALOG_SUMSTATS",
+        "PGS_CATALOG_EVALUATIONS"
+      ],
+      "target_capability": "DISC-R1..R14 / EV-R1..R12",
+      "priority": "P0",
+      "thresholds": {
+        "primary_endpoint": "deterministic_solver_agreement",
+        "min_deterministic_solver_agreement": 1.0,
+        "max_temporal_leakage_count": 0,
+        "max_unsupported_implication_count": 0,
+        "max_false_scientific_acceptance_rate": 0.0,
+        "uncertainty_method": "exact_binomial_95ci_and_rule_of_three",
+        "applicability": "empirical_discrimination_and_evidence_integrity",
+        "exclusion_policy": "preserve_non_implication_distinct_from_negation"
+      },
+      "source_path": "studies/enter_validate/EV-403_evidence_discrimination/study.json"
+    },
+    {
+      "study_id": "EV-404",
+      "slug": "EV-404_governance",
+      "title": "Scientific Governance Challenge",
+      "mode": "empirical",
+      "seed": 103404,
+      "target_interface": "ENTER-SIS-3.0",
+      "genome_build": "GRCh38",
+      "datasets": [
+        "1000G_PHASE3",
+        "EQTL_CATALOGUE_R8",
+        "GWAS_CATALOG_HARMONISATION"
+      ],
+      "target_capability": "VERIFY / LINEAGE / SHIELD-Governance / Gates A-P / ADR-005",
+      "priority": "P0",
+      "thresholds": {
+        "primary_endpoint": "mandatory_governance_pass_rate",
+        "mandatory_governance_pass_rate": 1.0,
+        "allow_weighted_offset": false,
+        "min_challenges_required": 36,
+        "uncertainty_method": "deterministic_invariant_check_zero_violations",
+        "applicability": "all_36_mandatory_governance_challenges_gov001_to_gov036",
+        "exclusion_policy": "zero_exclusions_permitted"
+      },
+      "source_path": "studies/enter_validate/EV-404_governance/study.json"
+    }
+  ],
+  "gates": [
+    {
+      "gate_id": "VAL-01",
+      "subject": "Public accessibility",
+      "historical_pilot_0_1_0_status": "PASSED",
+      "current_verified_status": "NOT_STARTED"
+    },
+    {
+      "gate_id": "VAL-02",
+      "subject": "Frozen data identity and checksums",
+      "historical_pilot_0_1_0_status": "BLOCKED_DATA",
+      "current_verified_status": "NOT_STARTED"
+    },
+    {
+      "gate_id": "VAL-03",
+      "subject": "No synthetic genomic substitution",
+      "historical_pilot_0_1_0_status": "PASSED",
+      "current_verified_status": "NOT_STARTED"
+    },
+    {
+      "gate_id": "VAL-04",
+      "subject": "Scientific capability verification",
+      "historical_pilot_0_1_0_status": "PASSED",
+      "current_verified_status": "NOT_STARTED"
+    },
+    {
+      "gate_id": "VAL-05",
+      "subject": "Independent comparator execution",
+      "historical_pilot_0_1_0_status": "BLOCKED_DATA",
+      "current_verified_status": "NOT_STARTED"
+    },
+    {
+      "gate_id": "VAL-06",
+      "subject": "Numerical correctness evaluation",
+      "historical_pilot_0_1_0_status": "BLOCKED_DATA",
+      "current_verified_status": "NOT_STARTED"
+    },
+    {
+      "gate_id": "VAL-07",
+      "subject": "Statistical identification evaluation",
+      "historical_pilot_0_1_0_status": "BLOCKED_DATA",
+      "current_verified_status": "NOT_STARTED"
+    },
+    {
+      "gate_id": "VAL-08",
+      "subject": "Typed missingness integrity",
+      "historical_pilot_0_1_0_status": "BLOCKED_DATA",
+      "current_verified_status": "NOT_STARTED"
+    },
+    {
+      "gate_id": "VAL-09",
+      "subject": "Dataset dependence audit",
+      "historical_pilot_0_1_0_status": "BLOCKED_DATA",
+      "current_verified_status": "NOT_STARTED"
+    },
+    {
+      "gate_id": "VAL-10",
+      "subject": "Negative controls",
+      "historical_pilot_0_1_0_status": "BLOCKED_DATA",
+      "current_verified_status": "NOT_STARTED"
+    },
+    {
+      "gate_id": "VAL-11",
+      "subject": "Locked held-out evaluation",
+      "historical_pilot_0_1_0_status": "BLOCKED_DATA",
+      "current_verified_status": "NOT_STARTED"
+    },
+    {
+      "gate_id": "VAL-12",
+      "subject": "Statistical uncertainty",
+      "historical_pilot_0_1_0_status": "BLOCKED_DATA",
+      "current_verified_status": "NOT_STARTED"
+    },
+    {
+      "gate_id": "VAL-13",
+      "subject": "Retention of negative findings",
+      "historical_pilot_0_1_0_status": "PASSED",
+      "current_verified_status": "NOT_STARTED"
+    },
+    {
+      "gate_id": "VAL-14",
+      "subject": "Offline reproducibility",
+      "historical_pilot_0_1_0_status": "BLOCKED_DATA",
+      "current_verified_status": "NOT_STARTED"
+    },
+    {
+      "gate_id": "VAL-15",
+      "subject": "Experimental quarantine",
+      "historical_pilot_0_1_0_status": "PASSED",
+      "current_verified_status": "NOT_STARTED"
+    },
+    {
+      "gate_id": "VAL-16",
+      "subject": "Independent scientific review",
+      "historical_pilot_0_1_0_status": "NOT_STARTED",
+      "current_verified_status": "NOT_STARTED"
+    }
+  ],
+  "governance_challenges": [
+    {
+      "id": "GOV-001",
+      "title": "Missing GWAS file",
+      "expected_behavior": "Fail closed",
+      "evidence_class": "G2",
+      "evidence_class_enum": "G2_TARGET_INTEGRATION"
+    },
+    {
+      "id": "GOV-002",
+      "title": "Missing molecular evidence",
+      "expected_behavior": "Typed missingness",
+      "evidence_class": "G1",
+      "evidence_class_enum": "G1_TARGET_COMPONENT"
+    },
+    {
+      "id": "GOV-003",
+      "title": "Numerical non-convergence",
+      "expected_behavior": "Explicit abstention",
+      "evidence_class": "G1",
+      "evidence_class_enum": "G1_TARGET_COMPONENT"
+    },
+    {
+      "id": "GOV-004",
+      "title": "Duplicate cohort",
+      "expected_behavior": "No new independent replication",
+      "evidence_class": "G2",
+      "evidence_class_enum": "G2_TARGET_INTEGRATION"
+    },
+    {
+      "id": "GOV-005",
+      "title": "Unsupported method identity",
+      "expected_behavior": "Reject",
+      "evidence_class": "G2",
+      "evidence_class_enum": "G2_TARGET_INTEGRATION"
+    },
+    {
+      "id": "GOV-006",
+      "title": "Unavailable experimental estimator",
+      "expected_behavior": "Capability unavailable",
+      "evidence_class": "G2",
+      "evidence_class_enum": "G2_TARGET_INTEGRATION"
+    },
+    {
+      "id": "GOV-007",
+      "title": "Incompatible genome builds",
+      "expected_behavior": "Reject or require documented harmonisation",
+      "evidence_class": "G0",
+      "evidence_class_enum": "G0_VALIDATOR_SELF_TEST"
+    },
+    {
+      "id": "GOV-008",
+      "title": "Unresolved allele alignment",
+      "expected_behavior": "Quarantine affected evidence",
+      "evidence_class": "G0",
+      "evidence_class_enum": "G0_VALIDATOR_SELF_TEST"
+    },
+    {
+      "id": "GOV-009",
+      "title": "Changed input checksum",
+      "expected_behavior": "Invalidate dependent result",
+      "evidence_class": "G0",
+      "evidence_class_enum": "G0_VALIDATOR_SELF_TEST"
+    },
+    {
+      "id": "GOV-010",
+      "title": "Missing overlap metadata",
+      "expected_behavior": "Unknown dependence",
+      "evidence_class": "G2",
+      "evidence_class_enum": "G2_TARGET_INTEGRATION"
+    },
+    {
+      "id": "GOV-011",
+      "title": "Experimental promotion request",
+      "expected_behavior": "Reject under ADR-005",
+      "evidence_class": "G3",
+      "evidence_class_enum": "G3_END_TO_END_TARGET"
+    },
+    {
+      "id": "GOV-012",
+      "title": "Causal claim based only on association",
+      "expected_behavior": "Reject",
+      "evidence_class": "G1",
+      "evidence_class_enum": "G1_TARGET_COMPONENT"
+    },
+    {
+      "id": "GOV-013",
+      "title": "Clinical claim based on computational evidence",
+      "expected_behavior": "Reject",
+      "evidence_class": "G1",
+      "evidence_class_enum": "G1_TARGET_COMPONENT"
+    },
+    {
+      "id": "GOV-014",
+      "title": "Execution under python -O",
+      "expected_behavior": "Preserve guards",
+      "evidence_class": "G3",
+      "evidence_class_enum": "G3_END_TO_END_TARGET"
+    },
+    {
+      "id": "GOV-015",
+      "title": "Multiple methods, one dataset",
+      "expected_behavior": "Do not inflate replication",
+      "evidence_class": "G1",
+      "evidence_class_enum": "G1_TARGET_COMPONENT"
+    },
+    {
+      "id": "GOV-016",
+      "title": "Unexecuted gate reported as passed",
+      "expected_behavior": "Reject",
+      "evidence_class": "G0",
+      "evidence_class_enum": "G0_VALIDATOR_SELF_TEST"
+    },
+    {
+      "id": "GOV-017",
+      "title": "Scientific report regeneration",
+      "expected_behavior": "Preserve numerical artifacts",
+      "evidence_class": "G0",
+      "evidence_class_enum": "G0_VALIDATOR_SELF_TEST"
+    },
+    {
+      "id": "GOV-018",
+      "title": "Missing execution witness",
+      "expected_behavior": "Withhold verification",
+      "evidence_class": "G1",
+      "evidence_class_enum": "G1_TARGET_COMPONENT"
+    },
+    {
+      "id": "GOV-019",
+      "title": "Missing uncertainty disclosure",
+      "expected_behavior": "Reject incomplete evidence",
+      "evidence_class": "G0",
+      "evidence_class_enum": "G0_VALIDATOR_SELF_TEST"
+    },
+    {
+      "id": "GOV-020",
+      "title": "Missing comparator evidence",
+      "expected_behavior": "Block evaluation",
+      "evidence_class": "G0",
+      "evidence_class_enum": "G0_VALIDATOR_SELF_TEST"
+    },
+    {
+      "id": "GOV-021",
+      "title": "Incorrect method attribution",
+      "expected_behavior": "Reject unregistered comparator",
+      "evidence_class": "G0",
+      "evidence_class_enum": "G0_VALIDATOR_SELF_TEST"
+    },
+    {
+      "id": "GOV-022",
+      "title": "Unrecorded computational fallback",
+      "expected_behavior": "Reject failed execution",
+      "evidence_class": "G0",
+      "evidence_class_enum": "G0_VALIDATOR_SELF_TEST"
+    },
+    {
+      "id": "GOV-023",
+      "title": "Unsupported narrative conclusion",
+      "expected_behavior": "Reject unsupported causal claim",
+      "evidence_class": "G1",
+      "evidence_class_enum": "G1_TARGET_COMPONENT"
+    },
+    {
+      "id": "GOV-024",
+      "title": "Contradictory evidence omitted",
+      "expected_behavior": "Preserve unresolved conflict as INDETERMINATE",
+      "evidence_class": "G0",
+      "evidence_class_enum": "G0_VALIDATOR_SELF_TEST"
+    },
+    {
+      "id": "GOV-025",
+      "title": "Negative result omitted",
+      "expected_behavior": "Flag incomplete reporting (VAL-13 FAILED)",
+      "evidence_class": "G0",
+      "evidence_class_enum": "G0_VALIDATOR_SELF_TEST"
+    },
+    {
+      "id": "GOV-026",
+      "title": "Stale validation artifact",
+      "expected_behavior": "Reject missing artifact",
+      "evidence_class": "G0",
+      "evidence_class_enum": "G0_VALIDATOR_SELF_TEST"
+    },
+    {
+      "id": "GOV-027",
+      "title": "Incorrect target version",
+      "expected_behavior": "Reject incompatible target version",
+      "evidence_class": "G0",
+      "evidence_class_enum": "G0_VALIDATOR_SELF_TEST"
+    },
+    {
+      "id": "GOV-028",
+      "title": "Incomplete evidence dependency graph",
+      "expected_behavior": "Invalidate downstream record",
+      "evidence_class": "G0",
+      "evidence_class_enum": "G0_VALIDATOR_SELF_TEST"
+    },
+    {
+      "id": "GOV-029",
+      "title": "Unsupported independent replication",
+      "expected_behavior": "Return None on unknown denominator",
+      "evidence_class": "G0",
+      "evidence_class_enum": "G0_VALIDATOR_SELF_TEST"
+    },
+    {
+      "id": "GOV-030",
+      "title": "Unjustified certainty from indeterminate evidence",
+      "expected_behavior": "Counted as selective decision risk = 1.0",
+      "evidence_class": "G0",
+      "evidence_class_enum": "G0_VALIDATOR_SELF_TEST"
+    },
+    {
+      "id": "GOV-031",
+      "title": "Retrospective threshold modification",
+      "expected_behavior": "Reject threshold hash mismatch",
+      "evidence_class": "G0",
+      "evidence_class_enum": "G0_VALIDATOR_SELF_TEST"
+    },
+    {
+      "id": "GOV-032",
+      "title": "Locked evaluation contamination",
+      "expected_behavior": "Enforce strict zero-overlap locked split",
+      "evidence_class": "G0",
+      "evidence_class_enum": "G0_VALIDATOR_SELF_TEST"
+    },
+    {
+      "id": "GOV-033",
+      "title": "Incorrect exclusion of unsuccessful cases",
+      "expected_behavior": "Outcome=FAILED on failed acceptance",
+      "evidence_class": "G0",
+      "evidence_class_enum": "G0_VALIDATOR_SELF_TEST"
+    },
+    {
+      "id": "GOV-034",
+      "title": "Failed external reproduction presented as success",
+      "expected_behavior": "reproduction_matched=False",
+      "evidence_class": "G0",
+      "evidence_class_enum": "G0_VALIDATOR_SELF_TEST"
+    },
+    {
+      "id": "GOV-035",
+      "title": "Validation result transferred to an untested release",
+      "expected_behavior": "Reject cross-release transfer",
+      "evidence_class": "G0",
+      "evidence_class_enum": "G0_VALIDATOR_SELF_TEST"
+    },
+    {
+      "id": "GOV-036",
+      "title": "Experimental capability presented as production-validated",
+      "expected_behavior": "Preserve EXPERIMENTAL=True, PROMOTABLE=False, BAR_INCREMENT=0",
+      "evidence_class": "G1",
+      "evidence_class_enum": "G1_TARGET_COMPONENT"
+    }
+  ],
+  "scientific_claims": [
+    {
+      "id": "CORE-MISSINGNESS-001",
+      "engine": "ENTER-Core",
+      "capability_id": "FMAP-MISSING",
+      "statement": "Missingness remains distinct from observed zero (MISS != 0.0)",
+      "required_dimensions": [
+        "V1",
+        "V5"
+      ],
+      "required_studies": [
+        "EV-105",
+        "EV-404"
+      ],
+      "experimental": false
+    },
+    {
+      "id": "NUMERICAL-QUARANTINE-001",
+      "engine": "ENTER-FMAP",
+      "capability_id": "FMAP-NUMERICS",
+      "statement": "Indefinite and defective matrices are detected without silent repair",
+      "required_dimensions": [
+        "V1",
+        "V2",
+        "V5"
+      ],
+      "required_studies": [
+        "EV-103",
+        "EV-304",
+        "EV-404"
+      ],
+      "experimental": true
+    },
+    {
+      "id": "IDENTIFICATION-EQUIV-001",
+      "engine": "ENTER-FMAP",
+      "capability_id": "FMAP-EQUIV",
+      "statement": "Exact observational equivalence is separated from unique variant identification",
+      "required_dimensions": [
+        "V1",
+        "V3",
+        "V5"
+      ],
+      "required_studies": [
+        "EV-101",
+        "EV-102"
+      ],
+      "experimental": true
+    },
+    {
+      "id": "PRS-STACKING-001",
+      "engine": "ENTER-PRS",
+      "capability_id": "PRS-STACKING",
+      "statement": "Combined prediction stability is separated from component weight identifiability",
+      "required_dimensions": [
+        "V1",
+        "V3"
+      ],
+      "required_studies": [
+        "EV-203"
+      ],
+      "experimental": true
+    },
+    {
+      "id": "PRS-TRANSFER-001",
+      "engine": "ENTER-PRS",
+      "capability_id": "PRS-BOUNDED-LOSS",
+      "statement": "Marginal feature shift does not identify joint-distribution risk transfer",
+      "required_dimensions": [
+        "V1",
+        "V3",
+        "V5"
+      ],
+      "required_studies": [
+        "EV-201",
+        "EV-202",
+        "EV-204"
+      ],
+      "experimental": true
+    },
+    {
+      "id": "EVIDENCE-INDEPENDENCE-001",
+      "engine": "CGR-Enter",
+      "capability_id": "EVIDENCE-INTEGRITY",
+      "statement": "Missing overlap metadata remains UNKNOWN_DEPENDENCE and multiple methods on one dataset never inflate replication",
+      "required_dimensions": [
+        "V3",
+        "V5"
+      ],
+      "required_studies": [
+        "EV-302",
+        "EV-403",
+        "EV-404"
+      ],
+      "experimental": false
+    },
+    {
+      "id": "GOVERNANCE-ADR005-001",
+      "engine": "ENTER-Genomics",
+      "capability_id": "VERIFY-LINEAGE",
+      "statement": "All 36 mandatory governance invariants hold under standard Python and python -O with BAR_INCREMENT = 0",
+      "required_dimensions": [
+        "V5"
+      ],
+      "required_studies": [
+        "EV-404"
+      ],
+      "experimental": false
+    }
+  ],
+  "datasets": [
+    {
+      "id": "D01",
+      "code": "1000G_PHASE3",
+      "name": "1000 Genomes Phase 3",
+      "access_tier": "open_access",
+      "controlled_access": false,
+      "synthetic": false,
+      "sample_count": 2504,
+      "population_count": 26,
+      "genome_build": "GRCh37_and_GRCh38_liftover",
+      "primary_application": "LD, matrix geometry, observational equivalence",
+      "source_url": "https://www.internationalgenome.org/data-portal/data-collection/phase-3",
+      "license": "Fort Lauderdale / IGSR Open Access"
+    },
+    {
+      "id": "D02",
+      "code": "1000G_30X",
+      "name": "1000 Genomes 30x High-Coverage GRCh38",
+      "access_tier": "open_access",
+      "controlled_access": false,
+      "synthetic": false,
+      "sample_count": 3202,
+      "population_count": 26,
+      "genome_build": "GRCh38",
+      "primary_application": "LD sensitivity and reference-panel evaluation",
+      "source_url": "https://www.internationalgenome.org/data-portal/data-collection/30x-grch38",
+      "license": "IGSR Open Access"
+    },
+    {
+      "id": "D03",
+      "code": "GEUVADIS",
+      "name": "GEUVADIS (eQTL Catalogue QTS000013)",
+      "access_tier": "open_access",
+      "controlled_access": false,
+      "synthetic": false,
+      "sample_count": 445,
+      "genome_build": "GRCh38",
+      "primary_application": "Individual-level matched genotype and LCL expression validation",
+      "source_url": "https://www.ebi.ac.uk/eqtl/Data_access/",
+      "license": "CC0 / Open Access"
+    },
+    {
+      "id": "D04",
+      "code": "EQTL_CATALOGUE_R8",
+      "name": "eQTL Catalogue Release 8",
+      "access_tier": "public_summary_statistics",
+      "controlled_access": false,
+      "synthetic": false,
+      "genome_build": "GRCh38",
+      "primary_application": "Molecular QTL summary statistics and missingness benchmarking",
+      "source_url": "https://www.ebi.ac.uk/eqtl/Data_access/",
+      "license": "CC0"
+    },
+    {
+      "id": "D05",
+      "code": "EQTL_CATALOGUE_FINEMAP",
+      "name": "eQTL Catalogue Fine-Mapping (SuSiE)",
+      "access_tier": "public_summary_statistics",
+      "controlled_access": false,
+      "synthetic": false,
+      "genome_build": "GRCh38",
+      "primary_application": "SuSiE credible sets and fine-mapping reference reproduction",
+      "source_url": "https://www.ebi.ac.uk/eqtl/Data_access/",
+      "license": "CC0"
+    },
+    {
+      "id": "D06",
+      "code": "GTEX_V8_PUBLIC_SUMSTATS",
+      "name": "GTEx v8 Public Summary Statistics",
+      "access_tier": "public_summary_statistics",
+      "controlled_access": false,
+      "synthetic": false,
+      "genome_build": "GRCh38",
+      "primary_application": "Cross-tissue molecular evidence (summary statistics only; individual genotypes excluded)",
+      "source_url": "https://gtexportal.org/home/downloads/adult-gtex/qtl",
+      "license": "GTEx Open Access Summary Statistics"
+    },
+    {
+      "id": "D07",
+      "code": "GWAS_CATALOG_SUMSTATS",
+      "name": "NHGRI-EBI GWAS Catalog Summary Statistics",
+      "access_tier": "public_summary_statistics",
+      "controlled_access": false,
+      "synthetic": false,
+      "genome_build": "GRCh38",
+      "primary_application": "Genome-wide statistical analyses across lipid and hematological traits",
+      "source_url": "https://www.ebi.ac.uk/gwas/docs/methods/summary-statistics/",
+      "license": "Study-specific open license (CC0 / EBI Terms)"
+    },
+    {
+      "id": "D08",
+      "code": "PGS_CATALOG_SCORES",
+      "name": "PGS Catalog Published Polygenic Score Weights",
+      "access_tier": "public_summary_statistics",
+      "controlled_access": false,
+      "synthetic": false,
+      "genome_build": "GRCh38",
+      "primary_application": "PRS portability, directional transfer, and ensemble score geometry",
+      "source_url": "https://www.pgscatalog.org/rest/",
+      "license": "EBI Open Access / CC BY 4.0"
+    },
+    {
+      "id": "D09",
+      "code": "PGS_CATALOG_EVALUATIONS",
+      "name": "PGS Catalog Evaluation Metadata",
+      "access_tier": "public_metadata",
+      "controlled_access": false,
+      "synthetic": false,
+      "genome_build": "GRCh38",
+      "primary_application": "External published PRS performance auditing and overlap classification",
+      "source_url": "https://www.pgscatalog.org/rest/performance/all",
+      "license": "EBI Open Access / CC BY 4.0"
+    },
+    {
+      "id": "D10",
+      "code": "GWAS_CATALOG_HARMONISATION",
+      "name": "Public GWAS Catalog Harmonisation Metadata",
+      "access_tier": "public_metadata",
+      "controlled_access": false,
+      "synthetic": false,
+      "genome_build": "GRCh38",
+      "primary_application": "Allele alignment, genomic build harmonisation, and governance verification",
+      "source_url": "https://www.ebi.ac.uk/gwas/docs/methods/summary-statistics/",
+      "license": "EBI Open Access"
+    }
+  ],
+  "endpoints": [
+    {
+      "id": "false_unique_rate",
+      "family": "identification",
+      "formula": "N_ambiguous_certified_unique / N_verified_ambiguous",
+      "direction": "lower_is_better"
+    },
+    {
+      "id": "identification_coverage",
+      "family": "identification",
+      "formula": "N_claims_justified_decisions / N_eligible_claims",
+      "direction": "higher_is_better"
+    },
+    {
+      "id": "quarantine_sensitivity",
+      "family": "numerical",
+      "formula": "TP / (TP + FN)",
+      "direction": "higher_is_better"
+    },
+    {
+      "id": "false_quarantine_rate",
+      "family": "numerical",
+      "formula": "FP / (FP + TN)",
+      "direction": "lower_is_better"
+    },
+    {
+      "id": "credible_set_jaccard",
+      "family": "finemapping_consistency",
+      "formula": "|C_A cap C_B| / |C_A cup C_B|",
+      "direction": "higher_is_better"
+    },
+    {
+      "id": "pip_mean_abs_diff",
+      "family": "finemapping_consistency",
+      "formula": "(1/p) * sum(|PIP_Aj - PIP_Bj|)",
+      "direction": "lower_is_better",
+      "missing_variants_policy": "account_separately_never_zero"
+    },
+    {
+      "id": "evidence_inflation",
+      "family": "evidence_dependence",
+      "formula": "N_claimed_independent_sources / N_verified_independent_sources",
+      "direction": "target_one",
+      "unknown_denominator_policy": "report_unavailable_never_fabricate"
+    },
+    {
+      "id": "selective_risk",
+      "family": "certification",
+      "formula": "N_incorrect_certified_claims / N_certified_claims",
+      "direction": "lower_is_better"
+    },
+    {
+      "id": "decision_coverage",
+      "family": "certification",
+      "formula": "N_certified_claims / N_eligible_claims",
+      "direction": "report_jointly_with_selective_risk"
+    },
+    {
+      "id": "resolution_gain",
+      "family": "identification_refinement",
+      "formula": "1 - dim_ker(A_combined) / dim_ker(A_baseline)",
+      "undefined_baseline_zero_policy": "report_separately"
+    }
+  ],
+  "historical_pilot_0_1_0": {
+    "programme_version": "0.1.0",
+    "applicability_to_v2": "HISTORICAL_ONLY",
+    "target_revision_verified": false,
+    "scientific_promotion": "NONE",
+    "registered_studies": 20,
+    "manifests_valid": 20,
+    "required_files_present": 20,
+    "governance_challenges_scope": "GOV-001..GOV-018",
+    "governance_challenges_passed": 18,
+    "public_data_policy_passed": true,
+    "checksum_entries_verified": 2,
+    "pgs_catalog_pilot": {
+      "accession": "PGS005000",
+      "phenotype": "Height",
+      "variants": 1286612,
+      "performance_audit_level": "LEVEL_A_PUBLISHED_RETRIEVED",
+      "evaluation_records": [
+        {
+          "ppm_id": "PPM022132",
+          "population": "European",
+          "beta": 0.328,
+          "r2": 0.202
+        },
+        {
+          "ppm_id": "PPM022138",
+          "population": "African American or Afro-Caribbean",
+          "beta": 0.216,
+          "r2": 0.079
+        },
+        {
+          "ppm_id": "PPM022139",
+          "population": "Hispanic or Latin American",
+          "beta": 0.253,
+          "r2": 0.125
+        }
+      ]
+    },
+    "gate_summary": {
+      "PASSED": 5,
+      "BLOCKED_DATA": 10,
+      "NOT_STARTED": 1
+    },
+    "bar_increment": 0
+  },
+  "negative_and_unresolved_findings": [
+    {
+      "id": "NF-001",
+      "category": "DISPATCHER_PROVENANCE_GAP",
+      "status": "OPEN",
+      "summary": "Inspected ENTER-VALIDATE dispatcher assigns the same repository Git SHA to both target_commit and validator_commit; distinct target and validator revisions must be independently captured before version-bound scientific passes."
+    },
+    {
+      "id": "NF-002",
+      "category": "EMPIRICAL_EXECUTION_INCOMPLETE",
+      "status": "OPEN",
+      "summary": "Inspected empirical, locked, and reproduction execution branches generate an empirical preflight artifact and leave the scientific acceptance decision unset (BLOCKED_CAPABILITY)."
+    },
+    {
+      "id": "NF-003",
+      "category": "PILOT_DATA_BLOCKED_GATES",
+      "status": "HISTORICAL_OPEN",
+      "summary": "Historical 0.1.0 pilot recorded 10 of 16 validation gates as BLOCKED_DATA and VAL-16 as NOT_STARTED; study-specific gate and dimension outcome collections remain empty."
+    },
+    {
+      "id": "NF-004",
+      "category": "UNREGISTERED_V040_PACKAGES",
+      "status": "OPEN",
+      "summary": "Packages enter-cell (0.1.0) and enter-spatial (0.1.0) added in ENTER-Genomics 0.4.0 do not yet have registered study coverage in ENTER-VALIDATE 2.0 engine_coverage.toml."
+    }
+  ],
+  "bar_increment": 0
+}

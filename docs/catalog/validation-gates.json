@@ -1,0 +1,105 @@
+{
+  "schema_version": "1.0",
+  "snapshot_id": "ev-2.0.0-4d9f5b2ef2-baseline",
+  "gate_count": 16,
+  "automatic_platform_gate_equivalence_prohibited": true,
+  "gates": [
+    {
+      "gate_id": "VAL-01",
+      "subject": "Public accessibility",
+      "historical_pilot_0_1_0_status": "PASSED",
+      "current_verified_status": "NOT_STARTED"
+    },
+    {
+      "gate_id": "VAL-02",
+      "subject": "Frozen data identity and checksums",
+      "historical_pilot_0_1_0_status": "BLOCKED_DATA",
+      "current_verified_status": "NOT_STARTED"
+    },
+    {
+      "gate_id": "VAL-03",
+      "subject": "No synthetic genomic substitution",
+      "historical_pilot_0_1_0_status": "PASSED",
+      "current_verified_status": "NOT_STARTED"
+    },
+    {
+      "gate_id": "VAL-04",
+      "subject": "Scientific capability verification",
+      "historical_pilot_0_1_0_status": "PASSED",
+      "current_verified_status": "NOT_STARTED"
+    },
+    {
+      "gate_id": "VAL-05",
+      "subject": "Independent comparator execution",
+      "historical_pilot_0_1_0_status": "BLOCKED_DATA",
+      "current_verified_status": "NOT_STARTED"
+    },
+    {
+      "gate_id": "VAL-06",
+      "subject": "Numerical correctness evaluation",
+      "historical_pilot_0_1_0_status": "BLOCKED_DATA",
+      "current_verified_status": "NOT_STARTED"
+    },
+    {
+      "gate_id": "VAL-07",
+      "subject": "Statistical identification evaluation",
+      "historical_pilot_0_1_0_status": "BLOCKED_DATA",
+      "current_verified_status": "NOT_STARTED"
+    },
+    {
+      "gate_id": "VAL-08",
+      "subject": "Typed missingness integrity",
+      "historical_pilot_0_1_0_status": "BLOCKED_DATA",
+      "current_verified_status": "NOT_STARTED"
+    },
+    {
+      "gate_id": "VAL-09",
+      "subject": "Dataset dependence audit",
+      "historical_pilot_0_1_0_status": "BLOCKED_DATA",
+      "current_verified_status": "NOT_STARTED"
+    },
+    {
+      "gate_id": "VAL-10",
+      "subject": "Negative controls",
+      "historical_pilot_0_1_0_status": "BLOCKED_DATA",
+      "current_verified_status": "NOT_STARTED"
+    },
+    {
+      "gate_id": "VAL-11",
+      "subject": "Locked held-out evaluation",
+      "historical_pilot_0_1_0_status": "BLOCKED_DATA",
+      "current_verified_status": "NOT_STARTED"
+    },
+    {
+      "gate_id": "VAL-12",
+      "subject": "Statistical uncertainty",
+      "historical_pilot_0_1_0_status": "BLOCKED_DATA",
+      "current_verified_status": "NOT_STARTED"
+    },
+    {
+      "gate_id": "VAL-13",
+      "subject": "Retention of negative findings",
+      "historical_pilot_0_1_0_status": "PASSED",
+      "current_verified_status": "NOT_STARTED"
+    },
+    {
+      "gate_id": "VAL-14",
+      "subject": "Offline reproducibility",
+      "historical_pilot_0_1_0_status": "BLOCKED_DATA",
+      "current_verified_status": "NOT_STARTED"
+    },
+    {
+      "gate_id": "VAL-15",
+      "subject": "Experimental quarantine",
+      "historical_pilot_0_1_0_status": "PASSED",
+      "current_verified_status": "NOT_STARTED"
+    },
+    {
+      "gate_id": "VAL-16",
+      "subject": "Independent scientific review",
+      "historical_pilot_0_1_0_status": "NOT_STARTED",
+      "current_verified_status": "NOT_STARTED"
+    }
+  ],
+  "bar_increment": 0
+}

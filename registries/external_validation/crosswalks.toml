@@ -1,0 +1,140 @@
+# Authoritative crosswalks from pinned ENTER-VALIDATE 2.0 (4d9f5b2ef2ce5531098372b3760517e6eb701e34)
+[registry]
+source_programme = "ENTER-VALIDATE"
+source_version = "2.0.0"
+source_commit = "4d9f5b2ef2ce5531098372b3760517e6eb701e34"
+blanket_engine_pass_prohibited = true
+bar_increment = 0
+
+[[engines]]
+id = "ENG-CORE"
+name = "ENTER-Core"
+core_engine = true
+experimental = false
+active_studies = ["EV-103", "EV-105", "EV-303", "EV-304", "EV-404"]
+planned_studies = ["EV-501"]
+
+[[engines]]
+id = "ENG-LDSC"
+name = "ENTER-LDSC"
+core_engine = true
+experimental = false
+active_studies = ["EV-301", "EV-401", "EV-402"]
+planned_studies = ["EV-502", "EV-503", "EV-504"]
+
+[[engines]]
+id = "ENG-MAGMA"
+name = "ENTER-MAGMA"
+core_engine = true
+experimental = false
+active_studies = ["EV-302", "EV-401", "EV-402"]
+planned_studies = ["EV-505", "EV-506"]
+
+[[engines]]
+id = "ENG-TWAS"
+name = "ENTER-TWAS"
+core_engine = true
+experimental = false
+active_studies = ["EV-105", "EV-106", "EV-401", "EV-402"]
+planned_studies = ["EV-507"]
+
+[[engines]]
+id = "ENG-COLOC"
+name = "ENTER-COLOC"
+core_engine = true
+experimental = false
+active_studies = ["EV-106", "EV-108", "EV-401", "EV-402"]
+planned_studies = ["EV-508"]
+
+[[engines]]
+id = "ENG-MR"
+name = "ENTER-MR"
+core_engine = true
+experimental = false
+active_studies = ["EV-401", "EV-402", "EV-403"]
+planned_studies = ["EV-509"]
+
+[[engines]]
+id = "ENG-CGR"
+name = "CGR-Enter"
+core_engine = true
+experimental = false
+active_studies = ["EV-107", "EV-302", "EV-401", "EV-402", "EV-403", "EV-404"]
+planned_studies = ["EV-510"]
+
+[[engines]]
+id = "ENG-FMAP"
+name = "ENTER-FMAP"
+core_engine = false
+experimental = true
+active_studies = ["EV-101", "EV-102", "EV-103", "EV-104", "EV-105", "EV-106", "EV-107", "EV-108"]
+planned_studies = []
+
+[[engines]]
+id = "ENG-PRS"
+name = "ENTER-PRS"
+core_engine = false
+experimental = true
+active_studies = ["EV-201", "EV-202", "EV-203", "EV-204"]
+planned_studies = []
+
+[[workspace_unregistered_packages]]
+id = "ENG-CELL"
+name = "ENTER-Cell"
+status = "NO_REGISTERED_EV_STUDY"
+note = "Added in ENTER-Genomics 0.4.0; not yet registered in ENTER-VALIDATE 2.0 engine_coverage.toml."
+
+[[workspace_unregistered_packages]]
+id = "ENG-SPATIAL"
+name = "ENTER-Spatial"
+status = "NO_REGISTERED_EV_STUDY"
+note = "Added in ENTER-Genomics 0.4.0; not yet registered in ENTER-VALIDATE 2.0 engine_coverage.toml."
+
+[[ledger_crosswalk]]
+ledger_id = "L1"
+name = "Data Ledger"
+dimensions = ["V2", "V4"]
+validation_gates = ["VAL-01", "VAL-02", "VAL-03"]
+evidence_focus = "Eligibility, checksums, dataset source"
+
+[[ledger_crosswalk]]
+ledger_id = "L2"
+name = "Execution Ledger"
+dimensions = ["V1", "V4"]
+validation_gates = ["VAL-04", "VAL-14"]
+evidence_focus = "Execution witnesses, implementation identity"
+
+[[ledger_crosswalk]]
+ledger_id = "L3"
+name = "Statistical Ledger"
+dimensions = ["V1", "V2"]
+validation_gates = ["VAL-05", "VAL-06", "VAL-12"]
+evidence_focus = "Comparators, estimates, uncertainty"
+
+[[ledger_crosswalk]]
+ledger_id = "L4"
+name = "Identification Ledger"
+dimensions = ["V3"]
+validation_gates = ["VAL-07"]
+evidence_focus = "Ambiguity, weak instruments, discrimination"
+
+[[ledger_crosswalk]]
+ledger_id = "L5"
+name = "Independence Ledger"
+dimensions = ["V3", "V4"]
+validation_gates = ["VAL-09"]
+evidence_focus = "Dependence graph and overlap audit"
+
+[[ledger_crosswalk]]
+ledger_id = "L6"
+name = "Validation Ledger"
+dimensions = ["V1", "V2", "V3", "V4", "V5"]
+validation_gates = ["VAL-10", "VAL-11", "VAL-16"]
+evidence_focus = "Negative controls, reference and locked evaluation"
+
+[[ledger_crosswalk]]
+ledger_id = "L7"
+name = "Claims Ledger"
+dimensions = ["V3", "V5"]
+validation_gates = ["VAL-08", "VAL-13", "VAL-15"]
+evidence_focus = "Scientific claim verdicts and escalation controls"

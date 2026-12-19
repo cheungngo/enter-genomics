@@ -106,3 +106,7 @@ See `AGENTS.md`, `llms.txt`, `SCIENTIFIC_SCOPE.md`, `GOVERNANCE.md`, and determi
 ## License and Citation
 
 Licensed under the MIT License (`LICENSE`). Citation metadata is provided in `CITATION.cff`.
+
+## External scientific validation
+
+External validation obligations and non-collapsed `V1`–`V5` status for `enter-fmap` are documented in [`docs/validation/engines/enter-fmap.md`](../../docs/validation/engines/enter-fmap.md) and the root [Scientific Validation Status Dashboard](../../docs/validation/validation-status.md). Registered study coverage is not a blanket pass (`BAR_INCREMENT = 0`).

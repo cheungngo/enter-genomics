@@ -78,3 +78,7 @@ cgr-enter adjudicate results.json --companion-html companion.html
 - Added `cgr_enter.hypothesis_compiler` (CG-1..CG-4, CG-6..CG-15): declarative fail-closed hypothesis compiler, mutation verifiers, `ReplicationStagingStatus` (`FETCH_FAILED(404)`), hydrated cache-origin checks, three-ledger architecture, `ScientificObligation`, donor effective weight concentration ($D_{\mathrm{eff}}$), and `SMOOTHED_RATIO_OF_MEAN_LOG_EXPRESSION`.
 - Added `reproduce/enter_103e/benchmark_runner.py` (ENTER-103E-R2 three-mode integration benchmark & scientific diff classifier).
 - Removed obsolete `tests/test_engines_v2.py`, aligned `MIN_ENTER_CORE_VERSION = "2.1.0"`, added `compatibility.toml`, and added GitHub Actions CI.
+
+## External scientific validation
+
+External validation obligations and non-collapsed `V1`–`V5` status for `cgr-enter` are documented in [`docs/validation/engines/cgr-enter.md`](../../docs/validation/engines/cgr-enter.md) and the root [Scientific Validation Status Dashboard](../../docs/validation/validation-status.md). Registered study coverage is not a blanket pass (`BAR_INCREMENT = 0`).

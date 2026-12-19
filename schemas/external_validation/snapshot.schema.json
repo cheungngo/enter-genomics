@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://enter-genomics.org/schemas/external_validation/snapshot.schema.json",
+  "title": "ENTER-Genomics External Validation Snapshot Lock",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "snapshot_id",
+    "snapshot_status",
+    "target",
+    "validator",
+    "protocol",
+    "evidence",
+    "review",
+    "programme_counts",
+    "studies",
+    "gates",
+    "governance_challenges",
+    "historical_pilot_0_1_0",
+    "negative_and_unresolved_findings",
+    "bar_increment"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "snapshot_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "snapshot_status": {
+      "type": "string",
+      "enum": [
+        "CURRENT",
+        "HISTORICAL",
+        "STALE",
+        "SUPERSEDED",
+        "TARGET_REVISION_UNVERIFIED"
+      ]
+    },
+    "bar_increment": {
+      "type": "integer",
+      "const": 0
+    },
+    "target": {
+      "type": "object",
+      "required": [
+        "repository",
+        "version",
+        "commit",
+        "revision_verified"
+      ],
+      "properties": {
+        "repository": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "commit": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "revision_verified": {
+          "type": "boolean"
+        }
+      }
+    },
+    "validator": {
+      "type": "object",
+      "required": [
+        "repository",
+        "version",
+        "commit"
+      ],
+      "properties": {
+        "repository": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string"
+        },
+        "commit": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{40}$"
+        }
+      }
+    },
+    "studies": {
+      "type": "array",
+      "minItems": 20
+    },
+    "gates": {
+      "type": "array",
+      "minItems": 16,
+      "maxItems": 16
+    },
+    "governance_challenges": {
+      "type": "array",
+      "minItems": 36
+    }
+  }
+}

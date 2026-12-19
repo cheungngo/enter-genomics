@@ -1,0 +1,264 @@
+{
+  "schema_version": "1.0",
+  "snapshot_id": "ev-2.0.0-4d9f5b2ef2-baseline",
+  "blanket_engine_pass_prohibited": true,
+  "registered_engine_count": 9,
+  "engines": [
+    {
+      "engine_id": "ENG-CORE",
+      "name": "ENTER-Core",
+      "core_engine": true,
+      "experimental": false,
+      "active_registered_studies": [
+        "EV-103",
+        "EV-105",
+        "EV-303",
+        "EV-304",
+        "EV-404"
+      ],
+      "planned_studies": [
+        "EV-501"
+      ],
+      "dimensions": {
+        "V1": "NE",
+        "V2": "NE",
+        "V3": "NE",
+        "V4": "NE",
+        "V5": "NE"
+      },
+      "scientific_status": "Evidence pending verification",
+      "blanket_pass_permitted": false,
+      "validation_card_path": "docs/validation/engines/enter-core.md"
+    },
+    {
+      "engine_id": "ENG-LDSC",
+      "name": "ENTER-LDSC",
+      "core_engine": true,
+      "experimental": false,
+      "active_registered_studies": [
+        "EV-301",
+        "EV-401",
+        "EV-402"
+      ],
+      "planned_studies": [
+        "EV-502",
+        "EV-503",
+        "EV-504"
+      ],
+      "dimensions": {
+        "V1": "NE",
+        "V2": "NE",
+        "V3": "NE",
+        "V4": "NE",
+        "V5": "NE"
+      },
+      "scientific_status": "Evidence pending verification",
+      "blanket_pass_permitted": false,
+      "validation_card_path": "docs/validation/engines/enter-ldsc.md"
+    },
+    {
+      "engine_id": "ENG-MAGMA",
+      "name": "ENTER-MAGMA",
+      "core_engine": true,
+      "experimental": false,
+      "active_registered_studies": [
+        "EV-302",
+        "EV-401",
+        "EV-402"
+      ],
+      "planned_studies": [
+        "EV-505",
+        "EV-506"
+      ],
+      "dimensions": {
+        "V1": "NE",
+        "V2": "NE",
+        "V3": "NE",
+        "V4": "NE",
+        "V5": "NE"
+      },
+      "scientific_status": "Evidence pending verification",
+      "blanket_pass_permitted": false,
+      "validation_card_path": "docs/validation/engines/enter-magma.md"
+    },
+    {
+      "engine_id": "ENG-TWAS",
+      "name": "ENTER-TWAS",
+      "core_engine": true,
+      "experimental": false,
+      "active_registered_studies": [
+        "EV-105",
+        "EV-106",
+        "EV-401",
+        "EV-402"
+      ],
+      "planned_studies": [
+        "EV-507"
+      ],
+      "dimensions": {
+        "V1": "NE",
+        "V2": "NE",
+        "V3": "NE",
+        "V4": "NE",
+        "V5": "NE"
+      },
+      "scientific_status": "Evidence pending verification",
+      "blanket_pass_permitted": false,
+      "validation_card_path": "docs/validation/engines/enter-twas.md"
+    },
+    {
+      "engine_id": "ENG-COLOC",
+      "name": "ENTER-COLOC",
+      "core_engine": true,
+      "experimental": false,
+      "active_registered_studies": [
+        "EV-106",
+        "EV-108",
+        "EV-401",
+        "EV-402"
+      ],
+      "planned_studies": [
+        "EV-508"
+      ],
+      "dimensions": {
+        "V1": "NE",
+        "V2": "NE",
+        "V3": "NE",
+        "V4": "NE",
+        "V5": "NE"
+      },
+      "scientific_status": "Evidence pending verification",
+      "blanket_pass_permitted": false,
+      "validation_card_path": "docs/validation/engines/enter-coloc.md"
+    },
+    {
+      "engine_id": "ENG-MR",
+      "name": "ENTER-MR",
+      "core_engine": true,
+      "experimental": false,
+      "active_registered_studies": [
+        "EV-401",
+        "EV-402",
+        "EV-403"
+      ],
+      "planned_studies": [
+        "EV-509"
+      ],
+      "dimensions": {
+        "V1": "NE",
+        "V2": "NE",
+        "V3": "NE",
+        "V4": "NE",
+        "V5": "NE"
+      },
+      "scientific_status": "Evidence pending verification",
+      "blanket_pass_permitted": false,
+      "validation_card_path": "docs/validation/engines/enter-mr.md"
+    },
+    {
+      "engine_id": "ENG-CGR",
+      "name": "CGR-Enter",
+      "core_engine": true,
+      "experimental": false,
+      "active_registered_studies": [
+        "EV-107",
+        "EV-302",
+        "EV-401",
+        "EV-402",
+        "EV-403",
+        "EV-404"
+      ],
+      "planned_studies": [
+        "EV-510"
+      ],
+      "dimensions": {
+        "V1": "NE",
+        "V2": "NE",
+        "V3": "NE",
+        "V4": "NE",
+        "V5": "NE"
+      },
+      "scientific_status": "Evidence pending verification",
+      "blanket_pass_permitted": false,
+      "validation_card_path": "docs/validation/engines/cgr-enter.md"
+    },
+    {
+      "engine_id": "ENG-FMAP",
+      "name": "ENTER-FMAP",
+      "core_engine": false,
+      "experimental": true,
+      "active_registered_studies": [
+        "EV-101",
+        "EV-102",
+        "EV-103",
+        "EV-104",
+        "EV-105",
+        "EV-106",
+        "EV-107",
+        "EV-108"
+      ],
+      "planned_studies": [],
+      "dimensions": {
+        "V1": "NE",
+        "V2": "NE",
+        "V3": "NE",
+        "V4": "NE",
+        "V5": "NE"
+      },
+      "scientific_status": "Experimental",
+      "blanket_pass_permitted": false,
+      "validation_card_path": "docs/validation/engines/enter-fmap.md"
+    },
+    {
+      "engine_id": "ENG-PRS",
+      "name": "ENTER-PRS",
+      "core_engine": false,
+      "experimental": true,
+      "active_registered_studies": [
+        "EV-201",
+        "EV-202",
+        "EV-203",
+        "EV-204"
+      ],
+      "planned_studies": [],
+      "dimensions": {
+        "V1": "NE",
+        "V2": "NE",
+        "V3": "NE",
+        "V4": "NE",
+        "V5": "NE"
+      },
+      "scientific_status": "Experimental",
+      "blanket_pass_permitted": false,
+      "validation_card_path": "docs/validation/engines/enter-prs.md"
+    }
+  ],
+  "orchestration": {
+    "engine_id": "ENG-ORCHESTRATION",
+    "name": "ENTER-Genomics orchestration",
+    "dimensions": {
+      "V1": "NE",
+      "V2": "NE",
+      "V3": "NE",
+      "V4": "NE",
+      "V5": "NE"
+    },
+    "scientific_status": "Evidence pending verification",
+    "validation_card_path": "docs/validation/engines/enter-genomics.md"
+  },
+  "workspace_unregistered_packages": [
+    {
+      "id": "ENG-CELL",
+      "name": "ENTER-Cell",
+      "status": "NO_REGISTERED_EV_STUDY",
+      "note": "Added in ENTER-Genomics 0.4.0; not yet registered in ENTER-VALIDATE 2.0 engine_coverage.toml."
+    },
+    {
+      "id": "ENG-SPATIAL",
+      "name": "ENTER-Spatial",
+      "status": "NO_REGISTERED_EV_STUDY",
+      "note": "Added in ENTER-Genomics 0.4.0; not yet registered in ENTER-VALIDATE 2.0 engine_coverage.toml."
+    }
+  ],
+  "bar_increment": 0
+}

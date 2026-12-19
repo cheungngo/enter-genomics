@@ -22,6 +22,8 @@ PACKAGE_SPECS: tuple[dict[str, str], ...] = (
     {"id": "ENG-CGR", "display_name": "CGR-Enter", "dist": "cgr-enter", "namespace": "cgr_enter", "path": "packages/cgr-enter", "src": "packages/cgr-enter", "type": "scientific_engine", "domain": "Biological-context evidence integration and fail-closed adjudication"},
     {"id": "ENG-FMAP", "display_name": "ENTER-FMAP", "dist": "enter-fmap", "namespace": "enter_fmap", "path": "packages/enter-fmap", "src": "packages/enter-fmap/src", "type": "research_certification_engine", "domain": "Fine-mapping uncertainty, partial identification, observation resolution, and claim certification"},
     {"id": "ENG-PRS", "display_name": "ENTER-PRS", "dist": "enter-prs", "namespace": "enter_prs", "path": "packages/enter-prs", "src": "packages/enter-prs/src", "type": "experimental_scientific_engine", "domain": "Polygenic prediction contracts, directional distributional transfer, and ensemble identifiability"},
+    {"id": "ENG-CELL", "display_name": "ENTER-CELL", "dist": "enter-cell", "namespace": "enter_cell", "path": "packages/enter-cell", "src": "packages/enter-cell/src", "type": "scientific_engine", "domain": "Donor-aware single-cell and pseudobulk genomics with genuine CR2 inference and gene-universe certificates"},
+    {"id": "ENG-SPATIAL", "display_name": "ENTER-SPATIAL", "dist": "enter-spatial", "namespace": "enter_spatial", "path": "packages/enter-spatial", "src": "packages/enter-spatial/src", "type": "scientific_engine", "domain": "Spatial transcriptomics coverage certificates, competing spatial null models, and neuropathology bridges"},
 )
 
 

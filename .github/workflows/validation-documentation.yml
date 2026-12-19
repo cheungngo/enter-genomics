@@ -1,0 +1,42 @@
+name: validation-documentation
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  validation-documentation:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install test dependencies
+        run: python -m pip install --upgrade pip pytest numpy scipy
+      - name: Verify external validation snapshot lock and provenance
+        run: python tools/validation_docs/verify_snapshot.py
+      - name: Regenerate validation catalogs and Markdown offline
+        run: |
+          python tools/validation_docs/generate_catalog.py
+          python tools/validation_docs/generate_markdown.py
+      - name: Audit validation claims and crosswalks
+        run: |
+          python tools/validation_docs/audit_claims.py
+          python tools/validation_docs/check_crosswalks.py
+          python tools/validation_docs/check_freshness.py
+      - name: Validate repository links, document IDs, and drift
+        run: |
+          python tools/documentation/validate_documentation.py
+          python tools/documentation/check_documentation_drift.py
+      - name: Detect generated document drift
+        run: git diff --exit-code docs/catalog/validation*.json docs/validation/validation-status.md docs/validation/studies/ docs/validation/engines/
+      - name: Run validation documentation regression tests (standard Python)
+        run: pytest -v tests/validation_docs/ tests/documentation/
+      - name: Run validation documentation regression tests (optimized python -O)
+        run: python -O -m pytest -v tests/validation_docs/ tests/documentation/

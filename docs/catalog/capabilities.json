@@ -190,5 +190,14 @@
       "validation_status": "unknown"
     }
   ],
-  "schema_version": "1.0.0"
+  "schema_version": "1.0.0",
+  "external_validation": {
+    "programme": "ENTER-VALIDATE",
+    "validator_version": "2.0.0",
+    "validator_commit": "4d9f5b2ef2ce5531098372b3760517e6eb701e34",
+    "snapshot_status": "TARGET_REVISION_UNVERIFIED",
+    "catalog_path": "docs/catalog/validation.json",
+    "dashboard_path": "docs/validation/validation-status.md",
+    "bar_increment": 0
+  }
 }

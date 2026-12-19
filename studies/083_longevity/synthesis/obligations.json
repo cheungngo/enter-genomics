@@ -1,0 +1,21 @@
+{
+  "family_id": "083_longevity",
+  "problems": [
+    "083-P01",
+    "083-P02",
+    "083-P03",
+    "083-P04",
+    "083-P05",
+    "083-P06",
+    "083-P07",
+    "083-P08",
+    "083-P09"
+  ],
+  "prohibited_claims": [
+    "PRIMARY_CAUSAL_ANCHOR",
+    "TRANS_ANCESTRY_CLOSED",
+    "NO_RESIDUAL_AMPK_SIRT1",
+    "high_cps_contraindicated_unbuffered_arm1"
+  ],
+  "bar_increment": 0
+}

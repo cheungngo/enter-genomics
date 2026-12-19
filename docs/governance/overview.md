@@ -32,3 +32,7 @@ Scientific governance in ENTER-Genomics rests on four pillars:
 2. Eight interpretation boundaries (`DISC-001`–`DISC-008`).
 3. Seven coordinated ledgers (`L1`–`L7`) backed by `SevenLedgerSuite`.
 4. Evidence-backed Platform Gates `A`–`P` (`enter-genomics verify-gates`) and claim/AST linters (`lint-ast`, `lint-claims`).
+
+## External governance verification (`G0`–`G4`)
+
+External governance challenges (`GOV-001`–`GOV-036` in `EV-404`) distinguish validator self-tests (`G0`) from target enforcement (`G1`–`G4`). See [Governance Evidence Classes](../validation/governance-evidence.md) and [Invariants Crosswalk](../validation/crosswalks/invariants-to-validation.md).

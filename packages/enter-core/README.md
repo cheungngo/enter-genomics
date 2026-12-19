@@ -114,3 +114,7 @@ python -m enter_core.cli.main release readiness   # Go/No-Go release readiness J
 ## ENTER-SHIELD Experimental Namespaces
 - `enter_core.experimental.edgegate` (`SHIELD-R4: EdgeGate-SLALOM`, ADR-005 quarantined, `BAR_INCREMENT = 0`).
 - `enter_core.experimental.spectral_cert` (`SHIELD-R5: Spectral-Cert`, ADR-005 quarantined, `BAR_INCREMENT = 0`).
+
+## External scientific validation
+
+External validation obligations and non-collapsed `V1`–`V5` status for `enter-core` are documented in [`docs/validation/engines/enter-core.md`](../../docs/validation/engines/enter-core.md) and the root [Scientific Validation Status Dashboard](../../docs/validation/validation-status.md). Registered study coverage is not a blanket pass (`BAR_INCREMENT = 0`).

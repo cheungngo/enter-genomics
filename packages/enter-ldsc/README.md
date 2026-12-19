@@ -74,3 +74,7 @@ python benchmarks/run_phase_benchmarks.py --quick
 
 ## ENTER-SHIELD Experimental Namespace
 - `enter_ldsc.experimental.spectator_lava` (`SHIELD-R1: Spectator-LAVA`, ADR-005 quarantined, `BAR_INCREMENT = 0`).
+
+## External scientific validation
+
+External validation obligations and non-collapsed `V1`–`V5` status for `enter-ldsc` are documented in [`docs/validation/engines/enter-ldsc.md`](../../docs/validation/engines/enter-ldsc.md) and the root [Scientific Validation Status Dashboard](../../docs/validation/validation-status.md). Registered study coverage is not a blanket pass (`BAR_INCREMENT = 0`).

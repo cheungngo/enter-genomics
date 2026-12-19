@@ -1,8 +1,8 @@
 {
-  "document_count": 101,
+  "document_count": 106,
   "documents": [
     {
-      "bytes": 45228,
+      "bytes": 48016,
       "component": null,
       "document_id": null,
       "document_type": null,
@@ -29,7 +29,7 @@
       "title": null
     },
     {
-      "bytes": 12751,
+      "bytes": 14841,
       "component": null,
       "document_id": null,
       "document_type": null,
@@ -81,6 +81,15 @@
       "path": "docs/architecture/enter-sis-3.md",
       "status": "active",
       "title": "ENTER-SIS 3.0 Specification"
+    },
+    {
+      "bytes": 2685,
+      "component": "enter-genomics",
+      "document_id": "DOC-ARCH-SIS4",
+      "document_type": "architecture",
+      "path": "docs/architecture/enter-sis-4.md",
+      "status": "active",
+      "title": "ENTER-SIS 4.0 Architecture"
     },
     {
       "bytes": 1045,
@@ -236,6 +245,15 @@
       "title": "CGR-Enter Engine Guide"
     },
     {
+      "bytes": 1250,
+      "component": "enter-cell",
+      "document_id": "DOC-ENG-CELL",
+      "document_type": "engine_guide",
+      "path": "docs/engines/enter-cell.md",
+      "status": "active",
+      "title": "ENTER-CELL Engine Guide"
+    },
+    {
       "bytes": 876,
       "component": "ENTER-COLOC",
       "document_id": "DOC-ENG-COLOC-001",
@@ -281,6 +299,15 @@
       "title": "ENTER-MR Engine Guide"
     },
     {
+      "bytes": 1279,
+      "component": "enter-spatial",
+      "document_id": "DOC-ENG-SPATIAL",
+      "document_type": "engine_guide",
+      "path": "docs/engines/enter-spatial.md",
+      "status": "active",
+      "title": "ENTER-SPATIAL Engine Guide"
+    },
+    {
       "bytes": 855,
       "component": "ENTER-TWAS",
       "document_id": "DOC-ENG-TWAS-001",
@@ -290,7 +317,7 @@
       "title": "ENTER-TWAS Engine Guide"
     },
     {
-      "bytes": 1305,
+      "bytes": 1608,
       "component": "ENTER-Genomics",
       "document_id": "ENG-INDEX-001",
       "document_type": "reference",
@@ -632,7 +659,7 @@
       "title": null
     },
     {
-      "bytes": 11581,
+      "bytes": 12259,
       "component": "ENTER-Genomics",
       "document_id": "REF-CLI-001",
       "document_type": "technical_reference",
@@ -677,7 +704,7 @@
       "title": "Study Manifest v1 Reference"
     },
     {
-      "bytes": 25173,
+      "bytes": 31175,
       "component": "ENTER-Genomics",
       "document_id": "REF-API-001",
       "document_type": "technical_reference",
@@ -839,6 +866,15 @@
       "title": null
     },
     {
+      "bytes": 801,
+      "component": "enter-cell",
+      "document_id": "DOC-PKG-CELL",
+      "document_type": "package_readme",
+      "path": "packages/enter-cell/README.md",
+      "status": "active",
+      "title": "ENTER-CELL"
+    },
+    {
       "bytes": 7104,
       "component": null,
       "document_id": null,
@@ -900,6 +936,15 @@
       "path": "packages/enter-prs/README.md",
       "status": "active",
       "title": "ENTER-PRS"
+    },
+    {
+      "bytes": 903,
+      "component": "enter-spatial",
+      "document_id": "DOC-PKG-SPATIAL",
+      "document_type": "package_readme",
+      "path": "packages/enter-spatial/README.md",
+      "status": "active",
+      "title": "ENTER-SPATIAL"
     },
     {
       "bytes": 8233,

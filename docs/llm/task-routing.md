@@ -27,3 +27,17 @@ keywords:
 | Understand seven ledgers | `docs/governance/seven-ledgers.md` | `src/enter_genomics/evidence/ledgers.py` |
 | Modify code or docs | `AGENTS.md` | `tests/` |
 | Evaluate capability maturity | `docs/implementation-status.md` | `docs/catalog/capabilities.json` |
+
+## External scientific validation routing
+
+| User question | Required documentation |
+|---|---|
+| Is ENTER-MR validated? | [ENTER-MR card](../validation/engines/enter-mr.md) and [validation status](../validation/validation-status.md) |
+| Does ENTER-COLOC establish causality? | [ENTER-COLOC card](../validation/engines/enter-coloc.md) and [interpretation boundaries](../validation/interpretation-boundaries.md) |
+| Have all validation studies passed? | [Validation status dashboard](../validation/validation-status.md) |
+| Is ENTER-PRS clinically validated? | [ENTER-PRS card](../validation/engines/enter-prs.md) and [validation limitations](../validation/validation-limitations.md) |
+| What was observed in the pilot? | [Historical pilot report](../validation/reports/historical-pilot.md) |
+| Which methods remain experimental? | [Research to validation crosswalk](../validation/crosswalks/research-to-validation.md) |
+| Can I reproduce a validation study? | [Reproducibility guide](../validation/reproducibility.md) |
+| What has failed validation? | [Negative findings](../validation/reports/negative-findings.md) |
+| What should be validated next? | [Unresolved obligations](../validation/reports/unresolved-obligations.md) |

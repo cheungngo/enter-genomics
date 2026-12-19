@@ -1,0 +1,245 @@
+{
+  "schema_version": "1.0",
+  "programme": "ENTER-VALIDATE",
+  "programme_name": "ENTER-VALIDATE 2.0",
+  "programme_repository": "https://github.com/cheungngo/enter-validate",
+  "target": "ENTER-Genomics",
+  "target_version": "0.4.0",
+  "target_commit": null,
+  "validator_version": "2.0.0",
+  "validator_commit": "4d9f5b2ef2ce5531098372b3760517e6eb701e34",
+  "snapshot_id": "ev-2.0.0-4d9f5b2ef2-baseline",
+  "snapshot_status": "TARGET_REVISION_UNVERIFIED",
+  "registered_principal_studies": 20,
+  "primary_studies": 16,
+  "integrated_studies": 4,
+  "planned_expansion_studies": 10,
+  "meta_validation_challenges": 8,
+  "validation_dimensions": [
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5"
+  ],
+  "aggregate_validation_score_permitted": false,
+  "validation_gate_count": 16,
+  "governance_challenges_v2_count": 36,
+  "empirical_validation_complete": false,
+  "independent_reproduction_established": false,
+  "blanket_validation_permitted": false,
+  "clinical_validation_established": false,
+  "experimental_promotion_permitted": false,
+  "controlled_vocabularies": {
+    "validation_outcomes": [
+      "BLOCKED_CAPABILITY",
+      "BLOCKED_COMPARATOR",
+      "BLOCKED_DATA",
+      "EXECUTION_ERROR",
+      "FAILED",
+      "INCONCLUSIVE",
+      "INVALID_EVIDENCE",
+      "NOT_APPLICABLE",
+      "NOT_STARTED",
+      "PASSED"
+    ],
+    "claim_verdicts": [
+      "BLOCKED_CAPABILITY",
+      "BLOCKED_DATA",
+      "CONTRADICTED",
+      "EXPERIMENTAL_NON_PROMOTABLE",
+      "INCONCLUSIVE",
+      "INVALID_EVIDENCE",
+      "NOT_EVALUATED",
+      "PARTIALLY_SUPPORTED",
+      "SUPPORTED_WITHIN_SCOPE"
+    ],
+    "snapshot_states": [
+      "CURRENT",
+      "HISTORICAL",
+      "STALE",
+      "SUPERSEDED",
+      "TARGET_REVISION_UNVERIFIED"
+    ],
+    "execution_profiles": [
+      "unit",
+      "contract",
+      "governance",
+      "smoke",
+      "reference",
+      "empirical",
+      "locked",
+      "reproduction"
+    ],
+    "evidence_hierarchy": [
+      {
+        "level": "E0",
+        "evidence_type": "Contract and schema verification",
+        "permitted_interpretation": "Software compliance"
+      },
+      {
+        "level": "E1",
+        "evidence_type": "Mathematical and numerical verification using empirical matrices",
+        "permitted_interpretation": "Computational correctness"
+      },
+      {
+        "level": "E2",
+        "evidence_type": "Reproduction of published empirical analyses",
+        "permitted_interpretation": "Reference consistency"
+      },
+      {
+        "level": "E3",
+        "evidence_type": "Independent cohort evaluation",
+        "permitted_interpretation": "Empirical reproducibility"
+      },
+      {
+        "level": "E4",
+        "evidence_type": "Orthogonal experimental evidence",
+        "permitted_interpretation": "Biological corroboration"
+      },
+      {
+        "level": "E5",
+        "evidence_type": "Prospective or clinically validated evidence",
+        "permitted_interpretation": "Outside this programme"
+      }
+    ],
+    "comparator_maturity": [
+      {
+        "level": "C0",
+        "meaning": "Comparator identified"
+      },
+      {
+        "level": "C1",
+        "meaning": "Comparator registered"
+      },
+      {
+        "level": "C2",
+        "meaning": "Comparator adapter available"
+      },
+      {
+        "level": "C3",
+        "meaning": "Known-answer verification completed"
+      },
+      {
+        "level": "C4",
+        "meaning": "Comparator executed on empirical data"
+      },
+      {
+        "level": "C5",
+        "meaning": "Comparator independently reproduced"
+      }
+    ],
+    "governance_evidence_classes": [
+      {
+        "level": "G0",
+        "meaning": "Validator self-test"
+      },
+      {
+        "level": "G1",
+        "meaning": "Target component tested"
+      },
+      {
+        "level": "G2",
+        "meaning": "Target integration tested"
+      },
+      {
+        "level": "G3",
+        "meaning": "End-to-end target enforcement tested"
+      },
+      {
+        "level": "G4",
+        "meaning": "Independently reproduced governance enforcement"
+      }
+    ],
+    "performance_audit_levels": [
+      {
+        "level": "LEVEL_A_PUBLISHED_RETRIEVED",
+        "meaning": "Published performance retrieved"
+      },
+      {
+        "level": "LEVEL_B_PUBLISHED_CHECKED",
+        "meaning": "Published performance checked"
+      },
+      {
+        "level": "LEVEL_C_INDEPENDENTLY_REPRODUCED",
+        "meaning": "Performance independently reproduced"
+      },
+      {
+        "level": "LEVEL_D_EXTERNALLY_EVALUATED",
+        "meaning": "Performance externally evaluated"
+      }
+    ]
+  },
+  "historical_pilot_0_1_0": {
+    "programme_version": "0.1.0",
+    "applicability_to_v2": "HISTORICAL_ONLY",
+    "target_revision_verified": false,
+    "scientific_promotion": "NONE",
+    "registered_studies": 20,
+    "manifests_valid": 20,
+    "required_files_present": 20,
+    "governance_challenges_scope": "GOV-001..GOV-018",
+    "governance_challenges_passed": 18,
+    "public_data_policy_passed": true,
+    "checksum_entries_verified": 2,
+    "pgs_catalog_pilot": {
+      "accession": "PGS005000",
+      "phenotype": "Height",
+      "variants": 1286612,
+      "performance_audit_level": "LEVEL_A_PUBLISHED_RETRIEVED",
+      "evaluation_records": [
+        {
+          "ppm_id": "PPM022132",
+          "population": "European",
+          "beta": 0.328,
+          "r2": 0.202
+        },
+        {
+          "ppm_id": "PPM022138",
+          "population": "African American or Afro-Caribbean",
+          "beta": 0.216,
+          "r2": 0.079
+        },
+        {
+          "ppm_id": "PPM022139",
+          "population": "Hispanic or Latin American",
+          "beta": 0.253,
+          "r2": 0.125
+        }
+      ]
+    },
+    "gate_summary": {
+      "PASSED": 5,
+      "BLOCKED_DATA": 10,
+      "NOT_STARTED": 1
+    },
+    "bar_increment": 0
+  },
+  "negative_and_unresolved_findings": [
+    {
+      "id": "NF-001",
+      "category": "DISPATCHER_PROVENANCE_GAP",
+      "status": "OPEN",
+      "summary": "Inspected ENTER-VALIDATE dispatcher assigns the same repository Git SHA to both target_commit and validator_commit; distinct target and validator revisions must be independently captured before version-bound scientific passes."
+    },
+    {
+      "id": "NF-002",
+      "category": "EMPIRICAL_EXECUTION_INCOMPLETE",
+      "status": "OPEN",
+      "summary": "Inspected empirical, locked, and reproduction execution branches generate an empirical preflight artifact and leave the scientific acceptance decision unset (BLOCKED_CAPABILITY)."
+    },
+    {
+      "id": "NF-003",
+      "category": "PILOT_DATA_BLOCKED_GATES",
+      "status": "HISTORICAL_OPEN",
+      "summary": "Historical 0.1.0 pilot recorded 10 of 16 validation gates as BLOCKED_DATA and VAL-16 as NOT_STARTED; study-specific gate and dimension outcome collections remain empty."
+    },
+    {
+      "id": "NF-004",
+      "category": "UNREGISTERED_V040_PACKAGES",
+      "status": "OPEN",
+      "summary": "Packages enter-cell (0.1.0) and enter-spatial (0.1.0) added in ENTER-Genomics 0.4.0 do not yet have registered study coverage in ENTER-VALIDATE 2.0 engine_coverage.toml."
+    }
+  ],
+  "bar_increment": 0
+}

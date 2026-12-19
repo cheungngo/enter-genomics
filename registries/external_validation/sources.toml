@@ -1,0 +1,42 @@
+# Authoritative external validation programme registry (EG-VALDOC)
+[programme]
+id = "ENTER-VALIDATE"
+name = "ENTER-VALIDATE 2.0"
+repository = "https://github.com/cheungngo/enter-validate"
+relationship = "SEPARATE_VALIDATION_PROGRAMME"
+pinned_version = "2.0.0"
+pinned_commit = "4d9f5b2ef2ce5531098372b3760517e6eb701e34"
+pinned_date = "2026-12-18"
+target_repository = "https://github.com/cheungngo/enter-genomics"
+target_version = "0.4.0"
+
+[policy]
+bar_increment = 0
+allow_blanket_engine_pass = false
+allow_unverified_scientific_claims = false
+allow_automatic_experimental_promotion = false
+allow_synthetic_empirical_substitution = false
+require_target_commit = true
+require_validator_commit = true
+require_protocol_digest = true
+require_evidence_integrity = true
+retain_negative_findings = true
+enforce_under_python_o = true
+
+[documentation]
+generate_engine_cards = true
+generate_study_catalog = true
+generate_gate_matrix = true
+generate_claim_catalog = true
+preserve_historical_snapshots = true
+
+[pinned_digests]
+protocols_toml = "977e8216ada1a810b9b4c5f067d51fb52f789ea93db073be7486d7388fdbff26"
+thresholds_toml = "1691e9b25ce34777534bc07a372b5ba8932a0a712213d0add6b6cd8850c02527"
+preregistration_lock_json = "26095cca47bf396b49cc356b074188c512ac7d2066a4492bcbfac0fd2caebcc9"
+engine_coverage_toml = "d2585bbbae1471cd137d63e4414ace6f1515fd6e9c9cfa881d9e8a342d815d75"
+comparators_toml = "ac1642c3ffe577f55b84cea02bc9cb6afc018c7d2cdbff636b13eb1145545ccd"
+datasets_toml = "01f4203fd349f6f646b462282900325cd3834dba5effdef290cd825831d7dfa5"
+scientific_claims_toml = "38289af12e979ecbe78770ec90a53f1cbd1b60a58f9046c5fdef12ca50ff4000"
+states_py = "f6e47ba04cc86693cb99f21d77586f2119fae7f8ff4518718ebd3447384026d7"
+historical_pilot_report_json = "6b9e54611acd73130afde2f0b421b23a5f324078cc2b82f0a4088d8f7519341e"

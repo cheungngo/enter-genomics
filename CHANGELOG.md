@@ -1,5 +1,28 @@
 # Changelog
 
+## [Unreleased] — EG-VALDOC Scientific Validation Documentation Integration
+
+### Added
+- **External Validation Documentation Domain (`docs/validation/`)**: Added 75 structured documentation files covering the ENTER-VALIDATE 2.0 programme (pinned at `4d9f5b2ef2`), non-collapsed `V1`–`V5` dimensions, `VAL-01`–`VAL-16` gates, `E0`–`E5` evidence hierarchy, `C0`–`C5` comparator maturity, `G0`–`G4` governance classes with all 36 `GOV-001`–`GOV-036` challenges indexed, 20 preregistered study pages (`EV-101`–`EV-404`), 10 engine validation cards, 7 crosswalks (including Study `083DvA`–`083DvD` motivating obligations), and the preserved historical `0.1.0` pilot report (`PGS005000`).
+- **Machine-Readable Validation Catalogs & Registries**: Added `registries/external_validation/{sources.toml,crosswalks.toml,snapshots.lock.json}`, `schemas/external_validation/{snapshot,validation_catalog}.schema.json`, and 6 generated catalogs under `docs/catalog/validation*.json`.
+- **Offline Verification Tooling, CI & 40 Regression Tests**: Added `tools/validation_docs/` (8 deterministic offline tools with `python -O`-safe guards enforcing `VALDOC-INV-001`–`VALDOC-INV-020`), `.github/workflows/validation-documentation.yml`, and `tests/validation_docs/` (`VD-001`–`VD-040`).
+
+### Changed
+- Updated `README.md`, `AGENTS.md`, `CONTRIBUTING.md`, `CITATION.cff`, `llms.txt`, `docs/index.md`, `docs/implementation-status.md`, `docs/known-limitations.md`, `docs/architecture/*`, `docs/governance/*`, `docs/engines/index.md`, `docs/llm/*`, `docs/catalog/capabilities.json`, and individual engine READMEs to surface scoped external validation evidence while preserving `BAR_INCREMENT = 0`.
+
+## [0.4.0] - 2026-12-18 (ENTER-SIS 4.0)
+
+### Added
+- **Execution Truth & Governance**: `MethodExecutionCertificate`, `verify_gate_evidence_artifact`, check-derived canonical Seven-Ledger statuses (zero hardcoded `PASS`), formal C0–C8 `ClaimCompiler` (`compile_claim`, `audit_handoff_payload`), and `CrossStudyHandoff` with canonical `BiologicalAxis` IDs.
+- **Empirical Infrastructure & Independence**: `EvidenceIndependenceGraph`, `PhenotypeCompatibilityContract`, `AlleleFrequencyRecord` (`MAF != EAF`), accession-driven `acquisition.py` state machine with HTML-masquerade guard and `GSE220442` GEO resolver, and centralized `registries/datasets/` TOML catalogs.
+- **Statistical Genetics & Resolution**: `enter_twas.reconciliation` (Cauchy–Schwarz multi-SNP attainable bounds), `algorithms.cross_ancestry` (deterministic variant ordering, signed LD $R_{\text{aligned}} = D R D$, correlated composite Stouffer), `algorithms.molecular_resolution` (`MolecularResolutionSet`, SVD $\kappa(B_X)$), and `enter_mr.identification` (`MRIdentificationCertificate`, LD-aware AR test, Drug-Target Proxy Ontology, `MediationCompatibilityCertificate`).
+- **New Workspace Engines**: `packages/enter-cell` (`enter_cell` `0.1.0`: genuine `CR2` vs `CR1S`, paired donor contrasts, `GeneUniverseCertificate`, locus leave-out) and `packages/enter-spatial` (`enter_spatial` `0.1.0`: `SpatialCoverageCertificate`, `FEATURE_NOT_IN_PANEL`, layer-restricted spatial nulls with $P_{\min}=1/(B+1)$, `NeuropathologyBridge`).
+- **Observation Governance, Companion 2.0 & Study 083**: `ObservationCertificate`, `AncestryTransferCertificate`, `NextEvidencePlanner` + quarantined `ENTER-ESA`/`ENTER-ILA`, `ScientificCompanionV2` with hard study filters and problem register, and declarative `studies/083_longevity/` benchmark manifests.
+
+### Changed
+- Synchronized authoritative platform version (`0.4.0`), `ENTER-SIS 4.0`, and all 11 workspace engine registrations across `version.py`, `pyproject.toml`, `compatibility.toml`, `registries/packages.toml`, `CITATION.cff`, `AGENTS.md`, `README.md`, and `docs/catalog/`.
+
+
 ## [0.3.0] - 2026-12-18 — ENTER-SIS 3.1 Scientific Integrity, ENTER-Data, Multimodal Extensions & 103E 25-Scenario Benchmark
 ### Priority 0 Scientific Integrity & Governance (`PLAN-001`–`PLAN-011`)
 - **Incompatible Molecular Types (`contracts/molecular.py`)**: Separated `MarginalQTL` from `MolecularPredictionWeight`; `require_marginal_qtl_for_mr_or_coloc()` blocks MASHR weights and fabricated standard errors from MR and colocalization under both normal Python and `python -O`.

@@ -1,0 +1,506 @@
+{
+  "schema_version": "1.0",
+  "programme": {
+    "id": "ENTER-VALIDATE",
+    "name": "ENTER-VALIDATE 2.0",
+    "repository": "https://github.com/cheungngo/enter-validate",
+    "relationship": "SEPARATE_VALIDATION_PROGRAMME",
+    "pinned_version": "2.0.0",
+    "pinned_commit": "4d9f5b2ef2ce5531098372b3760517e6eb701e34",
+    "pinned_date": "2026-12-18",
+    "target_repository": "https://github.com/cheungngo/enter-genomics",
+    "target_version": "0.4.0"
+  },
+  "policy": {
+    "bar_increment": 0,
+    "allow_blanket_engine_pass": false,
+    "allow_unverified_scientific_claims": false,
+    "allow_automatic_experimental_promotion": false,
+    "allow_synthetic_empirical_substitution": false,
+    "require_target_commit": true,
+    "require_validator_commit": true,
+    "require_protocol_digest": true,
+    "require_evidence_integrity": true,
+    "retain_negative_findings": true,
+    "enforce_under_python_o": true
+  },
+  "pinned_digests": {
+    "protocols_toml": "977e8216ada1a810b9b4c5f067d51fb52f789ea93db073be7486d7388fdbff26",
+    "thresholds_toml": "1691e9b25ce34777534bc07a372b5ba8932a0a712213d0add6b6cd8850c02527",
+    "preregistration_lock_json": "26095cca47bf396b49cc356b074188c512ac7d2066a4492bcbfac0fd2caebcc9",
+    "engine_coverage_toml": "d2585bbbae1471cd137d63e4414ace6f1515fd6e9c9cfa881d9e8a342d815d75",
+    "comparators_toml": "ac1642c3ffe577f55b84cea02bc9cb6afc018c7d2cdbff636b13eb1145545ccd",
+    "datasets_toml": "01f4203fd349f6f646b462282900325cd3834dba5effdef290cd825831d7dfa5",
+    "scientific_claims_toml": "38289af12e979ecbe78770ec90a53f1cbd1b60a58f9046c5fdef12ca50ff4000",
+    "states_py": "f6e47ba04cc86693cb99f21d77586f2119fae7f8ff4518718ebd3447384026d7",
+    "historical_pilot_report_json": "6b9e54611acd73130afde2f0b421b23a5f324078cc2b82f0a4088d8f7519341e"
+  },
+  "comparators": [
+    {
+      "id": "COMP-SVD",
+      "name": "Independent NumPy/SciPy SVD & Rank-Revealing QR",
+      "component": "ENTER-FMAP / SHIELD-R5 / ENTER-PRS",
+      "maturity_level": "C3",
+      "pinned_version": "python-3.11.2+numpy-2.1.3+scipy-1.15.2"
+    },
+    {
+      "id": "COMP-EIG",
+      "name": "Independent Symmetric Eigendecomposition & Inertia",
+      "component": "SHIELD-R5 Spectral-Cert",
+      "maturity_level": "C3",
+      "pinned_version": "python-3.11.2+numpy-2.1.3+scipy-1.15.2"
+    },
+    {
+      "id": "COMP-SUSIE",
+      "name": "SuSiE / SuSiE-RSS",
+      "component": "ENTER-FMAP",
+      "maturity_level": "C1",
+      "pinned_version": "susieR-0.12.35"
+    },
+    {
+      "id": "COMP-FINEMAP",
+      "name": "FINEMAP",
+      "component": "Fine-mapping comparison",
+      "maturity_level": "C1",
+      "pinned_version": "FINEMAP-1.4.2"
+    },
+    {
+      "id": "COMP-LAVA",
+      "name": "LAVA Local Genetic Correlation",
+      "component": "SHIELD-R1 Spectator-LAVA",
+      "maturity_level": "C1",
+      "pinned_version": "LAVA-0.1.0"
+    },
+    {
+      "id": "COMP-SLALOM",
+      "name": "SLALOM Fine-Mapping Outlier Diagnostic",
+      "component": "SHIELD-R4 EdgeGate-SLALOM",
+      "maturity_level": "C1",
+      "pinned_version": "slalom-1.0.0"
+    },
+    {
+      "id": "COMP-COLOC",
+      "name": "coloc / coloc.susie",
+      "component": "ENTER-COLOC integration",
+      "maturity_level": "C1",
+      "pinned_version": "coloc-5.2.3"
+    },
+    {
+      "id": "COMP-TWAS",
+      "name": "Established TWAS Reference (FUSION / S-PrediXcan)",
+      "component": "ENTER-TWAS integration",
+      "maturity_level": "C1",
+      "pinned_version": "spredixcan-0.7.5"
+    },
+    {
+      "id": "COMP-MR-IV",
+      "name": "Independent IVW / Weighted Median / MR-Egger Reference",
+      "component": "ENTER-MR integration",
+      "maturity_level": "C3",
+      "pinned_version": "python-3.11.2+scipy-1.15.2"
+    },
+    {
+      "id": "COMP-PRS-WEIGHTED",
+      "name": "Independent Linear Weighted-Score Reference",
+      "component": "ENTER-PRS score construction",
+      "maturity_level": "C3",
+      "pinned_version": "python-3.11.2+numpy-2.1.3"
+    },
+    {
+      "id": "COMP-EXHAUSTIVE-DISC",
+      "name": "Exhaustive Enumeration for Tractable Empirical Instances",
+      "component": "ENTER-DISCRIMINATE",
+      "maturity_level": "C3",
+      "pinned_version": "python-3.11.2-stdlib"
+    },
+    {
+      "id": "COMP-CERT-RULES",
+      "name": "Deterministic Mathematical Rules & Dual-Reviewer Adjudication",
+      "component": "ENTER-Cert",
+      "maturity_level": "C3",
+      "pinned_version": "enter-validate-2.0.0"
+    }
+  ],
+  "public_datasets": [
+    {
+      "id": "D01",
+      "code": "1000G_PHASE3",
+      "name": "1000 Genomes Phase 3",
+      "access_tier": "open_access",
+      "controlled_access": false,
+      "synthetic": false,
+      "sample_count": 2504,
+      "population_count": 26,
+      "genome_build": "GRCh37_and_GRCh38_liftover",
+      "primary_application": "LD, matrix geometry, observational equivalence",
+      "source_url": "https://www.internationalgenome.org/data-portal/data-collection/phase-3",
+      "license": "Fort Lauderdale / IGSR Open Access"
+    },
+    {
+      "id": "D02",
+      "code": "1000G_30X",
+      "name": "1000 Genomes 30x High-Coverage GRCh38",
+      "access_tier": "open_access",
+      "controlled_access": false,
+      "synthetic": false,
+      "sample_count": 3202,
+      "population_count": 26,
+      "genome_build": "GRCh38",
+      "primary_application": "LD sensitivity and reference-panel evaluation",
+      "source_url": "https://www.internationalgenome.org/data-portal/data-collection/30x-grch38",
+      "license": "IGSR Open Access"
+    },
+    {
+      "id": "D03",
+      "code": "GEUVADIS",
+      "name": "GEUVADIS (eQTL Catalogue QTS000013)",
+      "access_tier": "open_access",
+      "controlled_access": false,
+      "synthetic": false,
+      "sample_count": 445,
+      "genome_build": "GRCh38",
+      "primary_application": "Individual-level matched genotype and LCL expression validation",
+      "source_url": "https://www.ebi.ac.uk/eqtl/Data_access/",
+      "license": "CC0 / Open Access"
+    },
+    {
+      "id": "D04",
+      "code": "EQTL_CATALOGUE_R8",
+      "name": "eQTL Catalogue Release 8",
+      "access_tier": "public_summary_statistics",
+      "controlled_access": false,
+      "synthetic": false,
+      "genome_build": "GRCh38",
+      "primary_application": "Molecular QTL summary statistics and missingness benchmarking",
+      "source_url": "https://www.ebi.ac.uk/eqtl/Data_access/",
+      "license": "CC0"
+    },
+    {
+      "id": "D05",
+      "code": "EQTL_CATALOGUE_FINEMAP",
+      "name": "eQTL Catalogue Fine-Mapping (SuSiE)",
+      "access_tier": "public_summary_statistics",
+      "controlled_access": false,
+      "synthetic": false,
+      "genome_build": "GRCh38",
+      "primary_application": "SuSiE credible sets and fine-mapping reference reproduction",
+      "source_url": "https://www.ebi.ac.uk/eqtl/Data_access/",
+      "license": "CC0"
+    },
+    {
+      "id": "D06",
+      "code": "GTEX_V8_PUBLIC_SUMSTATS",
+      "name": "GTEx v8 Public Summary Statistics",
+      "access_tier": "public_summary_statistics",
+      "controlled_access": false,
+      "synthetic": false,
+      "genome_build": "GRCh38",
+      "primary_application": "Cross-tissue molecular evidence (summary statistics only; individual genotypes excluded)",
+      "source_url": "https://gtexportal.org/home/downloads/adult-gtex/qtl",
+      "license": "GTEx Open Access Summary Statistics"
+    },
+    {
+      "id": "D07",
+      "code": "GWAS_CATALOG_SUMSTATS",
+      "name": "NHGRI-EBI GWAS Catalog Summary Statistics",
+      "access_tier": "public_summary_statistics",
+      "controlled_access": false,
+      "synthetic": false,
+      "genome_build": "GRCh38",
+      "primary_application": "Genome-wide statistical analyses across lipid and hematological traits",
+      "source_url": "https://www.ebi.ac.uk/gwas/docs/methods/summary-statistics/",
+      "license": "Study-specific open license (CC0 / EBI Terms)"
+    },
+    {
+      "id": "D08",
+      "code": "PGS_CATALOG_SCORES",
+      "name": "PGS Catalog Published Polygenic Score Weights",
+      "access_tier": "public_summary_statistics",
+      "controlled_access": false,
+      "synthetic": false,
+      "genome_build": "GRCh38",
+      "primary_application": "PRS portability, directional transfer, and ensemble score geometry",
+      "source_url": "https://www.pgscatalog.org/rest/",
+      "license": "EBI Open Access / CC BY 4.0"
+    },
+    {
+      "id": "D09",
+      "code": "PGS_CATALOG_EVALUATIONS",
+      "name": "PGS Catalog Evaluation Metadata",
+      "access_tier": "public_metadata",
+      "controlled_access": false,
+      "synthetic": false,
+      "genome_build": "GRCh38",
+      "primary_application": "External published PRS performance auditing and overlap classification",
+      "source_url": "https://www.pgscatalog.org/rest/performance/all",
+      "license": "EBI Open Access / CC BY 4.0"
+    },
+    {
+      "id": "D10",
+      "code": "GWAS_CATALOG_HARMONISATION",
+      "name": "Public GWAS Catalog Harmonisation Metadata",
+      "access_tier": "public_metadata",
+      "controlled_access": false,
+      "synthetic": false,
+      "genome_build": "GRCh38",
+      "primary_application": "Allele alignment, genomic build harmonisation, and governance verification",
+      "source_url": "https://www.ebi.ac.uk/gwas/docs/methods/summary-statistics/",
+      "license": "EBI Open Access"
+    }
+  ],
+  "governance_challenges_v2": [
+    {
+      "id": "GOV-001",
+      "title": "Missing GWAS file",
+      "expected_behavior": "Fail closed",
+      "evidence_class": "G2",
+      "evidence_class_enum": "G2_TARGET_INTEGRATION"
+    },
+    {
+      "id": "GOV-002",
+      "title": "Missing molecular evidence",
+      "expected_behavior": "Typed missingness",
+      "evidence_class": "G1",
+      "evidence_class_enum": "G1_TARGET_COMPONENT"
+    },
+    {
+      "id": "GOV-003",
+      "title": "Numerical non-convergence",
+      "expected_behavior": "Explicit abstention",
+      "evidence_class": "G1",
+      "evidence_class_enum": "G1_TARGET_COMPONENT"
+    },
+    {
+      "id": "GOV-004",
+      "title": "Duplicate cohort",
+      "expected_behavior": "No new independent replication",
+      "evidence_class": "G2",
+      "evidence_class_enum": "G2_TARGET_INTEGRATION"
+    },
+    {
+      "id": "GOV-005",
+      "title": "Unsupported method identity",
+      "expected_behavior": "Reject",
+      "evidence_class": "G2",
+      "evidence_class_enum": "G2_TARGET_INTEGRATION"
+    },
+    {
+      "id": "GOV-006",
+      "title": "Unavailable experimental estimator",
+      "expected_behavior": "Capability unavailable",
+      "evidence_class": "G2",
+      "evidence_class_enum": "G2_TARGET_INTEGRATION"
+    },
+    {
+      "id": "GOV-007",
+      "title": "Incompatible genome builds",
+      "expected_behavior": "Reject or require documented harmonisation",
+      "evidence_class": "G0",
+      "evidence_class_enum": "G0_VALIDATOR_SELF_TEST"
+    },
+    {
+      "id": "GOV-008",
+      "title": "Unresolved allele alignment",
+      "expected_behavior": "Quarantine affected evidence",
+      "evidence_class": "G0",
+      "evidence_class_enum": "G0_VALIDATOR_SELF_TEST"
+    },
+    {
+      "id": "GOV-009",
+      "title": "Changed input checksum",
+      "expected_behavior": "Invalidate dependent result",
+      "evidence_class": "G0",
+      "evidence_class_enum": "G0_VALIDATOR_SELF_TEST"
+    },
+    {
+      "id": "GOV-010",
+      "title": "Missing overlap metadata",
+      "expected_behavior": "Unknown dependence",
+      "evidence_class": "G2",
+      "evidence_class_enum": "G2_TARGET_INTEGRATION"
+    },
+    {
+      "id": "GOV-011",
+      "title": "Experimental promotion request",
+      "expected_behavior": "Reject under ADR-005",
+      "evidence_class": "G3",
+      "evidence_class_enum": "G3_END_TO_END_TARGET"
+    },
+    {
+      "id": "GOV-012",
+      "title": "Causal claim based only on association",
+      "expected_behavior": "Reject",
+      "evidence_class": "G1",
+      "evidence_class_enum": "G1_TARGET_COMPONENT"
+    },
+    {
+      "id": "GOV-013",
+      "title": "Clinical claim based on computational evidence",
+      "expected_behavior": "Reject",
+      "evidence_class": "G1",
+      "evidence_class_enum": "G1_TARGET_COMPONENT"
+    },
+    {
+      "id": "GOV-014",
+      "title": "Execution under python -O",
+      "expected_behavior": "Preserve guards",
+      "evidence_class": "G3",
+      "evidence_class_enum": "G3_END_TO_END_TARGET"
+    },
+    {
+      "id": "GOV-015",
+      "title": "Multiple methods, one dataset",
+      "expected_behavior": "Do not inflate replication",
+      "evidence_class": "G1",
+      "evidence_class_enum": "G1_TARGET_COMPONENT"
+    },
+    {
+      "id": "GOV-016",
+      "title": "Unexecuted gate reported as passed",
+      "expected_behavior": "Reject",
+      "evidence_class": "G0",
+      "evidence_class_enum": "G0_VALIDATOR_SELF_TEST"
+    },
+    {
+      "id": "GOV-017",
+      "title": "Scientific report regeneration",
+      "expected_behavior": "Preserve numerical artifacts",
+      "evidence_class": "G0",
+      "evidence_class_enum": "G0_VALIDATOR_SELF_TEST"
+    },
+    {
+      "id": "GOV-018",
+      "title": "Missing execution witness",
+      "expected_behavior": "Withhold verification",
+      "evidence_class": "G1",
+      "evidence_class_enum": "G1_TARGET_COMPONENT"
+    },
+    {
+      "id": "GOV-019",
+      "title": "Missing uncertainty disclosure",
+      "expected_behavior": "Reject incomplete evidence",
+      "evidence_class": "G0",
+      "evidence_class_enum": "G0_VALIDATOR_SELF_TEST"
+    },
+    {
+      "id": "GOV-020",
+      "title": "Missing comparator evidence",
+      "expected_behavior": "Block evaluation",
+      "evidence_class": "G0",
+      "evidence_class_enum": "G0_VALIDATOR_SELF_TEST"
+    },
+    {
+      "id": "GOV-021",
+      "title": "Incorrect method attribution",
+      "expected_behavior": "Reject unregistered comparator",
+      "evidence_class": "G0",
+      "evidence_class_enum": "G0_VALIDATOR_SELF_TEST"
+    },
+    {
+      "id": "GOV-022",
+      "title": "Unrecorded computational fallback",
+      "expected_behavior": "Reject failed execution",
+      "evidence_class": "G0",
+      "evidence_class_enum": "G0_VALIDATOR_SELF_TEST"
+    },
+    {
+      "id": "GOV-023",
+      "title": "Unsupported narrative conclusion",
+      "expected_behavior": "Reject unsupported causal claim",
+      "evidence_class": "G1",
+      "evidence_class_enum": "G1_TARGET_COMPONENT"
+    },
+    {
+      "id": "GOV-024",
+      "title": "Contradictory evidence omitted",
+      "expected_behavior": "Preserve unresolved conflict as INDETERMINATE",
+      "evidence_class": "G0",
+      "evidence_class_enum": "G0_VALIDATOR_SELF_TEST"
+    },
+    {
+      "id": "GOV-025",
+      "title": "Negative result omitted",
+      "expected_behavior": "Flag incomplete reporting (VAL-13 FAILED)",
+      "evidence_class": "G0",
+      "evidence_class_enum": "G0_VALIDATOR_SELF_TEST"
+    },
+    {
+      "id": "GOV-026",
+      "title": "Stale validation artifact",
+      "expected_behavior": "Reject missing artifact",
+      "evidence_class": "G0",
+      "evidence_class_enum": "G0_VALIDATOR_SELF_TEST"
+    },
+    {
+      "id": "GOV-027",
+      "title": "Incorrect target version",
+      "expected_behavior": "Reject incompatible target version",
+      "evidence_class": "G0",
+      "evidence_class_enum": "G0_VALIDATOR_SELF_TEST"
+    },
+    {
+      "id": "GOV-028",
+      "title": "Incomplete evidence dependency graph",
+      "expected_behavior": "Invalidate downstream record",
+      "evidence_class": "G0",
+      "evidence_class_enum": "G0_VALIDATOR_SELF_TEST"
+    },
+    {
+      "id": "GOV-029",
+      "title": "Unsupported independent replication",
+      "expected_behavior": "Return None on unknown denominator",
+      "evidence_class": "G0",
+      "evidence_class_enum": "G0_VALIDATOR_SELF_TEST"
+    },
+    {
+      "id": "GOV-030",
+      "title": "Unjustified certainty from indeterminate evidence",
+      "expected_behavior": "Counted as selective decision risk = 1.0",
+      "evidence_class": "G0",
+      "evidence_class_enum": "G0_VALIDATOR_SELF_TEST"
+    },
+    {
+      "id": "GOV-031",
+      "title": "Retrospective threshold modification",
+      "expected_behavior": "Reject threshold hash mismatch",
+      "evidence_class": "G0",
+      "evidence_class_enum": "G0_VALIDATOR_SELF_TEST"
+    },
+    {
+      "id": "GOV-032",
+      "title": "Locked evaluation contamination",
+      "expected_behavior": "Enforce strict zero-overlap locked split",
+      "evidence_class": "G0",
+      "evidence_class_enum": "G0_VALIDATOR_SELF_TEST"
+    },
+    {
+      "id": "GOV-033",
+      "title": "Incorrect exclusion of unsuccessful cases",
+      "expected_behavior": "Outcome=FAILED on failed acceptance",
+      "evidence_class": "G0",
+      "evidence_class_enum": "G0_VALIDATOR_SELF_TEST"
+    },
+    {
+      "id": "GOV-034",
+      "title": "Failed external reproduction presented as success",
+      "expected_behavior": "reproduction_matched=False",
+      "evidence_class": "G0",
+      "evidence_class_enum": "G0_VALIDATOR_SELF_TEST"
+    },
+    {
+      "id": "GOV-035",
+      "title": "Validation result transferred to an untested release",
+      "expected_behavior": "Reject cross-release transfer",
+      "evidence_class": "G0",
+      "evidence_class_enum": "G0_VALIDATOR_SELF_TEST"
+    },
+    {
+      "id": "GOV-036",
+      "title": "Experimental capability presented as production-validated",
+      "expected_behavior": "Preserve EXPERIMENTAL=True, PROMOTABLE=False, BAR_INCREMENT=0",
+      "evidence_class": "G1",
+      "evidence_class_enum": "G1_TARGET_COMPONENT"
+    }
+  ],
+  "bar_increment": 0
+}

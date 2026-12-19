@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "enter-cell"
+version = "0.1.0"
+description = "ENTER-CELL: Donor-aware single-cell and pseudobulk genomics engine with genuine CR2 cluster inference, gene-universe certificates, and method-separated scoring."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [
+    { name = "Ngo Cheung" },
+]
+keywords = ["single-cell", "pseudobulk", "cr2", "scdrs", "donor-inference", "enter-genomics"]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+]
+
+[project.optional-dependencies]
+enter = ["enter-core>=2.1.0", "enter-genomics>=0.4.0"]
+dev = ["pytest>=7.4"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

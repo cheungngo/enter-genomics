@@ -1,0 +1,16 @@
+{
+  "study_id": "083DvB",
+  "axis": "AXIS_VASCULAR_7Q22",
+  "mode": "empirical_benchmark_manifest",
+  "engines": [
+    "enter-ldsc",
+    "enter-coloc",
+    "enter-fmap"
+  ],
+  "open_obligations": [
+    "ancestry_matched_vascular_qtl",
+    "comparable_vascular_phenotype"
+  ],
+  "claim_ceiling": "CROSS_ANCESTRY_SHARED_LOCUS_CANDIDATE",
+  "bar_increment": 0
+}

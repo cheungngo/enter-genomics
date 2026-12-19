@@ -88,3 +88,7 @@ MIT License — Copyright (c) 2026 Ngo Cheung.
 ## v3.1.0 (ENTER-SIS 2.0 Plan I & II Complete)
 - Added `enter_coloc.adapters_v31`: strict `coloc_abf_arrays` adapter, `coloc_replication_gate` (`PP.H4` cannot increment replication), round-trip missing-reason mapping to `enter-core`, order-independent `SignalIdentity` tracking, and `ConsensusIndependenceAudit`.
 - Aligned `_compat.py` floor to `enter-core>=2.1.0` with narrow `ModuleNotFoundError` handling, added `compatibility.toml`, `CHANGELOG.md`, and CI.
+
+## External scientific validation
+
+External validation obligations and non-collapsed `V1`–`V5` status for `enter-coloc` are documented in [`docs/validation/engines/enter-coloc.md`](../../docs/validation/engines/enter-coloc.md) and the root [Scientific Validation Status Dashboard](../../docs/validation/validation-status.md). Registered study coverage is not a blanket pass (`BAR_INCREMENT = 0`).

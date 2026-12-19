@@ -1,0 +1,25 @@
+{
+  "family_id": "083_longevity",
+  "platform_version": "0.4.0",
+  "sis_version": "4.0",
+  "bar_increment": 0,
+  "biological_axes": [
+    "AXIS_NAD_SALVAGE",
+    "AXIS_VASCULAR_7Q22",
+    "AXIS_INCRETIN_GLYCAEMIA",
+    "AXIS_AMPK_SIRT1",
+    "AXIS_KENNEDY_PC",
+    "AXIS_GLIAL_HOMEOSTASIS"
+  ],
+  "substudies": [
+    "083DvA",
+    "083DvB",
+    "083DvC",
+    "083DvD"
+  ],
+  "benchmark_categories": [
+    "historical_replay",
+    "corrected_reference",
+    "scientific_regression"
+  ]
+}

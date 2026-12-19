@@ -9,7 +9,9 @@
     "ENG-MR",
     "ENG-CGR",
     "ENG-FMAP",
-    "ENG-PRS"
+    "ENG-PRS",
+    "ENG-CELL",
+    "ENG-SPATIAL"
   ],
   "inventory": {
     "build_metadata": "pyproject.toml",
@@ -19,13 +21,13 @@
     "platform_path": "src/enter_genomics",
     "registry_path": "registries",
     "schemas_path": "schemas",
-    "scientific_engine_count": 9,
+    "scientific_engine_count": 11,
     "tests_path": "tests"
   },
   "repository": {
     "cli_executable": "enter-genomics",
-    "documented_version": "0.3.0",
-    "interface_architecture": "ENTER-SIS-3.1",
+    "documented_version": "0.4.0",
+    "interface_architecture": "ENTER-SIS-4.0",
     "license": "MIT",
     "name": "enter-genomics",
     "owner": "cheungngo",

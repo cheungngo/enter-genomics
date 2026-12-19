@@ -1,4 +1,4 @@
-"""DOC-003 / DOC-004 / DOC-005: Validate 8 reconciled engines (7 legacy + enter-fmap), namespaces, and version parity."""
+"""DOC-003 / DOC-004 / DOC-005: Validate 11 reconciled engines (7 legacy + fmap + prs + cell + spatial)."""
 from __future__ import annotations
 import json, tomllib
 from pathlib import Path
@@ -6,11 +6,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 
 
-def test_nine_packages_match_compatibility_toml() -> None:
+def test_eleven_packages_match_compatibility_toml() -> None:
     with (ROOT / "compatibility.toml").open("rb") as fh:
         compat = tomllib.load(fh)
     pkgs = json.loads((ROOT / "docs/catalog/packages.json").read_text(encoding="utf-8"))["packages"]
-    assert len(pkgs) == len(compat["components"]) == 9
+    assert len(pkgs) == len(compat["components"]) == 11
     for pkg in pkgs:
         dist = pkg["distribution_name"]
         comp = compat["components"][dist]

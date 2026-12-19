@@ -1,0 +1,15 @@
+{
+  "study_id": "083DvC",
+  "axis": "AXIS_INCRETIN_GLYCAEMIA",
+  "mode": "empirical_benchmark_manifest",
+  "engines": [
+    "enter-mr",
+    "enter-coloc"
+  ],
+  "open_obligations": [
+    "weak_iv_robust_mediation",
+    "compatible_proxy_scale"
+  ],
+  "claim_ceiling": "RESIDUAL_MECHANISM_NOT_IDENTIFIED",
+  "bar_increment": 0
+}

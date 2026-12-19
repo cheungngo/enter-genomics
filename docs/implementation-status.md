@@ -26,7 +26,7 @@ Software implementation, automated testing, and scientific validation are tracke
 
 `PLANNED`, `STUB`, `PARTIAL`, `IMPLEMENTED`, `TESTED`, `EXPERIMENTAL`, `DEPRECATED`, `UNAVAILABLE`, `UNKNOWN`.
 
-## Platform capability matrix (`v0.3.0`)
+## Platform capability matrix (`v0.4.0`)
 
 | ID | Capability | Implementation | Test status | Scientific validation |
 |---|---|---|---|---|
@@ -69,7 +69,7 @@ Software implementation, automated testing, and scientific validation are tracke
 | `ENTER-EVIDENCE` contracts & diagnostics (`EV-R1`–`EV-R12`), `ERR-001..010` errata & `ENTER-CLAIM-LINT` | `IMPLEMENTED` | `TESTED` | `NOT_EVALUATED` (quarantined, `BAR_INCREMENT = 0`) |
 | `ENTER-LINEAGE` manuscript identity, `EG-ALG-05` withdrawal & `Host-C-*` documentary-only guard | `IMPLEMENTED` | `TESTED` | N/A (governance integrity) |
 
-## ENTER-SIS 3.1 Integrity, Data & Multimodal Extensions (`v0.3.0`)
+## ENTER-SIS 4.0 Integrity, Data & Multimodal Extensions (`v0.4.0`)
 
 | ID | Capability | Implementation | Test status | Scientific validation |
 |---|---|---|---|---|
@@ -80,3 +80,20 @@ Software implementation, automated testing, and scientific validation are tracke
 | `CAP-SIS31-005` | Centralized kernels, longitudinal design & predictive validation | `IMPLEMENTED` | `TESTED` | Analytical & regression tested |
 | `CAP-SIS31-006` | Experimental multimodal extensions (`extensions/*`) | `EXPERIMENTAL` | `TESTED` | `ADR-005` quarantined |
 | `CAP-SIS31-007` | Study 103E A–G manifests & 25-scenario regression benchmark | `IMPLEMENTED` | `TESTED` | 25/25 scenarios verified |
+
+## External scientific validation coverage (`ENTER-VALIDATE 2.0`)
+
+External validation is tracked separately from software implementation and unit testing across five non-collapsed dimensions (`V1`–`V5`). See [Scientific Validation Status Dashboard](validation/validation-status.md) and [docs/catalog/validation.json](catalog/validation.json).
+
+| Engine / capability group | Implementation | Software tests | V1 | V2 | V3 | V4 | V5 | Evidence |
+|---|---|---|---|---|---|---|---|---|
+| `ENTER-Core` | `IMPLEMENTED` | `TESTED` | `NE` | `NE` | `NE` | `NE` | `NE` | [Card](validation/engines/enter-core.md) |
+| `ENTER-LDSC` | `IMPLEMENTED` | `TESTED` | `NE` | `NE` | `NE` | `NE` | `NE` | [Card](validation/engines/enter-ldsc.md) |
+| `ENTER-MAGMA` | `IMPLEMENTED` | `TESTED` | `NE` | `NE` | `NE` | `NE` | `NE` | [Card](validation/engines/enter-magma.md) |
+| `ENTER-TWAS` | `IMPLEMENTED` | `TESTED` | `NE` | `NE` | `NE` | `NE` | `NE` | [Card](validation/engines/enter-twas.md) |
+| `ENTER-COLOC` | `IMPLEMENTED` | `TESTED` | `NE` | `NE` | `NE` | `NE` | `NE` | [Card](validation/engines/enter-coloc.md) |
+| `ENTER-MR` | `IMPLEMENTED` | `TESTED` | `NE` | `NE` | `NE` | `NE` | `NE` | [Card](validation/engines/enter-mr.md) |
+| `CGR-Enter` | `IMPLEMENTED` | `TESTED` | `NE` | `NE` | `NE` | `NE` | `NE` | [Card](validation/engines/cgr-enter.md) |
+| `ENTER-FMAP` | `EXPERIMENTAL` | `TESTED` | `NE` | `NE` | `NE` | `NE` | `NE` | [Card](validation/engines/enter-fmap.md) |
+| `ENTER-PRS` | `EXPERIMENTAL` | `TESTED` | `NE` | `NE` | `NE` | `NE` | `NE` | [Card](validation/engines/enter-prs.md) |
+| `ENTER-Genomics` orchestration | `IMPLEMENTED` | `TESTED` | `NE` | `NE` | `NE` | `NE` | `NE` | [Card](validation/engines/enter-genomics.md) |

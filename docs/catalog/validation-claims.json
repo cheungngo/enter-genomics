@@ -1,0 +1,154 @@
+{
+  "schema_version": "1.0",
+  "snapshot_id": "ev-2.0.0-4d9f5b2ef2-baseline",
+  "allowed_verdicts": [
+    "BLOCKED_CAPABILITY",
+    "BLOCKED_DATA",
+    "CONTRADICTED",
+    "EXPERIMENTAL_NON_PROMOTABLE",
+    "INCONCLUSIVE",
+    "INVALID_EVIDENCE",
+    "NOT_EVALUATED",
+    "PARTIALLY_SUPPORTED",
+    "SUPPORTED_WITHIN_SCOPE"
+  ],
+  "claims": [
+    {
+      "claim_id": "CORE-MISSINGNESS-001",
+      "engine": "ENTER-Core",
+      "capability_id": "FMAP-MISSING",
+      "statement": "Missingness remains distinct from observed zero (MISS != 0.0)",
+      "required_dimensions": [
+        "V1",
+        "V5"
+      ],
+      "required_studies": [
+        "EV-105",
+        "EV-404"
+      ],
+      "experimental": false,
+      "execution_verified": false,
+      "claim_verdict": "NOT_EVALUATED",
+      "evidence_artifacts": [],
+      "bar_increment": 0
+    },
+    {
+      "claim_id": "NUMERICAL-QUARANTINE-001",
+      "engine": "ENTER-FMAP",
+      "capability_id": "FMAP-NUMERICS",
+      "statement": "Indefinite and defective matrices are detected without silent repair",
+      "required_dimensions": [
+        "V1",
+        "V2",
+        "V5"
+      ],
+      "required_studies": [
+        "EV-103",
+        "EV-304",
+        "EV-404"
+      ],
+      "experimental": true,
+      "execution_verified": false,
+      "claim_verdict": "EXPERIMENTAL_NON_PROMOTABLE",
+      "evidence_artifacts": [],
+      "bar_increment": 0
+    },
+    {
+      "claim_id": "IDENTIFICATION-EQUIV-001",
+      "engine": "ENTER-FMAP",
+      "capability_id": "FMAP-EQUIV",
+      "statement": "Exact observational equivalence is separated from unique variant identification",
+      "required_dimensions": [
+        "V1",
+        "V3",
+        "V5"
+      ],
+      "required_studies": [
+        "EV-101",
+        "EV-102"
+      ],
+      "experimental": true,
+      "execution_verified": false,
+      "claim_verdict": "EXPERIMENTAL_NON_PROMOTABLE",
+      "evidence_artifacts": [],
+      "bar_increment": 0
+    },
+    {
+      "claim_id": "PRS-STACKING-001",
+      "engine": "ENTER-PRS",
+      "capability_id": "PRS-STACKING",
+      "statement": "Combined prediction stability is separated from component weight identifiability",
+      "required_dimensions": [
+        "V1",
+        "V3"
+      ],
+      "required_studies": [
+        "EV-203"
+      ],
+      "experimental": true,
+      "execution_verified": false,
+      "claim_verdict": "EXPERIMENTAL_NON_PROMOTABLE",
+      "evidence_artifacts": [],
+      "bar_increment": 0
+    },
+    {
+      "claim_id": "PRS-TRANSFER-001",
+      "engine": "ENTER-PRS",
+      "capability_id": "PRS-BOUNDED-LOSS",
+      "statement": "Marginal feature shift does not identify joint-distribution risk transfer",
+      "required_dimensions": [
+        "V1",
+        "V3",
+        "V5"
+      ],
+      "required_studies": [
+        "EV-201",
+        "EV-202",
+        "EV-204"
+      ],
+      "experimental": true,
+      "execution_verified": false,
+      "claim_verdict": "EXPERIMENTAL_NON_PROMOTABLE",
+      "evidence_artifacts": [],
+      "bar_increment": 0
+    },
+    {
+      "claim_id": "EVIDENCE-INDEPENDENCE-001",
+      "engine": "CGR-Enter",
+      "capability_id": "EVIDENCE-INTEGRITY",
+      "statement": "Missing overlap metadata remains UNKNOWN_DEPENDENCE and multiple methods on one dataset never inflate replication",
+      "required_dimensions": [
+        "V3",
+        "V5"
+      ],
+      "required_studies": [
+        "EV-302",
+        "EV-403",
+        "EV-404"
+      ],
+      "experimental": false,
+      "execution_verified": false,
+      "claim_verdict": "NOT_EVALUATED",
+      "evidence_artifacts": [],
+      "bar_increment": 0
+    },
+    {
+      "claim_id": "GOVERNANCE-ADR005-001",
+      "engine": "ENTER-Genomics",
+      "capability_id": "VERIFY-LINEAGE",
+      "statement": "All 36 mandatory governance invariants hold under standard Python and python -O with BAR_INCREMENT = 0",
+      "required_dimensions": [
+        "V5"
+      ],
+      "required_studies": [
+        "EV-404"
+      ],
+      "experimental": false,
+      "execution_verified": false,
+      "claim_verdict": "NOT_EVALUATED",
+      "evidence_artifacts": [],
+      "bar_increment": 0
+    }
+  ],
+  "bar_increment": 0
+}

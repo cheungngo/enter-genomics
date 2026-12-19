@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "enter-genomics"
-version = "0.3.0"
+version = "0.4.0"
 description = "Unified, identification-aware computational genomics platform for GWAS architecture, gene and pathway association, TWAS, fine-mapping, colocalization, Mendelian randomization, multi-omic evidence integration and reproducible scientific auditing."
 readme = "README.md"
 license = "MIT"
@@ -37,6 +37,8 @@ mr = ["enter-mr>=1.0.0"]
 cgr = ["cgr-enter>=8.1.0"]
 fmap = ["enter-fmap>=0.1.0"]
 prs = ["enter-prs>=0.1.0"]
+cell = ["enter-cell>=0.1.0"]
+spatial = ["enter-spatial>=0.1.0"]
 gwas = ["enter-core>=2.1.0", "enter-ldsc>=3.0.0", "enter-magma>=3.0.0"]
 molecular = ["enter-core>=2.1.0", "enter-twas>=3.1.0", "enter-coloc>=3.1.0"]
 causal = ["enter-core>=2.1.0", "enter-mr>=1.0.0"]
@@ -51,6 +53,8 @@ all = [
     "cgr-enter>=8.1.0",
     "enter-fmap>=0.1.0",
     "enter-prs>=0.1.0",
+    "enter-cell>=0.1.0",
+    "enter-spatial>=0.1.0",
 ]
 dev = [
     "pytest>=7.4",

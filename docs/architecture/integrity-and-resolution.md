@@ -39,3 +39,7 @@ Version `0.2.0` implements the P0 scientific-correctness repairs (`EG-901`–`EG
 - **`EG-803` (`AnnotationSupplyCertificate`):** `src/enter_genomics/contracts/annotation_supply.py` separates externally supplied annotations from discovery/validation-selected annotations and flags circularity.
 - **`EG-804` / `EG-805` / `EG-806` / `ALG-R4-06`:** `src/enter_genomics/contracts/uncertainty.py` provides extended observation states (`EMPTY_WINDOW`, `MODEL_UNAVAILABLE`, `DEADLINE_EXCEEDED`), multi-label abstention reasons, L7 simultaneous uncertainty records rejecting unverified `SUPPORT`, and reporting status labels.
 - **`EG-821` / `EG-824` / `ALG-R4-04`:** `src/enter_genomics/governance/formal_guard.py` separates formal source presence from kernel-replayed proofs, computes dependency-monotone effective verification tiers, and blocks quarantined research notes (e.g., `cosine-ldsc`) from default production dispatch.
+
+## Identification validation obligations
+
+Statistical identification (`V3`) is evaluated independently of computational correctness (`V1`) in [Validation Dimensions](../validation/validation-dimensions.md), with motivating obligations from Studies `083DvA`–`083DvD` documented in [Study 083 Validation Lessons](../validation/crosswalks/study-083-lessons.md).

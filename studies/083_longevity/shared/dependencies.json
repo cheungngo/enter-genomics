@@ -1,0 +1,30 @@
+{
+  "composite_derivations": [
+    {
+      "target": "rosoff_mvage",
+      "sources": [
+        "timmers_lifespan",
+        "zenin_healthspan",
+        "deelen_longevity"
+      ],
+      "relation": "DERIVED_FROM"
+    }
+  ],
+  "shared_control_clusters": [
+    {
+      "biobank": "BioBank_Japan",
+      "datasets": [
+        "bbj_mi",
+        "bbj_stroke",
+        "bbj_t2d",
+        "bbj_hf",
+        "bbj_crc",
+        "bbj_lung",
+        "bbj_af",
+        "bbj_pulse_pressure"
+      ],
+      "relation": "SHARED_CONTROLS"
+    }
+  ],
+  "bar_increment": 0
+}

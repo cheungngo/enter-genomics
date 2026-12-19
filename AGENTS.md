@@ -3,8 +3,8 @@
 ## 1. Repository identity
 
 - **Repository:** `cheungngo/enter-genomics`
-- **Platform:** ENTER-Genomics (`0.1.0`)
-- **Interface architecture:** ENTER-SIS 3.0 (`ENTER_SIS_VERSION = "3.0"`)
+- **Platform:** ENTER-Genomics (`0.4.0`)
+- **Interface architecture:** ENTER-SIS 4.0 (`ENTER_SIS_VERSION = "3.0"`)
 - **Primary namespace:** `enter_genomics` (`src/enter_genomics/`)
 - **CLI executable:** `enter-genomics` (`src/enter_genomics/cli/main.py`)
 - **Consolidated engines (7):** `enter-core` (`2.1.0`), `enter-ldsc` (`3.0.0`), `enter-magma` (`3.0.0`), `enter-twas` (`3.1.0`), `enter-coloc` (`3.1.0`), `enter-mr` (`1.0.0`), `cgr-enter` (`8.1.0`)
@@ -43,7 +43,7 @@ Consult `docs/llm/source-of-truth.md` when sources disagree. In brief:
 
 ## 5. Package boundaries
 
-- `src/enter_genomics/` owns orchestration, ENTER-SIS 3.0 contracts (`Lifted`, `ScientificResultV3`, `CanonicalVariant`, `VariantUniverse`, `MatrixCertificate`), seven-ledger governance, Platform Gates A–P, CLI, and offline Scientific Companion.
+- `src/enter_genomics/` owns orchestration, ENTER-SIS 4.0 contracts (`Lifted`, `ScientificResultV3`, `CanonicalVariant`, `VariantUniverse`, `MatrixCertificate`), seven-ledger governance, Platform Gates A–P, CLI, and offline Scientific Companion.
 - Each directory in `packages/` retains its own `pyproject.toml` and legacy Python namespace (`enter_core`, `enter_ldsc`, `enter_magma`, `enter_twas`, `enter_coloc`, `enter_mr`, `cgr_enter`).
 - Do not break legacy imports or silently alter numerical kernels during documentation or orchestration work.
 
@@ -162,7 +162,7 @@ ENTER-ATLAS is a coordinated single-cell, spatial, and continuous-annotation res
 
 ## ENTER-SHIELD & ENTER-PRS Standing Rules
 
-- Workspace now includes 9 packages (`packages/enter-prs`, `enter_prs` v0.1.0, experimental and non-promotable under ADR-005).
+- Workspace now includes 9 packages (`packages/enter-prs`, `enter_prs` v0.4.0, experimental and non-promotable under ADR-005).
 - Preserve `SHIELD-INV-001` through `SHIELD-INV-036`: empirical execution must never silently dispatch to synthetic runners, `PolygenicWeightSet` must never be substituted for TWAS `PredictionWeightSet`, and research contracts must never claim executable estimator parity without independent evaluation.
 - Run `enter-genomics shield inspect` and `enter-genomics registry verify` alongside `pytest tests/` and `python -O -m pytest tests/`.
 
@@ -173,3 +173,20 @@ ENTER-ATLAS is a coordinated single-cell, spatial, and continuous-annotation res
 - `EG-ALG-05` is permanently `WITHDRAWN`, and `Host-C-*` / Companion Host A/B records are strictly `DOCUMENTARY_ONLY` (`genomic_transfer_allowed = false`).
 - Missing overlap edges in `EvidenceGraph` represent `UNKNOWN_DEPENDENCE`, never `VERIFIED_INDEPENDENT`.
 - Run `enter-genomics discriminate verify`, `enter-genomics registry verify`, `pytest tests/`, and `python -O -m pytest tests/`.
+
+## External scientific validation
+
+ENTER-Genomics is evaluated through the separate [ENTER-VALIDATE](https://github.com/cheungngo/enter-validate) programme.
+
+Before making statements about empirical reliability, scientific identification, external reproducibility, or validation status:
+
+1. Read [docs/validation/validation-status.md](docs/validation/validation-status.md).
+2. Inspect the relevant engine validation card under [docs/validation/engines/index.md](docs/validation/engines/index.md).
+3. Verify the target and validator revisions in `registries/external_validation/snapshots.lock.json`.
+4. Distinguish registered studies (`PREREGISTERED`) from executed studies and passed studies.
+5. Distinguish mathematical reference fixtures (`reference` profile) and empirical preflight artifacts from empirical evidence (`VALDOC-INV-003`, `VALDOC-INV-018`).
+6. Preserve blocked, failed, and inconclusive findings (`VALDOC-INV-011`).
+7. Do not infer platform-wide or blanket engine-level validation from a scoped test (`VALDOC-INV-006`).
+8. Do not promote experimental research automatically (`ADR-005`, `VALDOC-INV-012`).
+9. Never infer clinical efficacy from computational validation (`VALDOC-INV-015`).
+10. Preserve `BAR_INCREMENT = 0` and verify documentation guards under both standard Python and `python -O` (`pytest tests/validation_docs/`).

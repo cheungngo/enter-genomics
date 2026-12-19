@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://enter-genomics.org/schemas/external_validation/validation_catalog.schema.json",
+  "title": "ENTER-Genomics External Validation Catalog",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "programme",
+    "target",
+    "registered_principal_studies",
+    "validation_dimensions",
+    "validation_gate_count",
+    "target_commit",
+    "validator_commit",
+    "snapshot_status",
+    "empirical_validation_complete",
+    "independent_reproduction_established",
+    "blanket_validation_permitted",
+    "clinical_validation_established",
+    "experimental_promotion_permitted",
+    "bar_increment"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "programme": {
+      "type": "string",
+      "const": "ENTER-VALIDATE"
+    },
+    "target": {
+      "type": "string",
+      "const": "ENTER-Genomics"
+    },
+    "registered_principal_studies": {
+      "type": "integer",
+      "minimum": 20
+    },
+    "validation_dimensions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "V1",
+          "V2",
+          "V3",
+          "V4",
+          "V5"
+        ]
+      },
+      "minItems": 5,
+      "maxItems": 5
+    },
+    "validation_gate_count": {
+      "type": "integer",
+      "const": 16
+    },
+    "blanket_validation_permitted": {
+      "type": "boolean",
+      "const": false
+    },
+    "clinical_validation_established": {
+      "type": "boolean",
+      "const": false
+    },
+    "experimental_promotion_permitted": {
+      "type": "boolean",
+      "const": false
+    },
+    "bar_increment": {
+      "type": "integer",
+      "const": 0
+    }
+  }
+}

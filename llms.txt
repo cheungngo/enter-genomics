@@ -72,3 +72,17 @@
 - Estimator agreement is not independent replication (`N_analysis_methods != N_independent_datasets`).
 - Missing evidence (`MISS != 0.0`) is not evidence of absence.
 - Computational results do not automatically establish causal identification or clinical evidence.
+
+## External scientific validation
+
+- [Scientific validation overview](docs/validation/index.md)
+- [Current validation dashboard](docs/validation/validation-status.md)
+- [Engine-specific validation](docs/validation/engines/index.md)
+- [Validation study catalogue](docs/validation/studies/index.md)
+- [Validation gates](docs/validation/validation-gates.md)
+- [Validation claim verdicts](docs/validation/claim-verdicts.md)
+- [Historical pilot report](docs/validation/reports/historical-pilot.md)
+- [Negative findings](docs/validation/reports/negative-findings.md)
+- [Unresolved obligations](docs/validation/reports/unresolved-obligations.md)
+- [Reproducibility](docs/validation/reproducibility.md)
+- [Machine-readable validation catalogue](docs/catalog/validation.json)

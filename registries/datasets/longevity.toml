@@ -1,0 +1,46 @@
+# Centralized Dataset Registry — Longevity & Ageing GWAS (ENTER-SIS 4.0)
+
+[datasets.timmers_lifespan]
+dataset_id = "timmers_lifespan"
+release = "2019"
+ancestry = "EUR"
+genome_build = "GRCh37"
+phenotype_definition = "Parental lifespan proxy"
+effect_unit = "log_hazard_ratio_parental"
+cohort_dependencies = ["UKB_parental", "LifeGen"]
+access_policy = "PUBLIC"
+permitted_analyses = ["coloc", "twas", "mr_descriptive"]
+
+[datasets.rosoff_mvage]
+dataset_id = "rosoff_mvage"
+release = "2023"
+accession = "zenodo:7926323"
+ancestry = "EUR"
+genome_build = "GRCh37"
+phenotype_definition = "Multivariate ageing composite (lifespan, healthspan, longevity, frailty, epigenetic ageing)"
+effect_unit = "mvage_sd"
+is_composite = true
+derived_from = ["timmers_lifespan", "zenin_healthspan", "deelen_longevity"]
+access_policy = "PUBLIC"
+permitted_analyses = ["coloc", "twas", "descriptive_sensitivity"]
+
+[datasets.zenin_healthspan]
+dataset_id = "zenin_healthspan"
+release = "2019"
+ancestry = "EUR"
+genome_build = "GRCh37"
+phenotype_definition = "Disease-free survival proxy (UK Biobank)"
+effect_unit = "log_hazard_ratio"
+cohort_dependencies = ["UKB"]
+access_policy = "PUBLIC"
+permitted_analyses = ["coloc", "twas"]
+
+[datasets.deelen_longevity]
+dataset_id = "deelen_longevity"
+release = "2019"
+ancestry = "EUR"
+genome_build = "GRCh37"
+phenotype_definition = "Extreme longevity (90th/99th percentile)"
+effect_unit = "log_or"
+access_policy = "PUBLIC"
+permitted_analyses = ["coloc", "twas"]

@@ -1,7 +1,7 @@
 [platform]
 name = "enter-genomics"
-version = "0.1.0"
-scientific_interface_target = "ENTER-SIS-3.0"
+version = "0.4.0"
+scientific_interface_target = "ENTER-SIS-4.0"
 requires_python = ">=3.11"
 bar_increment = 0
 
@@ -60,9 +60,24 @@ target_coordinated_version = "0.1.0"
 path = "packages/enter-fmap"
 namespace = "enter_fmap"
 legacy_sis = "3.0-target"
+
 [components.enter-prs]
 imported_version = "0.1.0"
 target_coordinated_version = "0.1.0"
 path = "packages/enter-prs"
 namespace = "enter_prs"
 legacy_sis = "3.0-target"
+
+[components.enter-cell]
+imported_version = "0.1.0"
+target_coordinated_version = "0.1.0"
+path = "packages/enter-cell"
+namespace = "enter_cell"
+legacy_sis = "4.0-target"
+
+[components.enter-spatial]
+imported_version = "0.1.0"
+target_coordinated_version = "0.1.0"
+path = "packages/enter-spatial"
+namespace = "enter_spatial"
+legacy_sis = "4.0-target"

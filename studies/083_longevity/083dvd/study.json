@@ -1,0 +1,17 @@
+{
+  "study_id": "083DvD",
+  "axis": "AXIS_KENNEDY_PC",
+  "mode": "empirical_benchmark_manifest",
+  "engines": [
+    "enter-cell",
+    "enter-spatial",
+    "enter-magma"
+  ],
+  "open_obligations": [
+    "full_expression_universe_scdrs",
+    "verified_whole_transcriptome_spatial",
+    "matched_donor_neuropathology"
+  ],
+  "claim_ceiling": "EXPLORATORY_SENSITIVITY_DEPENDENT",
+  "bar_increment": 0
+}

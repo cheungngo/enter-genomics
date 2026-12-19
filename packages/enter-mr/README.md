@@ -93,3 +93,7 @@ enter-mr lint-claims results_empirical/
 ## Scientific objective
 
 ENTER-MR returns a scientifically informative non-identification result even when numerical estimation succeeds.
+
+## External scientific validation
+
+External validation obligations and non-collapsed `V1`–`V5` status for `enter-mr` are documented in [`docs/validation/engines/enter-mr.md`](../../docs/validation/engines/enter-mr.md) and the root [Scientific Validation Status Dashboard](../../docs/validation/validation-status.md). Registered study coverage is not a blanket pass (`BAR_INCREMENT = 0`).

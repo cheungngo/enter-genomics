@@ -138,3 +138,7 @@ See [CHANGELOG.md](CHANGELOG.md) for full release history and [docs/RELEASE_CRIT
 - Added `enter_twas.plan_ii_contracts`: strict `PredictionWeightSet`/`MarginalQTLStatistics`/`InstrumentSet` separation (TW-1/TW-5/TW-6), `align_alleles_palindromic` with explicit drop counts (TW-2), `SampleSizeContract` (TW-10), and `audit_joint_gene_snp_identifiability` (TW-12).
 - Unified `MIN_ENTER_CORE_VERSION = "2.1.0"` across `_compat.py`, `pyproject.toml`, `__init__.py`, and `compatibility.toml` (TW-3); added `.github/workflows/ci.yml`.
 - Note: historical bundled manuscripts in `docs/` (`v1.1.0`, `v1.3.0`) are preserved as version-labeled archival references.
+
+## External scientific validation
+
+External validation obligations and non-collapsed `V1`–`V5` status for `enter-twas` are documented in [`docs/validation/engines/enter-twas.md`](../../docs/validation/engines/enter-twas.md) and the root [Scientific Validation Status Dashboard](../../docs/validation/validation-status.md). Registered study coverage is not a blanket pass (`BAR_INCREMENT = 0`).

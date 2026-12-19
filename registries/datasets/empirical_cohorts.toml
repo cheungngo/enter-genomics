@@ -1,0 +1,39 @@
+# Centralized Dataset Registry — BioBank Japan, SEA-AD & GEO Spatial (ENTER-SIS 4.0)
+
+[datasets.bbj_pulse_pressure]
+dataset_id = "bbj_pulse_pressure"
+biobank_source = "BioBank_Japan"
+ancestry = "EAS"
+genome_build = "GRCh37"
+phenotype_definition = "Pulse pressure (mmHg)"
+effect_unit = "sd_mmhg"
+shared_control_cluster = "BBJ_SHARED_CONTROLS"
+access_policy = "PUBLIC"
+permitted_analyses = ["cross_ancestry_coloc", "descriptive_bridge"]
+
+[datasets.gtex_v8_artery_aorta]
+dataset_id = "gtex_v8_artery_aorta"
+release = "v8"
+ancestry = "EUR_PREDOMINANT"
+genome_build = "GRCh38"
+phenotype_definition = "Artery Aorta cis-eQTL expression"
+effect_unit = "normalized_expression_slope"
+access_policy = "PUBLIC"
+permitted_analyses = ["coloc", "mr_exposure_eur"]
+
+[datasets.seaad_dlpfc_pseudobulk]
+dataset_id = "seaad_dlpfc_pseudobulk"
+ancestry = "MULTI_DONOR_POSTMORTEM"
+independence_unit = "donor"
+n_independent_donors = 84
+sampling_design = "CROSS_SECTIONAL_DISEASE_SEVERITY"
+access_policy = "PUBLIC_CONTROLLED_METADATA"
+permitted_analyses = ["donor_clustered_cr2", "paired_donor_contrast"]
+
+[datasets.geo_gse220442]
+dataset_id = "geo_gse220442"
+accession = "GSE220442"
+supplementary_files = ["GSE220442_counts_and_images.tar.gz", "GSE220442_metadata.csv.gz"]
+n_samples = 6
+access_policy = "PUBLIC_GEO"
+permitted_analyses = ["spatial_coverage_audit", "layer_restricted_null"]

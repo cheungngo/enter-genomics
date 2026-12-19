@@ -27,3 +27,7 @@ keywords:
 - `DISC-006`: Agreement between estimators is not independent replication.
 - `DISC-007`: Computational consistency is not empirical confirmation.
 - `DISC-008`: Computational evidence is not clinical evidence.
+
+## External validation interpretation boundaries
+
+Registration, infrastructure readiness, mathematical reference fixtures, empirical preflight artifacts, `G0` validator self-tests, and `LEVEL_A` published metric retrieval never establish empirical validation, independent reproduction, or clinical validity. See [Validation Interpretation Boundaries](../validation/interpretation-boundaries.md).

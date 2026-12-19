@@ -36,3 +36,7 @@ ENTER-PRS is the ninth workspace package of [ENTER-Genomics](https://github.com/
 
 - No reference PRS estimator parity (LDpred2, XPASS, PRS-CSx, CT-SLEB, PolyPred+, PROSPER, X-Wing, SBayesRC, mv-SBayesRC) is claimed.
 - Cohort prediction performance is not clinical validation and cannot generate individual medical recommendations.
+
+## External scientific validation
+
+External validation obligations and non-collapsed `V1`–`V5` status for `enter-prs` are documented in [`docs/validation/engines/enter-prs.md`](../../docs/validation/engines/enter-prs.md) and the root [Scientific Validation Status Dashboard](../../docs/validation/validation-status.md). Registered study coverage is not a blanket pass (`BAR_INCREMENT = 0`).
