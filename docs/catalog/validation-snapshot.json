@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "programme": {
+    "name": "ENTER-VALIDATE",
+    "repository": "cheungngo/enter-validate",
+    "declared_version": "2.0.0",
+    "declared_commit": "4d9f5b2ef2ce5531098372b3760517e6eb701e34",
+    "declared_commit_prefix": "4d9f5b2ef2",
+    "verified_commit": null
+  },
+  "target": {
+    "repository": "cheungngo/enter-genomics",
+    "documented_version": "0.4.0",
+    "validated_commit": null,
+    "revision_status": "TARGET_REVISION_UNVERIFIED"
+  },
+  "scope": {
+    "principal_studies": 20,
+    "primary_empirical_studies": 16,
+    "integrated_studies": 4,
+    "planned_expansion_studies": 10,
+    "validation_dimensions": [
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5"
+    ],
+    "validation_gate_count": 16,
+    "evidence_levels": [
+      "E0",
+      "E1",
+      "E2",
+      "E3",
+      "E4",
+      "E5"
+    ],
+    "registered_public_dataset_count": 10,
+    "governance_challenges_indexed": 36,
+    "historical_pilot_governance_challenges": 18
+  },
+  "evidence": {
+    "empirical_coverage": "INCOMPLETE",
+    "completed_empirical_studies": null,
+    "passed_validation_gates": null,
+    "verified_governance_challenges": null,
+    "independent_reproduction_established": false,
+    "platform_wide_clinical_validation": false
+  },
+  "policy": {
+    "bar_increment": 0,
+    "experimental_promotion": false,
+    "aggregate_validation_score_permitted": false,
+    "controlled_access_validation_data": false,
+    "synthetic_genomic_validation_data": false
+  }
+}

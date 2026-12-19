@@ -40,3 +40,13 @@ ENTER-PRS is the ninth workspace package of [ENTER-Genomics](https://github.com/
 ## External scientific validation
 
 External validation obligations and non-collapsed `V1`–`V5` status for `enter-prs` are documented in [`docs/validation/engines/enter-prs.md`](../../docs/validation/engines/enter-prs.md) and the root [Scientific Validation Status Dashboard](../../docs/validation/validation-status.md). Registered study coverage is not a blanket pass (`BAR_INCREMENT = 0`).
+## Scientific validation and interpretation boundaries
+
+> **Experimental quarantine (ADR-005):** This package is quarantined for research and evaluation only; automatic scientific promotion is disabled.
+
+This package (`enter-prs` `0.1.0`, Engine ID `ENG-PRS`) is part of the `ENTER-Genomics 0.4.0` (`ENTER-SIS 4.0`) platform. Scientific validation is capability-specific, revision-scoped, and evaluated externally through **[ENTER-VALIDATE](https://github.com/cheungngo/enter-validate)** (`2.0.0 @ 4d9f5b2ef2`, target revision status `TARGET_REVISION_UNVERIFIED`).
+
+- **Registered ENTER-VALIDATE studies:** `EV-201, EV-202, EV-203, EV-204`
+- **Critical boundary:** Quarantined under ADR-005. Polygenic score transfer across ancestries or cohorts is not clinically validated (`E5` out of scope).
+- **Standing policies:** `BAR_INCREMENT = 0`, `MISS != 0.0`, clinical validation `NOT_ESTABLISHED`. Package availability and passing unit tests do not independently establish empirical reliability (`V2`), statistical identification (`V3`), or external reproducibility (`V4`).
+- **References:** [`docs/engines/enter-prs.md`](../../docs/engines/enter-prs.md) · [`docs/validation/engines/enter-prs.md`](../../docs/validation/engines/enter-prs.md) · [`docs/evidence/capability-evidence-matrix.md`](../../docs/evidence/capability-evidence-matrix.md) · [`docs/known-limitations.md`](../../docs/known-limitations.md)

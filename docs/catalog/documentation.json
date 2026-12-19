@@ -1,8 +1,8 @@
 {
-  "document_count": 106,
+  "document_count": 201,
   "documents": [
     {
-      "bytes": 48016,
+      "bytes": 18889,
       "component": null,
       "document_id": null,
       "document_type": null,
@@ -11,7 +11,7 @@
       "title": null
     },
     {
-      "bytes": 10228,
+      "bytes": 13047,
       "component": null,
       "document_id": null,
       "document_type": null,
@@ -20,7 +20,7 @@
       "title": null
     },
     {
-      "bytes": 579,
+      "bytes": 1322,
       "component": null,
       "document_id": null,
       "document_type": null,
@@ -29,7 +29,7 @@
       "title": null
     },
     {
-      "bytes": 14841,
+      "bytes": 18245,
       "component": null,
       "document_id": null,
       "document_type": null,
@@ -101,7 +101,7 @@
       "title": "Execution Lifecycle"
     },
     {
-      "bytes": 4586,
+      "bytes": 4948,
       "component": "ENTER-Genomics",
       "document_id": "DOC-ARCH-INT-001",
       "document_type": "architecture",
@@ -110,7 +110,7 @@
       "title": "Platform Integrity, Identification Contracts, and Upgrade Governance (v0.2.0)"
     },
     {
-      "bytes": 916,
+      "bytes": 1278,
       "component": "ENTER-Genomics",
       "document_id": "ARCH-OVER-001",
       "document_type": "architecture",
@@ -137,6 +137,15 @@
       "title": "Repository Map"
     },
     {
+      "bytes": 2259,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-ARCH-012",
+      "document_type": "architecture",
+      "path": "docs/architecture/validation-integration.md",
+      "status": "active",
+      "title": "ENTER-Genomics and ENTER-VALIDATE Architectural Integration"
+    },
+    {
       "bytes": 793,
       "component": "ENTER-Genomics",
       "document_id": "ARCH-STATE-001",
@@ -153,6 +162,15 @@
       "path": "docs/audit/documentation-baseline.md",
       "status": "active",
       "title": "Documentation Baseline Audit"
+    },
+    {
+      "bytes": 1944,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-BENCH-001",
+      "document_type": "benchmark-policy",
+      "path": "docs/benchmarks/benchmark-taxonomy.md",
+      "status": "active",
+      "title": "Benchmark and Validation Study Taxonomy"
     },
     {
       "bytes": 598,
@@ -180,6 +198,15 @@
       "path": "docs/development/dependency-management.md",
       "status": "active",
       "title": "Dependency Management"
+    },
+    {
+      "bytes": 4033,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-AUDIT-002",
+      "document_type": "audit-report",
+      "path": "docs/development/documentation-audit.md",
+      "status": "active",
+      "title": "ENTER-DOCS 2.0 Documentation and Evidence Reconciliation Audit"
     },
     {
       "bytes": 908,
@@ -236,7 +263,7 @@
       "title": "Documentation Policy"
     },
     {
-      "bytes": 873,
+      "bytes": 2094,
       "component": "CGR-Enter",
       "document_id": "DOC-ENG-CGR-001",
       "document_type": "engine_guide",
@@ -245,16 +272,16 @@
       "title": "CGR-Enter Engine Guide"
     },
     {
-      "bytes": 1250,
-      "component": "enter-cell",
-      "document_id": "DOC-ENG-CELL",
+      "bytes": 1899,
+      "component": "ENTER-Cell",
+      "document_id": "DOC-ENG-CELL-001",
       "document_type": "engine_guide",
       "path": "docs/engines/enter-cell.md",
       "status": "active",
-      "title": "ENTER-CELL Engine Guide"
+      "title": "ENTER-Cell Engine Guide"
     },
     {
-      "bytes": 876,
+      "bytes": 2015,
       "component": "ENTER-COLOC",
       "document_id": "DOC-ENG-COLOC-001",
       "document_type": "engine_guide",
@@ -263,7 +290,7 @@
       "title": "ENTER-COLOC Engine Guide"
     },
     {
-      "bytes": 865,
+      "bytes": 2066,
       "component": "ENTER-Core",
       "document_id": "DOC-ENG-CORE-001",
       "document_type": "engine_guide",
@@ -272,7 +299,16 @@
       "title": "ENTER-Core Engine Guide"
     },
     {
-      "bytes": 875,
+      "bytes": 2356,
+      "component": "ENTER-FMAP",
+      "document_id": "DOC-ENG-FMAP-001",
+      "document_type": "engine_guide",
+      "path": "docs/engines/enter-fmap.md",
+      "status": "active",
+      "title": "ENTER-FMAP Engine Guide"
+    },
+    {
+      "bytes": 1958,
       "component": "ENTER-LDSC",
       "document_id": "DOC-ENG-LDSC-001",
       "document_type": "engine_guide",
@@ -281,7 +317,7 @@
       "title": "ENTER-LDSC Engine Guide"
     },
     {
-      "bytes": 875,
+      "bytes": 1965,
       "component": "ENTER-MAGMA",
       "document_id": "DOC-ENG-MAGMA-001",
       "document_type": "engine_guide",
@@ -290,7 +326,7 @@
       "title": "ENTER-MAGMA Engine Guide"
     },
     {
-      "bytes": 841,
+      "bytes": 1958,
       "component": "ENTER-MR",
       "document_id": "DOC-ENG-MR-001",
       "document_type": "engine_guide",
@@ -299,16 +335,25 @@
       "title": "ENTER-MR Engine Guide"
     },
     {
-      "bytes": 1279,
-      "component": "enter-spatial",
-      "document_id": "DOC-ENG-SPATIAL",
+      "bytes": 2172,
+      "component": "ENTER-PRS",
+      "document_id": "DOC-ENG-PRS-001",
+      "document_type": "engine_guide",
+      "path": "docs/engines/enter-prs.md",
+      "status": "active",
+      "title": "ENTER-PRS Engine Guide"
+    },
+    {
+      "bytes": 1944,
+      "component": "ENTER-Spatial",
+      "document_id": "DOC-ENG-SPATIAL-001",
       "document_type": "engine_guide",
       "path": "docs/engines/enter-spatial.md",
       "status": "active",
-      "title": "ENTER-SPATIAL Engine Guide"
+      "title": "ENTER-Spatial Engine Guide"
     },
     {
-      "bytes": 855,
+      "bytes": 2000,
       "component": "ENTER-TWAS",
       "document_id": "DOC-ENG-TWAS-001",
       "document_type": "engine_guide",
@@ -317,13 +362,58 @@
       "title": "ENTER-TWAS Engine Guide"
     },
     {
-      "bytes": 1608,
+      "bytes": 2177,
       "component": "ENTER-Genomics",
       "document_id": "ENG-INDEX-001",
-      "document_type": "reference",
+      "document_type": "engine-index",
       "path": "docs/engines/index.md",
       "status": "active",
-      "title": "Scientific Engines Index"
+      "title": "Scientific Engines Directory"
+    },
+    {
+      "bytes": 6189,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-EVID-002",
+      "document_type": "evidence-matrix",
+      "path": "docs/evidence/capability-evidence-matrix.md",
+      "status": "active",
+      "title": "Capability-to-Evidence Traceability Matrix"
+    },
+    {
+      "bytes": 2552,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-EVID-003",
+      "document_type": "evidence-matrix",
+      "path": "docs/evidence/claim-evidence-matrix.md",
+      "status": "active",
+      "title": "Scientific Claim-to-Evidence Matrix"
+    },
+    {
+      "bytes": 1151,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-EVID-001",
+      "document_type": "evidence-index",
+      "path": "docs/evidence/index.md",
+      "status": "active",
+      "title": "Scientific Evidence Portal"
+    },
+    {
+      "bytes": 1955,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-EVID-004",
+      "document_type": "evidence-register",
+      "path": "docs/evidence/negative-results.md",
+      "status": "active",
+      "title": "Negative, Contradictory, and Inconclusive Results Register"
+    },
+    {
+      "bytes": 1775,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-EVID-000",
+      "document_type": "evidence-summary",
+      "path": "docs/evidence-summary.md",
+      "status": "active",
+      "title": "Scientific Evidence Summary"
     },
     {
       "bytes": 1203,
@@ -434,7 +524,7 @@
       "title": "Experimental Quarantine (ADR-005)"
     },
     {
-      "bytes": 940,
+      "bytes": 1337,
       "component": "ENTER-Genomics",
       "document_id": "GOV-INTERP-001",
       "document_type": "governance",
@@ -452,7 +542,7 @@
       "title": "Missingness Semantics"
     },
     {
-      "bytes": 817,
+      "bytes": 1169,
       "component": "ENTER-Genomics",
       "document_id": "GOV-OVER-001",
       "document_type": "governance",
@@ -488,7 +578,7 @@
       "title": "Standing Scientific Invariants"
     },
     {
-      "bytes": 1175,
+      "bytes": 1445,
       "component": "ENTER-Genomics",
       "document_id": "GOV-LEDGER-001",
       "document_type": "scientific_contract",
@@ -497,7 +587,7 @@
       "title": "Seven-Ledger Governance Specification"
     },
     {
-      "bytes": 6850,
+      "bytes": 9583,
       "component": "ENTER-Genomics",
       "document_id": "DOC-STATUS-001",
       "document_type": "status",
@@ -506,7 +596,7 @@
       "title": "Implementation Status Matrix"
     },
     {
-      "bytes": 3716,
+      "bytes": 5446,
       "component": "ENTER-Genomics",
       "document_id": "DOC-INDEX-001",
       "document_type": "index",
@@ -515,7 +605,7 @@
       "title": "ENTER-Genomics Documentation Index"
     },
     {
-      "bytes": 1544,
+      "bytes": 2733,
       "component": "ENTER-Genomics",
       "document_id": "DOC-LIMIT-001",
       "document_type": "reference",
@@ -551,7 +641,7 @@
       "title": "Anti-Hallucination Guide: Common Mistakes"
     },
     {
-      "bytes": 1824,
+      "bytes": 3310,
       "component": "ENTER-Genomics",
       "document_id": "LLM-PACKS-001",
       "document_type": "llm_guide",
@@ -596,7 +686,7 @@
       "title": "Interpretation Rules for LLMs"
     },
     {
-      "bytes": 829,
+      "bytes": 1313,
       "component": "ENTER-Genomics",
       "document_id": "LLM-CTX-001",
       "document_type": "llm_guide",
@@ -632,7 +722,7 @@
       "title": "Source-of-Truth Authority Matrix"
     },
     {
-      "bytes": 1323,
+      "bytes": 2553,
       "component": "ENTER-Genomics",
       "document_id": "LLM-ROUTE-001",
       "document_type": "llm_guide",
@@ -704,7 +794,7 @@
       "title": "Study Manifest v1 Reference"
     },
     {
-      "bytes": 31175,
+      "bytes": 46184,
       "component": "ENTER-Genomics",
       "document_id": "REF-API-001",
       "document_type": "technical_reference",
@@ -747,6 +837,24 @@
       "path": "docs/reference/status-codes.md",
       "status": "active",
       "title": "Status Codes Reference"
+    },
+    {
+      "bytes": 1433,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-REL-040-002",
+      "document_type": "release-compatibility",
+      "path": "docs/releases/0.4.0/evidence-compatibility.md",
+      "status": "active",
+      "title": "Release 0.4.0 \u2014 Evidence Compatibility Statement"
+    },
+    {
+      "bytes": 1448,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-REL-040-001",
+      "document_type": "release-validation",
+      "path": "docs/releases/0.4.0/validation-status.md",
+      "status": "active",
+      "title": "Release 0.4.0 \u2014 Scientific Validation Status"
     },
     {
       "bytes": 487,
@@ -792,6 +900,15 @@
       "path": "docs/reproducibility/replay.md",
       "status": "active",
       "title": "Numerical Replay"
+    },
+    {
+      "bytes": 1990,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-REP-007",
+      "document_type": "reproducibility",
+      "path": "docs/reproducibility/validation-provenance.md",
+      "status": "active",
+      "title": "Cross-Repository Validation Provenance and Reproducibility Terminology"
     },
     {
       "bytes": 493,
@@ -857,7 +974,745 @@
       "title": "ENTER-SHIELD Research Initiative"
     },
     {
-      "bytes": 6891,
+      "bytes": 2253,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-RES-VAL-001",
+      "document_type": "research-governance",
+      "path": "docs/research/validation-readiness.md",
+      "status": "active",
+      "title": "Research Initiatives and Experimental Validation Readiness"
+    },
+    {
+      "bytes": 2476,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-SCI-001",
+      "document_type": "scientific-foundation",
+      "path": "docs/science/identification.md",
+      "status": "active",
+      "title": "Statistical Identification, Estimands, and Uncertainty"
+    },
+    {
+      "bytes": 2413,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-STATUS-002",
+      "document_type": "scientific-status",
+      "path": "docs/scientific-status.md",
+      "status": "active",
+      "title": "Scientific Status Summary"
+    },
+    {
+      "bytes": 1020,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-011",
+      "document_type": "validation-specification",
+      "path": "docs/validation/claim-verdicts.md",
+      "status": "active",
+      "title": "Scientific Claim Verdicts"
+    },
+    {
+      "bytes": 969,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-012",
+      "document_type": "validation-specification",
+      "path": "docs/validation/comparator-maturity.md",
+      "status": "active",
+      "title": "Comparator Maturity Levels (C0\u2013C5)"
+    },
+    {
+      "bytes": 1277,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-CW-001",
+      "document_type": "validation-crosswalk",
+      "path": "docs/validation/crosswalks/engines-to-studies.md",
+      "status": "active",
+      "title": "Engines to Validation Studies Crosswalk"
+    },
+    {
+      "bytes": 1646,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-CW-003",
+      "document_type": "validation-crosswalk",
+      "path": "docs/validation/crosswalks/invariants-to-validation.md",
+      "status": "active",
+      "title": "Standing Invariants to Validation Obligations Crosswalk"
+    },
+    {
+      "bytes": 1589,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-CW-004",
+      "document_type": "validation-crosswalk",
+      "path": "docs/validation/crosswalks/ledgers-to-validation.md",
+      "status": "active",
+      "title": "Seven Ledgers to External Validation Crosswalk"
+    },
+    {
+      "bytes": 2156,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-CW-002",
+      "document_type": "validation-crosswalk",
+      "path": "docs/validation/crosswalks/methods-to-comparators.md",
+      "status": "active",
+      "title": "Methods to Reference Comparators Crosswalk"
+    },
+    {
+      "bytes": 1460,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-CW-005",
+      "document_type": "validation-crosswalk",
+      "path": "docs/validation/crosswalks/platform-gates-to-validation.md",
+      "status": "active",
+      "title": "Platform Gates A\u2013P to Validation Gates VAL-01\u2013VAL-16 Crosswalk"
+    },
+    {
+      "bytes": 1166,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-CW-006",
+      "document_type": "validation-crosswalk",
+      "path": "docs/validation/crosswalks/research-to-validation.md",
+      "status": "active",
+      "title": "Experimental Research Initiatives to Validation Crosswalk"
+    },
+    {
+      "bytes": 3160,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-CW-007",
+      "document_type": "validation-crosswalk",
+      "path": "docs/validation/crosswalks/study-083-lessons.md",
+      "status": "active",
+      "title": "Validation Obligations Derived from Studies 083DvA\u2013D"
+    },
+    {
+      "bytes": 1109,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-016",
+      "document_type": "validation-specification",
+      "path": "docs/validation/dataset-dependencies.md",
+      "status": "active",
+      "title": "Dataset Lifecycle and Dependence Taxonomy"
+    },
+    {
+      "bytes": 2066,
+      "component": "CGR-Enter",
+      "document_id": "DOC-VAL-ENG-007",
+      "document_type": "validation-engine-card",
+      "path": "docs/validation/engines/cgr-enter.md",
+      "status": "active",
+      "title": "CGR-Enter \u2014 Scientific Validation Card"
+    },
+    {
+      "bytes": 1017,
+      "component": "ENTER-Cell",
+      "document_id": "DOC-VAL-ENG-011",
+      "document_type": "validation-engine-card",
+      "path": "docs/validation/engines/enter-cell.md",
+      "status": "active",
+      "title": "ENTER-Cell \u2014 Scientific Validation Card"
+    },
+    {
+      "bytes": 1905,
+      "component": "ENTER-COLOC",
+      "document_id": "DOC-VAL-ENG-005",
+      "document_type": "validation-engine-card",
+      "path": "docs/validation/engines/enter-coloc.md",
+      "status": "active",
+      "title": "ENTER-COLOC \u2014 Scientific Validation Card"
+    },
+    {
+      "bytes": 1898,
+      "component": "ENTER-Core",
+      "document_id": "DOC-VAL-ENG-001",
+      "document_type": "validation-engine-card",
+      "path": "docs/validation/engines/enter-core.md",
+      "status": "active",
+      "title": "ENTER-Core \u2014 Scientific Validation Card"
+    },
+    {
+      "bytes": 2296,
+      "component": "ENTER-FMAP",
+      "document_id": "DOC-VAL-ENG-008",
+      "document_type": "validation-engine-card",
+      "path": "docs/validation/engines/enter-fmap.md",
+      "status": "active",
+      "title": "ENTER-FMAP \u2014 Scientific Validation Card"
+    },
+    {
+      "bytes": 1877,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-ENG-010",
+      "document_type": "validation-engine-card",
+      "path": "docs/validation/engines/enter-genomics.md",
+      "status": "active",
+      "title": "ENTER-Genomics Orchestration \u2014 Scientific Validation Card"
+    },
+    {
+      "bytes": 1901,
+      "component": "ENTER-LDSC",
+      "document_id": "DOC-VAL-ENG-002",
+      "document_type": "validation-engine-card",
+      "path": "docs/validation/engines/enter-ldsc.md",
+      "status": "active",
+      "title": "ENTER-LDSC \u2014 Scientific Validation Card"
+    },
+    {
+      "bytes": 1981,
+      "component": "ENTER-MAGMA",
+      "document_id": "DOC-VAL-ENG-003",
+      "document_type": "validation-engine-card",
+      "path": "docs/validation/engines/enter-magma.md",
+      "status": "active",
+      "title": "ENTER-MAGMA \u2014 Scientific Validation Card"
+    },
+    {
+      "bytes": 2177,
+      "component": "ENTER-MR",
+      "document_id": "DOC-VAL-ENG-006",
+      "document_type": "validation-engine-card",
+      "path": "docs/validation/engines/enter-mr.md",
+      "status": "active",
+      "title": "ENTER-MR \u2014 Scientific Validation Card"
+    },
+    {
+      "bytes": 2224,
+      "component": "ENTER-PRS",
+      "document_id": "DOC-VAL-ENG-009",
+      "document_type": "validation-engine-card",
+      "path": "docs/validation/engines/enter-prs.md",
+      "status": "active",
+      "title": "ENTER-PRS \u2014 Scientific Validation Card"
+    },
+    {
+      "bytes": 1035,
+      "component": "ENTER-Spatial",
+      "document_id": "DOC-VAL-ENG-012",
+      "document_type": "validation-engine-card",
+      "path": "docs/validation/engines/enter-spatial.md",
+      "status": "active",
+      "title": "ENTER-Spatial \u2014 Scientific Validation Card"
+    },
+    {
+      "bytes": 1906,
+      "component": "ENTER-TWAS",
+      "document_id": "DOC-VAL-ENG-004",
+      "document_type": "validation-engine-card",
+      "path": "docs/validation/engines/enter-twas.md",
+      "status": "active",
+      "title": "ENTER-TWAS \u2014 Scientific Validation Card"
+    },
+    {
+      "bytes": 2386,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-ENG-000",
+      "document_type": "validation-index",
+      "path": "docs/validation/engines/index.md",
+      "status": "active",
+      "title": "Engine-Specific Validation Cards"
+    },
+    {
+      "bytes": 1559,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-007",
+      "document_type": "validation-specification",
+      "path": "docs/validation/evidence-hierarchy.md",
+      "status": "active",
+      "title": "Evidence Hierarchy (E0\u2013E5)"
+    },
+    {
+      "bytes": 1234,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-020",
+      "document_type": "validation-specification",
+      "path": "docs/validation/evidence-provenance.md",
+      "status": "active",
+      "title": "Evidence Provenance and Snapshot Lifecycle"
+    },
+    {
+      "bytes": 1908,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-002",
+      "document_type": "validation-guide",
+      "path": "docs/validation/executive-summary.md",
+      "status": "active",
+      "title": "Scientific Validation Executive Summary"
+    },
+    {
+      "bytes": 1306,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-025",
+      "document_type": "validation-guide",
+      "path": "docs/validation/faq.md",
+      "status": "active",
+      "title": "Scientific Validation FAQ"
+    },
+    {
+      "bytes": 4325,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-013",
+      "document_type": "validation-specification",
+      "path": "docs/validation/governance-evidence.md",
+      "status": "active",
+      "title": "Governance Evidence Classes (G0\u2013G4) and GOV-001\u2013GOV-036"
+    },
+    {
+      "bytes": 5586,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-001",
+      "document_type": "validation-index",
+      "path": "docs/validation/index.md",
+      "status": "active",
+      "title": "Scientific Validation of ENTER-Genomics"
+    },
+    {
+      "bytes": 1463,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-022",
+      "document_type": "validation-policy",
+      "path": "docs/validation/interpretation-boundaries.md",
+      "status": "active",
+      "title": "Validation Interpretation Boundaries"
+    },
+    {
+      "bytes": 945,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-018",
+      "document_type": "validation-guide",
+      "path": "docs/validation/meta-validation.md",
+      "status": "active",
+      "title": "Meta-Validation Programme (EV-700)"
+    },
+    {
+      "bytes": 1204,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-017",
+      "document_type": "validation-specification",
+      "path": "docs/validation/preregistration.md",
+      "status": "active",
+      "title": "Preregistration and Partitioning Discipline"
+    },
+    {
+      "bytes": 2033,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-015",
+      "document_type": "validation-policy",
+      "path": "docs/validation/public-data-policy.md",
+      "status": "active",
+      "title": "Public Data Eligibility Policy"
+    },
+    {
+      "bytes": 1892,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-024",
+      "document_type": "validation-policy",
+      "path": "docs/validation/publication-policy.md",
+      "status": "active",
+      "title": "Scientific Publication and Citation Policy"
+    },
+    {
+      "bytes": 2199,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-REP-004",
+      "document_type": "validation-report",
+      "path": "docs/validation/reports/historical-pilot.md",
+      "status": "active",
+      "title": "Historical ENTER-VALIDATE 0.1.0 Pilot Report"
+    },
+    {
+      "bytes": 748,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-REP-003",
+      "document_type": "validation-report",
+      "path": "docs/validation/reports/independent-reproduction.md",
+      "status": "active",
+      "title": "Independent Reproduction Report"
+    },
+    {
+      "bytes": 996,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-REP-000",
+      "document_type": "validation-index",
+      "path": "docs/validation/reports/index.md",
+      "status": "active",
+      "title": "Validation Reports Index"
+    },
+    {
+      "bytes": 954,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-REP-001",
+      "document_type": "validation-report",
+      "path": "docs/validation/reports/infrastructure-readiness.md",
+      "status": "active",
+      "title": "Infrastructure Readiness Report"
+    },
+    {
+      "bytes": 1661,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-REP-005",
+      "document_type": "validation-report",
+      "path": "docs/validation/reports/negative-findings.md",
+      "status": "active",
+      "title": "Negative and Contradictory Findings"
+    },
+    {
+      "bytes": 857,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-REP-002",
+      "document_type": "validation-report",
+      "path": "docs/validation/reports/scientific-validation.md",
+      "status": "active",
+      "title": "Scientific Validation Report"
+    },
+    {
+      "bytes": 1269,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-REP-006",
+      "document_type": "validation-report",
+      "path": "docs/validation/reports/unresolved-obligations.md",
+      "status": "active",
+      "title": "Unresolved Validation Obligations"
+    },
+    {
+      "bytes": 1474,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-006",
+      "document_type": "validation-guide",
+      "path": "docs/validation/repository-independence.md",
+      "status": "active",
+      "title": "Repository and Scientific Independence"
+    },
+    {
+      "bytes": 2522,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-019",
+      "document_type": "validation-guide",
+      "path": "docs/validation/reproducibility.md",
+      "status": "active",
+      "title": "Validation Reproducibility Workflows"
+    },
+    {
+      "bytes": 1867,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-031",
+      "document_type": "validation-policy",
+      "path": "docs/validation/revision-compatibility.md",
+      "status": "active",
+      "title": "Validation Revision Compatibility Rules"
+    },
+    {
+      "bytes": 891,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-SNAP-001",
+      "document_type": "validation-snapshot",
+      "path": "docs/validation/snapshots/historical/pilot-0.1.0.md",
+      "status": "active",
+      "title": "Historical Snapshot: ENTER-VALIDATE 0.1.0 Pilot"
+    },
+    {
+      "bytes": 888,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-SNAP-000",
+      "document_type": "validation-index",
+      "path": "docs/validation/snapshots/index.md",
+      "status": "active",
+      "title": "Validation Evidence Snapshots Index"
+    },
+    {
+      "bytes": 1592,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-014",
+      "document_type": "validation-specification",
+      "path": "docs/validation/statistical-evaluation.md",
+      "status": "active",
+      "title": "Statistical Decision Evaluation"
+    },
+    {
+      "bytes": 7372,
+      "component": "ENTER-VALIDATE",
+      "document_id": "DOC-VAL-STUDY-001",
+      "document_type": "validation-study",
+      "path": "docs/validation/studies/EV-101.md",
+      "status": "active",
+      "title": "EV-101 \u2014 Real-LD Observational Equivalence"
+    },
+    {
+      "bytes": 7383,
+      "component": "ENTER-VALIDATE",
+      "document_id": "DOC-VAL-STUDY-002",
+      "document_type": "validation-study",
+      "path": "docs/validation/studies/EV-102.md",
+      "status": "active",
+      "title": "EV-102 \u2014 Cross-Population Resolution and Identification Refinement"
+    },
+    {
+      "bytes": 7506,
+      "component": "ENTER-VALIDATE",
+      "document_id": "DOC-VAL-STUDY-003",
+      "document_type": "validation-study",
+      "path": "docs/validation/studies/EV-103.md",
+      "status": "active",
+      "title": "EV-103 \u2014 Numerical Quarantine Using Empirical LD Matrices"
+    },
+    {
+      "bytes": 7266,
+      "component": "ENTER-VALIDATE",
+      "document_id": "DOC-VAL-STUDY-004",
+      "document_type": "validation-study",
+      "path": "docs/validation/studies/EV-104.md",
+      "status": "active",
+      "title": "EV-104 \u2014 Reference-Panel Mismatch"
+    },
+    {
+      "bytes": 7446,
+      "component": "ENTER-VALIDATE",
+      "document_id": "DOC-VAL-STUDY-005",
+      "document_type": "validation-study",
+      "path": "docs/validation/studies/EV-105.md",
+      "status": "active",
+      "title": "EV-105 \u2014 Missingness-Honest Molecular Evidence"
+    },
+    {
+      "bytes": 7396,
+      "component": "ENTER-VALIDATE",
+      "document_id": "DOC-VAL-STUDY-006",
+      "document_type": "validation-study",
+      "path": "docs/validation/studies/EV-106.md",
+      "status": "active",
+      "title": "EV-106 \u2014 Molecular Prediction Equivalence"
+    },
+    {
+      "bytes": 7507,
+      "component": "ENTER-VALIDATE",
+      "document_id": "DOC-VAL-STUDY-007",
+      "document_type": "validation-study",
+      "path": "docs/validation/studies/EV-107.md",
+      "status": "active",
+      "title": "EV-107 \u2014 ENTER-Cert Empirical Claim Certification"
+    },
+    {
+      "bytes": 7332,
+      "component": "ENTER-VALIDATE",
+      "document_id": "DOC-VAL-STUDY-008",
+      "document_type": "validation-study",
+      "path": "docs/validation/studies/EV-108.md",
+      "status": "active",
+      "title": "EV-108 \u2014 Empirical Fine-Mapping Reproduction"
+    },
+    {
+      "bytes": 7375,
+      "component": "ENTER-VALIDATE",
+      "document_id": "DOC-VAL-STUDY-009",
+      "document_type": "validation-study",
+      "path": "docs/validation/studies/EV-201.md",
+      "status": "active",
+      "title": "EV-201 \u2014 Directional Polygenic Score Transfer"
+    },
+    {
+      "bytes": 7343,
+      "component": "ENTER-VALIDATE",
+      "document_id": "DOC-VAL-STUDY-010",
+      "document_type": "validation-study",
+      "path": "docs/validation/studies/EV-202.md",
+      "status": "active",
+      "title": "EV-202 \u2014 Bounded-Loss Distributional Shift"
+    },
+    {
+      "bytes": 7449,
+      "component": "ENTER-VALIDATE",
+      "document_id": "DOC-VAL-STUDY-011",
+      "document_type": "validation-study",
+      "path": "docs/validation/studies/EV-203.md",
+      "status": "active",
+      "title": "EV-203 \u2014 Polygenic Ensemble Identifiability"
+    },
+    {
+      "bytes": 7386,
+      "component": "ENTER-VALIDATE",
+      "document_id": "DOC-VAL-STUDY-012",
+      "document_type": "validation-study",
+      "path": "docs/validation/studies/EV-204.md",
+      "status": "active",
+      "title": "EV-204 \u2014 Published PRS Performance Transportability"
+    },
+    {
+      "bytes": 7310,
+      "component": "ENTER-VALIDATE",
+      "document_id": "DOC-VAL-STUDY-013",
+      "document_type": "validation-study",
+      "path": "docs/validation/studies/EV-301.md",
+      "status": "active",
+      "title": "EV-301 \u2014 Local Genetic Correlation Reliability"
+    },
+    {
+      "bytes": 7390,
+      "component": "ENTER-VALIDATE",
+      "document_id": "DOC-VAL-STUDY-014",
+      "document_type": "validation-study",
+      "path": "docs/validation/studies/EV-302.md",
+      "status": "active",
+      "title": "EV-302 \u2014 Evidence Network Dependence"
+    },
+    {
+      "bytes": 7296,
+      "component": "ENTER-VALIDATE",
+      "document_id": "DOC-VAL-STUDY-015",
+      "document_type": "validation-study",
+      "path": "docs/validation/studies/EV-303.md",
+      "status": "active",
+      "title": "EV-303 \u2014 Fine-Mapping Edge Reliability"
+    },
+    {
+      "bytes": 7376,
+      "component": "ENTER-VALIDATE",
+      "document_id": "DOC-VAL-STUDY-016",
+      "document_type": "validation-study",
+      "path": "docs/validation/studies/EV-304.md",
+      "status": "active",
+      "title": "EV-304 \u2014 Spectral and Transfer Certification"
+    },
+    {
+      "bytes": 7478,
+      "component": "ENTER-VALIDATE",
+      "document_id": "DOC-VAL-STUDY-017",
+      "document_type": "validation-study",
+      "path": "docs/validation/studies/EV-401.md",
+      "status": "active",
+      "title": "EV-401 \u2014 Public Lipid Genomics Benchmark"
+    },
+    {
+      "bytes": 7477,
+      "component": "ENTER-VALIDATE",
+      "document_id": "DOC-VAL-STUDY-018",
+      "document_type": "validation-study",
+      "path": "docs/validation/studies/EV-402.md",
+      "status": "active",
+      "title": "EV-402 \u2014 Public Hematological Genomics Benchmark"
+    },
+    {
+      "bytes": 7532,
+      "component": "ENTER-VALIDATE",
+      "document_id": "DOC-VAL-STUDY-019",
+      "document_type": "validation-study",
+      "path": "docs/validation/studies/EV-403.md",
+      "status": "active",
+      "title": "EV-403 \u2014 ENTER-DISCRIMINATE and ENTER-EVIDENCE"
+    },
+    {
+      "bytes": 7503,
+      "component": "ENTER-VALIDATE",
+      "document_id": "DOC-VAL-STUDY-020",
+      "document_type": "validation-study",
+      "path": "docs/validation/studies/EV-404.md",
+      "status": "active",
+      "title": "EV-404 \u2014 Scientific Governance Challenge"
+    },
+    {
+      "bytes": 3772,
+      "component": "ENTER-VALIDATE",
+      "document_id": "DOC-VAL-STUDY-000",
+      "document_type": "validation-index",
+      "path": "docs/validation/studies/index.md",
+      "status": "active",
+      "title": "Preregistered Validation Studies Catalogue"
+    },
+    {
+      "bytes": 1752,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-STUDY-099",
+      "document_type": "validation-index",
+      "path": "docs/validation/studies/meta-validation.md",
+      "status": "active",
+      "title": "Meta-Validation Programme (EV-700, EV-701\u2013EV-708)"
+    },
+    {
+      "bytes": 1900,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-STUDY-098",
+      "document_type": "validation-index",
+      "path": "docs/validation/studies/planned-studies.md",
+      "status": "active",
+      "title": "Planned Engine-Specific Validation Studies (EV-501\u2013EV-510)"
+    },
+    {
+      "bytes": 1941,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-032",
+      "document_type": "validation-register",
+      "path": "docs/validation/unresolved-obligations.md",
+      "status": "active",
+      "title": "Unresolved Validation Obligations Register"
+    },
+    {
+      "bytes": 1533,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-005",
+      "document_type": "validation-architecture",
+      "path": "docs/validation/validation-architecture.md",
+      "status": "active",
+      "title": "External Validation Architecture"
+    },
+    {
+      "bytes": 2997,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-008",
+      "document_type": "validation-specification",
+      "path": "docs/validation/validation-dimensions.md",
+      "status": "active",
+      "title": "Five Non-Collapsed Validation Dimensions (V1\u2013V5)"
+    },
+    {
+      "bytes": 2465,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-009",
+      "document_type": "validation-specification",
+      "path": "docs/validation/validation-gates.md",
+      "status": "active",
+      "title": "Sixteen External Validation Gates (VAL-01\u2013VAL-16)"
+    },
+    {
+      "bytes": 1590,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-021",
+      "document_type": "validation-guide",
+      "path": "docs/validation/validation-limitations.md",
+      "status": "active",
+      "title": "Scientific Validation Limitations"
+    },
+    {
+      "bytes": 1594,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-004",
+      "document_type": "validation-guide",
+      "path": "docs/validation/validation-philosophy.md",
+      "status": "active",
+      "title": "Falsification-First Validation Philosophy"
+    },
+    {
+      "bytes": 1411,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-023",
+      "document_type": "validation-guide",
+      "path": "docs/validation/validation-roadmap.md",
+      "status": "active",
+      "title": "Validation Integration Roadmap"
+    },
+    {
+      "bytes": 1613,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-010",
+      "document_type": "validation-specification",
+      "path": "docs/validation/validation-states.md",
+      "status": "active",
+      "title": "Validation Outcome States and Snapshot Freshness"
+    },
+    {
+      "bytes": 4913,
+      "component": "ENTER-Genomics",
+      "document_id": "DOC-VAL-003",
+      "document_type": "validation-dashboard",
+      "path": "docs/validation/validation-status.md",
+      "status": "active",
+      "title": "Scientific Validation Status Dashboard"
+    },
+    {
+      "bytes": 8573,
       "component": null,
       "document_id": null,
       "document_type": null,
@@ -866,7 +1721,7 @@
       "title": null
     },
     {
-      "bytes": 801,
+      "bytes": 1084,
       "component": "enter-cell",
       "document_id": "DOC-PKG-CELL",
       "document_type": "package_readme",
@@ -875,7 +1730,7 @@
       "title": "ENTER-CELL"
     },
     {
-      "bytes": 7104,
+      "bytes": 8780,
       "component": null,
       "document_id": null,
       "document_type": null,
@@ -884,7 +1739,7 @@
       "title": null
     },
     {
-      "bytes": 8473,
+      "bytes": 10139,
       "component": null,
       "document_id": null,
       "document_type": null,
@@ -893,7 +1748,7 @@
       "title": null
     },
     {
-      "bytes": 4815,
+      "bytes": 6645,
       "component": "enter-fmap",
       "document_id": "DOC-PKG-FMAP",
       "document_type": "package_readme",
@@ -902,7 +1757,7 @@
       "title": "ENTER-FMAP"
     },
     {
-      "bytes": 5630,
+      "bytes": 7296,
       "component": null,
       "document_id": null,
       "document_type": null,
@@ -911,7 +1766,7 @@
       "title": null
     },
     {
-      "bytes": 6772,
+      "bytes": 8420,
       "component": null,
       "document_id": null,
       "document_type": null,
@@ -920,7 +1775,7 @@
       "title": null
     },
     {
-      "bytes": 4070,
+      "bytes": 5734,
       "component": null,
       "document_id": null,
       "document_type": null,
@@ -929,7 +1784,7 @@
       "title": null
     },
     {
-      "bytes": 1738,
+      "bytes": 3540,
       "component": "enter-prs",
       "document_id": "DOC-PKG-PRS",
       "document_type": "package_readme",
@@ -938,7 +1793,7 @@
       "title": "ENTER-PRS"
     },
     {
-      "bytes": 903,
+      "bytes": 1189,
       "component": "enter-spatial",
       "document_id": "DOC-PKG-SPATIAL",
       "document_type": "package_readme",
@@ -947,7 +1802,7 @@
       "title": "ENTER-SPATIAL"
     },
     {
-      "bytes": 8233,
+      "bytes": 9904,
       "component": null,
       "document_id": null,
       "document_type": null,

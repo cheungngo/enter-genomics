@@ -44,3 +44,5 @@ jobs:
         env:
           PYTHONPATH: src:packages/enter-core/src:packages/enter-ldsc:packages/enter-magma/src:packages/enter-twas:packages/enter-coloc/src:packages/enter-mr/src:packages/cgr-enter:packages/enter-fmap/src:packages/enter-prs/src:packages/enter-cell/src:packages/enter-spatial/src
         run: python -O -m pytest -v tests/validation_docs/ tests/documentation/
+      - name: ENTER-DOCS 2.0 validation-aware documentation checks (DOC-VAL-001..020)
+        run: python tools/documentation/check_validation_docs_v2.py

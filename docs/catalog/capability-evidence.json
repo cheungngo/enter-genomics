@@ -1,0 +1,790 @@
+{
+  "schema_version": "1.0",
+  "snapshot_id": "ev-2.0.0-4d9f5b2ef2-baseline",
+  "target_version": "0.4.0",
+  "target_revision_status": "TARGET_REVISION_UNVERIFIED",
+  "bar_increment": 0,
+  "aggregate_validation_score_permitted": false,
+  "capabilities": [
+    {
+      "capability_id": "CAP-CORE-MISSINGNESS",
+      "engine_id": "ENG-CORE",
+      "implementation": {
+        "package": "enter-core",
+        "version": "2.1.0",
+        "commit": null,
+        "status": "IMPLEMENTED",
+        "software_tests": "TESTED"
+      },
+      "experimental_adr_005": false,
+      "validation": {
+        "V1": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V2": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V3": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V4": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V5": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        }
+      },
+      "evidence_level": null,
+      "applicable_studies": [
+        "EV-103",
+        "EV-404"
+      ],
+      "revision_compatibility": "TARGET_REVISION_UNVERIFIED",
+      "claim_policy": {
+        "automatic_causal_promotion": false,
+        "automatic_clinical_promotion": false,
+        "bar_increment": 0
+      },
+      "limitations": [
+        "Typed missingness (`MISS != 0.0`) enforced; version-bound empirical evaluation pending."
+      ]
+    },
+    {
+      "capability_id": "CAP-CORE-CALIBRATION",
+      "engine_id": "ENG-CORE",
+      "implementation": {
+        "package": "enter-core",
+        "version": "2.1.0",
+        "commit": null,
+        "status": "IMPLEMENTED",
+        "software_tests": "TESTED"
+      },
+      "experimental_adr_005": false,
+      "validation": {
+        "V1": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V2": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V3": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V4": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V5": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        }
+      },
+      "evidence_level": null,
+      "applicable_studies": [
+        "EV-105",
+        "EV-303",
+        "EV-304"
+      ],
+      "revision_compatibility": "TARGET_REVISION_UNVERIFIED",
+      "claim_policy": {
+        "automatic_causal_promotion": false,
+        "automatic_clinical_promotion": false,
+        "bar_increment": 0
+      },
+      "limitations": [
+        "Statistical kernels and calibration checks implemented; empirical validation pending."
+      ]
+    },
+    {
+      "capability_id": "CAP-LDSC-HERITABILITY",
+      "engine_id": "ENG-LDSC",
+      "implementation": {
+        "package": "enter-ldsc",
+        "version": "3.0.0",
+        "commit": null,
+        "status": "IMPLEMENTED",
+        "software_tests": "TESTED"
+      },
+      "experimental_adr_005": false,
+      "validation": {
+        "V1": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V2": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V3": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V4": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V5": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        }
+      },
+      "evidence_level": null,
+      "applicable_studies": [
+        "EV-301",
+        "EV-401",
+        "EV-402"
+      ],
+      "revision_compatibility": "TARGET_REVISION_UNVERIFIED",
+      "claim_policy": {
+        "automatic_causal_promotion": false,
+        "automatic_clinical_promotion": false,
+        "bar_increment": 0
+      },
+      "limitations": [
+        "Reference LD-score assumptions govern heritability and enrichment estimates."
+      ]
+    },
+    {
+      "capability_id": "CAP-LDSC-GENETIC-CORRELATION",
+      "engine_id": "ENG-LDSC",
+      "implementation": {
+        "package": "enter-ldsc",
+        "version": "3.0.0",
+        "commit": null,
+        "status": "IMPLEMENTED",
+        "software_tests": "TESTED"
+      },
+      "experimental_adr_005": false,
+      "validation": {
+        "V1": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V2": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V3": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V4": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V5": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        }
+      },
+      "evidence_level": null,
+      "applicable_studies": [
+        "EV-301",
+        "EV-401"
+      ],
+      "revision_compatibility": "TARGET_REVISION_UNVERIFIED",
+      "claim_policy": {
+        "automatic_causal_promotion": false,
+        "automatic_clinical_promotion": false,
+        "bar_increment": 0
+      },
+      "limitations": [
+        "Sample-overlap and ancestry-match assumptions required for genetic correlation."
+      ]
+    },
+    {
+      "capability_id": "CAP-MAGMA-GENE-ASSOCIATION",
+      "engine_id": "ENG-MAGMA",
+      "implementation": {
+        "package": "enter-magma",
+        "version": "3.0.0",
+        "commit": null,
+        "status": "IMPLEMENTED",
+        "software_tests": "TESTED"
+      },
+      "experimental_adr_005": false,
+      "validation": {
+        "V1": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V2": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V3": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V4": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V5": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        }
+      },
+      "evidence_level": null,
+      "applicable_studies": [
+        "EV-302",
+        "EV-401",
+        "EV-402"
+      ],
+      "revision_compatibility": "TARGET_REVISION_UNVERIFIED",
+      "claim_policy": {
+        "automatic_causal_promotion": false,
+        "automatic_clinical_promotion": false,
+        "bar_increment": 0
+      },
+      "limitations": [
+        "Variant-to-gene window mapping does not establish causal gene mechanism."
+      ]
+    },
+    {
+      "capability_id": "CAP-MAGMA-GENESET-ASSOCIATION",
+      "engine_id": "ENG-MAGMA",
+      "implementation": {
+        "package": "enter-magma",
+        "version": "3.0.0",
+        "commit": null,
+        "status": "IMPLEMENTED",
+        "software_tests": "TESTED"
+      },
+      "experimental_adr_005": false,
+      "validation": {
+        "V1": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V2": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V3": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V4": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V5": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        }
+      },
+      "evidence_level": null,
+      "applicable_studies": [
+        "EV-302",
+        "EV-402"
+      ],
+      "revision_compatibility": "TARGET_REVISION_UNVERIFIED",
+      "claim_policy": {
+        "automatic_causal_promotion": false,
+        "automatic_clinical_promotion": false,
+        "bar_increment": 0
+      },
+      "limitations": [
+        "Competitive gene-set enrichment is sensitive to background gene universe."
+      ]
+    },
+    {
+      "capability_id": "CAP-TWAS-MOLECULAR-PREDICTION",
+      "engine_id": "ENG-TWAS",
+      "implementation": {
+        "package": "enter-twas",
+        "version": "3.1.0",
+        "commit": null,
+        "status": "IMPLEMENTED",
+        "software_tests": "TESTED"
+      },
+      "experimental_adr_005": false,
+      "validation": {
+        "V1": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V2": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V3": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V4": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V5": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        }
+      },
+      "evidence_level": null,
+      "applicable_studies": [
+        "EV-105",
+        "EV-106"
+      ],
+      "revision_compatibility": "TARGET_REVISION_UNVERIFIED",
+      "claim_policy": {
+        "automatic_causal_promotion": false,
+        "automatic_clinical_promotion": false,
+        "bar_increment": 0
+      },
+      "limitations": [
+        "Molecular prediction weights are not marginal eQTL effects."
+      ]
+    },
+    {
+      "capability_id": "CAP-TWAS-ASSOCIATION",
+      "engine_id": "ENG-TWAS",
+      "implementation": {
+        "package": "enter-twas",
+        "version": "3.1.0",
+        "commit": null,
+        "status": "IMPLEMENTED",
+        "software_tests": "TESTED"
+      },
+      "experimental_adr_005": false,
+      "validation": {
+        "V1": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V2": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V3": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V4": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V5": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        }
+      },
+      "evidence_level": null,
+      "applicable_studies": [
+        "EV-105",
+        "EV-106",
+        "EV-401",
+        "EV-402"
+      ],
+      "revision_compatibility": "TARGET_REVISION_UNVERIFIED",
+      "claim_policy": {
+        "automatic_causal_promotion": false,
+        "automatic_clinical_promotion": false,
+        "bar_increment": 0
+      },
+      "limitations": [
+        "TWAS association does not establish causal mediation without colocalization and fine-mapping."
+      ]
+    },
+    {
+      "capability_id": "CAP-COLOC-SHARED-SIGNAL",
+      "engine_id": "ENG-COLOC",
+      "implementation": {
+        "package": "enter-coloc",
+        "version": "3.1.0",
+        "commit": null,
+        "status": "IMPLEMENTED",
+        "software_tests": "TESTED"
+      },
+      "experimental_adr_005": false,
+      "validation": {
+        "V1": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V2": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V3": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V4": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V5": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        }
+      },
+      "evidence_level": null,
+      "applicable_studies": [
+        "EV-106",
+        "EV-108",
+        "EV-401",
+        "EV-402"
+      ],
+      "revision_compatibility": "TARGET_REVISION_UNVERIFIED",
+      "claim_policy": {
+        "automatic_causal_promotion": false,
+        "automatic_clinical_promotion": false,
+        "bar_increment": 0
+      },
+      "limitations": [
+        "Colocalization posteriors depend on priors, locus boundaries, and single/multi-causal assumptions."
+      ]
+    },
+    {
+      "capability_id": "CAP-MR-IDENTIFICATION",
+      "engine_id": "ENG-MR",
+      "implementation": {
+        "package": "enter-mr",
+        "version": "1.0.0",
+        "commit": null,
+        "status": "IMPLEMENTED",
+        "software_tests": "TESTED"
+      },
+      "experimental_adr_005": false,
+      "validation": {
+        "V1": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V2": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V3": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V4": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V5": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        }
+      },
+      "evidence_level": null,
+      "applicable_studies": [
+        "EV-401",
+        "EV-402",
+        "EV-403"
+      ],
+      "revision_compatibility": "TARGET_REVISION_UNVERIFIED",
+      "claim_policy": {
+        "automatic_causal_promotion": false,
+        "automatic_clinical_promotion": false,
+        "bar_increment": 0
+      },
+      "limitations": [
+        "Causal identification requires untestable exclusion-restriction and no-pleiotropy assumptions."
+      ]
+    },
+    {
+      "capability_id": "CAP-CGR-CONTEXT-INTEGRATION",
+      "engine_id": "ENG-CGR",
+      "implementation": {
+        "package": "cgr-enter",
+        "version": "8.1.0",
+        "commit": null,
+        "status": "IMPLEMENTED",
+        "software_tests": "TESTED"
+      },
+      "experimental_adr_005": false,
+      "validation": {
+        "V1": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V2": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V3": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V4": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V5": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        }
+      },
+      "evidence_level": null,
+      "applicable_studies": [
+        "EV-107",
+        "EV-302",
+        "EV-401",
+        "EV-403",
+        "EV-404"
+      ],
+      "revision_compatibility": "TARGET_REVISION_UNVERIFIED",
+      "claim_policy": {
+        "automatic_causal_promotion": false,
+        "automatic_clinical_promotion": false,
+        "bar_increment": 0
+      },
+      "limitations": [
+        "Context aggregation cannot double-count overlapping datasets or escalate to causal claims."
+      ]
+    },
+    {
+      "capability_id": "CAP-FMAP-OBSERVATIONAL-EQUIVALENCE",
+      "engine_id": "ENG-FMAP",
+      "implementation": {
+        "package": "enter-fmap",
+        "version": "0.1.0",
+        "commit": null,
+        "status": "EXPERIMENTAL",
+        "software_tests": "TESTED"
+      },
+      "experimental_adr_005": true,
+      "validation": {
+        "V1": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V2": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V3": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V4": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V5": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        }
+      },
+      "evidence_level": null,
+      "applicable_studies": [
+        "EV-101",
+        "EV-102",
+        "EV-103",
+        "EV-104",
+        "EV-105",
+        "EV-106",
+        "EV-107",
+        "EV-108"
+      ],
+      "revision_compatibility": "TARGET_REVISION_UNVERIFIED",
+      "claim_policy": {
+        "automatic_causal_promotion": false,
+        "automatic_clinical_promotion": false,
+        "bar_increment": 0
+      },
+      "limitations": [
+        "Quarantined under ADR-005; automatic scientific promotion disabled."
+      ]
+    },
+    {
+      "capability_id": "CAP-PRS-TRANSFER-CONTRACT",
+      "engine_id": "ENG-PRS",
+      "implementation": {
+        "package": "enter-prs",
+        "version": "0.1.0",
+        "commit": null,
+        "status": "EXPERIMENTAL",
+        "software_tests": "TESTED"
+      },
+      "experimental_adr_005": true,
+      "validation": {
+        "V1": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V2": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V3": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V4": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V5": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        }
+      },
+      "evidence_level": null,
+      "applicable_studies": [
+        "EV-201",
+        "EV-202",
+        "EV-203",
+        "EV-204"
+      ],
+      "revision_compatibility": "TARGET_REVISION_UNVERIFIED",
+      "claim_policy": {
+        "automatic_causal_promotion": false,
+        "automatic_clinical_promotion": false,
+        "bar_increment": 0
+      },
+      "limitations": [
+        "Quarantined under ADR-005; cross-ancestry transfer validity not established."
+      ]
+    },
+    {
+      "capability_id": "CAP-CELL-PSEUDOBULK",
+      "engine_id": "ENG-CELL",
+      "implementation": {
+        "package": "enter-cell",
+        "version": "0.1.0",
+        "commit": null,
+        "status": "IMPLEMENTED",
+        "software_tests": "TESTED"
+      },
+      "experimental_adr_005": false,
+      "validation": {
+        "V1": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V2": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V3": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V4": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V5": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        }
+      },
+      "evidence_level": null,
+      "applicable_studies": [],
+      "revision_compatibility": "TARGET_REVISION_UNVERIFIED",
+      "claim_policy": {
+        "automatic_causal_promotion": false,
+        "automatic_clinical_promotion": false,
+        "bar_increment": 0
+      },
+      "limitations": [
+        "NO_REGISTERED_EV_STUDY in ENTER-VALIDATE 2.0.0; donor-level variance assumptions apply."
+      ]
+    },
+    {
+      "capability_id": "CAP-SPATIAL-RESTRICTED-NULL",
+      "engine_id": "ENG-SPATIAL",
+      "implementation": {
+        "package": "enter-spatial",
+        "version": "0.1.0",
+        "commit": null,
+        "status": "IMPLEMENTED",
+        "software_tests": "TESTED"
+      },
+      "experimental_adr_005": false,
+      "validation": {
+        "V1": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V2": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V3": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V4": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V5": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        }
+      },
+      "evidence_level": null,
+      "applicable_studies": [],
+      "revision_compatibility": "TARGET_REVISION_UNVERIFIED",
+      "claim_policy": {
+        "automatic_causal_promotion": false,
+        "automatic_clinical_promotion": false,
+        "bar_increment": 0
+      },
+      "limitations": [
+        "NO_REGISTERED_EV_STUDY in ENTER-VALIDATE 2.0.0; spatial coverage and tissue boundary limits apply."
+      ]
+    },
+    {
+      "capability_id": "CAP-PLATFORM-CLAIM-GOVERNANCE",
+      "engine_id": "ENG-PLATFORM",
+      "implementation": {
+        "package": "enter-genomics",
+        "version": "0.4.0",
+        "commit": null,
+        "status": "IMPLEMENTED",
+        "software_tests": "TESTED"
+      },
+      "experimental_adr_005": false,
+      "validation": {
+        "V1": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V2": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V3": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V4": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        },
+        "V5": {
+          "status": "NOT_EVALUATED",
+          "evidence_refs": []
+        }
+      },
+      "evidence_level": null,
+      "applicable_studies": [
+        "EV-404"
+      ],
+      "revision_compatibility": "TARGET_REVISION_UNVERIFIED",
+      "claim_policy": {
+        "automatic_causal_promotion": false,
+        "automatic_clinical_promotion": false,
+        "bar_increment": 0
+      },
+      "limitations": [
+        "36 ENTER-VALIDATE 2.0 challenges indexed; version-bound execution against 0.4.0 pending."
+      ]
+    }
+  ]
+}

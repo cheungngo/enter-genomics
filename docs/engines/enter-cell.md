@@ -1,19 +1,47 @@
 ---
-document_id: DOC-ENG-CELL
-title: ENTER-CELL Engine Guide
+document_id: DOC-ENG-CELL-001
+title: "ENTER-Cell Engine Guide"
 document_type: engine_guide
-component: enter-cell
-component_id: ENG-CELL
+component: ENTER-Cell
+scope: repository
 status: active
+documentation_version: "2.0"
+source_revision: "4d9f5b2ef2ce5531098372b3760517e6eb701e34"
+keywords:
+  - enter-cell
+  - enter_cell
+  - engine
+  - validation
+related_documents:
+  - docs/validation/engines/enter-cell.md
+  - docs/evidence/capability-evidence-matrix.md
+  - docs/science/identification.md
 ---
+# ENTER-Cell (`enter-cell` v0.1.0)
 
-# ENTER-CELL (`enter_cell`, v0.1.0)
+## Scientific evidence card
 
-`enter-cell` provides donor-aware single-cell and pseudobulk statistical inference under ENTER-SIS 4.0 (`BAR_INCREMENT = 0`).
+| Property | Status |
+|---|---|
+| Engine ID | `ENG-CELL` |
+| Package & version | `enter-cell` (`0.1.0`) |
+| Python namespace | `enter_cell` |
+| Workspace path | `packages/enter-cell/` ([Package README](../../packages/enter-cell/README.md)) |
+| Lifecycle | ENTER-SIS 4.0 (`NO_REGISTERED_EV_STUDY`) |
+| Scientific role | Donor-aware single-cell pseudobulk inference and gene-universe integrity. |
+| Registered ENTER-VALIDATE studies | `NO_REGISTERED_EV_STUDY` |
+| Validation dimensions (`V1`–`V5`) | `NOT_EVALUATED` for `0.4.0` (`TARGET_REVISION_UNVERIFIED`) |
+| External reproducibility (`V4`) | `NOT_ESTABLISHED` |
+| Clinical validation (`E5`) | `NOT_ESTABLISHED` |
+| Evidentiary policy | `BAR_INCREMENT = 0` (`INV-001`), `MISS != 0.0` (`INV-002`) |
 
-## Key Capabilities
+## Critical interpretation boundary
 
-- **Cluster-Robust Variance Estimation (`enter_cell.inference.donor_clustered_ols`)**: Explicitly distinguishes `CR0`, `CR1`, `CR1S`, and genuine Bell–McCaffrey bias-reduced `CR2` using cluster leverage matrices $(I - H_{gg})^{-1/2}$, reporting independent donor counts (`n_independent_donors`) separately from cell or pseudobulk row counts.
-- **Paired Donor Contrasts (`paired_donor_contrast`)**: Computes direct within-donor contrasts $\Delta_d = S_{d,A} - S_{d,B}$ instead of comparing unpaired group t-statistics.
-- **Gene Universe Certificates (`compute_gene_universe_certificate`)**: Reports unweighted and weighted coverage $C_w$ alongside explicit scoring method identities (`SCDRS_REFERENCE`, `ENTER_CELL_SCDRS_COMPATIBLE`, `ENTER_PB_MATCHED_SCORE`, `CURATED_PROGRAM_ENRICHMENT`).
-- **Genomic Locus Leave-Out (`leave_one_locus_out_genes`)**: Drops entire LD/genomic windows rather than single genes.
+Added in 0.4.0 with `NO_REGISTERED_EV_STUDY` in ENTER-VALIDATE 2.0. Cell-level pseudoreplication is prohibited; donor-level variance applies.
+
+## Validation and API references
+
+- Engine validation card: [`docs/validation/engines/enter-cell.md`](../validation/engines/enter-cell.md)
+- Capability-to-evidence matrix: [`docs/evidence/capability-evidence-matrix.md`](../evidence/capability-evidence-matrix.md)
+- Identification & estimands: [`docs/science/identification.md`](../science/identification.md)
+- Public Python API catalog: [`docs/catalog/public-api.json`](../catalog/public-api.json)

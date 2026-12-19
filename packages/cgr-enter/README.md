@@ -82,3 +82,11 @@ cgr-enter adjudicate results.json --companion-html companion.html
 ## External scientific validation
 
 External validation obligations and non-collapsed `V1`–`V5` status for `cgr-enter` are documented in [`docs/validation/engines/cgr-enter.md`](../../docs/validation/engines/cgr-enter.md) and the root [Scientific Validation Status Dashboard](../../docs/validation/validation-status.md). Registered study coverage is not a blanket pass (`BAR_INCREMENT = 0`).
+## Scientific validation and interpretation boundaries
+
+This package (`cgr-enter` `8.1.0`, Engine ID `ENG-CGR`) is part of the `ENTER-Genomics 0.4.0` (`ENTER-SIS 4.0`) platform. Scientific validation is capability-specific, revision-scoped, and evaluated externally through **[ENTER-VALIDATE](https://github.com/cheungngo/enter-validate)** (`2.0.0 @ 4d9f5b2ef2`, target revision status `TARGET_REVISION_UNVERIFIED`).
+
+- **Registered ENTER-VALIDATE studies:** `EV-107, EV-302, EV-401, EV-402, EV-403, EV-404`
+- **Critical boundary:** Multi-omic context aggregation must preserve `N_analysis_methods != N_independent_datasets` and cannot escalate to causal or clinical claims.
+- **Standing policies:** `BAR_INCREMENT = 0`, `MISS != 0.0`, clinical validation `NOT_ESTABLISHED`. Package availability and passing unit tests do not independently establish empirical reliability (`V2`), statistical identification (`V3`), or external reproducibility (`V4`).
+- **References:** [`docs/engines/cgr-enter.md`](../../docs/engines/cgr-enter.md) · [`docs/validation/engines/cgr-enter.md`](../../docs/validation/engines/cgr-enter.md) · [`docs/evidence/capability-evidence-matrix.md`](../../docs/evidence/capability-evidence-matrix.md) · [`docs/known-limitations.md`](../../docs/known-limitations.md)

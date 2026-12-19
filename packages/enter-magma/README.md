@@ -95,3 +95,11 @@ See `docs/KNOWN_LIMITATIONS.md`, `docs/RELEASE_CRITERIA.md`, `docs/ADR-001-enter
 ## External scientific validation
 
 External validation obligations and non-collapsed `V1`–`V5` status for `enter-magma` are documented in [`docs/validation/engines/enter-magma.md`](../../docs/validation/engines/enter-magma.md) and the root [Scientific Validation Status Dashboard](../../docs/validation/validation-status.md). Registered study coverage is not a blanket pass (`BAR_INCREMENT = 0`).
+## Scientific validation and interpretation boundaries
+
+This package (`enter-magma` `3.0.0`, Engine ID `ENG-MAGMA`) is part of the `ENTER-Genomics 0.4.0` (`ENTER-SIS 4.0`) platform. Scientific validation is capability-specific, revision-scoped, and evaluated externally through **[ENTER-VALIDATE](https://github.com/cheungngo/enter-validate)** (`2.0.0 @ 4d9f5b2ef2`, target revision status `TARGET_REVISION_UNVERIFIED`).
+
+- **Registered ENTER-VALIDATE studies:** `EV-302, EV-401, EV-402`
+- **Critical boundary:** Window-based variant-to-gene assignment and competitive gene-set p-values do not establish causal gene mediation.
+- **Standing policies:** `BAR_INCREMENT = 0`, `MISS != 0.0`, clinical validation `NOT_ESTABLISHED`. Package availability and passing unit tests do not independently establish empirical reliability (`V2`), statistical identification (`V3`), or external reproducibility (`V4`).
+- **References:** [`docs/engines/enter-magma.md`](../../docs/engines/enter-magma.md) · [`docs/validation/engines/enter-magma.md`](../../docs/validation/engines/enter-magma.md) · [`docs/evidence/capability-evidence-matrix.md`](../../docs/evidence/capability-evidence-matrix.md) · [`docs/known-limitations.md`](../../docs/known-limitations.md)

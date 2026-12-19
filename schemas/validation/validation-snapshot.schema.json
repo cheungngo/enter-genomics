@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ENTER-DOCS 2.0 Validation Snapshot Schema",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "programme",
+    "target",
+    "scope",
+    "evidence",
+    "policy"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "programme": {
+      "type": "object",
+      "required": [
+        "name",
+        "repository",
+        "declared_version",
+        "declared_commit"
+      ]
+    },
+    "target": {
+      "type": "object",
+      "required": [
+        "repository",
+        "documented_version",
+        "revision_status"
+      ]
+    },
+    "scope": {
+      "type": "object",
+      "required": [
+        "principal_studies",
+        "validation_dimensions",
+        "validation_gate_count",
+        "evidence_levels"
+      ]
+    },
+    "evidence": {
+      "type": "object",
+      "required": [
+        "empirical_coverage",
+        "platform_wide_clinical_validation"
+      ]
+    },
+    "policy": {
+      "type": "object",
+      "required": [
+        "bar_increment",
+        "experimental_promotion",
+        "aggregate_validation_score_permitted"
+      ],
+      "properties": {
+        "bar_increment": {
+          "const": 0
+        },
+        "experimental_promotion": {
+          "const": false
+        },
+        "aggregate_validation_score_permitted": {
+          "const": false
+        }
+      }
+    }
+  }
+}

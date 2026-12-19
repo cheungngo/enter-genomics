@@ -118,3 +118,11 @@ python -m enter_core.cli.main release readiness   # Go/No-Go release readiness J
 ## External scientific validation
 
 External validation obligations and non-collapsed `V1`–`V5` status for `enter-core` are documented in [`docs/validation/engines/enter-core.md`](../../docs/validation/engines/enter-core.md) and the root [Scientific Validation Status Dashboard](../../docs/validation/validation-status.md). Registered study coverage is not a blanket pass (`BAR_INCREMENT = 0`).
+## Scientific validation and interpretation boundaries
+
+This package (`enter-core` `2.1.0`, Engine ID `ENG-CORE`) is part of the `ENTER-Genomics 0.4.0` (`ENTER-SIS 4.0`) platform. Scientific validation is capability-specific, revision-scoped, and evaluated externally through **[ENTER-VALIDATE](https://github.com/cheungngo/enter-validate)** (`2.0.0 @ 4d9f5b2ef2`, target revision status `TARGET_REVISION_UNVERIFIED`).
+
+- **Registered ENTER-VALIDATE studies:** `EV-103, EV-105, EV-303, EV-304, EV-404`
+- **Critical boundary:** Kernel numerical correctness (`V1`) does not establish empirical reliability or causal identification in downstream engines.
+- **Standing policies:** `BAR_INCREMENT = 0`, `MISS != 0.0`, clinical validation `NOT_ESTABLISHED`. Package availability and passing unit tests do not independently establish empirical reliability (`V2`), statistical identification (`V3`), or external reproducibility (`V4`).
+- **References:** [`docs/engines/enter-core.md`](../../docs/engines/enter-core.md) · [`docs/validation/engines/enter-core.md`](../../docs/validation/engines/enter-core.md) · [`docs/evidence/capability-evidence-matrix.md`](../../docs/evidence/capability-evidence-matrix.md) · [`docs/known-limitations.md`](../../docs/known-limitations.md)

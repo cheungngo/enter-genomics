@@ -1,31 +1,31 @@
 ---
 document_id: ENG-INDEX-001
-title: Scientific Engines Index
-document_type: reference
+title: Scientific Engines Directory
+document_type: engine-index
 component: ENTER-Genomics
 scope: repository
 status: active
-documentation_version: "1.0"
-source_revision: null
+documentation_version: "2.0"
+source_revision: "4d9f5b2ef2ce5531098372b3760517e6eb701e34"
 keywords:
   - engines
-  - packages
-  - index
+  - workspace
+  - validation
 ---
-# Scientific Engines Index
+# Scientific Engines Directory
 
-| Engine ID | Package | Version | Namespace | Guide | Package README |
-|---|---|---:|---|---|---|
-| `ENG-CORE` | ENTER-Core | `2.1.0` | `enter_core` | [enter-core.md](enter-core.md) | [README](../../packages/enter-core/README.md) |
-| `ENG-LDSC` | ENTER-LDSC | `3.0.0` | `enter_ldsc` | [enter-ldsc.md](enter-ldsc.md) | [README](../../packages/enter-ldsc/README.md) |
-| `ENG-MAGMA` | ENTER-MAGMA | `3.0.0` | `enter_magma` | [enter-magma.md](enter-magma.md) | [README](../../packages/enter-magma/README.md) |
-| `ENG-TWAS` | ENTER-TWAS | `3.1.0` | `enter_twas` | [enter-twas.md](enter-twas.md) | [README](../../packages/enter-twas/README.md) |
-| `ENG-COLOC` | ENTER-COLOC | `3.1.0` | `enter_coloc` | [enter-coloc.md](enter-coloc.md) | [README](../../packages/enter-coloc/README.md) |
-| `ENG-MR` | ENTER-MR | `1.0.0` | `enter_mr` | [enter-mr.md](enter-mr.md) | [README](../../packages/enter-mr/README.md) |
-| `ENG-CGR` | CGR-Enter | `8.1.0` | `cgr_enter` | [cgr-enter.md](cgr-enter.md) | [README](../../packages/cgr-enter/README.md) |
-- [ENTER-CELL (`enter_cell`, v0.1.0)](enter-cell.md) — Donor-aware single-cell & pseudobulk inference (genuine CR2, gene-universe certificates).
-- [ENTER-SPATIAL (`enter_spatial`, v0.1.0)](enter-spatial.md) — Spatial coverage certificates, competing spatial null models, and neuropathology bridges.
+ENTER-Genomics `0.4.0` integrates **11 workspace packages** (`7` core engines, `2` quarantined experimental engines under ADR-005, and `2` ENTER-SIS 4.0 multimodal packages). Validation is capability-specific and revision-scoped; blanket engine-level passes are prohibited.
 
-## Engine-specific external validation cards
-
-Consult [docs/validation/engines/index.md](../validation/engines/index.md) for scoped per-engine validation cards (`V1`–`V5` vectors, registered study coverage, and key interpretation boundaries).
+| Engine | Package | Version | Lifecycle | Engine Guide | Validation Card |
+|---|---|---|---|---|---|
+| `ENG-CORE` | `enter-core` | `2.1.0` | Core | [ENTER-Core](enter-core.md) | [Card](../validation/engines/enter-core.md) |
+| `ENG-LDSC` | `enter-ldsc` | `3.0.0` | Core | [ENTER-LDSC](enter-ldsc.md) | [Card](../validation/engines/enter-ldsc.md) |
+| `ENG-MAGMA` | `enter-magma` | `3.0.0` | Core | [ENTER-MAGMA](enter-magma.md) | [Card](../validation/engines/enter-magma.md) |
+| `ENG-TWAS` | `enter-twas` | `3.1.0` | Core | [ENTER-TWAS](enter-twas.md) | [Card](../validation/engines/enter-twas.md) |
+| `ENG-COLOC` | `enter-coloc` | `3.1.0` | Core | [ENTER-COLOC](enter-coloc.md) | [Card](../validation/engines/enter-coloc.md) |
+| `ENG-MR` | `enter-mr` | `1.0.0` | Core | [ENTER-MR](enter-mr.md) | [Card](../validation/engines/enter-mr.md) |
+| `ENG-CGR` | `cgr-enter` | `8.1.0` | Core | [CGR-Enter](cgr-enter.md) | [Card](../validation/engines/cgr-enter.md) |
+| `ENG-FMAP` | `enter-fmap` | `0.1.0` | Experimental (`ADR-005`) | [ENTER-FMAP](enter-fmap.md) | [Card](../validation/engines/enter-fmap.md) |
+| `ENG-PRS` | `enter-prs` | `0.1.0` | Experimental (`ADR-005`) | [ENTER-PRS](enter-prs.md) | [Card](../validation/engines/enter-prs.md) |
+| `ENG-CELL` | `enter-cell` | `0.1.0` | ENTER-SIS 4.0 (`NO_REGISTERED_EV_STUDY`) | [ENTER-Cell](enter-cell.md) | [Card](../validation/engines/enter-cell.md) |
+| `ENG-SPATIAL` | `enter-spatial` | `0.1.0` | ENTER-SIS 4.0 (`NO_REGISTERED_EV_STUDY`) | [ENTER-Spatial](enter-spatial.md) | [Card](../validation/engines/enter-spatial.md) |

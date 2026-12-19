@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.4.0 — ENTER-DOCS 2.0 Documentation Upgrade] - 2026-12-19
+
+### Documentation & Validation Integration (`BAR_INCREMENT = 0`, ADR-005 preserved)
+- Reconciled root `README.md` into a 16-section validation-aware scientific entry point with a live Validation Status Dashboard, evidence-aware badges, accurate 11-package workspace inventory, and 24-command CLI summary.
+- Added `validation.lock.toml`, `docs/development/documentation-audit.md`, `docs/scientific-status.md`, `docs/evidence-summary.md`, `docs/architecture/validation-integration.md`, `docs/science/identification.md`, `docs/validation/revision-compatibility.md`, `docs/validation/unresolved-obligations.md`, `docs/benchmarks/benchmark-taxonomy.md`, `docs/research/validation-readiness.md`, `docs/reproducibility/validation-provenance.md`, and `docs/releases/0.4.0/{validation-status,evidence-compatibility}.md`.
+- Added `docs/evidence/` portal (`capability-evidence-matrix.md`, `claim-evidence-matrix.md`, `negative-results.md`), machine-readable catalogs (`docs/catalog/capability-evidence.json`, `docs/catalog/validation-snapshot.json`), and JSON Schemas under `schemas/validation/`.
+- Completed standardized Scientific Evidence Cards across all 11 engine guides (`docs/engines/*`, including new `enter-fmap.md` and `enter-prs.md`), added validation engine cards for `enter-cell` and `enter-spatial`, and added standardized ENTER-VALIDATE & interpretation-boundary sections to all 11 `packages/*/README.md` files.
+- Upgraded `AGENTS.md`, `llms.txt`, `llms-full.txt`, LLM Context Packs (`G`–`L`), validation-aware `retrieval-index.jsonl`, and CI checker `tools/documentation/check_validation_docs_v2.py` (`DOC-VAL-001`–`DOC-VAL-020`).
+
 ## [Unreleased] — EG-VALDOC Scientific Validation Documentation Integration
 
 ### Added

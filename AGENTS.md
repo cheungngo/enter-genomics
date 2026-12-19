@@ -7,7 +7,7 @@
 - **Interface architecture:** ENTER-SIS 4.0 (`ENTER_SIS_VERSION = "3.0"`)
 - **Primary namespace:** `enter_genomics` (`src/enter_genomics/`)
 - **CLI executable:** `enter-genomics` (`src/enter_genomics/cli/main.py`)
-- **Consolidated engines (7):** `enter-core` (`2.1.0`), `enter-ldsc` (`3.0.0`), `enter-magma` (`3.0.0`), `enter-twas` (`3.1.0`), `enter-coloc` (`3.1.0`), `enter-mr` (`1.0.0`), `cgr-enter` (`8.1.0`)
+- **Workspace packages (11):** 7 core (`enter-core` `2.1.0`, `enter-ldsc` `3.0.0`, `enter-magma` `3.0.0`, `enter-twas` `3.1.0`, `enter-coloc` `3.1.0`, `enter-mr` `1.0.0`, `cgr-enter` `8.1.0`), 2 experimental ADR-005 (`enter-fmap` `0.1.0`, `enter-prs` `0.1.0`), and 2 ENTER-SIS 4.0 multimodal (`enter-cell` `0.1.0`, `enter-spatial` `0.1.0`)
 
 ## 2. Required reading
 
@@ -190,3 +190,19 @@ Before making statements about empirical reliability, scientific identification,
 8. Do not promote experimental research automatically (`ADR-005`, `VALDOC-INV-012`).
 9. Never infer clinical efficacy from computational validation (`VALDOC-INV-015`).
 10. Preserve `BAR_INCREMENT = 0` and verify documentation guards under both standard Python and `python -O` (`pytest tests/validation_docs/`).
+
+## Scientific validation and evidence
+
+Before describing any ENTER-Genomics capability as scientifically validated:
+
+1. Inspect `docs/implementation-status.md` and `docs/scientific-status.md`.
+2. Inspect `docs/validation/validation-status.md` and `validation.lock.toml`.
+3. Inspect `docs/catalog/validation.json`, `docs/catalog/validation-snapshot.json`, and `docs/catalog/capability-evidence.json`.
+4. Confirm the exact target `ENTER-Genomics` revision (`TARGET_REVISION_UNVERIFIED` blocks current-release pass claims).
+5. Confirm the pinned `ENTER-VALIDATE` revision (`2.0.0 @ 4d9f5b2ef2ce5531098372b3760517e6eb701e34`).
+6. Identify the exact validation dimensions (`V1`–`V5`), public datasets (`D01`–`D10`), comparators, endpoints, and acceptance criteria.
+7. Distinguish study preregistration, implementation, execution, evaluation, and successful validation.
+8. Do not generalize validation evidence beyond its documented capability, dataset, or revision scope.
+9. Preserve `NOT_EVALUATED`, `BLOCKED_DATA`, `BLOCKED_CAPABILITY`, `FAILED`, `INCONCLUSIVE`, and `NO_REGISTERED_EV_STUDY` states.
+10. Never infer clinical validity (`E5`), causal identification (`V3`), or independent replication (`V4`) from computational execution or passing software tests.
+11. Preserve `ADR-005`, `MISS != 0.0`, and `BAR_INCREMENT = 0`.

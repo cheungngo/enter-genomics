@@ -35,3 +35,20 @@ This index organizes the multi-resolution documentation system for humans and LL
 ## Scientific validation (`ENTER-VALIDATE`)
 
 - **Validation hub:** [Overview](validation/index.md), [Executive Summary](validation/executive-summary.md), [Validation Status Dashboard](validation/validation-status.md), [Validation Dimensions (V1–V5)](validation/validation-dimensions.md), [Validation Gates (VAL-01–VAL-16)](validation/validation-gates.md), [Studies Catalogue (EV-101–EV-404)](validation/studies/index.md), [Engine Cards](validation/engines/index.md), [Historical Pilot](validation/reports/historical-pilot.md), [Negative Findings](validation/reports/negative-findings.md), [Reproducibility](validation/reproducibility.md), [Publication Policy](validation/publication-policy.md).
+
+## ENTER-DOCS 2.0 Evidence and Validation Navigation
+
+- [Scientific status summary](scientific-status.md)
+- [Scientific evidence summary](evidence-summary.md)
+- [Capability-to-evidence matrix](evidence/capability-evidence-matrix.md)
+- [Claim-to-evidence matrix](evidence/claim-evidence-matrix.md)
+- [Negative & inconclusive results register](evidence/negative-results.md)
+- [Validation integration architecture](architecture/validation-integration.md)
+- [Statistical identification & estimands](science/identification.md)
+- [Benchmark taxonomy](benchmarks/benchmark-taxonomy.md)
+- [Research validation readiness](research/validation-readiness.md)
+- [Cross-repository validation provenance](reproducibility/validation-provenance.md)
+- [Revision compatibility rules](validation/revision-compatibility.md)
+- [Unresolved validation obligations](validation/unresolved-obligations.md)
+- [Release 0.4.0 validation status](releases/0.4.0/validation-status.md)
+- [Documentation reconciliation audit](development/documentation-audit.md)

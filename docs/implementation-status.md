@@ -97,3 +97,14 @@ External validation is tracked separately from software implementation and unit 
 | `ENTER-FMAP` | `EXPERIMENTAL` | `TESTED` | `NE` | `NE` | `NE` | `NE` | `NE` | [Card](validation/engines/enter-fmap.md) |
 | `ENTER-PRS` | `EXPERIMENTAL` | `TESTED` | `NE` | `NE` | `NE` | `NE` | `NE` | [Card](validation/engines/enter-prs.md) |
 | `ENTER-Genomics` orchestration | `IMPLEMENTED` | `TESTED` | `NE` | `NE` | `NE` | `NE` | `NE` | [Card](validation/engines/enter-genomics.md) |
+
+## Multi-axis scientific maturity and controlled status vocabulary (ENTER-DOCS 2.0)
+
+Software implementation (`IMPLEMENTED`, `TESTED`) is separated from empirical validation (`V1`–`V5`) and evidence classification (`E0`–`E5`):
+
+- **Software implementation:** `DOCUMENTED_ONLY`, `IMPLEMENTED`, `PARTIAL`, `UNAVAILABLE`, `EXPERIMENTAL`, `WITHDRAWN`, `UNKNOWN`.
+- **Test execution:** `NOT_RUN`, `PASSED`, `FAILED`, `PARTIAL`, `UNKNOWN`.
+- **Validation execution & adjudication:** `REGISTERED`, `NOT_EVALUATED`, `BLOCKED_DATA`, `BLOCKED_CAPABILITY`, `EXECUTED`, `PASSED`, `FAILED`, `INCONCLUSIVE`, `UNKNOWN`.
+- **Evidence revision compatibility:** `REVISION_MATCHED`, `TARGET_REVISION_UNVERIFIED`, `REVISION_MISMATCH`, `STALE`, `SUPERSEDED`.
+
+Blocked states (`BLOCKED_DATA`, `BLOCKED_CAPABILITY`) and `NOT_EVALUATED` are never coerced to `PASSED` or `0.0`. See [`docs/evidence/capability-evidence-matrix.md`](evidence/capability-evidence-matrix.md) and [`docs/scientific-status.md`](scientific-status.md).

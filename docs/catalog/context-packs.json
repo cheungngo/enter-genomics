@@ -4,6 +4,7 @@
       "files": [
         "llms.txt",
         "docs/llm/project-context.md",
+        "docs/scientific-status.md",
         "docs/implementation-status.md",
         "docs/known-limitations.md"
       ],
@@ -66,11 +67,78 @@
         "docs/documentation-policy.md",
         "docs/llm/source-of-truth.md",
         "docs/development/documentation.md",
+        "docs/development/documentation-audit.md",
         "docs/catalog/documentation.json"
       ],
       "name": "Documentation authoring",
       "target_tokens": "4000-8000"
+    },
+    "pack_g_validation_architecture": {
+      "files": [
+        "validation.lock.toml",
+        "docs/architecture/validation-integration.md",
+        "docs/validation/index.md",
+        "docs/validation/validation-dimensions.md",
+        "docs/validation/evidence-hierarchy.md",
+        "docs/validation/validation-gates.md"
+      ],
+      "name": "ENTER-VALIDATE programme architecture",
+      "target_tokens": "4000-8000"
+    },
+    "pack_h_validation_evidence": {
+      "files": [
+        "docs/validation/validation-status.md",
+        "docs/validation/unresolved-obligations.md",
+        "docs/evidence/negative-results.md",
+        "docs/catalog/validation-snapshot.json",
+        "docs/known-limitations.md"
+      ],
+      "name": "Current validation evidence and limitations",
+      "target_tokens": "4000-8000"
+    },
+    "pack_i_engine_validation": {
+      "files": [
+        "docs/engines/index.md",
+        "docs/evidence/capability-evidence-matrix.md",
+        "docs/catalog/capability-evidence.json",
+        "docs/validation/crosswalks/engines-to-studies.md"
+      ],
+      "name": "Engine-level validation evidence",
+      "target_tokens": "5000-9000"
+    },
+    "pack_j_identification": {
+      "files": [
+        "docs/science/identification.md",
+        "docs/evidence/claim-evidence-matrix.md",
+        "docs/governance/interpretation-boundaries.md",
+        "docs/governance/evidence-independence.md"
+      ],
+      "name": "Statistical identification and interpretation",
+      "target_tokens": "4000-8000"
+    },
+    "pack_k_provenance": {
+      "files": [
+        "validation.lock.toml",
+        "docs/validation/revision-compatibility.md",
+        "docs/reproducibility/validation-provenance.md",
+        "docs/releases/0.4.0/validation-status.md",
+        "docs/releases/0.4.0/evidence-compatibility.md"
+      ],
+      "name": "Validation provenance and revision compatibility",
+      "target_tokens": "4000-7000"
+    },
+    "pack_l_publication_review": {
+      "files": [
+        "AGENTS.md",
+        "docs/scientific-status.md",
+        "docs/evidence-summary.md",
+        "docs/evidence/claim-evidence-matrix.md",
+        "docs/research/validation-readiness.md",
+        "docs/benchmarks/benchmark-taxonomy.md"
+      ],
+      "name": "Scientific publication and claim review",
+      "target_tokens": "5000-9000"
     }
   },
-  "schema_version": "1.0.0"
+  "schema_version": "2.0.0"
 }

@@ -24,7 +24,7 @@ def test_all_catalogs_exist_and_parse() -> None:
 
 def test_context_packs_resolve() -> None:
     packs = json.loads((CAT / "context-packs.json").read_text(encoding="utf-8"))["packs"]
-    assert len(packs) == 6
+    assert len(packs) == 12
     for pid, pack in packs.items():
         for rel in pack["files"]:
             assert (ROOT / rel).exists(), f"Pack {pid} missing {rel}"
