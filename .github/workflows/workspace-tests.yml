@@ -23,17 +23,17 @@ jobs:
           python -m pip install numpy scipy pandas pytest pyyaml packaging jsonschema
       - name: Run platform tests (standard)
         env:
-          PYTHONPATH: src:packages/enter-core/src:packages/enter-ldsc:packages/enter-magma/src:packages/enter-twas:packages/enter-coloc/src:packages/enter-mr/src:packages/cgr-enter:packages/enter-fmap/src:packages/enter-prs/src
+          PYTHONPATH: src:packages/enter-core/src:packages/enter-ldsc:packages/enter-magma/src:packages/enter-twas:packages/enter-coloc/src:packages/enter-mr/src:packages/cgr-enter:packages/enter-fmap/src:packages/enter-prs/src:packages/enter-cell/src:packages/enter-spatial/src
         run: python -m pytest -v tests/
       - name: Run platform tests (python -O optimized guard check, EG-MT-023 / MT-N29)
         env:
-          PYTHONPATH: src:packages/enter-core/src:packages/enter-ldsc:packages/enter-magma/src:packages/enter-twas:packages/enter-coloc/src:packages/enter-mr/src:packages/cgr-enter:packages/enter-fmap/src:packages/enter-prs/src
+          PYTHONPATH: src:packages/enter-core/src:packages/enter-ldsc:packages/enter-magma/src:packages/enter-twas:packages/enter-coloc/src:packages/enter-mr/src:packages/cgr-enter:packages/enter-fmap/src:packages/enter-prs/src:packages/enter-cell/src:packages/enter-spatial/src
         run: python -O -m pytest -q tests/
       - name: Run workspace-wide test discovery inventory (EG-907)
         env:
-          PYTHONPATH: src:packages/enter-core/src:packages/enter-ldsc:packages/enter-magma/src:packages/enter-twas:packages/enter-coloc/src:packages/enter-mr/src:packages/cgr-enter:packages/enter-fmap/src:packages/enter-prs/src
+          PYTHONPATH: src:packages/enter-core/src:packages/enter-ldsc:packages/enter-magma/src:packages/enter-twas:packages/enter-coloc/src:packages/enter-mr/src:packages/cgr-enter:packages/enter-fmap/src:packages/enter-prs/src:packages/enter-cell/src:packages/enter-spatial/src
         run: python tools/testing/run_workspace_tests.py
       - name: Verify documentation drift (EG-908)
         env:
-          PYTHONPATH: src:packages/enter-core/src:packages/enter-ldsc:packages/enter-magma/src:packages/enter-twas:packages/enter-coloc/src:packages/enter-mr/src:packages/cgr-enter:packages/enter-fmap/src:packages/enter-prs/src
+          PYTHONPATH: src:packages/enter-core/src:packages/enter-ldsc:packages/enter-magma/src:packages/enter-twas:packages/enter-coloc/src:packages/enter-mr/src:packages/cgr-enter:packages/enter-fmap/src:packages/enter-prs/src:packages/enter-cell/src:packages/enter-spatial/src
         run: python tools/documentation/check_documentation_drift.py

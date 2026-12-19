@@ -10,5 +10,5 @@ jobs:
           python-version: "3.12"
       - run: pip install numpy scipy pandas pyyaml packaging jsonschema pytest
       - run: |
-          PYTHONPATH="src:packages/enter-core/src:packages/enter-ldsc:packages/enter-magma/src:packages/enter-twas:packages/enter-coloc/src:packages/enter-mr/src:packages/cgr-enter:packages/enter-fmap/src:packages/enter-prs/src" \
+          PYTHONPATH="src:packages/enter-core/src:packages/enter-ldsc:packages/enter-magma/src:packages/enter-twas:packages/enter-coloc/src:packages/enter-mr/src:packages/cgr-enter:packages/enter-fmap/src:packages/enter-prs/src:packages/enter-cell/src:packages/enter-spatial/src" \
           python -m pytest -v tests/documentation/

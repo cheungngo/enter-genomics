@@ -47,7 +47,15 @@ def build_workspace_pythonpath(repo_root: Path = REPO_ROOT) -> str:
         repo_root / "packages" / "cgr-enter",
         repo_root / "packages" / "enter-fmap" / "src",
         repo_root / "packages" / "enter-prs" / "src",
+        repo_root / "packages" / "enter-cell" / "src",
+        repo_root / "packages" / "enter-spatial" / "src",
     ]
+    pkgs_dir = repo_root / "packages"
+    if pkgs_dir.is_dir():
+        for pkg in sorted(p for p in pkgs_dir.iterdir() if p.is_dir()):
+            cand = pkg / "src" if (pkg / "src").is_dir() else pkg
+            if cand not in paths:
+                paths.append(cand)
     existing = [str(p) for p in paths if p.exists()]
     prior = os.environ.get("PYTHONPATH", "")
     return os.pathsep.join(existing + ([prior] if prior else []))

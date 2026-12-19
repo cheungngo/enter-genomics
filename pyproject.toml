@@ -92,3 +92,5 @@ enter-mr = { workspace = true }
 cgr-enter = { workspace = true }
 enter-fmap = { workspace = true }
 enter-prs = { workspace = true }
+enter-cell = { workspace = true }
+enter-spatial = { workspace = true }
